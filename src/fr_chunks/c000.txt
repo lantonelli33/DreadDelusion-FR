@@ -1,0 +1,195 @@
+0|<<À votre approche, l'Inquisiteur prend une profonde inspiration.>> Vous ((sentez)) ça, Prisonnier XVII ?
+1|Euh... La graisse de moteur ?
+2|<<Il secoue la tête.>> Ces navires de l'Inquisition fonctionnent à la magie chiffrée inodore ; le dernier cri, signé par ces têtes d'œuf de l'Académie Érudite.
+3|Non, je parlais en fait de... <<il inspire.>> ((spores de champignons)).
+4|Euh... La fumée du combat ?
+5|<<Il renifle exactement deux fois.>> J'admets qu'il y en a ((bien)) un soupçon.
+6|Mais je parlais en fait de... <<il inspire.>> ((spores de champignons)).
+7|Euh... Des champignons ?
+8|<<Il claque des doigts.>> ((Exactement)) !
+9|<<Il se tourne vers vous, un large sourire aux lèvres.>> ##Je n'ai jamais vu autant de champignons de toute ma ((vie.))
+10|Des pieds si larges. Des lamelles si saines. <<Il prend une longue inspiration.>> Ah, et des spores si ((puissantes)) ! ##Nous avons des forêts de champignons chez moi, à Lundel, mais rien de comparable.
+11|<<Il agite un doigt vers vous, tout en reportant son regard sur les champignons.>> ##Prisonnier XVII, si vous revenez vivant, rappelez-moi de rapporter un peu de [[Thé de Voyanchampi]] pour ma femme. On le prépare ici, dans les Îles Oniriques, et il paraît qu'il est à ((mourir)).
+12|Euh, d'accord.
+13|<<Il vous donne une tape sur l'épaule.>> C'est sacrément aimable à vous, Prisonnier. ##Ah, mais où sont mes manières ?
+14|Euh, non.
+15|<<Il fronce les sourcils.>> Vous savez, vous avez raison, Prisonnier. Nous n'avons même pas été présentés et je vous demande déjà des faveurs. C'était sacrément impoli de ma part.
+16|Euh, vous êtes qui ?
+17|<<Il se frappe le front.>> Ah, mais où sont mes manières ?
+18|<<Il vous tend la main en guise de salut.>> ##Inquisiteur Ignavius, du Douzième Tribunal Inquisitorial, enchanté de faire votre connaissance.
+19|((Lui serrer fermement la main.))
+20|<<Il vous serre la main avec la même fermeté.>> Je vois que je suis en bonne compagnie, Prisonnier.
+21|((Repousser sa main d'une claque.))
+22|<<Il rit.>> Une ((Claque Slevienne)) classique. Bon, ça fera l'affaire.
+23|Qu'est-ce qu'on ((fait)) ici, Ignavius ?
+24|<<Il retire sa main.>> Hmph, droit au but, hein, Prisonnier ? Soit.
+25|<<Il désigne la forteresse devant vous.>> Voici la [[Lumière Aveuglante]] - la forteresse de Vela Callose, cheffe des mercenaires de l'Étoile Noire.
+26|La Grande Confesseuse m'a dit que vous participeriez à l'assaut. Et ce n'est pas trop tôt - nous avons besoin de toute l'aide possible.
+27|J'ai envoyé tous mes agents, mais aucun n'est revenu faire son rapport. Nous nous attendions à de rudes combats, mais il semble que ces voyous de l'Étoile Noire soient plus coriaces que prévu.
+28|Vos ordres sont de [[capturer Vela vivante]]. Une sacrée mission, je l'admets - mais je pense que vous êtes à la hauteur, Prisonnier. ##Alors - des questions ?
+29|Comment j'atteins la Lumière Aveuglante ?
+30|Eh bien, vous voyez ce grand [[canon]] qui nous surplombe ? Il fait partie de la forteresse de la Lumière Aveuglante, et c'est là que vous devez aller.
+31|Entrez simplement par la porte principale, en prenant soin d'abattre les fichus Étoiles Noires qui vous barreront la route. Une fois dans l'enceinte, trouvez un [[mécanisme d'ascenseur]] qui vous mènera aux [[remparts]]. C'est là que Vela s'est retranchée.
+32|Y a-t-il un moyen d'éviter un bain de sang ?
+33|Ah, on est du genre ((discret)), hein ? Eh bien, vous avez de la chance. Mes agents ont signalé une [[entrée latérale]] à droite de la forteresse, qui mène à une sorte de tunnel de maintenance. Les Étoiles Noires y ont sûrement posé des tas de [[pièges]], mais rien que vous ne puissiez désamorcer d'une main habile, hein ?
+34|Une fois à l'intérieur, vous pourriez essayer d'[[éviter d'être repéré]] en longeant les murs. Ces vieux forts de la Guerre des Dieux regorgent de recoins, alors... <<il pose un doigt sur ses lèvres,>> restez silencieux et hors de vue, d'accord ?
+35|Et si je veux m'entraîner au combat ?
+36|Ah, eh bien, nous avons installé une sorte de petit camp d'entraînement, juste ici ! Je tiens toujours à rappeler les bases à mes troupes de combat avant une mission délicate, alors vous trouverez plein de [[mannequins d'entraînement]] et de [[panneaux explicatifs]] juste en contrebas.
+37|J'ai besoin d'en savoir plus sur Vela et sur cette mission.
+38|<<Il hoche la tête.>> Oui, je me doute que vous avez des tas de questions. Que voulez-vous savoir ?
+39|Bon, je crois que je vais y aller.
+40|<<Son sourire rayonne.>> Ah, voilà qui est parlé, prisonnier. Je suis sûr que vous ne ferez qu'une bouchée de ces voyous.
+41|Et quand vous aurez terminé, n'oubliez pas de [[venir me voir]] après la mission. Je me suis beaucoup intéressé à ces Îles Oniriques ces derniers temps, et je pourrai sûrement vous donner plein de [[petites informations utiles.]]
+42|<<Il sourit.>> Inquisiteur Ignavius, du Douzième Tribunal Inquisitorial, enchanté de faire votre connaissance.
+43|En tant que Second Inquisiteur de ce tribunal, vous pouvez m'adresser toute question trop ((insignifiante)) pour l'attention de la Grande Confesseuse. Ensemble, je suis sûr que nous attraperons cette canaille de Vela en un rien de temps.
+44|<<Il prend une profonde inspiration.>> Et en attendant, nous pouvons profiter de cette charmante campagne. Il y a ici des spores si ((puissantes)) ! Je parie que le [[Thé de Voyanchampi]] est à ((mourir)).
+45|Ah, Confesseur XVII ! Je ((savais)) que vous survivriez à l'assaut. Les drones étaient quasiment ((certains)) que vous connaîtriez une fin atroce, mais vous leur avez bien montré, hein ?
+46|Salutations, Confesseur ! Vous passez faire un brin de causette ? Quel plaisir.
+47|Une affaire terriblement fâcheuse, avec la Grande Confesseuse, hein ? J'ai toujours pensé que c'était une sacrée bonne femme, mais qui aurait cru qu'elle cachait de tels ((squelettes)) dans son cercueil ? Euh, dans son placard. Mauvais choix d'expression.
+48|Quoi qu'il en soit, il semble que je sois le Grand Inquisiteur par intérim de ce tribunal, le temps que l'affaire soit tranchée. Une sacrée responsabilité, hein ? J'aurais peut-être besoin d'un peu de vin pour me calmer les nerfs...
+49|Quant à ((vos)) fonctions ? Euh... eh bien... je continuerais simplement ce que vous faisiez, euh... quoi que ce soit.
+50|Confesseur, les drones m'informent qu'il y a eu une sacrée agitation dans les ponts inférieurs - comme si certains de nos invités ((préparaient)) quelque chose. Mais bien sûr, je leur ai dit que vous ne pouviez rien organiser, puisque nos ordres sont de nous tenir tranquilles jusqu'à nouvel ordre !
+51|Bref, faites moins de raffut, d'accord ? Je sais que c'est terriblement ((ennuyeux)) d'attendre comme ça, mais pourriez-vous pratiquer vos étranges passe-temps ((loin)) du navire ? Bien obligé.
+52|Ah, Confesseur XVII ! Tout va bien, j'espère ?
+53|Ah, Prisonnier XVII ! Tout va bien, j'espère ?
+54|Je vous ai apporté du Vin de Champignon.
+55|Confesseur ! Voilà qui est tout à fait inattendu. Quelle délicate attention.
+56|<<Il retire de sa ceinture un minuscule gobelet en métal. Il débouche le vin et le verse délicatement avant d'en prendre une gorgée.>>
+57|<<Il fronce les sourcils et reste silencieux un moment.>> ##Confesseur, ce vin est... ((excusez-moi))...
+58|...((Sacrément)) bon !
+59|<<Il prend une autre gorgée.>> J'ai goûté un nombre extraordinaire de crus dans ma vie, et celui-ci - celui-ci est l'un des meilleurs.
+60|Ma femme va l'adorer. Je vous en prie, acceptez ceci en récompense.
+61|À propos de la mission...
+62|Ah, oui ! Qu'y a-t-il ?
+63|Parlez-moi de Vela et des Étoiles Noires.
+64|Vela Callose. Voilà ((un)) nom qui vous fait dresser les cheveux sur la tête.
+65|C'est la fille du vieil amiral Callose, de la Marine de l'Union Apostatique - mais au lieu de suivre les traces de son père, elle a fondé la meilleure bande de mercenaires depuis la Guerre des Dieux.
+66|Certes, c'est aujourd'hui la criminelle la plus recherchée de l'Union. Mais il faut lui reconnaître ça - pendant des années, l'Union elle-même a compté sur Vela et ses Étoiles Noires pour les besognes que la Marine refusait - ou était ((incapable)) - de faire elle-même.
+67|<<Il soupire.>> C'est dommage qu'elle ait pris un chemin si sombre. Dans les dernières années des Étoiles Noires, leurs méfaits dépassaient de loin leurs actes nobles.
+68|Quels méfaits des Étoiles Noires, alors ?
+69|Eh bien, il y a eu le casse du Collège Astral à Byonne, où ils ont emporté une ((étoile artificielle)) parmi d'autres trésors inestimables. ##Puis le naufrage du cargo marchand Popinjay, et tous ces otages massacrés au Siège de Saracolco... ((et j'en passe)).
+70|À la fin, on dit qu'elle a perdu la boule. Elle s'est mise à radoter à propos d'une sorte de ((paradis)). L'Inquisition a jugé que cela équivalait à du culte - ((Article CXII, déclarations de nature religieuse)) - et justifiait son arrestation.
+71|Bien sûr, je pense que les Polymathes de Riova voulaient se débarrasser d'elle bien avant tout ça. Elle avait pris la grosse tête, et ils ont enfin eu leur mandat. ##Même ses ((propres)) mercenaires étaient si remontés qu'ils se sont mutinés contre elle.
+72|Elle se cache ici depuis des années, mais l'Inquisition a enfin reçu le feu vert pour agir - et nous voilà.
+73|Merci pour les informations.
+74|Je vous en prie. Ce sera tout ?
+75|Pourquoi utilisez-vous des prisonniers comme moi ?
+76|<<Il sourit.>> Ah, parce qu'un travail rigoureux est un remède aux maux de l'((esprit)) !
+77|Nous ne sommes pas une vulgaire justice de la patrie de l'Union, où l'on jette les prisonniers dans une fosse avec un bout de pain moisi, quel que soit leur crime.
+78|<<Il se tapote le front.>> Nous reconnaissons l'((intellect tordu)) de nos invités. Et si nous pouvons ((dé))-tordre ce raisonnement grâce à un emploi punitif bien appliqué, nous aurons éclairé le monde, un tout petit peu.
+79|<<Il s'éclaircit la gorge.>> Nous sommes aussi autorisés à employer tous les moyens à notre disposition quand une mission tourne... Ah... comment dit-on à Slev ? ((Pis en l'air)).
+80|Que pensez-vous de la Grande Confesseuse ?
+81|<<Il se caresse le menton.>> Beaucoup, à l'Inquisition, trouvent ((scandaleux)) qu'une Confesseuse - c'est-à-dire une prisonnière qui purge encore sa pénitence - se soit vu confier la direction d'un Tribunal entier. Normalement, ce serait le rôle d'un Grand Inquisiteur.
+82|Il y a aussi, en effet, la ((nature)) de ses crimes, et leur lien avec la criminelle même qu'elle est chargée d'appréhender...
+83|Mais personnellement ? Je pense que, malgré ses ((excentricités)), elle s'est révélée l'un des agents les plus accomplis de nos rangs.
+84|Splendide. Y avait-il autre chose ?
+85|J'avais des questions sur les Royaumes célestes.
+86|Je vous en prie, demandez.
+87|Parlez-moi de l'Union Apostatique.
+88|<<Il vous toise de haut en bas.>> Eh bien, vous y êtes sûrement ((allé)) - au ((cœur)) de l'Union, je veux dire ?
+89|Eh bien, l'Union est l'endroit le plus ((civilisé)) des Royaumes célestes depuis la Déchirure du Monde. Vous n'êtes peut-être pas d'accord, mais à mon sens, c'est la vérité.
+90|Quelle est son histoire ?
+91|Pendant quatre cents ans, les Royaumes célestes ont été sous la coupe des cercles Wikkans et de leurs dieux. Certains prêchaient peut-être la tolérance - mais d'autres étaient des tyrans qui ont plongé leurs pauvres fidèles dans la cruauté et l'ignorance. Ça, vous ne pouvez pas le nier.
+92|Voyez-vous, les Wikkans ne valaient pas mieux que les pires cartels sleviens. Ils interdisaient le tissage de la magie chiffrée et le progrès du débat raisonné. Ils nous enchaînaient par des pactes de sang à des dieux qui entravaient notre avancement.
+93|Mais il y a quarante ans, lors de la Guerre des Dieux, les Apostats ont brisé nos chaînes. ##<<Il soupire.>> Il est vrai que beaucoup de sang a coulé - mortel comme divin. Mais aujourd'hui, sur le territoire de l'Union, la raison et le dialogue ont remplacé l'ignorance et la peur.
+94|À quoi ressemble le cœur de l'Union ?
+95|<<Il renifle.>> Eh bien, ça dépend où vous allez. Je viens de Lundel - un pays de collines battues par les vents, de marais détrempés et de châteaux en ruine, autour duquel tourne une étoile neuronique bleue. Nous avons aussi un... ((faible)) pour la bière.
+96|Il y a aussi Byonne, connue pour ses universités et ses grands vins, et Slev - une terre rude et humide où le crime prospère.
+97|Mais beaucoup considèrent Vena comme le royaume le plus important de l'Union. C'est un archipel chaud et magnifique, plein de vergers baignés de lumière stellaire jaune, et qui abrite la ville la plus importante de l'Union - Riova.
+98|C'est à Riova que se réunit le conseil des Polymathes de l'Union. Une ville de maisons flottantes reliées par des ponts et des cordes, entre lesquelles dérivent des gondoles. Quand on est au centre, dit-on, on ne voit pas un coin de ciel ; il y a des bâtiments dans toutes les directions.
+99|Mais où que vous alliez au cœur de l'Union, rien n'est aussi rude et ((sauvage)) qu'ici. ##<<Il prend une grande bouffée d'air.>> Ah ! Pas un égout à des lieues à la ronde.
+100|Assez parlé de l'Union.
+101|<<Il hoche la tête.>> Autre chose ?
+102|Parlez-moi des Îles Oniriques.
+103|Eh bien, les Îles Oniriques sont l'archipel où nous nous trouvons. Il a toujours été aux confins du territoire de l'Union, et n'a reçu que récemment un conseil régional, installé à Hallowshire.
+104|Mais il y a aussi des îles hors du contrôle de l'Union. À l'est s'étend le Royaume Mécanique, gouverné par un monarque-machine - tandis qu'à l'ouest se trouve un endroit plutôt effrayant, peuplé d'âmes qui ne meurent jamais, appelé le Royaume Infini.
+105|Parlez-moi de Hallowshire.
+106|Bien que Hallowshire soit techniquement sous contrôle de l'Union depuis la Guerre des Dieux, elle a été quelque peu... ((négligée)) jusqu'à récemment.
+107|Ce qui veut dire qu'il reste des cultistes tapis dans les collines, pas encore débusqués. On murmure même que des ((dieux)) se cachent dans de vilains recoins.
+108|Mais pas d'inquiétude. Une chambre du Conseil de l'Union vient d'être construite à Hallow, et l'endroit a désormais sa propre Polymathe ! Avec une éducation aussi distinguée, elle aura remis de l'ordre ici en un rien de temps.
+109|Parlez-moi du Royaume Mécanique.
+110|Hmph, eh bien, moins on en parle, mieux c'est. On l'appelait autrefois [[Kardova]], et pendant la Guerre des Dieux, ils ont aidé les Apostats à renverser les Wikkans et leurs dieux. Ils ont même construit la forteresse de la Lumière Aveuglante, et bien d'autres machines de guerre.
+111|Mais ils ont toujours eu un peu la grosse tête. Bien qu'ils aient les meilleurs alchimistes et éthéristes des Royaumes célestes, ils se sont mis en tête de créer une sorte d'((utopie magique)) où le moindre paysan idiot pourrait lancer un sort. Des sottises, je vous le dis.
+112|Sauf que, pendant un temps, il a semblé que ces bougres avaient réussi à faire ((marcher)) le truc. Ce qui sortait du tout nouveau Royaume Mécanique faisait rougir d'envie jusqu'aux érudits de l'Académie Érudite !
+113|Du moins, jusqu'à ce que leur Roi mécanique devienne fou et plonge tout le pays dans le chaos. C'est aujourd'hui un désert gelé rempli de robots détraqués et de récoltes pourrissantes.
+114|Ce qui est ((sacrément)) dommage, parce qu'il y avait à Ferropolis un charmant petit salon de thé que ma femme ((adorait)). Ah, enfin.
+115|Parlez-moi du Royaume Infini.
+116|Vous avez déjà entendu les histoires des Croisades Cadavériques ? Menées par ces affreuses goules qui pillaient les vivants pour dévorer leur chair ? <<Il frissonne visiblement.>>
+117|Eh bien, il s'avère que ce n'étaient pas que des histoires. Ces monstres ((existent)) bel et bien, et ont un petit royaume juste là-bas, gouverné par leur soi-disant Reine d'Argent ! Je vous le dis, ça ne s'invente pas.
+118|Aux dernières nouvelles, ils ont laissé tomber toute cette histoire de chair humaine, et se sont mis à élever une sorte de... ((viande sans esprit)). Imaginez ça - des goules avec une conscience !
+119|Sur quelle île sommes-nous ?
+120|Oh, cette petite île s'appelle [[Pwyll]]. Juste une poignée de champignonnistes, vraiment - mais son isolement en a toujours fait un refuge pour contrebandiers et pirates.
+121|C'est peut-être pour ça que Vela est venue panser ses plaies ici, après la mutinerie de l'Étoile Noire.
+122|C'est tout ce que je voulais savoir sur ces îles.
+123|Très bien. Y avait-il autre chose ?
+124|Parlez-moi de vous.
+125|Moi ? Oh, il n'y a pas grand-chose à dire - je ne suis qu'un humble serviteur de l'Union Apostatique.
+126|Autrefois, j'étais conseiller, figurez-vous. Seulement... un ((incident plutôt embarrassant)) impliquant une cargaison perdue de voyanchampis hallucinogènes m'a valu d'être... ((hum)) relégué à un poste moins exposé au public.
+127|Alors me voici, au service de la prestigieuse Inquisition. Seulement, on ne peut s'empêcher de songer souvent au confort du foyer, hein ? J'ai une charmante petite chaumière à Lundel avec ma femme. Un jour, je laisserai tout tomber et je retournerai cultiver des champignons de Paris dans mon jardin.
+128|C'est tout ce que j'avais comme questions.
+129|Excellent. Bon, y aura-t-il autre chose ?
+130|Bonne chance là-dehors.
+131|Je vous ai apporté du Thé de Voyanchampi.
+132|Ah, Confesseur ! C'est exactement ce que je cherchais. Quelle délicate attention.
+133|<<Il retire de sa ceinture une minuscule théière en métal. Il glisse du thé en vrac dans le filtre et, à votre grande surprise, vous remarquez qu'elle contient déjà de l'eau bouillante.>> ##Si vous aviez l'amabilité de patienter un instant, Confesseur - il faut vraiment que je le laisse infuser.
+134|<<Vous patientez quelques minutes gênantes, dans un silence total, pendant que l'Inquisiteur fixe sa théière miniature.>> ##<<Il semble enfin satisfait. Il verse le liquide dans une tasse et en prend une gorgée.>>
+135|...((Sacrément)) bon thé !
+136|<<Il prend une autre gorgée.>> J'ai goûté un nombre extraordinaire de thés dans ma vie, et celui-ci - celui-ci est l'un des meilleurs. ##Ma femme va l'adorer. Je vous en prie, acceptez ceci en récompense.
+137|<<Des gouttes de sueur perlent sur le front de l'Inquisiteur, et il semble fixer quelque chose que lui seul peut voir. Il marmonne pour lui-même,>> ((Sacrément bon thé, en effet...)) ##<<Vous pensez qu'il vaut sans doute mieux le laisser tranquille.>>
+138|Ah, Prisonnier XVII, je crois que la [[Grande Confesseuse]] vous demande. Mieux vaut ne pas la faire attendre, d'accord ?
+139|Mais revenez me parler après, bien entendu ; nous avons beaucoup à nous dire.
+140|À propos de ce thé que vous vouliez...
+141|Oui - du [[Thé de Voyanchampi]], pour ma femme. On le prépare ici, au [[village de Pwyll]], juste au sud sur la route qui part de la forteresse de la Lumière Aveuglante.
+142|Ah, c'est très aimable à vous, confesseur - mais attendons la fin de cet assaut, d'accord ? Venez me retrouver dans la [[Lumière Aveuglante]] une fois que nous aurons appréhendé cette Vela.
+143|C'était quoi, ce thé, déjà ?
+144|Peu importe.
+145|Oh, c'est ((vous.)) ##La [[Grande Confesseuse]] veut vous parler, là-haut sur la plateforme.
+146|<<Il marmonne entre ses dents,>> ((Même si je ne vois pas ce qu'elle trouve à un misérable prisonnier.))
+147|Alors, elle vous a donné le rang de [[Confesseur]], hein ? Eh bien, je suppose que nous allons travailler ensemble, alors...
+148|Souvenez-vous simplement - le rang de Confesseur vous collera à la peau comme une tache de naissance. Il fait de vous un ((prisonnier)) qui cherche la pénitence par le devoir. Même ((elle)) ne peut échapper à ce rang souillé.
+149|<<Vous apercevez un large sourire derrière la visière de l'agent.>> Ah, alors c'est vous qui avez tenu tête à Vela ? Et dire qu'on vous avait enfermé dans une cellule !
+150|<<L'agent glousse.>> Eh bien, vous ((nous)) avez vraiment montré comment faire. ##Bref, je crois que la [[Grande Confesseuse]] veut vous voir. Je ne la ferais pas attendre...
+151|Oh, mais c'est notre tout nouveau Confesseur ! <<Elle incline poliment la tête.>>
+152|J'aimerais beaucoup vous aider dans votre mission, mais je n'ai pas l'habilitation pour en connaître tous les détails. Vous devriez parler à l'[[Inquisiteur Ignavius]], sur la plateforme en face de la Grande Confesseuse. ((Lui)) saura quoi faire.
+153|Hmph, c'est vous qu'on a envoyé du Douzième Tribunal ?
+154|Comme je l'ai dit à mon supérieur, ce n'est qu'un godelet de Classe F - ((notre)) tribunal a la situation en main. Aucune idée de pourquoi on doit attendre un idiot de votre bande de prisonniers et de marginaux.
+155|<<Il hausse les épaules.>> Enfin, ((sans vouloir vous vexer)).
+156|<<La Grande Confesseuse donne des ordres aux agents qui l'entourent ; elle pointe ses membres mécaniques et crie entre deux quintes de toux. Elle finit par vous remarquer.>>
+157|Ah ! Prisonnier... XVII, c'est bien ça ? Nos drones... vous ont suivi. Il semble que Vela se soit échappée.
+158|Je n'ai pas pu l'appréhender. J'ai échoué.
+159|<<Un rire aigu résonne dans son cercueil.>> ##Balivernes. J'étais certaine... que vous seriez découpé en petits morceaux. C'est stupéfiant que vous soyez arrivé jusqu'ici.
+160|Mais votre peine... tient toujours. Vous pourriez encore prouver votre utilité.
+161|J'ai joué à votre petit jeu. Vous allez me libérer ?
+162|<<L'appareil se déplace d'un air menaçant vers vous.>> ##Dois-je vous rappeler, ((prisonnier)), que votre peine n'est pas purgée ?
+163|Nous devons... déterminer où Vela s'est enfuie. Heureusement pour nous, je sais... exactement à qui le demander.
+164|<<Elle rit toute seule, mais cela se change en une série de haut-le-cœur douloureux. Au bout d'un moment, vous pensez qu'elle a peut-être vomi.>> ## Excusez-moi.
+165|Les Îles Oniriques abritent un certain nombre d'[[anciens mercenaires de l'Étoile Noire.]]
+166|Mes supérieurs préféreraient que je les ((exécute)), mais... <<Elle se tait un moment.>> ##...Ils nous sont plus utiles ((vivants.)) Si quelqu'un sait où Vela est partie, ce sont ((eux)).
+167|Je commencerais par [[Jack Basalt]], un ancien capitaine de la Marine devenu mercenaire. Nous l'avons déjà contacté et avons organisé... une rencontre. ##Vous le trouverez à la [[taverne de la Caboche Branlante]], à [[Hallow]], au centre des Îles Oniriques.
+168|Basalt a promis... de nous mener à ses camarades, en échange du Pardon du Polymathe. Il peut vous aider à trouver... les autres.
+169|Par où va-t-on à Hallow ?
+170|Suivez la route vers le sud, traversez le [[village de Pwyll]], puis franchissez le [[Pont-Portail]]. Vous arriverez ainsi à [[Hallowshire]].
+171|Il vous faudra obtenir un [[Passeport de l'Union Apostatique]] pour franchir le pont. J'aimerais pouvoir vous en délivrer un moi-même, mais... nous manquons de fournitures. ##Les habitants du [[village de Pwyll]] pourraient peut-être vous aider.
+172|Pourquoi ((moi)), parmi tous vos agents ?
+173|Les Étoiles Noires... se méfient profondément de l'Inquisition. Disons... que nous avons eu quelques accrochages par le passé.  ##En tant que l'un de nos agents les plus récents et les plus... ((dociles)), vous aurez peut-être plus de chance qu'un autre.
+174|Bien. Et soyez ((prudent.)) Ces îles sont aux confins mêmes du territoire de l'Union Apostatique. Il pourrait y avoir des fidèles, voire des ((dieux mineurs)) qui ont fui les purges de l'Union et se cachent ici. Le seul endroit assurément impie est [[Hallow]].
+175|Et au-delà des frontières de Hallowshire, il y a... des terres que même les bottes de l'Union ne fouleront pas. ##À l'est, le [[Royaume Mécanique]] est en pleine crise. Tandis qu'à l'ouest, le peuple du [[Royaume Infini]] est maudit et ne peut jamais mourir.
+176|Mon tribunal établira un poste de commandement dans cette forteresse, la [[Lumière Aveuglante.]] Revenez ici pour récupérer, si vous le souhaitez.
+177|Oh, et une dernière chose...
+178|Désormais, vous serez connu sous le nom de [[Confesseur XVII]]. Cela ne change ni vos crimes, ni votre peine... mais ça sonne un peu mieux que « prisonnier », non ?
+179|D'accord, j'y vais.
+180|Adieu... Confesseur.
+181|J'ai quelques questions...
+182|Très bien.
+183|Bon retour, Confesseur XVII.
+184|Vous avez donc trouvé le capitaine Basalt ? Dire que la honte de la Marine de l'Union... travaille pour l'Inquisition. Si vous me l'aviez dit il y a cinq ans... <<Elle glousse.>>
+185|Vous avez trouvé la Chevalière Emberienne ? Bien joué, Confesseur. Rares sont ceux... qui égalent son maniement de l'épée. Elle sera un atout précieux.
+186|La Duchesse est arrivée, grâce à vous. Même dans cette chose, je sens son pouvoir. Le chiffre rayonne de cette femme... comme la lumière d'une étoile neuronique.
+187|Vous avez trouvé le prix de Caxton Frost. Bien. Il s'est déjà mis à... réparer cette forteresse. De toute évidence, il connaît... très bien ses rouages.
+188|À propos de ma mission...
+189|Que voulez-vous... savoir ?
+190|Que dois-je faire ensuite ?
+191|Vous devez vous rendre au plus vite à la [[Caboche Branlante]], à [[Hallow]], pour rencontrer Jack Basalt.
+192|Maintenant que vous avez parlé à Basalt... vous devriez savoir où trouver les trois autres [[mercenaires de l'Étoile Noire]]. Trouvez-les. Interrogez-les. Et ramenez-les... ici.
+193|La Chevalière Emberienne... était le bras droit de Vela, et possédait des talents de combattante... bien supérieurs à ceux d'un épéiste aguerri.
+194|Les rapports la situent à Hallowshire, alors... renseignez-vous à [[Hallow]].

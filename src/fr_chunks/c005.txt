@@ -1,0 +1,203 @@
+960|Je croyais que chaque homme, chaque femme et chaque enfant se couchait le ventre plein. C'est étrange de voir qu'en fait, ils avaient leurs serfs et leurs paysans tout pareil.
+961|On dirait que ce puits ramène au [[dépôt de voitures]]. Servez-vous-en si vous avez besoin de vous ravitailler, mais essayez de ne pas traîner ; on a encore du chemin.
+962|La dernière fois que je l'ai vu, Frost réparait un [[ascenseur]] au pied d'une de ces [[tours géantes]]. Si ça marche, ça devrait nous mener là où on doit aller
+963|Pas besoin de clé cette fois, Confesseur. J'ai appliqué les leçons de ma lutte peu concluante avec l'autovoiture à cet [[ascenseur]] récalcitrant, et il n'a pas fait le poids face à Caxton Frost ! Je veux dire, Horace Metcalfe.
+964|Quand vous actionnerez le levier, nous nous élèverons comme des libellules jusqu'aux plus hauts sommets de cette métropole. Ou peut-être serons-nous catapultés, si j'ai mal évalué la vitesse. ((Sapristi)), c'est grisant !
+965|Vous voyez la [[plus haute tour]] là-bas, Confesseur ? J'ai repéré par divination une autovoiture à son sommet qui devrait nous mener au Berceau.
+966|Faites attention en traversant. Ces plateformes ont l'air drôlement instables, et la chute est ((longue)), hein ?
+967|<<Frost se tord le cou pour examiner le plafond ornementé.>> ##Ces motifs sont intrigants. Élaborés, et pourtant entièrement abstraits. Aucune représentation apparente de personnages ou de scènes.
+968|Peut-être les Emberiens tenaient-ils les mathématiques et la géométrie en plus haute estime que les mythes ? ##Ce motif avait sans doute une signification rituelle.
+969|Eh bien, nous y voilà enfin ; le ((Berceau)). Ressemble à aucune taverne que ((j'aie)) jamais vue... <<Il glousse.>>
+970|Cette plateforme devrait nous faire entrer. Quand on arrivera à Vela, c'est vous qui parlerez, Confesseur ; j'pense que c'est notre meilleure chance. Si elle voit le reste d'entre nous, elle voudra parler qu'avec ses ((épées)) - vu qu'on est des ((mutins)) et tout.
+971|J'imagine que vos supérieurs veulent qu'on la ramène sans faire de vagues, mais si ça tourne mal - et je parie que ça ((tournera)) mal - on vous couvrira. ##On est peut-être qu'une poignée, mais on a déjà affronté pire.
+972|<<Il soupire.>> Oh, j'((espère)) que ce sera aussi simple, Confesseur. Pour notre bien... et pour celui de Vela.
+973|Sachez juste que si elle essaie de vous trancher la gorge, on sera prêts à intervenir.
+974|<<Il hoche la tête.>> C'est pas une si mauvaise idée. Elle aura plein d'Étoiles Noires loyales avec elle, alors faudra préparer notre attaque. Faites-la parler assez longtemps, c'est tout.
+975|<<Il fronce les sourcils.>> J'espère pour ((vous)) que vous plaisantez, ((Confesseur)). On parle pas de petits délits, là - Vela pourrait mettre ce monde en ((pièces)).
+976|Et si vous voulez l'((aider)) à le faire, vous tâterez de ma lame avant.
+977|Je convaincrai Vela de se rendre sans résistance.
+978|Je vais la distraire pendant que vous vous préparez à frapper.
+979|Je vais l'écouter. Son plan n'est peut-être pas si mauvais.
+980|Je vais offrir à Vela mon entière assistance.
+981|Oh là là - ce Berceau est vraiment immense, n'est-ce pas ? Je suis sûre que même les tailleurs de pierre qui ont bâti nos mausolées infinis transpireraient à la vue de ((ceci)).
+982|Être ici me retourne l'estomac. Mais ne vous y trompez pas ; mon épée frappera juste.
+983|S'il ne tenait qu'à moi, je foncerais droit sur Vela. Sans lui laisser le temps de ((réfléchir)) avant que je la fende en deux...
+984|Mais Basalt pense qu'on devrait se retenir - évaluer la situation pendant que vous deux faites un brin de ((causette)). Et même si ça me coûte de l'admettre, ce salaud a généralement ((raison)).
+985|<<Frost contemple le Berceau dans un silence admiratif, son exubérance d'antan coupée net.>>
+986|Je... euh. Hum.
+987|Pardonnez mon manque d'éloquence. Je me trouve tout à fait bouleversé.
+988|<<Il marque une longue pause, pesant ses mots.>>
+989|En matière de religion, Confesseur, je suis bien le fils de mon père. Et de ma mère, d'ailleurs. Apostats jusqu'au bout, ils ont fui leur patrie plutôt que de courber l'échine devant un dieu.
+990|Mais... cet endroit. La puissance, l'industrie, le ((savoir)) que représente son existence... ##Je ne trouve pas d'autre mot que « sacré ».
+991|Est-ce ((cela)) que les dévots ressentent envers leurs dieux ?
+992|<<Vous restez là en silence une minute ou deux, à contempler le Berceau ensemble.>>
+993|Qu'est-ce qui ne va pas ?
+994|Ouais. Moi aussi.
+995|<<La créature gigantesque qui vous surplombe semble émettre une énergie terrible - une force nauséeuse qui fait frissonner vos os et tordre votre esprit.>>
+996|<<La silhouette regarde frénétiquement autour d'elle, en se protégeant les yeux.>>
+997|Mon fils ! Avez-vous vu mon fils ? Je l'ai perdu dans la foule, et je n'arrive pas à l'entendre à travers les cris...
+998|<<La tête de la silhouette se tourne brusquement vers vous.>> ##Ce n'est pas le moment de faire l'idiot ! Toute la ville s'enfuit, et mon fils a été emporté dans la cohue. Si vous ne voulez pas m'aider, ôtez-vous de mon chemin.
+999|Mon fils ! Mon fils unique est perdu... et... ##<<La silhouette se recroqueville, prise de convulsions, et parle entre deux sanglots...>>
+1000|Et je ne veux pas qu'on meure seuls...
+1001|La foule ? Des cris ? Il n'y a personne ici.
+1002|De quoi avez-vous si peur ?
+1003|J'espère... que vous retrouverez votre fils.
+1004|Bonjour à nouveau, étranger. Vous ne voudriez... pas voir une pièce, avant que je ne cesse de fonctionner ?
+1005|Ah, bienvenue, cher spectateur ! Je vous en prie, prenez place. Le spectacle va bientôt com--
+1006|<<La silhouette se fige. Bien que son visage ressemble à une statue, il exprime une horreur soudaine.>>
+1007|Réseau de chiffre... coupé ? Générateurs d'énergie... hors ligne. Population de la ville... ((cinq)) ? ##Non... non, non, non... c'est impossible...
+1008|Ne soyez pas ridicule, cela fait... ##<<Elle hésite un instant, les yeux sautant entre des cibles invisibles.>>
+1009|Cela fait... de ((nombreuses)) vies humaines que je n'ai pas été convoqué...
+1010|((Tout le monde ?)) Mais un demi-million d'âmes vivent ici ! Un demi-million... disparues ?
+1011|Cela n'a aucun sens. Et le reste de l'Empire emberien ? Pourquoi n'ont-ils pas envoyé de secours ?
+1012|Mais c'est impossible. Abattre l'Empire exigerait un événement d'une destruction colossale ! Quelque chose de plus puissant encore qu'un --
+1013|L'Empire n'abandonnerait pas cette ville à la pourriture. Jamais ! Mais alors... ##<<La silhouette regarde le ciel maladif et l'horizon fracassé.>>
+1014|...Ce n'est pas possible. L'Empire ne ((peut pas)) avoir été détruit. Il faudrait quelque chose de plus puissant encore qu'un --
+1015|<<Elle hésite un instant, comme perdue dans une révélation.>> ##Plus puissant qu'un dieu.
+1016|Alors les prophètes de malheur avaient raison. Le Berceau était maudit, et ces scribes du chiffre n'ont apporté que la ruine.
+1017|Vous pouvez le voir dehors. ##Mi-navire, mi-laboratoire. Les meilleurs et les plus brillants y travaillent depuis des années.
+1018|C'est une merveille de science chiffrée, censée ouvrir une nouvelle ère de progrès humain. On dit qu'il renferme une entité d'une puissance stupéfiante.
+1019|Eh bien, les autovoitures sont manifestement hors service, il vous faudrait donc vous téléporter entre les cristaux de transit.
+1020|Il semble ne rester qu'un seul sort de téléportation dans la ville. Longitude : trois-sept-six, latitude : cinq-neuf. ##C'est... un vieux bunker de guerre, profondément enterré.
+1021|D'après mes archives, on peut y accéder par les tunnels souterrains de la ville... et par un passage secret dans la bibliothèque. ##Mais mes connaissances sur le sujet s'arrêtent là.
+1022|Je suis tenu de vous informer que seules les personnes de Classe C et supérieure sont autorisées à utiliser les sorts de téléportation. ##Mais... je suppose que cela n'a plus d'importance, désormais.
+1023|C'est une question que beaucoup se posent, mais les Superviseurs gardent la réponse sous clé. L'accréditation est réservée aux personnes de Classe A.
+1024|Pourtant... des murmures ont filtré du Symposium. Ils construiraient quelque chose d'un potentiel terrible, capable de refaire le monde.
+1025|Pour avoir répandu de telles rumeurs, je serais normalement détruit. Mais je suppose que mon superviseur n'est plus en mesure de le faire. ##C'est étrangement libérateur, de parler aussi librement.
+1026|Et je suis tenu de répondre à toutes les questions.
+1027|Ce que je... suis ? Pardonnez ma surprise, on ne m'a jamais posé une telle question. Les temps ont vraiment dû changer.
+1028|Je suis un avatar de l'Empire emberien. Une construction de chiffre, conçue pour simuler une personnalité humaine. J'existe pour servir les besoins et les caprices de la population.
+1029|Ici, je dirige cet amphithéâtre. J'ai été choisi pour mon amour et ma connaissance du théâtre. J'ai mémorisé une centaine de pièces, et je peux les jouer en visualisant une troupe d'acteurs spectraux.
+1030|Mais ma connexion au réseau de chiffre a été coupée. Ma source d'énergie s'amenuise, et je sens déjà ma logique chiffrée se dégrader.
+1031|C'est étrange. J'ai déclamé mille fois des sentences profondes sur la mort et la condition mortelle, et pourtant je ne me sens pas... prêt.
+1032|Albertus est la troisième ville d'Emberia, et la sixième de tout l'empire. ##Ou plutôt, je suppose qu'elle... l'((était)).
+1033|C'était une ville réputée pour ses prouesses scientifiques. Chaque jour, des milliers de gens engorgeaient le réseau d'autovoitures pour se rendre dans leurs halls de travail. Chaque jour, le réseau de chiffre était affiné et étendu pour le bien de l'Empire.
+1034|On disait que cette ville prospérerait mille ans.
+1035|Comme vous voudrez.
+1036|<<Le visage de l'avatar reste impassible, mais vous jureriez entendre une étincelle de chagrin dans sa voix.>> ##Comme vous voudrez. Profitez bien de notre belle ville.
+1037|Du calme. Quoi qu'il se soit passé ici, c'était il y a longtemps.
+1038|Ouais, tout le monde ici est bien mort.
+1039|Les Emberiens sont morts. La surface de la planète n'est plus que cendres.
+1040|Vous êtes emberien, non ? Pourquoi ce n'est pas ((vous)) qui ((me)) le dites ?
+1041|Attendez, vous avez dit le Berceau ?
+1042|Parlez-moi encore du Berceau.
+1043|J'ai des questions sur cet endroit...
+1044|Je ferais mieux d'y aller.
+1045|Je dois monter là-haut. Vous pouvez m'aider ?
+1046|Qu'y a-t-il dans le Berceau ?
+1047|J'ai d'autres questions à vous poser.
+1048|Qu'êtes-vous ?
+1049|Pouvez-vous me parler de cette ville ?
+1050|Cette fichue autovoiture est ((encore)) en retard ! Je ne ((peux pas)) être en retard. J'ai pris du retard sur mon quota ! On pourrait me rétrograder de classe... oh, par les dieux...
+1051|Le conducteur est en retard - ((encore)) - alors les portes sont fermées à double tour.
+1052|Il vous faudrait au moins un laissez-passer de Classe C pour franchir ces portes. Pas que vous trouverez des citoyens de Classe C à jouer des coudes avec nous autres navetteurs - ils sont dans le quartier noble, à admirer l'horticulture fongique.
+1053|Hein ? Qu'est-ce que vous racontez comme sottises ? Je travaille pour l'une des premières sociétés de sorts chiffrés de l'Empire, et ils ont des ((exigences élevées !))
+1054|<<La silhouette regarde soudain autour d'elle.>> ##Attendez, quelle est cette lumière ? Il commence à faire drôlement chaud ici...
+1055|Je dois passer cette voiture. Une idée ?
+1056|Je ne suis pas sûr que vos employeurs y voient un inconvénient, vu qu'ils sont morts.
+1057|Bonne chance.
+1058|<<Vela se tient avec assurance, ses ordres tonnant dans la salle tandis que les mercenaires de l'Étoile Noire s'empressent d'obéir.>>
+1059|<<Vela tourne brusquement la tête, les yeux rivés sur vous. Elle pivote, une main sur la garde de son épée.>>
+1060|<<Vous vous glissez vers Vela, vos pas feutrés étouffés par le vacarme. Vous êtes presque assez près pour intervenir quand elle tourne brusquement la tête ; ses yeux rivés sur vous.>>
+1061|((Silence !)) <<La voix de Vela fend l'air, son regard perçant croisant le vôtre.>>
+1062|Un intrus ? ((Ici ?)) Nous sommes à des ((lieues)) sous les Royaumes célestes, dans un endroit aussi dangereux qu'inhospitalier. Il faut être incroyablement doué ou ((extrêmement)) stupide pour me suivre jusqu'ici.
+1063|<<Elle plisse les yeux.>> Attendez - vous êtes ce blanc-bec qui a eu le ((culot)) de m'aborder sur la Lumière Aveuglante, n'est-ce pas ? ##<<Un mince sourire se dessine sur ses lèvres.>> Eh bien, vous en avez fait du chemin, inquisiteur. J'ai failli ne pas vous reconnaître.
+1064|Mais vous avez dû recevoir de l'aide. <<Elle réfléchit un instant.>> ##Seule Orlaith a vu la carte qui mène ici. Elle n'aurait pas décidé de venir d'elle-même - c'est donc Basalt qui a dû la convaincre.
+1065|Et s'il montait une équipe, Caxton Frost serait en tête de liste. Peut-être la Duchesse aussi...
+1066|<<Elle secoue la tête.>> Mais ce ne peut pas être Basalt seul qui mène tout ça. Il n'aurait jamais rejoint l'Inquisition sans qu'on le persuade. Ça ne peut être que... ((Caer)).
+1067|Vous ne niez pas ? <<Elle sourit.>> ##Alors une meute de traîtres, menée par un inquisiteur débutant, vient me mordiller les talons. Dites-moi - qu'espérez-vous ((donc)) accomplir ?
+1068|((De la folie ?)) Ha ! C'est ((ça)) qu'ils prétendent ? ##Ce sont les gens des ((Royaumes célestes)) qui ont perdu toute raison. Je ne cherche qu'à remettre les choses en ordre.
+1069|<<Elle laisse échapper un rire insolent.>> Et pourquoi ferais-je confiance à quelqu'un comme ((vous)) ? Même si j'avais besoin d'aide - ce qui n'est absolument ((pas)) le cas - pourquoi l'accepterais-je d'un espion de l'Inquisition ?
+1070|Alors à la première occasion, vous recourriez à la violence et à la barbarie ? <<Elle fait claquer sa langue de façon théâtrale.>> ##C'est ce genre de pensée égocentrique qui ((ne va pas)) dans ce monde.
+1071|<<Elle désigne l'être aberrant qui emplit votre champ de vision.>> ##((Cette)) entité extraordinaire sera notre salut. Elle réparera notre monde brisé et abolira les maux de l'humanité.
+1072|Il ne nous reste qu'à la ((réveiller)), et nous sommes ((presque)) prêts.
+1073|Certains l'appelleraient un ((dieu)) - mais ce serait diminuer son pouvoir, car les dieux sont de ((ce)) monde et sont liés par ((ses)) règles.
+1074|Cet être vient du ((vide)) : le non-lieu de la création pure, où le temps et l'espace se comportent de façon mystérieuse. Nous ignorons si les Emberiens l'ont arraché tout entier à ce royaume, ou s'ils ont tissé sa chair corporelle avec de l'étoffe du vide.
+1075|Quoi qu'il en soit, dans l'ancien dialecte emberien, ils l'appelaient un [[Ange]] - d'après les créatures mythiques des légendes du Moyen Âge.
+1076|La réalité est formée de la sémiotique du chiffre. C'est le langage qui coule à travers toute chose ; la ((vérité)) derrière l'illusion qui danse sous nos yeux.
+1077|À force d'étude, nous pouvons apprendre à en altérer le flux, le rythme. Nous pouvons modifier un mot ici, ajuster une phrase là, et c'est le fondement de toute magie.
+1078|Ce que nous ne pouvons pas faire, c'est altérer le langage du chiffre lui-même. Il y a des règles strictes auxquelles nous devons nous plier ; des limites absolues et infranchissables à ce qui est possible.
+1079|Mais cette entité qui se dresse devant nous ? Venue du vide, elle est fondamentalement étrangère à nos lois. Elle a le pouvoir de changer l'((essence)) même de la réalité.
+1080|<<Elle sourit.>> Je vais ((tout)) changer.
+1081|<<Elle sourit.>> Le processus n'est pas sans danger.
+1082|Les Emberiens appelaient cette chose un [[Ange]], et s'ils avaient réussi à l'éveiller, leur tyrannie aurait asservi le monde pour l'éternité.
+1083|Les Emberiens ont construit cette structure comme incubateur pour l'Ange, et s'ils avaient réussi à l'éveiller, leur tyrannie aurait asservi le monde pour l'éternité.
+1084|Nous avons de la chance que ce soit le ((moindre)) mal qui se soit produit ; car en remuant l'Ange, ils ont causé la Déchirure du Monde, et ont failli anéantir toute l'existence.
+1085|Mais nous avons tiré les leçons de leurs erreurs. Nous utiliserons l'Ange pour faire de ce monde un Paradis, où chaque âme sera libre et égale.
+1086|Ces dernières années, j'ai recruté certains des érudits du chiffre les plus accomplis qui soient. Avec les bonnes protections, nous empêcherons une cascade syntaxique. De cela, nous sommes... ((presque)) certains.
+1087|Et de toute façon, la récompense ne vaut-elle pas le risque ? Ce qui reste de ce monde ne vaut guère d'être sauvé - mais je nous élèverais vers quelque chose de plus noble que tout ce que l'histoire a connu.
+1088|Vous vous prenez pour un sacré philosophe, à parler en absolus. Mais même si vous qualifiiez la ((liberté)) que j'accorderais de sorte de ((tyrannie)), elle serait bien préférable à l'état actuel des choses.
+1089|<<Elle raille.>> Je n'ai pas besoin de vos ((louanges)). Je pense à cela, et à guère autre chose, depuis tant d'années. Je ((sais)) que cela vaut le risque.
+1090|<<Ses yeux brillent en plongeant dans les vôtres.>> ##Voyez-vous, inquisiteur, il y a tant de ((beauté)) en nous. Tant de majesté, tant de ((potentiel)).
+1091|J'ai parcouru les Royaumes célestes et vu de telles merveilles. ##<<Elle agite la main.>> Non, pas les obélisques du vide d'Al-Asfara, ni les mille flèches de l'université de Byonne...
+1092|J'ai vu les nonnes de l'Hospice Vagabond soigner leurs ennemis. J'ai vu un homme donner sa vie aux barons du sang de Teren, pour qu'un inconnu puisse vivre.
+1093|<<Elle soupire.>> J'ai vu une enfant - tout juste orpheline, le visage moucheté de sang - m'offrir le ((dernier)) morceau de son pain.
+1094|<<Elle s'approche.>> Mais partout où mes voiles m'ont menée, j'ai vu les espoirs et les rêves des petites gens ((écrasés)) par des oppresseurs ; qu'ils soient de l'Union, wikkans ou autres. Partout où je vais, les pauvres se tordent dans la boue pour que les riches dorment dans la soie.
+1095|Autrefois, je croyais que mon épée pouvait réparer les injustices du monde - que la ((morale)) et l'((éthique)) pouvaient guider ma lame. Mais j'ai vu trop de vaisseaux célestes brûler, et trop souvent respiré la puanteur de la chair humaine, pour y croire encore.
+1096|En vérité, j'avais perdu espoir - jusqu'à ce que j'aie des visions d'un ((Ange)), à travers l'interface onirique d'une carte emberienne. J'ai alors compris ce qui pouvait être accompli.
+1097|Oh, mais avec l'Ange, nous le ((pourrions)). Il peut changer ((n'importe quoi)) de ce monde corporel... ##Mais ne prenez pas cet air horrifié. Il n'y aura vraiment pas besoin d'en arriver là.
+1098|<<Son regard gagne une intensité ardente.>> Je nous donnerais du pouvoir à ((tous)), pour que chaque paysan soit l'égal de son seigneur. J'émousserais chaque épée, briserais chaque canon - pour que pas une goutte de sang ne soit versée.
+1099|<<Elle baisse les yeux, soudain vulnérable.>> Et... je bannirais ((la mort elle-même)), pour qu'aucun cœur ne soit plus jamais brisé. ##((Ce)) sera notre Paradis, et bientôt, nous l'aurons.
+1100|<<Elle hoche la tête.>> Un point de non-retour, au-delà duquel aucun devin ne voit rien. Un labyrinthe de possibilités, incompréhensible pour l'esprit des mortels...
+1101|Mais il faut être prêt à naviguer vers l'inconnu si l'on veut un vrai changement. Mieux vaut cela que de croupir dans une souffrance certaine.
+1102|((La liberté ?)) Quelles ((libertés)) avons-nous, ici, dans ce monde brisé ? Ce n'est pas parce que nous pouvons nous tailler en pièces les uns les autres que nous sommes ((libres)).
+1103|Et puis, chacun serait libre de partir. S'ils souhaitaient dissiper leur essence dans le vide, avec l'œil de leur esprit, ils le pourraient.
+1104|<<Elle sourit.>> Je suppose que nous allons bientôt le découvrir.
+1105|Très bientôt, j'éveillerai l'Ange. Non par cupidité ou par égoïsme, mais pour le ((bien)) des Royaumes célestes et de leurs peuples.
+1106|<<Vela vous foudroie du regard, d'une fureur nouvelle.>> Comment ((osez-vous)) prononcer son nom ! Vous ne savez ((rien)) de son âme - de ma ((famille)).
+1107|Isabet était... elle comptait plus pour moi que... ##<<Vela ferme les yeux un long moment.>>
+1108|Isabet et ma mère ont ((brûlé vives)) dans le manoir de mon père. Qu'Isabet ait été emportée si jeune, et que moi seule aie survécu, en dit long sur l'injustice de ce monde. Ai-je ((tort)) de vouloir changer cela ?
+1109|<<Vela bafouille, trébuchant désormais sur ses mots.>> ##Caer... m'a ((trahie)). Je... j'aurais donné ma ((vie)) pour cette fille, mais elle... Elle...
+1110|%% Je... ils... des ((traîtres)), tous ! Si seulement ils m'avaient ((écoutée)), au lieu de... au lieu de... ##Je ne ((voulais)) pas qu'ils meurent !
+1111|&& Bah. Ces ((traîtres)) auraient pu partir d'eux-mêmes. Ils n'avaient aucune raison de me ((combattre)) - je suis sûre que je les aurais laissés partir en paix.
+1112|<<Le visage de Vela brûle d'un mépris soudain.>> ##Alors vous auriez dû vous ((taire)). Peu m'importe comment vous l'avez appris, je n'aime pas que vous fouilliez mon passé comme un haruspice dans des entrailles.
+1113|<<Vela fronce les sourcils.>> Un ((fantôme)) ? Mais qui est au courant de... ? Non, ce n'est pas possible...
+1114|...((Caer ?)) ##<<Elle déglutit, à court de mots.>> ##Alors elle a dû vous parler de...
+1115|<<Elle rit.>> Oh non, petit inquisiteur. C'est ici que tout ((commence)).
+1116|<<Elle sourit.>> C'est soit la couverture d'Inquisition la plus grossière que j'aie jamais entendue, soit un triple bluff d'une habileté inhabituelle. Rien de personnel, mais je ne peux pas prendre le risque de vous laisser me suivre.
+1117|<<Vela déglutit, cherchant à retrouver son sang-froid.>> Je l'admets, mes motivations sont complexes. Et mes méthodes...
+1118|<<Elle vous adresse un sourire tordu, presque plein de regrets.>> ##Si j'avais fait cela pour une cause moindre, je serais un monstre.
+1119|<<Vela hurle à son équipage.>> ##((Éveillez l'Ange !)) Je me ((fiche)) que les préparatifs ne soient pas terminés, nous n'avons ((plus le temps !))
+1120|<<Ses yeux reviennent sur vous.>> ##Je suis vraiment désolée. J'aimerais qu'il y ait un autre moyen, mais il n'y en a pas.
+1121|Les jours à venir sont cruciaux. Maintenant qu'il est éveillé, nous avons de nombreux rituels délicats et protections de chiffre à mettre en place, et je ne peux pas vous laisser vous mêler d'une entreprise aussi ((capitale)).
+1122|Alors je crains que ce ne soit un adieu. Nous ne nous reverrons ((pas)).
+1123|<<Derrière vous, vous entendez Jack Basalt hurler à pleins poumons.>> ##Vela, ((non)) !
+1124|<<Derrière vous, vous entendez Jack Basalt hurler à pleins poumons.>>
+1125|Vela, ((non)) !
+1126|Vela Callose !
+1127|<<[Tenter d'approcher en silence.]>>
+1128|Vela Callose, je suis venu -
+1129|Par ordre de l'Inquisition, je -
+1130|<<[Se figer et ne rien dire.]>>
+1131|Nous sommes venus mettre fin à tout ça, Vela. Vous devez ((arrêter)) cette folie !
+1132|Vos anciens amis m'ont aidé à venir, mais je suis venu rejoindre votre cause.
+1133|Tout ce qui m'importe, c'est ma liberté. S'il faut vous couper la tête, soit.
+1134|Qu'((est-ce)) que c'est que cette chose ?
+1135|Comment peut-elle être aussi puissante ?
+1136|Que comptez-vous en faire ?
+1137|La réveiller me semble une ((terrible)) idée.
+1138|Vous pourriez déclencher une seconde apocalypse, et détruire ce qui reste de notre monde.
+1139|Avec les meilleures intentions du monde, vous ne feriez qu'instaurer une tyrannie de votre propre conception.
+1140|Je pense que vous avez raison ; un monde juste et équitable vaut le risque.
+1141|Alors vous risqueriez une nouvelle Déchirure du Monde juste pour donner du pain aux pauvres ?
+1142|On ne peut pas changer la nature humaine.
+1143|<<[Ne rien dire et écouter.]>>
+1144|Ça ressemble à de la folie. Même si ça marchait, ((tout)) changerait.
+1145|Vous nous enlèveriez notre liberté - de nous battre pour quelque chose, voire de ((mourir)).
+1146|Un rêve admirable, mais est-ce vraiment possible ?
+1147|Et votre défunte sœur, Isabet ? Êtes-vous sûre de ne pas faire tout cela pour ((elle)) ?
+1148|J'ai rencontré un certain fantôme qui m'a dit que vos motivations étaient plus... ((personnelles)).
+1149|Votre ambition nous condamnerait tous. Tout s'arrête ((maintenant)), Vela.
+1150|Je veux vous aider, de toutes les façons possibles.
+1151|Et ceux qui ont souffert pour votre vision ? Des gens comme Caer, que vous avez laissée ((mourir)) ?
+1152|@@ Vous ne parlez pas au nom de tous. Beaucoup s'opposent à vous, même vos propres anciennes Étoiles Noires.
+1153|Je ne voulais pas vous offenser, Vela.
+1154|C'était Caer.
+1155|Peu importe ((qui)) c'était. On m'a parlé de votre défunte sœur, Isabet.
+1156|Isabet, oui.
+1157|Oubliez ça, Vela. Je ne voulais pas vous offenser.
+1158|Eh bien, on y est. Une dernière poussée audacieuse dans le tourbillon de Vela, hein ? Sauf que cette fois, j'ai bien peur qu'il y ait pas de seconde chance.
+1159|<<Il vous lance un regard grave.>> Peu importe combien de fois votre dieu peut vous ramener d'entre les morts. Si Vela active cette ((abomination)), c'est fini. ##Si on l'arrête pas, Vela va soit gouverner le monde, soit y mettre fin.
+1160|((Maudite)) soit cette fille, d'en être arrivée là. Elle aurait pu faire de grandes choses, vous savez ? Son nom aurait pu entrer dans l'histoire comme celui d'une sauveuse, pas d'une ((tyranne))...
+1161|Le cotre est prêt à partir, Confesseur. Vous voudrez peut-être voir comment tiennent le coup les autres membres de l'équipage d'abord... sinon, [[utilisez les commandes]] quand vous serez prêt.
+1162|Bon, enfin. Le cotre est prêt à partir. Vous voudrez peut-être voir comment tiennent le coup les autres membres de l'équipage d'abord... sinon, [[utilisez les commandes]] quand vous serez prêt.

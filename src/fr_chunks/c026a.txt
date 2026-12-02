@@ -1,0 +1,172 @@
+5319|Je vais vous dire une chose : nos vieilles cartes kardovanes sont ((gravement)) dépassées. Tout a tellement changé, et je n'ose pas quitter cette plateforme de peur d'alerter le Roi de ma présence.
+5320|Le point de départ évident est la ville de [[Ferropolis]], en plein centre de l'île. Il y a cinquante ans, ce n'était qu'un avant-poste minier, et maintenant elle semble être sur ((pilotis)). Au moins, ça en fait un bon point de repère.
+5321|Ensuite, il y a une [[enceinte clôturée]] tout au nord de l'île. Je n'ai pas réussi à déterminer à quoi elle sert à travers tous ces arbres, mais ce pourrait être une sorte de poudrière ou de dépôt militaire.
+5322|Enfin, j'ai repéré une grande [[tour de signalisation]] tout à l'est de l'île. Avancez prudemment, cela dit - les choses ont l'air un peu ((bizarres)) là-bas. Je jurerais qu'à un moment, j'ai vu la forêt ((palpiter))...
+5323|Vous êtes dans le domaine du [[Roi Mécanique]] - une colossale machine de magie chiffrée qui règne d'une main de fer. Je ne l'aurais pas cru moi-même, si je n'avais pas vu ce dont il est capable.
+5324|Avant la Guerre des Dieux, cette île s'appelait [[Kardova]]. Nous avons prêté aux autochtones des tonnes d'or pour qu'ils se débarrassent de leur dieu et construisent un chantier naval. Et qu'avons-nous eu en retour ? Une bande de fanatiques techno-monarchistes qui ne remboursent pas leur fichue dette.
+5325|Depuis, ils ne nous causent que des ennuis. Évidemment, l'Union ne peut pas ignorer un tel pouvoir arcanique ; c'est comme un gamin de sept ans qui se promène avec un tonneau de poudre. À un moment, ils semblaient même décidés à annexer Hallowshire.
+5326|Le problème, c'est que rien ne reste en place. Toutes les quelques années, le Roi reconfigure le paysage aussi facilement qu'un bambin réarrange des cubes en bois. C'est pour ça que l'Inquisition nous a fait venir.
+5327|Sauf que... personne ne m'avait prévenu que ce serait un tel ((chaos)). Vous avez vu ces machines folles qui cliquettent partout dehors ? Ou cette neige hors de saison ? Et où sont passés tous les ((gens)) ?
+5328|Je veux dire, que diable s'est-il ((passé)) ici ?
+5329|<<Le vieil homme est voûté dans son fauteuil, la respiration sifflante. Chaque souffle résonne comme une machine cassée. Soudain, il s'arrête complètement. Vous attendez un instant, puis un autre...>>
+5330|Euh... bonjour ?
+5331|((Tendre la main pour prendre son pouls))
+5332|HEEEUUURGH ! <<Il se réveille en sursaut, les yeux perçant d'un amas de rides.>> ##Quelle est l'intégrité de la coque ? Sommes-nous sortis de l'orbite ?
+5333|Euh, je crois que l'intégrité de la coque est... bonne ?
+5334|<<Il reste immobile un instant, clignant des yeux.>> ##Ah, pardon. J'ai cru un moment que j'étais de retour dans le cosmos, héhé.
+5335|Je suis Jérôme Verrier, l'Éthériste en chef de cet endroit. Ravi de vous rencontrer. Alors, vous voulez aller dans le cosmos, ou quoi ?
+5336|Ah, encore vous ! ##... attendez, vous êtes ((qui)), déjà ?
+5337|Euh, j'aimerais aller dans le cosmos. Beaucoup.
+5338|Pouvez-vous me rappeler comment aller à l'avant-poste cosmique ?
+5339|J'ai navigué jusqu'à l'avant-poste cosmique.
+5340|Alors, qu'est-ce que l'éthérologie ?
+5341|L'éthérologie est l'étude de l'éther. C'est un art noble, l'un des plus anciens. Nous suivons les étoiles neuroniques, contemplons la beauté du cosmos infini - et nous y voyageons même nous-mêmes.
+5342|Mais cette Union dernier cri préfère jeter son argent dans une magie plus rudimentaire. Des sorts chiffrés qui servent le commerce, la guerre, l'expansion. La jeunesse d'aujourd'hui a les yeux rivés sur sa bourse, pas sur les étoiles.
+5343|Depuis combien de temps êtes-vous éthériste ?
+5344|<<Il glousse.>> Ça, c'est une question. ##Avant la Guerre des Dieux, avant la formation même de l'Union Apostatique, j'étais éthériste à Byonne. J'étais capitaine de mon premier vaisseau cosmique avant vingt ans, vous le croiriez ?
+5345|C'est une affaire dangereuse, visiter le cosmos. L'air y est très rare ; des sceaux chiffrés doivent maintenir le vaisseau d'un seul tenant et empêcher les fuites. Des magies complexes recyclent l'air. Un seul sort défectueux, un seul défaut dans le chiffre, et tout votre équipage pourrait mourir.
+5346|Mais oh ! La beauté, la majesté ! Être là-haut, à observer de ses propres yeux les battements et pulsations du réseau neuronal. Rien ne s'en approche.
+5347|Que pouvez-vous me dire sur le cosmos ?
+5348|En quittant l'atmosphère de la planète, vous le voyez : le réseau neuronal. ((Le cosmos.))
+5349|Sur cette planète, nous avons des centaines d'étoiles neuroniques, comme vous le savez. Celle d'ici tourne autour de ces îles toutes les douze heures, et luit en rouge. D'autres luisent en bleu, en jaune, en violet ; de tailles et de trajectoires orbitales variées, partout sur le globe...
+5350|Et elles sont toutes reliées par des synapses. Mais ces synapses s'étendent aussi jusqu'au réseau neuronal ; jusqu'au cosmos. Et quand vous le voyez ? Il n'y a pas que des centaines d'étoiles neuroniques, non ! Elles emplissent votre vision. Elles ne finissent jamais.
+5351|Nous avons, par des moyens magiques, observé la texture même de nos crânes. Nos esprits ressemblent exactement au cosmos. Un reflet troublant. Nous débattons de ce que cela signifie depuis des centaines d'années, mais vraiment ? Vous en savez autant que moi.
+5352|Avez-vous vu des signes de... ((corruption)) à l'Académie ?
+5353|De la corruption ? Ha ! Ce Giovanni Borri est on ne peut plus corrompu. Il a des amis haut placés, c'est la seule raison de sa présence ici.
+5354|Ils l'ont nommé Cartographe en chef, mais ce jeune idiot ne reconnaîtrait pas une carte même s'il l'avait sous le nez. Il se torcherait probablement avec. Et maintenant, il a envoyé tous nos jeunes érudits courir après des chimères...
+5355|<<La femme bricole un petit cristal, les sourcils froncés. Elle le tapote avec un stylet, puis il bouillonne d'énergie magique et elle le lâche en jurant.>>
+5356|Nom des dieux ! ((Vous)) avez brisé ma concentration. Il va me falloir des heures pour recalibrer ça.
+5357|<<Elle vous fusille du regard un instant.>> Mais puisque vous êtes là, autant vous rendre utile.
+5358|Je suis Natalya, Ingénieure en chef ici. ##Alors dites-moi - ça vous dirait de voyager n'importe où, instantanément ?
+5359|<<Natalya semble absorbée par un gadget de cristal complexe.>> ##Re-bonjour. Faisons court, j'ai plein de choses à faire.
+5360|Voyager instantanément ? Je signe tout de suite.
+5361|Voilà l'esprit. Vous voyez cette grande chambre, ici ? Je l'ai fait monter des îles d'en dessous. C'est une chambre-portail.
+5362|C'est une technologie de cette Académie, mais elle est en fait assez vieille. L'Académie Érudite se déplace beaucoup, et il semble qu'un de mes prédécesseurs ait essayé d'installer un réseau de portails sur ces mêmes îles, il y a longtemps.
+5363|On dirait qu'ils ne l'ont jamais fait marcher, mais je crois avoir trouvé le chaînon manquant. J'ai calibré un cristal pour servir de clé, en quelque sorte. Il devrait activer les portails et permettre de voyager en toute sécurité. Mais j'ai juste besoin de quelqu'un pour le tester...
+5364|Dangereux ? Pfff. La probabilité que le portail vous déchiquette et envoie vos membres sur des continents complètement différents est, euh, assez faible. Je crois.
+5365|D'accord, je vais le faire.
+5366|C'est ce que je voulais entendre ! Vous voyez cette clé de cristal ?## <<Elle dévoile un appareil scintillant - un mariage de mécanique et de cristal - et vous le tend.>>
+5367|Elle vous permettra d'activer les chambres-portails. Une fois activé, vous pourrez vous téléporter vers n'importe lequel des autres portails que vous aurez trouvés.
+5368|Le seul problème, c'est que je n'en ai trouvé qu'((un)). Mais les archives de l'Académie indiquent qu'il devrait y en avoir beaucoup d'autres éparpillés sur l'île.
+5369|Pas besoin de les trouver ((tous.)) Si vous pouvez relier [[celui-ci]] à une chambre-portail du [[Royaume Infini]] et à une autre du [[Royaume Mécanique]], je récompenserai vos efforts.
+5370|Je vais passer mon tour, merci.
+5371|C'est votre choix, mais vous passez à côté de l'((Histoire)), l'ami.
+5372|Pouvez-vous me rappeler le fonctionnement de ces portails ?
+5373|Pas de problème. Vous vous souvenez de la clé de cristal que je vous ai donnée ?
+5374|J'ai activé ces portails pour vous.
+5375|Vraiment ? Excellent travail ! Et j'imagine que vous êtes toujours en un seul morceau ? Pas de membres ou d'appendices tranchés ? Ouah, quelles étaient les chances que ces vieux tas de ferraille ((marchent)) vraiment ?
+5376|... euh, je veux dire, ((évidemment)) qu'ils ont marché. Et je ne vous remercierai jamais assez de les avoir trouvés. Tenez, prenez ceci - c'est la moindre des choses.
+5377|Comment avez-vous atterri à l'Académie ?
+5378|Quoi, j'ai pas l'air d'avoir ma place ici ? <<Elle sourit d'un air narquois.>>
+5379|Bon, vous êtes pas vraiment le premier à le penser. J'ai grandi dans les bas quartiers de Slev, à gagner ma vie par des moyens... peu recommandables. J'ai toujours eu un don pour la technochiffre, et à l'adolescence, je fabriquais des bombes et des pièges pour un gang du coin.
+5380|Bref, un jour, on a fait un casse chez un sorcier. Tout est parti en vrille, et le gang a détalé ; mais le sorcier m'a attrapée. Il m'a jetée dans sa charrette - j'aurais juré qu'il allait me livrer à l'Inquisition, me faire pendre...
+5381|... Mais il m'a amenée ici. Il m'a fallu un peu de temps pour m'y faire - je me suis attiré des ennuis, j'ai failli être renvoyée plein de fois. Mais ils m'ont gardée, et maintenant, c'est chez moi.
+5382|C'est quoi, tous ces cristaux ?
+5383|L'Académie bricole avec des cristaux depuis aussi longtemps qu'on s'en souvienne. Techniquement, on les appelle cristaux d'époque - on les trouve dans la terre. Ils sont particulièrement utiles pour la téléportation, la lévitation - tout ce qui est trop puissant pour un sort normal.
+5384|Attendez, c'est quoi ((exactement)), les cristaux d'époque ?
+5385|Ils se forment dans la terre, sur des centaines d'années. C'est en fait eux qui font léviter toutes ces îles - des cristaux d'époque naturels sont incrustés au plus profond de la roche.
+5386|Ils se forment là où il y a eu de grandes sociétés humaines - du moins, c'est la théorie. Voyez-les comme une sorte de résidu social. Tous ces espoirs, ces rêves, ces peurs, ces émotions - il en reste une trace dans le cristal.
+5387|Bref, ils peuvent servir de conducteur à la magie chiffrée. Tout ce qui se passe dans l'esprit d'un lanceur de sorts quand il tisse un sort - un cristal d'époque peut le refléter au centuple. Ils amplifient la magie.
+5388|Que pouvez-vous me dire sur les portails ?
+5389|Les portails, c'est délicat ; ils ne sont pas carrément interdits par l'Union, mais l'Inquisition les surveille de près. Après tout, si vous ouvrez un portail sur l'océan ? Ou à l'intérieur d'une étoile neuronique ? Vous êtes sacrément foutu.
+5390|Sans compter que la plupart des sorts de portail sont instables, souvent dangereux. Si vous demandez à une capitaine marchande si elle préfère transporter ses marchandises en dirigeable ou ((par portail)), elle dira dirigeable à chaque fois.
+5391|Mais on essaie de changer ça. On sait que les anciens Emberiens pouvaient téléporter marchandises et personnes en toute sécurité, dans tout leur empire. Donc c'est ((possible)). Il faut juste affiner le chiffre... stabiliser la magie. On y arrivera.
+5392|Bon. Autre chose que vous voulez demander ?
+5393|S'il y a quelqu'un de suspect, c'est ce Dohn Ghee en bas. C'est un vieux loyaliste wikkan, vous savez ? ##Comment il a échappé aux purges d'après-guerre, je sais pas - mais je parie que vous le trouverez en train de marmonner aux anciens dieux dans son sommeil.
+5394|<<La chair de la femme pend mollement sur ses os. Des déchirures dans la peau laissent voir muscles, tendons et morceaux d'os à nu. Elle vous jette un regard de ses yeux voilés.>>
+5395|Vous savez que c'est impoli de dévisager les gens, mortel. ##Je m'appelle Ghlem ; Historienne en chef de cette Académie.
+5396|<<Ghlem vous jette un regard de ses yeux voilés.>> ##Encore vous, mortel ?
+5397|Vous ne semblez pas tout à fait comme les... autres érudits.
+5398|Vos talents de déduction sont tout à fait exemplaires, mortel. Je suis une Infinie, et donc - contrairement au reste de cette bande - je ressemble à un cadavre en décomposition.
+5399|Mais je suis aussi ici depuis le plus longtemps. En fait, je suis à l'Académie depuis avant la naissance de n'importe lequel de ces érudits.
+5400|Comment avez-vous atterri ici ?
+5401|J'ai quitté ma patrie il y a plus de deux siècles. À l'époque, les miens assouvissaient leur faim insatiable en menant une guerre constante contre les vivants ; les Croisades des Cadavres. C'était répugnant, alors je suis partie.
+5402|J'ai longtemps erré, à moitié affamée, avant que l'Académie Érudite me trouve. Je crois qu'ils m'ont accueillie plutôt comme spécimen de recherche, mais il est vite apparu que j'étais plus vive que la plupart d'entre eux.
+5403|Je suis devenue historienne, étant donné que je suis plus vieille que la plupart de leurs livres. Tôt ou tard, tous mes supérieurs sont morts, et me voilà - Historienne en chef.
+5404|Et les autres érudits vous acceptent ?
+5405|Ça dépend. Beaucoup dans l'Union Apostatique pensent que nous, les Infinis, devrions être brûlés sur le bûcher ; mais ici à l'Académie, ceux de votre espèce semblent plus tolérants. ##Même si ce bouffon de Giovanni veut clairement me voir jetée avec les ordures des latrines.
+5406|Quand je suis arrivée ici, je cachais ma chair sous des soieries et des bandages, pour dissimuler ma honte. Mais au fil des ans, j'ai cessé de m'en soucier. Si les gens veulent me reluquer, qu'ils me reluquent.
+5407|Merci d'avoir satisfait ma curiosité.
+5408|Il n'y a pas de quoi, mortel. La plupart des vôtres détalent rien qu'en me voyant. Ils croient que je suis contagieuse, ou je ne sais quoi.
+5409|Puis-je vous poser des questions d'histoire ?
+5410|Bien sûr, mortel. J'ai lu tous les livres de cet endroit, et laissez-moi vous dire - la plupart ont tort. Je suis bien placée pour le savoir, étant plus vieille que la Déchirure du Monde.
+5411|Pouvez-vous me parler de l'Union Apostatique ?
+5412|L'Union est un conglomérat d'États relativement jeune. Elle a été formée il y a quarante ans, quand les vainqueurs de la [[Guerre des Dieux]] se sont unis sous une même bannière.
+5413|Mais les terres qui composent l'Union font remonter leur histoire à quatre cents ans, quand les survivants de la Déchirure du Monde ont fui vers les royaumes célestes. C'étaient alors des royaumes féodaux, alliés aux Wikkans et à leurs dieux.
+5414|[[Venna]] a toujours été un centre diplomatique ; et sa ville principale, [[Riova]], est aujourd'hui la capitale de l'Union. ##[[Lundel]] est une terre noble, pleine de châteaux et de plaines balayées par le vent.
+5415|[[Byonne]] est un lieu de culture et de savoir. Les meilleures universités, les meilleurs théâtres ; les meilleurs vins. ##Et enfin, [[Slev]] est la terre la plus au nord - une terre froide et rude, qui plus est. Ses villes sont gangrenées par la corruption et les gangs.
+5416|Mais il y a un demi-siècle, les dirigeants de ces terres ont choisi de s'affranchir des cercles wikkans. Chose stupéfiante, ils ont choisi de combattre leurs propres dieux ; et chose plus stupéfiante encore, ils ont gagné... et l'Union Apostatique est née.
+5417|((Continuer à écouter))
+5418|D'accord, je crois que j'en ai assez entendu.
+5419|D'accord, mortel. Où en étions-nous ?
+5420|Pouvez-vous me parler de ces îles ?
+5421|Cet archipel, avec [[Hallowshire]] en son cœur, s'appelle les [[Îles Oniriques]].
+5422|À l'est de Hallowshire se trouve Kardova - plus récemment connue sous le nom de [[Royaume Mécanique.]] À l'ouest se trouve le [[Royaume Infini]], d'où viennent les miens.
+5423|Mais ces îles n'ont pas toujours existé ensemble. Les îles des royaumes célestes dérivent avec le courant, et si l'on remonte une centaine d'années - ni Kardova ni le Royaume Infini ne faisaient partie de cet archipel.
+5424|Et Hallowshire ?
+5425|Pendant de nombreuses années, Hallowshire a été un territoire indépendant ; allié au culte wikkan du ver, qui vénère le dieu de la fertilité [[Paeguth]].
+5426|Mais récemment, il a été absorbé dans les frontières de l'Union Apostatique ; ce qui en fait le territoire le plus au sud de l'Union.
+5427|Comme vous l'avez sans doute remarqué, il y a beaucoup de frictions entre les habitants et les soldats de l'Union Apostatique. Quand des villageois ont compté sur un dieu si longtemps, ils n'apprécient guère qu'on le déclare soudain hors la loi.
+5428|Assurément.
+5429|Pouvez-vous me parler de l'Académie Érudite ?
+5430|L'[[Académie Érudite]] a plus de deux cents ans. Contrairement aux autres universités de l'Union Apostatique, elle n'est pas liée à un seul État ; elle existe de façon indépendante.
+5431|Pendant une grande partie de son histoire, ce fut un établissement marginal, qui refusait de s'aligner sur les dieux ou les cercles wikkans. En fait, bon nombre des traités et pamphlets qui ont préparé le terrain de la Guerre des Dieux sont nés dans cet établissement même.
+5432|Il n'est donc pas surprenant que - depuis sa création - l'Union ait gratifié l'Académie Érudite de commandes prestigieuses et de projets secrets.
+5433|Comme vous le voyez, l'Académie se trouve sur une île volante. Elle se déplace entre les territoires, là où on a le plus besoin d'elle. Nous sommes stationnés dans ces Îles Oniriques depuis environ un an.
+5434|Pouvez-vous me parler du passé lointain ?
+5435|Eh bien, c'est toute une question. Je vais essayer d'être brève.
+5436|Pendant la majeure partie de l'histoire humaine, la civilisation a prospéré tout en bas - à la surface du monde. Des royaumes féodaux florissaient, sous le patronage de dieux puissants, et les Wikkans servaient de médiateurs entre les mortels et le divin.
+5437|Mais les progrès de la magie et de la technologie ont mené à l'essor de l'Empire emberien. D'immenses cités se sont étendues à travers le monde, reliées par des sorts insondables, et les Wikkans ont fui vers les royaumes célestes.
+5438|Mais ensuite, bien sûr, il y a eu la Déchirure du Monde - il y a quatre cents ans. Nous ne pouvons pas dire exactement ((ce que)) fut la Déchirure du Monde - seulement qu'elle a détruit la surface du monde, et forcé les humains à fuir vers ces royaumes célestes.
+5439|Croyez-le ou non, j'étais vivante pendant la Déchirure du Monde. Je me souviens d'un éclair intense, d'une chaleur brûlante - et d'un bruit terrible, comme mille cris. Notre île s'est écrasée contre une autre dans la tourmente. Je n'ai jamais rien connu de tel.
+5440|Avec plaisir, mortel.
+5441|Avez-vous entendu parler de quoi que ce soit de... ((fâcheux)) ici ?
+5442|Oh, cet endroit a des secrets, c'est certain. Il y a une [[chambre]] sous ce bâtiment - accessible depuis le jardin dehors - dans laquelle j'ai vu quelqu'un entrer en pleine nuit.
+5443|Il n'y a pas de porte, mais j'ai vu plusieurs [[chandeliers suspects]] dans l'Académie. Les sorciers mortels ((adorent)) cacher leurs sales petits secrets avec des bougies enchantées !
+5444|<<L'homme marmonne tout seul en broyant dans un mortier. Il semble ne pas remarquer votre présence, jusqu'à ce qu'il grommelle...>>##J'en ai pour un instant, mon petit.
+5445|<<Il fixe le mélange d'herbes en fronçant les sourcils. Soudain, il racle un crachat de glaires et le crache dans le bol, broie, et le met de côté ; apparemment satisfait.>>
+5446|Bon. Je suis Dohn Ghee, Alchimiste principal de cette vieille Académie. Que puis-je faire pour vous ?
+5447|<<Les yeux de Dohn Ghee brillent sous ses sourcils broussailleux.>> Encore vous, hein ?
+5448|<<Dohn Ghee vous lance un regard noir derrière les barreaux.>> ##Maudits soient ces salauds de l'Inquisition. Je faisais de mal à personne, vous entendez ?
+5449|Pouvez-vous m'apprendre l'alchimie ?
+5450|Mieux que la plupart, je parie. ##Avec du matériel alchimique, vous pouvez combiner des ingrédients pour créer de nouvelles préparations. N'hésitez pas à utiliser le matériel de mon bureau.
+5451|Bon, l'Académie flotte au-dessus de ces Îles Oniriques depuis environ un an, et j'ai pris goût aux herbes qui poussent ici.
+5452|Mélangez deux [[Yeux de Paeguth]] pour une puissante potion de [[Santé]]. De même, le [[Paradoxicus]] régénère le [[Mana]] et la [[Graine frémissante]] restaure l'[[Endurance]]. ##Mais il existe bien d'autres combinaisons puissantes, croyez-moi.
+5453|Y a-t-il des herbes... plus rares ?
+5454|<<Il laisse paraître un sourire en coin.>> ##Ah, eh bien ça dépend de qui demande. Cette fichue Inquisition a interdit l'usage de certaines des herbes alchimiques les plus puissantes, au grand dam de ceux qui s'y connaissent.
+5455|<<Il se penche plus près.>> ##Mais pour ceux qui savent où chercher, on trouve encore du [[Voile de la Mort]] dans les parages. C'est un champignon qui pousse sur les restes maudits d'un cadavre. Macabre, mais extrêmement utile.
+5456|Combinez-le avec un [[Œil de Paeguth]] pour obtenir un [[Élixir de Restauration]]. Vous pourriez être aux portes de la mort, un seul de ces élixirs vous remettrait d'aplomb.
+5457|Est-il possible de fabriquer du poison ?
+5458|Bien sûr. Mélangez un [[Œil de Paeguth]] avec de la [[Graine frémissante]]. Cette dernière inverse les effets curatifs du premier ; ce qui donne une préparation qui ronge la peau. Enduisez-en vos armes et vos ennemis le regretteront.
+5459|Peut-on combiner d'autres ingrédients que des herbes ?
+5460|On peut. Quand une expérience alchimique ne produit rien d'utile, on obtient souvent une sorte d'[[eau-de-vie]]. Mélangez-les avec des herbes et vous pourrez faire toutes sortes de boissons. Elles vous mettront bien pompette, en plus.
+5461|Les anciens alchimistes parlent de transformer les métaux vils en or, mais cet art est perdu à jamais, effacé de l'existence même. De tels pouvoirs étaient jugés trop dangereux et instables.
+5462|Quand vous voulez.
+5463|Comment êtes-vous devenu Alchimiste principal ?
+5464|<<Il reste silencieux un instant ; le regard perdu au-delà de vous, songeur.>> ##Je viens de Lundel. Un endroit beau et sauvage, où le vent et la pluie façonnent un homme.
+5465|Mon père était l'alchimiste de la cour du Roi. Il travaillait avec les Wikkans et les dieux locaux pour assurer la prospérité du royaume. C'était une position noble, dont j'ai hérité à ma vingt-deuxième année.
+5466|<<Il soupire.>> Mais mon mandat a été écourté par la Guerre des Dieux. Lundel a sombré dans la guerre civile, et mon suzerain a été tué. Les Wikkans sont devenus des traîtres, mes dieux des parias.
+5467|Je me suis réfugié dans cette Académie - et j'ai bien fait. Mes... anciennes allégeances m'auraient valu d'être pendu par cette Union dernier cri, sans la protection de cet endroit. Je vous garantis qu'il y en a encore qui me souhaiteraient ce sort, même aujourd'hui.
+5468|Savez-vous s'il se passe des choses... ((louches)) à l'Académie ?
+5469|Eh bien, s'il y a un méfait, ce sera cette satanée ingénieure au-dessus de moi. Je l'entends toujours taper et cliqueter. Dites-moi, qu'est-ce qui peut bien être si important pour justifier tout ce fichu vacarme ?
+5470|J'ai trouvé le dieu que vous cachiez.
+5471|<<Il grimace.>> Je ne l'ai visiblement pas ((assez)) bien caché. ##Il s'appelle Xanarrib. Ce doit être l'un des derniers dieux sur le sol de l'Union, je suppose.
+5472|Qu'est-ce que vous faisiez avec ?
+5473|Oh là là. C'est une recherche ((fascinante)), si je puis dire. ##Comme vous le savez sans doute, les dieux tirent leur pouvoir de la croyance humaine. Un fidèle dévot est pour eux comme une source de ((nourriture)).
+5474|Alors j'ai étudié ce processus. Les dieux n'ont pas d'organes ; simplement un noyau entouré de matière étrange. Il s'avère que c'est remarquablement semblable à l'esprit humain ; plein de synapses neuronales. Les implications sont stupéfiantes !
+5475|Est-ce ((sûr)) d'abriter un dieu ?
+5476|Ah, tout à fait sûr, je vous assure. Avant la Guerre des Dieux, Xanarrib était un dieu de la vengeance pour un village voisin - mais j'ai étouffé son pouvoir avec des protections chiffrées.
+5477|La semaine dernière encore, ce balourd de Giovanni a perdu mon stylo préféré. À peine l'avais-je appris qu'il s'est cogné l'orteil et a eu très mal. Si Xanarrib était en pleine possession de ses forces, je suis sûr que Giovanni serait tombé d'une fenêtre vers une mort certaine, ou quelque chose du genre.
+5478|D'ailleurs, en y repensant, j'ai peut-être un peu ((trop)) étouffé son pouvoir...
+5479|J'ai trouvé votre journal. Il est assez... ((compromettant)).
+5480|Hmpf. Oui, c'est vrai. L'Union Apostatique a carrément interdit ce genre de recherche, même dans cette Académie. ##Les idiots ! Se rendent-ils compte de ce qu'on pourrait accomplir s'ils ne ((fuyaient)) pas ce qui leur fait peur ?
+5481|Je vous en prie, je vous demanderais de me rendre le journal - et d'oublier toute cette affaire. Si l'Inquisition mettait la main sur ce journal, elle punirait toute l'Académie pour mes actes.
+5482|D'accord, voici le journal.
+5483|<<Il attrape le livre précipitamment.>> ##Vous avez mes plus sincères remerciements. Je veillerai à ce que Xanarrib soit déplacé - dès que j'aurai terminé mon étude.
+5484|Je crois que je vais le garder, en fait.
+5485|J'espère que vous reconsidérerez. L'Académie ne devrait pas être punie injustement.
+5486|D'accord, j'en ai assez entendu.
+5487|En effet. Mais je vous en prie, je vous demanderais de la discrétion dans cette affaire. ##Bon, y avait-il autre chose ?
+5488|<<Jérôme vous lance un regard noir.>> ##Maudits soient ces salauds de l'Inquisition. Ils me laissent même pas ((pisser)) sans qu'un garde soit avec moi.
+5489|On m'a chargé de garder ce vieux fou, jusqu'à ce que son affaire passe en jugement. ##Qu'est-ce qu'il ((fait)), d'ailleurs, avec tout ce bric-à-brac ?
+5490|Un dieu, ici même, dans une institution de l'Union ? Mais à quoi diable pensaient-ils ?

@@ -1,0 +1,176 @@
+195|Caxton Frost était archéologue... pour le [[Royaume Mécanique]], avant de vendre son intellect aux Étoiles Noires.
+196|Nous n'avons aucune trace de lui... mais il est peut-être retourné auprès de son Roi, loin à l'[[est.]]
+197|La Duchesse... était une redoutable sorcière du chiffre. Maudite d'une vie sans fin, comme tous les siens.
+198|D'après nos rapports, elle serait retournée... au [[Royaume Infini]], à l'[[ouest]].
+208|Parlez-moi de Vela Callose.
+209|Ce nom... inspire crainte et respect dans tous les Royaumes célestes. Sa bande de mercenaires... les [[Étoiles Noires]]... a renversé des tyrans, attisé des soulèvements... ((tué des dieux)).
+210|<<Elle prend une inspiration laborieuse.>> Même quelqu'un... d'aussi essentiel aux rouages de l'Inquisition que moi... peut éprouver de l'((admiration)) pour cette fille, et pour ce qu'elle a accompli.
+211|<<Vous entendez un coup sourd à l'intérieur du cercueil.>> Mais cette femme nous a ((trahis)). Elle aurait pu accomplir... de bien ((plus grandes)) choses. Mais elle nous a traînés dans la boue à la poursuite... de sombres et funestes présages.
+212|Son délire... de créer une sorte de ((paradis)) dans ces Royaumes célestes... sera notre perte à tous. La Marine de l'Union veut qu'on l'appréhende. ##Mais si je... mets la griffe sur elle... elle ne verra pas le lendemain.
+213|Parlez-moi de l'Inquisition.
+214|Nous sommes une branche d'élite de... l'Union Apostatique. Spécialisée dans... l'espionnage, le renseignement et... la lutte contre le culte.
+215|Comme vous le savez, être apostat, c'est... renoncer à sa foi. Nous avons brisé les chaînes de nos dieux... lors de la [[Guerre des Dieux]], il y a une quarantaine d'années.
+216|Mais si les flammes de la guerre... se sont apaisées, des menaces persistent. Des cercles Wikkans... se tapissent dans les recoins obscurs de l'Union. Leurs prêtres... nourrissent des godelets rabougris et pratiquent... d'immondes consécrations.
+217|Chaque division de l'Inquisition... s'appelle un tribunal. Cent agents, plus... des prisonniers en service et des drones. Nous avons pleine autorité... pour faire respecter la loi de l'Union, comme bon nous semble.
+218|C'est tout.
+219|Très... bien.
+220|Je voulais vous demander quelque chose.
+221|Très bien, mais... <<Dans un frisson, la machine s'abaisse légèrement. >> ## Il va falloir parler plus fort. Il y a beaucoup... d'écho, là-dedans.
+222|C'est quoi, cette forteresse ?
+223|Son nom... est la [[Lumière Aveuglante]]. ##C'était une forteresse de la Guerre des Dieux, il y a une quarantaine d'années. Une merveille de l'ingénierie kardovienne. Ce canon géant... a planté des lances d'acier du vide dans le cœur de bien des dieux.
+224|Au sommet de l'infamie des Étoiles Noires, Vela Callose s'est procuré... cette forteresse. Elle l'a restaurée... à partir d'un tas de ferraille. Ces dernières années, depuis que les Étoiles Noires se sont mutinées les unes contre les autres, Vela se cachait ici.
+225|Croyez-le ou non... je suis déjà venue ici, il y a longtemps. C'est... étrange, d'y revenir.
+226|Pourquoi êtes-vous dans ce cercueil de métal ?
+227|Vous n'êtes pas... le seul membre de ce tribunal... à avoir trahi l'Union Apostatique.
+228|Dans ma vie d'avant, j'ai commis... des crimes odieux. <<Elle laisse échapper un soupir métallique.>> ##Tissage de sorts... sans licence. Conversations... avec des dieux. Complicité... de conflit armé. Et j'en passe.
+229|Ce cercueil de fer est un honneur, un ((privilège)). La douleur qu'il m'inflige... le tourment ((exquis))... aiguise ma raison.
+230|Et... il a été spécialement conçu... pour isoler mon esprit. De peur que j'entende les cruels murmures des dieux... et que j'oublie ma pénitence.
+231|Si je vous dis que j'ai vu un ((fantôme)), vous me prendrez pour un fou ?
+232|<<La machine hésite.>> À quoi... ressemblait-il ?
+233|Une jeune femme, en cape.
+234|Très... spectral.
+235|<<La Grande Confesseuse se tait un moment. Quand elle reprend, elle parle lentement.>> ##Les fantômes sont des traces... de traumatismes. Des restes de souffrance humaine, qui flottent dans l'air...
+236|...et les Îles Oniriques ont connu bien des épreuves. Le Royaume Infini en particulier... est infesté d'esprits.
+237|Je ne prêterais... aucune attention... aux paroles des apparitions. Ce sont des êtres tourmentés qui vous... égareront.
+238|Il y a un ((dieu)) dans cette forteresse.
+242|Très bien, Confesseur.
+243|Je m'en vais.
+244|<<La machine hoche la tête par à-coups, ce que vous interprétez comme un au revoir.>>
+245|Eh bien... vous n'avez pas chômé ! Tous les anciens des Étoiles Noires... sont revenus. ##<<Elle ricane et tousse.>> Comme... au bon vieux temps.
+246|Ensemble, nous avons conçu... un plan. D'après Orlaith, Vela s'est enfuie dans les [[Terres d'En-Bas]], et qui plus est, elle sait ((où)). ##Vous prendrez ces criminels de l'Étoile Noire comme... compagnons. Vous poursuivrez Vela. Vous n'échouerez ((pas)).
+247|Je n'irai pas dans les Terres d'En-Bas ! C'est une condamnation à mort.
+248|<<Elle pointe un membre mécanique vers vous.>> Et alors, si c'en ((est)) une ? Dois-je vous rappeler... que vous êtes toujours mon ((prisonnier)) ? ##Vous avez exploré ces îles en ((pénitence)) pour vos crimes. Et si je vous envoie vers une mort certaine, vous irez avec joie.
+249|Qu'est-ce qu'il y a, en bas, au juste ?
+250|Il y a des siècles, les Emberiens... ont bâti un empire de métal et de magie, au mépris des dieux. Il s'étendait sur toute la surface du monde... et l'humanité a ((prospéré)). <<Elle crache le mot.>>
+251|Mais il y a quatre cents ans... la [[Déchirure du Monde]] a réduit cet empire en poussière. Seuls les Royaumes célestes... ont survécu. Tout ce qui reste en bas... ce sont des ruines maudites, hantées par des fantômes... et patrouillées par des horreurs mécaniques.
+252|L'air même est empoisonné... par un miasme épais. Traverser cet endroit sera... difficile. Mais j'ai la plus grande confiance en votre capacité à mourir noblement pour notre cause. Vous pourriez même... ((réussir)).
+253|D'accord. Alors, comment on s'y prend ?
+254|Caxton Frost a fini de réparer la [[Lumière Aveuglante]]. Nous pouvons lancer un petit [[cotre volant]]... en expédition vers les Terres d'En-Bas.
+255|Mais d'abord... je vous laisse l'honneur... d'[[activer la Lumière Aveuglante]]. ##Rendez-vous au panneau de commande principal... et déclenchez l'alerte... postes de combat.
+256|Qu'avons-nous là ? Encore une pauvre âme prise dans la toile de l'Inquisition, sans aucun doute.
+257|Dites-moi, votre Grande Confesseuse vous a-t-elle envoyé à la mort ?
+258|Oui.
+259|<<Un sourire mélancolique se dessine sur ses lèvres.>>##Elle peut être terriblement cruelle, n'est-ce pas ?
+260|Non.
+261|Vous êtes donc loyal envers cette institution absurde ? Vous êtes vraiment un cas désespéré.
+262|D'ici peu, ces salauds de l'Inquisition auront enfermé la moitié des Royaumes célestes. Et pour quoi ? Avoir prié une divinité familiale ? Avoir eu un peu d'((espoir)) ?
+263|Vous êtes... un fantôme ?
+264|<<Elle sourit en se désignant.>> Une petite apparition vous ((choque)) ?
+265|<<Son rire doux semble résonner autour de vous.>> Eh bien, eh bien, vous n'irez pas bien loin si c'est le cas.
+266|<<Elle fixe l'horizon.>>
+267|<<Elle fixe l'horizon.>> ##Eh bien, étranger, prenez garde à vous. Croyez-moi, quelque chose se trame sur ces îles. Le décor est planté, le rideau est tiré ; et la représentation promet de faire ((crouler)) la salle.
+268|<<Elle vous adresse un sourire en coin.>> Et quelque chose me dit que vous avez votre propre rôle à jouer.
+269|Vous voyez cette forteresse menaçante ? Elle a semé la terreur dans le cœur de bien des gens plus braves et plus forts que vous, étranger.
+270|Elle a été construite pendant la Guerre des Dieux, et les Apostats l'ont nommée la [[Lumière Aveuglante]] pour railler les dieux qu'ils comptaient massacrer.
+271|Ironique, qu'elle tombe entre les mains de quelqu'un d'aussi ((aveuglé)) par l'ambition et le zèle ; car Vela s'en est emparée pour poursuivre son propre paradis tordu, et la Lumière Aveuglante tourne désormais ses canons vers les impies qui l'ont construite.
+272|<<Ses yeux spectraux brillent.>> Dites-moi, étranger. Si un ennemi haï se dressait entre vous et votre idéal le plus cher, l'abattriez-vous ? Auriez-vous l'((arrogance)) de prendre une vie au nom de votre chimère ?
+273|Oui, je tuerais pour mes convictions.
+274|Au moins, vous êtes honnête ; et vous êtes loin d'être le seul. Les Royaumes célestes sont tachés du sang de ceux qui se sont trouvés du mauvais côté de l'histoire. Même les ((dieux)) se sont révélés faillibles, au bout du compte.
+275|Jamais.
+276|<<Elle sourit.>> Vous êtes donc un boucher ((et)) un menteur ? ##Ne croyez pas que je ne vous ai pas observé, étranger. À peine l'Inquisition vous avait-elle poussé hors de sa prison que vous tuiez les camarades de Vela sans l'ombre d'un remords.
+277|<<Elle sourit faiblement.>> Un cœur bon est une rareté, semble-t-il ; mais jusqu'ici, vous tenez parole.
+278|Pourtant, je crains que dans un monde comme celui-ci, un tel cœur ne vous mène qu'à mourir dans un caniveau, sous l'épée de quelqu'un de bien moins scrupuleux.
+279|Quoi qu'il en soit, vous avez piqué ma curiosité, étranger. Je vous garde à l'œil.
+280|Ah, vous sentez ça ? La Lumière Aveuglante reprend les airs !
+281|Vous ne m'aviez pas dit que c'était un vaisseau volant.
+282|<<Elle raille.>> N'avez-vous donc jamais... vu le grand tableau, ou ses nombreuses reproductions : ((La Lumière Aveuglante empale une Horreur)) ? Ni entendu les innombrables chansons et récits, aussi enjolivés soient-ils ? ##On ne peut pas me reprocher... votre ignorance.
+283|On ne pourrait pas lancer tout ce vaisseau à la poursuite de Vela ?
+284|Cette forteresse volante est trop grande... pour descendre. Les tempêtes qui font rage en permanence au-dessus des Terres d'En-Bas la mettraient en pièces.
+285|Mais nous pouvons lancer un petit cotre à la coque renforcée... qui pourrait survivre au voyage. Le tribunal suivra votre progression depuis la sécurité des cieux.
+286|Et ensuite ?
+287|Vous et les anciens des Étoiles Noires formerez une force de frappe contre le culte... et poursuivrez Vela. ##Votre mission est... la suivante.
+288|Vous vous rendrez au [[hangar]] de la Lumière Aveuglante, où un petit [[cotre volant]] est prêt à descendre vers les Terres d'En-Bas.
+289|Jack Basalt pilotera l'appareil, tandis que la magie de la Duchesse... le protégera du chaos incessant des tempêtes d'en bas. Caxton Frost... désarmera les anciens systèmes de sécurité que vous trouverez à la surface.
+290|Une fois posés, Orlaith vous guidera... jusqu'au [[Berceau]]. Ce qu'est exactement le Berceau, nous l'ignorons ; mais Vela... pense qu'il peut réécrire le tissu même de la ((réalité)). ##Inutile de dire qu'elle doit être ((arrêtée)).
+291|<<Elle marque une pause. Un râle sinistre s'échappe de ses mécanismes : un soupir ? Elle semble presque... émue.>> Écoutez, Confesseur. S'il ne tenait qu'à moi, nous enverrions toute une ((flotte navale)) là-dessous. Mais la Marine de l'Union ne veut rien entendre. Ils pensent que ce cercueil où ils m'ont fourrée... a obscurci ma raison.
+292|Je n'ai l'autorité d'envoyer que les membres les plus ((sacrifiables)) de mon tribunal. ##<<Elle pointe un membre mécanique vers vous.>> Mais, aussi peu que j'aime l'admettre, vous vous êtes montré aussi capable... que n'importe quel agent sous mes ordres.
+293|C'est donc à ((votre)) équipe seule qu'il revient d'arrêter Vela à tout prix. Rappelez-vous... qu'elle joue avec des forces qui nous dépassent, et menace la stabilité non seulement de l'Union Apostatique... mais de l'ensemble des Royaumes célestes.
+294|Votre mission est-elle claire, Confesseur XVII ?
+295|Tout est clair. Je suis prêt.
+296|Bien. Rendez-vous au [[hangar]] pour partir.
+297|J'ai des questions.
+298|Très bien, mais faites vite. Nous sommes prêts... à partir.
+299|On sait ce que Vela fait, là-dessous ?
+300|Il y a longtemps, avant la mutinerie de l'Étoile Noire... Vela a trouvé la carte d'une chose ancienne. Puissante et dangereuse au-delà de l'imaginable. Les Emberiens l'appelaient... le [[Berceau]].
+301|Orlaith était avec Vela quand elle a découvert la carte. Elle pense... pouvoir vous y mener. Pour notre bien à tous... elle a intérêt à avoir raison.
+302|Car si nous ne savons presque rien de ce Berceau, ce que nous en ((savons))... me glace jusqu'aux os. Si nos renseignements sont exacts, et que la chose ((fonctionne)), Vela pourrait réécrire le langage même du chiffre... qui maintient la réalité.
+303|Ce qui veut dire qu'elle pourrait défaire l'existence elle-même. Elle pourrait ((mettre fin au monde)) tel que nous le connaissons.
+304|Quels dangers nous attendent dans les Terres d'En-Bas ?
+305|Je ne vous mentirai pas... Confesseur XVII. Ils sont nombreux. ##Votre première épreuve sera... les tempêtes d'en bas. Depuis la Déchirure du Monde, une tempête déchaînée engloutit la surface. La traverser indemne... exigera tout l'art du chiffre de la Duchesse.
+306|Dès que vous vous poserez, vous serez maudits... par l'épais miasme qui stagne dans les ruines. À moins de trouver un moyen de le contrer, vous souffrirez... d'une faiblesse du corps et de l'esprit.
+307|Et puis il y a les... dangers qui rôdent dans les décombres. Les rares qui sont revenus vivants des Terres d'En-Bas ont parlé... de soldats de métal, qui patrouillent sans jamais se lasser... et de spectres vengeurs capables de couper un homme en deux.
+308|Peut-on se fier à la loyauté de l'équipe ?
+309|Il est vrai... que si vos camarades ne sont plus des Étoiles Noires, ils pourraient ressentir des loyautés contradictoires... face à leur ancienne cheffe.
+310|Et comme beaucoup de ceux qui rencontrent Vela se laissent séduire... par ses idéaux radicaux, je ne peux même pas être sûre de votre ((propre)) loyauté, Confesseur.
+311|Mais je connais Vela. Ces dernières années... elle surveille ses arrières avec une paranoïa frénétique. Elle ne fera confiance... à personne qui se mêle de ses plans.
+312|Si l'un d'entre vous venait à trahir l'Inquisition... je sais que c'est ((Vela)) qui l'abattra.
+313|Rappelez-moi notre mission dans les Terres d'En-Bas.
+314|Autrefois, on semait les champs de [[Hallowshire]] de graines wikkanes ; car leurs divinités, même affaiblies, pouvaient garantir une bonne récolte. Les pactes divins étaient modestes ; le prix du sang, équitable.
+315|Bien sûr, l'Union Apostatique a fini par flairer l'affaire. Ils ont envoyé cette [[Polymathe]] et sa suite étouffer la moindre braise de divinité, et maintenant les petites gens meurent de faim ; leurs champs stériles et désolés.
+316|L'Union prétend que c'est au nom de la ((raison)) et du ((progrès.)) <<Elle laisse échapper un soupir discordant>>. ## Je l'admets, ces vieux pactes wikkans peuvent être... trompeurs. Beaucoup ne mesurent le poids de leur signature qu'une fois la malédiction installée...
+317|Mais l'Union étoufferait les Royaumes célestes sous un fatras de bureaucratie, jusqu'à ce que nous ne vénérions plus que les échéances et les bordereaux d'expédition. Leur seule qualité est leur honnêteté ; au moins, les gens ((savent)) qu'on les piétine.
+318|Et ((vous)), étranger ? Préféreriez-vous être enveloppé d'un doux mensonge, heureux dans votre ignorance ; ou choisiriez-vous l'amère ((vérité)) ?
+319|Tout le monde mérite de connaître la vérité.
+320|<<Elle sourit d'un air désabusé.>> Mais pourrions-nous jamais ((connaître)) la vérité, avec certitude ? Peut-être ne sommes-nous que les acteurs du rêve d'un autre, destinés à être oubliés à la lumière du matin...
+321|Si l'Union découvrait qu'il en est ainsi, et l'écrivait dans tous ses livres ; serions-nous éclairés ? Ou juste plus perdus ?
+322|Si une fausse croyance apporte de la joie, qu'il en soit ainsi.
+323|<<Elle sourit chaleureusement.>> Des paroles pleines de compassion, étranger. ##Je serais entièrement d'accord, si je ne connaissais pas la face sombre d'une telle tolérance.
+324|Car quand les chimères s'affrontent, le sang versé, lui, est bien réel. La Guerre des Dieux en témoigne.
+325|L'idée de vérité est un mensonge ; nous sommes tous dans le délire.
+326|<<Elle sourit.>> Ma mère me disait : il y a autant de mondes que de gens pour les habiter. ##Je crois qu'elle vous aurait apprécié, étranger.
+327|Vous la ((sentez)), étranger - cette puanteur rance dans le vent ? Le [[Royaume Infini]] est prisonnier d'une décomposition perpétuelle ; car ici, tout pourrit, mais rien ne meurt jamais.
+328|Ses habitants se terrent dans des cités-tombeaux souterraines, protégeant leurs corps fragiles du monde extérieur tandis qu'ils se complaisent dans la rêverie nostalgique. Ils ont obtenu ce que tant de mortels convoitent : une vie sans fin.
+329|Mais une existence aussi misérable vaut-elle mieux que la mort ? Dites-moi, étranger ; si ces érudits de l'Union ont raison, et qu'il n'y a rien après la vie qu'un sommeil sans rêves - ce néant annule-t-il ce qui l'a précédé ? Notre existence est-elle rendue vaine par l'oubli qui nous attend ?
+330|C'est vrai. La mort rend nos vies dénuées de sens.
+331|<<Elle glousse.>> Dit par ((vous)), ça sonne plutôt morbide.
+332|<<Elle désigne les alentours.>> Alors qu'est-ce que tout ((ceci)) ? L'œuvre collective de nous autres mortels, les ((merveilles)) de la civilisation ? Ne serait-ce qu'un délire partagé ; un déni de notre futilité intrinsèque ?
+333|<<Elle sourit.>> Vous savez quoi, ne répondez pas. Même en tant qu'esprit, ça me donne des frissons.
+334|La brièveté est belle. La vie éternelle serait une torture.
+335|<<Elle hoche la tête.>> Bien des Infinis partageraient votre avis, après avoir été si longtemps prisonniers de leur corps. On dit que même les Infinis découpés en morceaux restent... conscients.
+336| Je ne doute pas qu'avec assez de temps, nous supplierions tous qu'on nous offre le néant.
+337|Ça ne sert à rien d'y penser.
+338|<<Elle sourit.>> Voilà qui est dit avec la sagesse de mille vies.
+339|Quels que soient les sorts que nous tissons ou les marchés que nous concluons, la fin nous rattrape tous, tôt ou tard.
+340|Le changement est une force qui balaie les Royaumes célestes sans entrave ; nul ne peut y échapper. Les Wikkans ont tenté de résister et ont été réduits en poussière. Mais pour certains, le tourbillon du changement est comme le vent dans leurs voiles.
+341|Au lendemain de la Guerre des Dieux, les Royaumes célestes ont eu la chance de choisir leurs propres maîtres. Mais ici, dans le [[Royaume Mécanique]], cela ne suffisait pas. Leurs scribes du chiffre et leurs machinistes se sont engagés à ((construire)) leur monarque de métal et de magie.
+342|Ce devait être un royaume où le moindre ouvrier pourrait puiser dans le pouvoir d'un dieu ; où chaque ventre serait plein. Mais embrasser un changement aussi radical, c'est aussi jeter les dés du destin, et les habitants d'ici n'ont pas eu de chance.
+343|Alors, qu'en pensez-vous, étranger ? Même si leur peuple pourrit dans les champs stériles, était-il noble de leur part d'((essayer)) d'atteindre les cieux, malgré les risques ?
+344|Nous devrions toujours chercher à nous améliorer, quel qu'en soit le prix.
+345|<<Elle hoche la tête.>> Un noble sentiment, assurément. Mais la route du changement radical est glissante de sang, et la réalité n'est jamais aussi douce que nos rêves...
+346|L'idéalisme, c'est bien beau, mais pas quand des vies sont en jeu.
+347|<<Elle hoche la tête.>> Une réponse pragmatique. Mais un dirigeant apprendrait vite que ses mains ne seront jamais propres ; et ne rien faire reste une décision.
+348|Je préfère laisser ces dilemmes aux classes dirigeantes.
+349|<<Elle hoche la tête.>> Le fardeau du choix est lourd, et il n'y a jamais de bon chemin. Je ne vous reproche pas de penser ainsi, étranger.
+350|Vela a passé d'innombrables nuits ici, penchée sur son bureau à la lueur d'une bougie. Pendant que le reste de son équipage dormait, elle étudiait des cartes célestes et fouillait de vieux grimoires en quête de bribes de savoir arcanique.
+351|À l'époque - quand j'étais de chair et de sang - je pensais qu'elle était animée par un pur désir de bâtir un monde meilleur. Mais avec le temps, j'en suis venue à la voir comme une simple fille effrayée, qui cherchait à réparer quelque chose de ((brisé)) en elle.
+352|Car il y a dans le cœur de Vela une épine qu'elle ne peut retirer. Parfois, ses griffures exaspérantes la poussent vers la grandeur ; d'autres fois, elles la font sombrer dans la cruauté et la barbarie.
+353|<<Le fantôme vous regarde dans les yeux.>> Écoutez, étranger. Que vous le vouliez ou non, vos chemins ((croiseront)) celui de Vela ; je le vois comme en plein jour. Mais ce qui arrivera ensuite est un enchevêtrement de possibilités infinies ; un vide obscur qui engloutit toute tentative de prédiction.
+354|Si vous voulez comprendre la femme à laquelle votre destin est lié, cherchez un vieux manoir qui dérive à la [[lisière nord-est de Hallowshire]]. Je vous y retrouverai.
+355|Pendant de longues années, ce manoir a brillé d'opulence. Le sang wikkan a payé ses murs et les butins de guerre ont rempli ses pièces ; car il appartenait à l'[[amiral Callose]], qui s'est illustré pendant la Guerre des Dieux.
+356|Pourtant, le bonheur s'est épanoui ici. Avec sa sœur Isabet, Vela a eu une enfance joyeuse ; elles jouaient sous l'œil attentif de leur mère.
+357|Mais notre folie est de croire que nos privilèges, une fois acquis, dureront toujours. Une seule bougie renversée peut raser une ville de bois - c'est un peu ce qui s'est passé ici.
+358|C'est tragique.
+359|Pour Vela, son monde s'est effondré. Plus tard, elle reconnaîtrait le prix que d'autres avaient payé pour ses privilèges ; mais pour cette enfant ? Elle avait simplement perdu sa maison, sa ((famille)).
+360|Bon débarras.
+361|Cet endroit était-il un butin volé ? Ou la maison chérie d'une enfant ? En vérité, il était les deux. La morale n'est pas une équation avec une bonne réponse ; elle est confuse, trouble...
+362|Je me fiche des vieilles histoires.
+363|C'est donc ça, le monde pour vous, étranger ? Juste une vieille histoire aux personnages oubliables ? <<Elle sourit.>> ##Enfin, j'espère que je ne vous ennuie pas.
+364|Vela et son père étaient absents quand ce manoir a pris feu. Mais la sœur de Vela, Isabet, et leur mère ont été brûlées vives.
+365|Isabet était un prodige. Toutes jeunes, Vela et Isabet partaient en cachette explorer des ruines emberiennes, au grand dam de leur père. Isabet savait démonter ces anciennes épaves et les remonter, comme si elles étaient neuves.
+366|Si Isabet avait vécu, elle se serait épanouie. Je la vois d'ici, parmi les archéologues les plus respectés des Royaumes célestes.
+367|Vela ne s'est jamais remise de la mort d'Isabet. Dans chaque grimoire arcanique, chaque volume interdit, Vela cherchait un moyen de ramener Isabet. Mais bien que les Royaumes célestes grouillent de créatures qui se moquent de la vie - ((moi)) comprise - Vela n'a jamais trouvé de réponse.
+368|Car la grammaire de la magie chiffrée obéit à des règles strictes. Le [[Principe Mortel]], longtemps étudié mais mal compris, empêche de ranimer un corps. On peut arracher quelqu'un aux griffes de la mort, ou prolonger sa vie de façon contre-nature ; mais pour les restes calcinés d'Isabet, rien ne peut être fait.
+369|Isabet pourrait-elle revenir sous la forme d'une Infinie ?
+370|Le rituel qui a créé les Infinis ((a)) été répété, en de rares occasions... mais il exige un sujet ((vivant)).
+371|Il en va de même pour les fantômes comme moi. Nous sommes des empreintes de traumatisme ; l'écho d'un esprit créé en un seul instant de terreur. Mais sans corps vivant ? Impossible.
+372|Un dieu ne pourrait pas la ranimer ?
+373|C'est ce que pensait Vela. Elle est même allée jusqu'à en capturer un, emprisonnant la pauvre créature avec des chaînes d'acier du vide dans la Lumière Aveuglante.
+374|Mais ses pouvoirs, bien qu'incroyables, étaient limités. Il ne pouvait sauver qu'une seule âme vivante au seuil de la mort. Si on lui donnait un cadavre, il ne pouvait pas créer la vie à partir de rien.
+375|C'est donc ((ça)), l'épine dans le cœur de Vela.
+376|<<Elle hoche lentement la tête.>> Je pense que c'est la perte d'Isabet qui a poussé Vela à quitter la Marine de l'Union. Avec un père amiral, elle aurait pu monter tout en haut ; mais elle ne... voyait simplement plus l'intérêt.
+377|Alors elle a pris le rêve de son père et l'a inversé. Les Étoiles Noires sont nées ; leur emblème d'étoile noire, une parodie cynique du symbole de l'Union Apostatique.
+378|<<Elle sourit.>> Mais assez d'histoires pour aujourd'hui, hein ? Il y a une île avec une [[Crique aux Dirigeables]] à la [[lisière ouest du Royaume Infini]] ; retrouvez-moi là-bas quand vous serez prêt, et je poursuivrai mon récit.
+379|C'est ici que tout a commencé ; la troupe de mercenaires qu'on appelle les Étoiles Noires. ##Vela, Jack Basalt et Orlaith. Juste eux trois dans une grotte avec un sloop branlant, à peine capable de voler.
+380|Lors de l'une de leurs premières missions, ils m'ont trouvée. Ou plutôt, la ((vraie)) moi, avant que je ressemble à une mauvaise peinture. <<Elle sourit.>> ##Ils ont bien failli me tuer, tous les trois.
+381|Attendez, vous vous êtes ((battue)) contre Vela ?
+382|C'est exact, étranger. Un noble riovain les avait engagés pour rafler des Wikkans à Hallowshire, avant que l'Union ne s'y installe en force.

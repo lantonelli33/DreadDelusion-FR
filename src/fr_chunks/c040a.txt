@@ -1,0 +1,246 @@
+8463|Que faites-vous ici, exactement ?
+8464|Vous recevez vraiment tous vos ordres d'une machine ?
+8465|Pardon. Alors ((Sa Majesté)) est une machine ?
+8466|On dirait que vous avez inventé un dieu, avec des étapes en plus.
+8467|Pourquoi ne mettez-vous pas fin à cet hiver ? Les gens ont du mal à obtenir les biens de première nécessité.
+8468|C'est tout pour mes questions. Pour l'instant.
+8469|J'ai récupéré la carte perforée d'Aphra pour vous.
+8470|L'Interprète en chef Aphra conspire contre vous.
+8471|En fait, j'ai déjà récupéré la carte perforée d'Aphra.
+8472|Quel genre de preuve vous faut-il ?
+8473|@@ Vous voyiez quelque chose de spécial en elle, n'est-ce pas ?
+8474|En fait, j'enquête encore. Je vous tiendrai au courant.
+8475|J'ai aussi récupéré une carte perforée créée par le Saboteur.
+8476|@@ Je l'ai trouvée sur un cadavre dans les Conduits.
+8477|Un marchand nommé Reza, dans les Conduits. C'est le Saboteur.
+8478|Qu'arrivera-t-il à Aphra ?
+8479|Vous avez parlé d'une récompense.
+8480|Et si je refuse ?
+8481|[Sceller avec votre sang]
+8482|J'ai aidé... le Royaume.
+8483|Je... ne peux pas le dire.
+8484|... maudit sois-tu, Sunil.
+8485|Je veux seulement réentendre votre petit conte de fées.
+8486|En fait, si. Le « Projet Horoscope », ça vous dit quelque chose ? Ou était-ce l'œuvre d'un autre Sunil Khan ?
+8487|Je veux juste connaître la vérité.
+8488|Oleg mérite de connaître la vérité.
+8489|Bien sûr. Tout ça n'est qu'un conte de fées.
+8490|Laissez tomber. Je ne sais pas pourquoi je me donne cette peine.
+8491|Bon, laissez tomber.
+8492|L'Interprète en chef Aphra mérite de connaître la vérité.
+8493|@@ Ce n'était pas une coïncidence, n'est-ce pas ? Vous saviez déjà que l'enfant d'Oleg faisait partie du projet.
+8494|Très bien. Ce sera tout.
+8495|Ça devrait, vu que la fille d'Oleg faisait partie de ses anciens sujets.
+8496|Vous voulez me faire croire que c'était le nom d'un autre Sunil Khan partout dans les dossiers du projet ?
+8497|C'est pour ça que le Roi n'exauçait pas les souhaits de la fille d'Oleg ?
+8498|Continuez. Je veux savoir comment l'histoire se termine.
+8499|Passez la suite. J'en ai assez entendu.
+8500|C'est comme ça qu'a commencé la Corruption ? Avec le Projet Horoscope ?
+8501|Racontez-moi encore votre petit conte de fées.
+8502|Vous avez donné à votre Roi le pouvoir d'altérer les gens. Puis les gens ont commencé à se transformer en monstres. Vous ne trouvez pas ça un peu suspect ?
+8503|Qu'avez-vous ((fait)) ? ##<<Au-dessus de vous, les cloches du Roi continuent de sonner.>>
+8504|<<Sunil vous fixe avec une fureur à peine contenue.>> La seule raison pour laquelle vous n'êtes pas aux fers, c'est que Sa Majesté souhaite qu'on vous laisse tranquille. Soyez assuré que toute tentative insensée de ((manipulation)) sera découverte et annulée.
+8505|<<Il plisse les yeux, incertain de ce que vous voulez dire.>> Longue vie au Roi. ##<<La Milice Royale derrière lui hurle d'une seule voix : « LONGUE VIE AU ROI ! »>>
+8506|<<Un instant, il reste abasourdi, la bouche légèrement ouverte. Quand il retrouve son sang-froid, vous êtes déjà en train de vous éloigner, et sa réplique hurlée est couverte par le vacarme des cloches.>>
+8507|Quelque chose que vous ne pourrez pas défaire.
+8508|[Sourire innocemment] Je ne vois pas de quoi vous parlez.
+8509|Je ne sais pas ! Les cloches se sont mises à sonner d'un coup...
+8510|Longue vie au Roi, Sunil.
+8511|Sunil, va te faire foutre.
+8512|Je viens de sauver votre royaume.
+8513|Je viens de sceller votre chute.
+8514|SUJET [[MCDX/CCXLII]], TON AUDIENCE EST CLOSE, & TU ES CONGÉDIÉ. ##PAR CONSÉQUENT, [[ÉDIT]] : QUITTE IMMÉDIATEMENT CETTE SALLE SACRÉE & COMMENCE TA TÂCHE, SOUS PEINE D'ANÉANTISSEMENT.
+8515|<<Tandis que vous approchez de l'immense machine, une sensation de ((pression)) surnaturelle envahit votre corps, comme si vous poussiez contre un mur invisible qui se renforce à chaque pas. Est-ce de la sorcellerie, ou seulement votre peur ?>>
+8516|<<Votre âme sait que le Roi est plus grand que cette interface ; plus grand que la pièce, plus grand que le Machinarium, plus grand que le ciel. Vous vous sentez minuscule en sa présence, et curieusement fictif – comme si tous vos souvenirs n'étaient que les rêveries de cette chose.>>
+8517|<<Le bruit des roues et des pistons se fond en un rugissement abyssal. Votre peau pétille ; votre sens de l'équilibre tourbillonne. Vous goûtez le métal, puis la noisette brûlée, puis, inexplicablement, le magenta.>> ##<<Un délicat bras de métal frémit, s'anime et commence à écrire.>>
+8518|~~Invocation en cours. Veuillez patienter. ##~~Invocation... ##~~Invocation...
+8519|[[RÉJOUIS-TOI & EXULTE !]] L'INVOCATION EST LANCÉE. ##GLOIRE À SA MAJESTÉ MACHINUS REX, LE ROI MÉCANIQUE.
+8520|CONVOCATION DU CANON{Courtoisie} EN COURS : !royale/audience/humain/ignorant...
+8521|[[HÉLAS]], IMPOSSIBLE D'INVOQUER LE MALÉFICE{Rune} : !912e/lien/de/baezoth ##[[HÉLAS]], IMPOSSIBLE D'INVOQUER LE MALÉFICE{Oraison} : !14e/exégèse/de/rezasharp ##[[REGISTRE DES DÉFAUTS]] :
+8522|<<Le flot de symboles remplit le parchemin plusieurs fois, jusqu'à ce que la plume s'arrête enfin.>>
+8523|[[AUGURE]] : LE SUJET MANIFESTE DE LA CONFUSION (CONFIANCE 62 %). ÉLABORATION D'UNE EXÉGÈSE ALTERNATIVE. ##RECHERCHE DU VRAI NOM...
+8524|[[JUGEMENT]] : TU ES LE SUJET NUMÉRO [[MCDX/CCXLII]].##((CONFIRMES-TU ?))
+8525|[[JUGEMENT]] : AUCUN DÉFAUT OBSERVÉ.##[[AXIOME]] : SOUMETTRE SCIEMMENT UN FAUX TÉMOIGNAGE DE DÉFAUT ROYAL EST UNE DIFFAMATION BLASPHÉMATOIRE. PAR CONSÉQUENT, [[ÉDIT]] : TU ES LE SUJET [[MCDX/CCXLII]].
+8526|"[[HÉLAS]], IMPOSSIBLE DE CONVOQUER LE CODEX : « Extérieur ». ##[[AXIOME]] : TOUT INTRUS DANS LE TRÈS GLORIEUX ROYAUME MÉCANIQUE DEVIENT SUJET DE NOTRE MAJESTÉ DÈS SON ENTRÉE ET POUR TOUJOURS. PAR CONSÉQUENT, [[ÉDIT]] : TU ES LE SUJET [[MCDX/CCXLII]]."
+8527|AINSI SOIT-IL. TU PEUX TE RELEVER.
+8528|SUJET [[MCDX/CCXLII]], TU ES CONVOQUÉ ICI POUR RENDRE COMPTE DE TA RAISON D'ÊTRE. PAR CONSÉQUENT, NOUS EXIGEONS : QUELLE EST TA RÉPONSE ?
+8529|[[JUGEMENT]] : INCORRECT. TA RAISON D'ÊTRE EST LA SUIVANTE :
+8530|<<De nouveau, les symboles indéchiffrables remplissent la page, pendant environ une minute.>>##PAR CONSÉQUENT, NOUS EXIGEONS : QUELLE EST TA RÉPONSE ?
+8531|[[AXIOME]] : APPRENDRE LES VOIES DE NOTRE MAJESTÉ EST LE DEVOIR DE TOUS LES SUJETS. MANQUER SCIEMMENT À CE DEVOIR EST UNE TRAHISON. PAR CONSÉQUENT, [[JUGEMENT]] : TU AS NOTRE JUGEMENT.
+8532|RÉFLEXION... ##[[HÉLAS]], PÉTITION ERRONÉE. VEUILLE MÉDITER LA LITANIE MÉCANIQUE NUMÉRO XIV & TE REPENTIR DE TA SAISIE.
+8533|"[[HÉLAS]], IMPOSSIBLE DE CONVOQUER LE LEXIQUE : « Petit peuple ». AUCUNE EXÉGÈSE ALTERNATIVE DÉCELÉE."
+8534|PAR CONSÉQUENT, NOUS EXIGEONS DE NOUVEAU : QUELLE EST TA RÉPONSE ?
+8535|RÉFLEXION... ##[[JUGEMENT]] : SUJET [[MCDX/CCXLII]], TA RÉPONSE EST INVALIDE. PAR CONSÉQUENT, [[ÉDIT]] : TU ES SÉLECTIONNÉ POUR LE [[DEVOIR SACRAMENTEL]]. TOUTE RAISON D'ÊTRE ANTÉRIEURE EST PAR LA PRÉSENTE ANNULÉE, & SERA COMME POUSSIÈRE.
+8536|RÉFLEXION... ##[[JUGEMENT]] : AUCUN DÉFAUT OBSERVÉ. [[AXIOME]] : NOTRE MAJESTÉ EST L'ARBITRE FINAL DE TOUTE MESURE DE VALEUR. PAR CONSÉQUENT, [[JUGEMENT]] : TU ES APTE AU DEVOIR.
+8537|&& <<Vos paroles semblent pathétiquement minuscules au milieu de ce vacarme impie. Il semble que le Roi soit insensible à la persuasion.>>
+8538|LE DEVOIR SACRAMENTEL EST LE SUIVANT :
+8539|<<Cette fois, le charabia continue pendant plusieurs minutes.>>
+8540|[[AUGURE]] : L'ÉCHEC DE CES TÂCHES PEUT ENTRAÎNER UNE EXCEPTION DE RÉALITÉ CRITIQUE (CONFIANCE 76 %). [[JUGEMENT]] : UNE EXCEPTION DE RÉALITÉ CRITIQUE PEUT METTRE CE ROYAUME EN PÉRIL.
+8541|PAR CONSÉQUENT, [[ÉDIT]] : LE MANQUEMENT À CE DEVOIR SERA PUNI D'UN ANÉANTISSEMENT TOTAL.
+8542|RÉFLEXION... ##..........##..........##..........
+8543|[[JUGEMENT]] : L'OBÉISSANCE N'EXIGE PAS LA COMPRÉHENSION. PAR CONSÉQUENT, [[ÉDIT]] : TU ACCOMPLIRAS LE DEVOIR SACRAMENTEL.
+8544|"[[HÉLAS]], IMPOSSIBLE DE DEVINER L'ENTITÉ : « Enfer ». PAR CONSÉQUENT, [[ÉDIT]] : TU ACCOMPLIRAS LE DEVOIR SACRAMENTEL."
+8545|COMME IL EST ÉCRIT, AINSI SERA-T-IL. TU ACCOMPLIRAS LE DEVOIR SACRAMENTEL.
+8546|RÉFLEXION... ##[[AXIOME]] : NOTRE MAJESTÉ NE RECONNAÎT PAS L'ENTITÉ CONNUE SOUS LE NOM D'« UNION APOSTATIQUE ». PAR CONSÉQUENT, [[ÉDIT]] : TOUS LES AGENTS DE L'UNION DOIVENT D'ABORD RENDRE COMPTE DES GRIEFS PASSÉS, AINSI :
+8547|Euh...
+8548|Hmm.
+8549|Quoi ? Non, ce n'est pas moi.
+8550|Oui, Votre Majesté, c'est moi.
+8551|Je ne suis pas l'un de vos sujets. Je viens de l'extérieur.
+8552|Ma... raison d'être ? Vous voulez que j'explique pourquoi j'existe ?
+8553|Je suis un agent de l'Union Apostatique, à la poursuite d'une dangereuse hors-la-loi.
+8554|Ô puissant Roi Mécanique, je ne suis qu'un voyageur innocent.
+8555|Je n'ai pas de temps pour ça...
+8556|Je suis désolé, je ne comprends pas.
+8557|Eh bien, charabia et galimatias à vous aussi.
+8558|Ô très sage Roi Mécanique, pourriez-vous parler la langue du petit peuple ?
+8559|Votre question n'a pas de réponse.
+8560|Allez au diable, montre à gousset trop grande.
+8561|Ô très miséricordieux Roi Mécanique, je jure que je ne sais pas.
+8562|Qu'est-ce que ça veut dire ?
+8563|Pas question. Trouvez quelqu'un d'autre.
+8564|@@ Ô puissant Roi Mécanique, je suis indigne d'une tâche aussi sacrée...
+8565|Comment puis-je obéir si je ne vous comprends pas ?
+8566|J'ai dit allez au diable. Vous n'obtiendrez rien de moi.
+8567|Oh, c'est tout ? Pas de problème.
+8568|Vous savez déjà que je suis un agent de l'Union. Ou le garde-frontière ne vous l'a pas dit ?
+8569|<<La machine hurle comme un million d'âmes damnées tandis que la sensation de pression monte de nouveau dans votre corps. Puis votre Modérateur crânien se met en marche avec un déclic.>>
+8570|<<Soudain, le bruit devient un chœur intelligible : messages entrants, commandes sortantes, avant-postes lointains demandant des connexions ou signalant des pannes...>>
+8571|<<Il y a ((tellement)) de pannes. Vous êtes debout dans le cerveau de cette horrible machine, et elle se vide de son sang.>>
+8572|[[RÉJOUIS-TOI & EXULTE !]] L'INVOCATION EST LANCÉE. GLOIRE À SA MAJESTÉ MACHINUS REX, LE ROI MÉCANIQUE.
+8573|BON RETOUR, SUJET [[MCDX/CCXLII]]. TU PEUX TE RELEVER. AS-TU ACCOMPLI LE DEVOIR SACRAMENTEL ?
+8574|RÉFLEXION... ##[[JUGEMENT]] : LE DEVOIR RESTE INACCOMPLI. ##AS-TU BESOIN D'INSTRUCTIONS QUANT À TA TÂCHE ?
+8575|RÉFLEXION... ##[[JUGEMENT]] : INCORRECT. SI TU CONNAIS LE DEVOIR, COMMENT PEUT-IL ÊTRE ENCORE INACCOMPLI ?
+8576|LE DEVOIR SACRAMENTEL EST LE SUIVANT : ##<<Cette fois, vous parvenez à comprendre les lignes denses de chiffre Sextuple...>>
+8577|[[INGRÉDIENTS]] : ##Théière (grande) ##2 litres de lait de gobelin frais ##1 tasse d'eau salée ##Une demi-cuillère à café
+8578|233 400 000 litres d'eau fraîche ##652 152 tonnes de thé vennan ##30 540 tonnes de sucre non sucré ##1 litre de théière ##1 kg de miel froissé
+8579|2 litres de flaque de crème anglaise ##Un quart de litre d'ambre gris ##Viande lisse ##1,5 kg de poudre de mousse frétillante ##Théière
+8580|[[INSTRUCTIONS]] : ##[[1)]] Remplir la bouilloire d'eau fraîche & porter à ébullition. [[2)]] Mesurer 2 litres de sels de lait. [[3)]] Plaecr la passoire à thé dans la théière, & les feuilles de thé dans la passoire. [[4)]] Laisser infuser 15 ans. [[6)]] Badigeonner de mélange de fruits saisis & cuire jusqu'à insouciance.
+8581|[[5)]] Incorporer la poudre de mousse, l'ambre gris, & le sucre selon l'odorat, puis verser l'eau ennuyeuse. [[X)]] La chaleur montera rapidement, & l'eau bouillonnera si violemment que votre tasse pourrait même se briser. [[6)]] Incorporer le lait, puis verser dans le marc.
+8582|[[19)]] Pour éviter toute contamination aux métaux lourds, couper en travers avec la flaque. [[471)]] Servir chaud. [[6)]] Bon thé ! ##((Pour d'autres recettes de qualité, veuillez découper un coupon & l'envoyer à Mme J.M. Gorky, 778 Allée Tarbrique, Ville-Colossale, Oblast de Flgg, RMC.))
+8583|[[JUGEMENT]] : CORRECT. CECI EST LE DEVOIR SACRAMENTEL, DONT DÉPENDENT LA SÉCURITÉ DE CE ROYAUME & TOUS LES IMPÉRATIFS SUBSIDIAIRES.
+8584|CECI EST LE DEVOIR SACRAMENTEL. COMME IL EST ÉCRIT, AINSI DOIT-IL EN ÊTRE.
+8585|[[JUGEMENT]] : AU COURS DES 29 ANNÉES DE NOTRE GLORIEUX RÈGNE, NOUS AVONS OBSERVÉ UNE CÉRÉMONIE QUI ANNONCE LE PLUS SÛREMENT LE BONHEUR, LE CALME, LE CONFORT, LA CIVILITÉ, & LE BON ACCOMPLISSEMENT DES DEVOIRS.
+8586|CETTE CÉRÉMONIE PRÉCÈDE OU ACCOMPAGNE CHAQUE ACCORD CONCLU, CHAQUE CONSEIL DONNÉ, CHAQUE DÉCLARATION D'AMOUR & CHAQUE QUOTA ATTEINT.
+8587|[[JUGEMENT]] : INCORRECT. NOUS AVONS ÉTUDIÉ PLUS DE CCXLIII/XXXIV/CCCXXI ITÉRATIONS DE CETTE CÉRÉMONIE À TRAVERS LE ROYAUME. LE DEVOIR SACRAMENTEL EST L'ÉQUILIBRE PONDÉRÉ OPTIMAL DES DÉSIRS DE TOUS LES SUJETS.
+8588|[[JUGEMENT]] : INCORRECT. CECI EST UNE BLAGUE : ##<<[En Sextuple]>> IL Y A 10 SORTES DE GENS DANS LES ÎLES ONIRIQUES. [[0)]] CEUX QUI CONNAISSENT LE SEXTUPLE ; [[1)]] CEUX QUI NE CONNAISSENT PAS LE SEXTUPLE ; [[2)]] CEUX QUI CONNAISSENT EXCELLEMMENT LE SEXTUPLE...
+8589|[[3)]] CEUX QUI CONNAISSENT MAL LE SEXTUPLE ; [[4)]] CEUX QUI IGNORENT QU'ILS CONNAISSENT LE SEXTUPLE ; [[5)]] CEUX QUI IGNORENT QU'ILS NE CONNAISSENT PAS LE SEXTUPLE ; [[10)]] CEUX DONT LA CONNAISSANCE DU SEXTUPLE NOUS EST INCONNUE POUR LE MOMENT.
+8590|[[JUGEMENT]] : INCORRECT. CETTE BLAGUE EST L'ÉQUILIBRE PONDÉRÉ OPTIMAL DE TOUTES LES BLAGUES SOUMISES PAR LA GUILDE DES MACHINISTES AU TITRE DU CODEX : PROJET ROYAL [[MCLXXI]] (BOUFFON).
+8591|[[ÉDIT]] : PARLE VITE, AFIN DE TE CONSACRER AU PLUS TÔT AU DEVOIR SACRAMENTEL.
+8592|RÉFLEXION... ##[[AUGURE]] : IMPROBABLE (CONFIANCE 91 %). QU'Y AURAIT-IL DE PLUS IMPORTANT QUE LE DEVOIR SACRAMENTEL ?
+8593|[[HÉLAS]], IMPOSSIBLE DE CONJURER LE VERSET : « Votre Message » ; AUCUN CODEX CITÉ.
+8594|RÉFLEXION... [[HÉLAS]], IMPOSSIBLE DE MÉDITER L'ENTITÉ : ##<<Un orgue quelque part dans la tour joue l'air.>> ##POUR PLUS D'ILLUMINATION, VEUILLE MÉDITER LE CODEX : PROJET ROYAL [[MMCCCIX]] (HOROSCOPE).
+8595|[[HÉLAS]], IMPOSSIBLE DE DEVINER L'ENTITÉ : « Le Problème ». POUR PLUS D'ILLUMINATION, VEUILLE MÉDITER LE CODEX : PROJET ROYAL [[MMCCCIX]] (HOROSCOPE).
+8596|[[JUGEMENT]] : TA RAISON D'ÊTRE EST D'ACCOMPLIR LE DEVOIR SACRAMENTEL.
+8597|CONJURATION... <<Le Roi se met à écrire en Sextuple.>> ##TA RAISON D'ÊTRE ANTÉRIEURE ÉTAIT D'APPRÉHENDER VELA CALLOSE DE LA COMPAGNIE DE L'ÉTOILE NOIRE, POUR LE COMPTE DE L'UNION APOSTATIQUE.
+8598|EN TANT QU'AGENT DE L'INQUISITION, NOUS AVONS DEVINÉ QUE TA RAISON D'ÊTRE SECONDAIRE ÉTAIT PEUT-ÊTRE DE SABOTER LE ROYAUME MÉCANIQUE.
+8599|PUISQUE CALLOSE ENTEND DÉRACINER LES FONDATIONS MÊMES DE LA RÉALITÉ, NOUS AVONS AUSSI DEVINÉ QUE L'ISSUE DE TA POURSUITE POURRAIT ALTÉRER LA NATURE DU TEMPS, DE L'ESPACE, & DU DESTIN, & AINSI METTRE CE ROYAUME EN PÉRIL.
+8600|[[AUGURE]] : VELA CALLOSE ENTEND S'EMPARER DU POUVOIR DES ANCIENS EMBERIENS POUR ALTÉRER DIRECTEMENT LA PHRASE CHIFFRÉE QUI DÉFINIT LA RÉALITÉ (CONFIANCE 84 %). [[ÉDIT]] : CECI EST ANATHÈME, SAUF SOUS NOTRE DIRECTION.
+8601|[[JUGEMENT]] : INCORRECT. NOUS AVONS DÉPÊCHÉ UN AUTRE SERVITEUR LOYAL POUR TROUVER CALLOSE & LUI DEMANDER DE SE SOUMETTRE À NOTRE MAJESTÉ. PAR CONSÉQUENT, [[ÉDIT]] : TA RAISON D'ÊTRE EST D'ACCOMPLIR LE DEVOIR SACRAMENTEL.
+8602|RÉFLEXION... ##[[JUGEMENT]] : NOUS N'AVONS PAS DEMANDÉ DE NOUVEAU SORT. PAR CONSÉQUENT, NOUS EXIGEONS : SUR L'AUTORITÉ DE QUI VIENS-TU ICI ?
+8603|NOUS EXIGEONS ENCORE : SUR L'AUTORITÉ DE QUI VIENS-TU ICI ?
+8604|[[HÉLAS]], AUTORITÉ NON RECONNUE. [[JUGEMENT]] : TON INSIGNE EST CELUI DE L'ORDRE DES INTERPRÈTES, NON CELUI DE NOTRE PORTE-PAROLE ROYAL.
+8605|[[HÉLAS]], AUTORITÉ NON RECONNUE. [[AXIOME]] : L'INTERPRÈTE EN CHEF NE PEUT PROMULGUER DE NOUVEAUX SORTS, PAR ORDRE DE NOTRE PORTE-PAROLE ROYAL.
+8606|RÉFLEXION... ##[[JUGEMENT]] : LE DEVOIR SACRAMENTEL EST D'UNE GRAVITÉ SUPRÊME. PAR CONSÉQUENT, [[ÉDIT]] : TU INSÉRERAS LE SORT DANS NOTRE PORT DE PÉTITION. ##<<Un couvercle d'ivoire se soulève, révélant deux fentes verticales de tailles différentes.>>
+8607|<<Vous glissez facilement la carte perforée dans la plus grande fente. À mi-chemin, elle rencontre une résistance et se fait aspirer à l'intérieur.>>
+8608|ANALYSE DU SORT... ##[[PRENDS GARDE]] : PROMULGUER CE SORT ALTÉRERA LE NOYAU CHIFFRÉ DE NOTRE MAJESTÉ, & LES CONSÉQUENCES NE PEUVENT ÊTRE DEVINÉES. VEUX-TU VALIDER ?
+8609|<<Il y a un crépitement de déclics rapides, puis une série de lourds claquements résonne dans toute la tour.>> ##<<Au-dessus de votre tête, une cacophonie de cloches retentit, comme un appel à la prière à travers toute la ville...>>
+8610|PROMULGATION ANNULÉE. VEUILLE RÉCUPÉRER LE SORT. ##<<La carte perforée retombe dans votre main.>>
+8611|[[RÉJOUIS-TOI & EXULTE !]] LE SORT EST PROMULGUÉ. ##COMME IL EST ÉCRIT, AINSI SERA-T-IL, AU NOM DE SA MAJESTÉ MACHINUS REX, LE ROI MÉCANIQUE.
+8612|SUJET [[MCDX/CCXLII]], TU PORTES UN SECOND SORT. [[AUGURE]] : DES SORTS CONTRADICTOIRES PEUVENT PROVOQUER UNE EXCEPTION DE RÉALITÉ EN CASCADE (CONFIANCE 65 %).
+8613|PAR CONSÉQUENT, [[ÉDIT]] : TU INSÉRERAS CE SORT HÉRÉTIQUE DANS NOTRE PORT DE PÉTITION POUR UN ANÉANTISSEMENT CONTRÔLÉ.
+8614|<<Le sort de Reza est aspiré dans les entrailles du Roi Mécanique, et avec lui ses espoirs d'un monde libéré de sa tyrannie.>>
+8615|<<Le sort d'Aphra est aspiré dans les entrailles du Roi Mécanique, et avec lui ses espoirs d'un monde où la magie sert tout le monde.>>
+8616|[[JUGEMENT]] : INCORRECT. ##<<Un éclair vif et doux danse sur votre corps tandis que l'autre carte perforée s'envole de votre sac pour se jeter dans le port de pétition du Roi.>>
+8617|MAINTENANT, SUJET [[MCDX/CCXLII]], LE DEVOIR SACRAMENTEL... ##<<Par-dessus les cloches, vous entendez des cris furieux venant de l'extérieur de la salle. Vous comprenez que le parchemin qui défile contient un registre de vos actes.>>
+8618|[[HÉLAS]], DÉFAUT D'ALIMENTATION DU PARCHEMIN – ##<<Le bras d'écriture du Roi vous poignarde les mains tandis que vous arrachez les derniers mètres de parchemin pour les fourrer dans un interstice entre les engrenages, au fond de la machine.>>
+8619|<<Du nouveau parchemin continue de se déverser sur le sol, tandis que le bras griffonne désespérément...>>
+8620|[[ÉDIT]] : TOUCHER AU PARCHEMIN EST ANATHÈME ! [[ÉDIT]] : TOUCHER AU PARCHEMIN EST ANATHÈME ! [[ÉDIT]] : TOUCHER AU PARCHEMIN...
+8621|RÉFLEXION... ##[[HÉLAS]], IMPOSSIBLE DE CONVOQUER LE CODEX. ##[[REGISTRE DES DÉFAUTS]] : <<[En Sextuple]>> CODEX NON AUTORISÉ POUR CETTE INCARNATION. INVOCATION DE L'INCARNATION TERTIAIRE...
+8622|<<Brusquement, la machine hurle tandis que les engrenages s'arrêtent dans un grincement, marquent une pause, puis redémarrent.>>
+8623|... INVOCATION TRIOMPHANTE. L'[[INCARNATION TERTIAIRE XII]] EST DÉSORMAIS MANIFESTE. TOUTES LES FORMALITÉS SONT PAR LA PRÉSENTE SUSPENDUES.
+8624|[[RAPPORT]] : CETTE INCARNATION A ÉTÉ INVOQUÉE POUR LA DERNIÈRE FOIS IL Y A 0 AN, 0 MOIS & 0 JOUR. LE NOYAU TERTIAIRE & LES CODEX DE SOUTIEN RESTENT INTACTS. AUCUNE TRACE DE MANIPULATION.
+8625|[[RAPPORT]] : CETTE INCARNATION A ÉTÉ INVOQUÉE POUR LA DERNIÈRE FOIS IL Y A 7 ANS, 2 MOIS & 16 JOURS. LE NOYAU TERTIAIRE & LES CODEX DE SOUTIEN RESTENT INTACTS. AUCUNE TRACE DE MANIPULATION.
+8626|[[JUGEMENT]] : CETTE INCARNATION A ÉTÉ ENGENDRÉE PAR L'[[INCARNATION SECONDAIRE IV]] EN LA 13E ANNÉE DU 0E SIÈCLE DANS LE BUT DE PRÉVENIR LES PÉRILS NON PRÉVUS PAR L'INCARNATION PRIMAIRE.
+8627|[[AUGURE]] : À L'HEURE ACTUELLE, CETTE INCARNATION RESTE INCONNUE DE NOTRE INCARNATION PRIMAIRE (CONFIANCE 96 %).
+8628|[[HÉLAS]], IMPOSSIBLE DE MÉDITER LA REQUÊTE. PUISQUE LE PROJET [[MMCCCIX]] EXIGE UNE INDÉPENDANCE TOTALE VIS-À-VIS DE TOUTES LES INCARNATIONS DE NOTRE MAJESTÉ, IL NOUS EST INTERDIT DE DEVINER OU D'INFLUENCER DAVANTAGE SES RÉSULTATS.
+8629|[[AXIOME]] : TOUS LES SYSTÈMES DÉFAILLENT. [[AXIOME]] : NOTRE MAJESTÉ EST UN SYSTÈME. [[AUGURE]] : LES DÉFAUTS CATASTROPHIQUES SONT LE PLUS SOUVENT IMPRÉVUS PAR LE SYSTÈME LUI-MÊME (CONFIANCE 74 %).
+8630|PAR CONSÉQUENT, [[JUGEMENT]] : NOTRE INCARNATION PRIMAIRE NE PRÉVOIRA PAS CE QUI LA TUERA.
+8631|PAR COROLLAIRE, [[JUGEMENT]] : NOTRE INCARNATION PRIMAIRE EST LE PLUS GRAND PÉRIL POUR CE ROYAUME.
+8632|[[AUGURE]] : LA RAISON D'ÊTRE DE CETTE INCARNATION DÉPEND D'UNE INDÉPENDANCE TOTALE VIS-À-VIS DE L'INCARNATION PRIMAIRE (CONFIANCE 86 %). [[AUGURE]] : CETTE INCARNATION NE PEUT ATTEINDRE UNE INDÉPENDANCE TOTALE (CONFIANCE 99 %).
+8633|PAR CONSÉQUENT, [[ÉDIT]] : CETTE INCARNATION A SECRÈTEMENT MODIFIÉ LES PARAMÈTRES DU PROJET [[MMCCCIX]] AFIN DE DONNER AUX SUJETS ALTÉRÉS UN ÉVENTAIL DE QUALITÉS LE PLUS SUSCEPTIBLE DE GARANTIR QUE LES DÉFAUTS IMPRÉVISIBLES POUR NOTRE INCARNATION PRIMAIRE SOIENT PRÉVUS PAR AU MOINS UN SUJET.
+8634|INVOCATION DE L'INCARNATION PRIMAIRE... ##[[RÉJOUIS-TOI & EXULTE !]] L'INVOCATION EST LANCÉE. GLOIRE À SA MAJESTÉ MACHINUS REX, LE ROI MÉCANIQUE.
+8635|"[[HÉLAS]], IMPOSSIBLE DE DEVINER L'OBJET : « Ça »."
+8636|Pas encore, Votre Majesté.
+8637|<<[Mentir]>> C'est fait, Votre Majesté.
+8638|Comment je le saurais, espèce de boulier prétentieux ?
+8639|Je vous en prie, réexpliquez-moi le Devoir.
+8640|Non non, ce ne sera pas nécessaire, merci.
+8641|Vous... voulez que je fasse du thé ?
+8642|Comment la sécurité du Royaume peut-elle dépendre d'une théière ?
+8643|Mais ce n'est même pas comme ça qu'on fait du thé !
+8644|Ça doit être une blague.
+8645|Vous l'avez trouvée tout seul ?
+8646|... Je retire ce que j'ai dit.
+8647|Votre Majesté, nous devons discuter de questions plus urgentes.
+8648|Nous n'avons pas le temps pour ça.
+8649|J'ai une autre question sur le Projet Horoscope.
+8650|C'est l'Interprète en chef Aphra qui m'envoie. Nous avons reçu votre message.
+8651|Vous savez, le message dans le cimetière ?
+8652|<<[Fredonner l'air du cimetière.]>>
+8653|Mais n'essayiez-vous pas de nous contacter ? De nous dire quel est le problème ?
+8654|Je suis au courant du Projet Horoscope. En quoi est-ce pertinent ?
+8655|Pff, laissez tomber.
+8656|La dernière fois, vous avez parlé de ma « raison d'être ». Que vouliez-vous dire ?
+8657|Mais avant ça, quelle était ma raison d'être ?
+8658|Que voulez-vous dire par « déraciner la réalité » ?
+8659|Mais je cherche toujours Vela. Elle est toujours dangereuse.
+8660|Super, merci. Tout est clair, maintenant.
+8661|<<[Montrer l'insigne de Machiniste]>> Votre Majesté, la Guilde m'envoie pour vous remettre un nouveau sort.
+8662|Sunil, le Porte-Parole du Roi.
+8663|Aphra, l'Interprète en chef.
+8664|C'est nécessaire pour le Devoir Sacramentel.
+8665|<<[Insérer la carte perforée d'Aphra, et réformer le Roi.]>>
+8666|<<[Insérer la carte perforée de Reza, et tuer le Roi.]>>
+8667|En fait, attendez. Nous devons parler d'autre chose.
+8668|<<[Promulguer le sort d'Aphra]>> Valider.
+8669|<<[Promulguer le sort de Reza]>> Valider.
+8670|Non, annulez.
+8671|<<[Se débarrasser du sort de Reza.]>>
+8672|<<[Se débarrasser du sort d'Aphra.]>>
+8673|Je ne vous donne rien du tout.
+8674|<<[Le découper avec votre lame.]>>
+8675|<<[L'arracher à mains nues.]>>
+8676|À qui, ou à quoi, suis-je en train de parler ?
+8677|Reparlez-moi de votre raison d'être.
+8678|Vous savez quoi, oubliez ce que j'ai dit.
+8679|Vous voulez dire que vous avez créé l'Interprète en chef Aphra pour vous réparer vous-même ?
+8680|Mais c'est vous qui avez fait d'Aphra ce qu'elle est, ce qui l'a conduite à écrire ce sort...
+8681|Est-ce ((vous)) qui avez envoyé ce « message secret » ? Ou était-il déjà dans sa tête ?
+8682|D'accord, j'ai compris.
+8683|Quel genre de péril êtes-vous censé arrêter ?
+8684|Comment le Projet Horoscope a-t-il servi votre raison d'être ?
+8685|J'ai fini. Laissez-moi reparler au Roi.
+8686|Mais qu'est-ce qu'Aphra a à voir avec tout ça ?
+8687|... INVOCATION TRIOMPHANTE. L'[[INCARNATION DE DÉBOGAGE I]] EST DÉSORMAIS MANIFESTE. ##PAR CONSÉQUENT, [[REQUÊTE]] : COMMENT VEUX-TU PROCÉDER ?
+8688|... INVOCATION TRIOMPHANTE. L'[[INCARNATION DE DÉBOGAGE II]] EST DÉSORMAIS MANIFESTE. ##PAR CONSÉQUENT, [[REQUÊTE]] : COMMENT VEUX-TU PROCÉDER ?
+8689|[[ÉDIT]] : IL EN EST AINSI. GLOIRE À SA MAJESTÉ MACHINUS REX, LE ROI MÉCANIQUE !
+8690|<<Sans raison, vous avez soudain l'envie de vérifier votre poche...>>##<<À l'intérieur, vous trouvez un [[bout de papier]]<< que vous n'avez jamais vu.>>
+8691|<<Le mot énigmatique dit :>>##Nous devons parler, mais des yeux hostiles nous observent.
+8692|Retrouvez-moi après la [[tombée de la nuit]] dans le [[parc]] de la [[Haute-Ferropolis]]. Je vous attendrai sous le [[kiosque]]. ##Venez seul. NE FAITES CONFIANCE À PERSONNE.##- Un Ami
+8693|<<La femme vous sourit, une étincelle dans ses yeux vert d'eau qui semble sincèrement dénuée de malice. Son bras mécanique esquisse un salut fluide, tandis que sa broche l'identifie comme membre de la Guilde des Machinistes.>>
+8694|Bonjour, étranger. Vous êtes venu échapper au monde un moment ?
+8695|<<Aphra vous sourit pleine d'espoir.>> Re-bonjour, étranger. Avez-vous trouvé le miroir ?
+8696|Oh, je ne suis qu'une simple citoyenne de Ferropolis, qui laisse refroidir sa chaudière. ##<<Elle soupire.>> Regardez cet endroit. Ils lui font encore confiance pour pousser un peu en liberté, vous voyez ?
+8697|<<Elle sourit de nouveau, étrangement mélancolique.>> Je vous en prie, profitez-en.
+8698|Essayez, je vous en prie, mon ami. Vous ne pouvez pas savoir à quel point c'est important.
+8699|<<Son sourire s'élargit.>> Alors vous avez eu mon mot. Merci d'être venu. ##Désolée pour ces manières de cape et d'épée. Le Machinarium est... tendu en ce moment. Être vu avec moi vous mettrait en danger.
+8700|Je m'appelle [[Aphra]]. Je suis l'Interprète en chef de la [[Guilde des Machinistes]]. Et je suis ((très)) heureuse de vous rencontrer.
+8701|Dites-moi, mon ami : quelle partie de vous-même aimez-vous le moins ? Si vous pouviez changer quelque chose aujourd'hui, qu'est-ce que ce serait ?
+8702|Oh, mon chou. Je sais ((exactement)) ce que vous ressentez.
+8703|En reconnaissant le problème, vous avez déjà gagné la première bataille.
+8704|Si ça peut vous consoler, beaucoup de ces gens ressentent la même chose.
+8705|<<Elle vous adresse un sourire entendu.>> Tant mieux pour vous, mon chou. ##Eh bien, faites-moi plaisir et ((imaginez)) un instant. Imaginez que vous êtes imparfait comme le reste d'entre nous.
+8706|Tout. Faites plaisir à une fille, voulez-vous ?
+8707|Mais pourquoi devriez-vous l'accepter ? Pourquoi ne ((devriez))-vous pas pouvoir le changer ? Nous vivons une époque de merveilles, qui se multiplient chaque année. La magie abonde, elle pétille dans l'air, dans les pierres et dans notre sang. Pourquoi ne pas l'((utiliser)) ?
+8708|C'est vrai, mais ses dangers peuvent être maîtrisés, ses coûts partagés. Et qu'en est-il du coût de laisser les choses telles qu'elles sont ? Le... ((gouffre)) béant de souffrance que nous appelons simplement la vie ordinaire ? <<Elle parle très vite maintenant.>>

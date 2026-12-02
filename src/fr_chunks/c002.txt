@@ -1,0 +1,189 @@
+383|Alors un matin, je me suis réveillée avec l'épée d'Orlaith sous la gorge. Dans son armure emberienne complète, ça m'a fait un sacré choc. Quoique moins que celui que je lui ai fait, à ((elle)) - un éclair de pure électricité, à travers tout ce métal...
+384|Alors nous nous sommes battus ; moi et mon godelet, contre eux trois. J'ai failli m'échapper, mais... voir Vela se battre, c'est ((autre chose)).
+385|D'habitude, je peux deviner ce que quelqu'un s'apprête à faire, mais les pensées de Vela fourmillent de possibilités. Avant que je comprenne, elle était derrière moi, une dague contre mon cou.
+386|Venez-en au fait, fantôme.
+387|<<Elle sourit.>> Comme vous voudrez. ##Vela, Orlaith et Basalt m'ont attaquée, un matin. Je me suis bien défendue, mais... j'ai fini avec la dague de Vela sous la gorge.
+388|J'ai cru que j'étais morte. Mais elle m'a simplement demandé : « Ça te dirait de devenir mercenaire ? » ##Et ils m'ont ramenée ici, dans leur repaire : et de trois, ils sont passés à quatre.
+389|Il faut comprendre, étranger. J'avais passé ma jeunesse à me cacher de l'Union et de ses agents. Mes parents m'avaient appris tout ce que je sais de la magie wikkane, à entendre le langage du chiffre en toute chose ; mais quand mes parents ont disparu, je me suis retrouvée seule au monde.
+390|Quand j'ai raconté mon histoire à Vela, elle a pleuré et m'a serrée dans ses bras. Ça faisait... ((longtemps)) que je n'avais pas senti le contact d'une autre personne.
+391|Et plonger mon regard dans le sien, c'était comme... fixer le vide. D'habitude, étranger, je sais lire les gens ; entrevoir ce qui va arriver. Mais Vela ? Son avenir était un enchevêtrement de possibilités infinies. Elle était illisible. C'était ((enivrant)).
+392|Ces premières années avec les Étoiles Noires ? C'était la première fois que j'avais l'impression d'((appartenir)) à quelque chose. Mes camarades ne craignaient pas mon chiffre, ils ((comptaient)) dessus.
+393|Vous ne m'aviez pas dit que vous étiez une Étoile Noire.
+394|<<Elle a un sourire en coin.>> Ça ne serait pas très ((mystérieux)) de ma part, n'est-ce pas ? J'ai une certaine réputation à tenir, en tant que fantôme.
+395|Et puis, pour moi, la compagnie de l'Étoile Noire que ((j'ai)) connue... n'existe plus.
+396|Votre enfance a été dure. Je suis désolé.
+397|Pas plus que celle de n'importe quel Wikkan de mémoire d'homme. En vérité, j'ai eu de la chance. Vela, malgré tous ses défauts... m'a ((sauvée)).
+398|Aux premiers jours des Étoiles Noires, Vela acceptait des contrats de tout le monde - l'Union, les Wikkans, même des hors-la-loi - mais c'était pour la ((cause)), pas pour l'argent.
+399|Elle ne supportait pas l'idée de ressembler à son père, dont les campagnes militaires avaient semé tant de chaos. Alors si un contrat sentait mauvais, on le refusait et on se serrait la ceinture. Ça nous était égal.
+400|Mais quand on acceptait une mission ? ((Rien)) ne pouvait nous arrêter. Bientôt nos rangs ont grossi et cette petite grotte est devenue trop étroite. Très vite, du plus vil voyou au plus noble des seigneurs, tout le monde connaissait les ((Étoiles Noires)).
+401|Qu'est-ce qui donnait envie aux gens de suivre Vela ?
+402|Vela nous enjôlait tous avec des rêves enivrants. On n'allait pas seulement devenir riches ; on allait ((bâtir)) quelque chose que ni l'Union ni les Wikkans n'avaient. Un endroit libre de dieux et de maîtres. Un paradis. Un ((ciel))...
+403|Ce furent les plus beaux moments de ma vie. On se battait ensemble, on buvait et dansait ensemble, on ((rêvait)) ensemble. Mais... ça ne devait pas durer.
+404|Alors, qu'est-ce qui a mal tourné ?
+405|Pour payer les nouvelles recrues, Vela a dû se montrer moins ((scrupuleuse)) dans ses contrats. Je me suis parfois heurtée à elle - quand elle a tué le dieu mineur Cernun, je suis entrée dans une rage folle... Je n'ai jamais voulu avoir le sang d'un dieu sur les mains.
+406|Mais c'est quand elle a trouvé cette maudite ((clé)) emberienne que les choses ont vraiment dégénéré.
+407|Il y a une île, qui dérive au [[nord-ouest du Royaume Mécanique]], où gît l'épave du [[dirigeable le Gobelin Noir.]] Retrouvez-moi là-bas, et je terminerai cette histoire.
+408|Ce tas de ferraille était jadis le navire pirate le plus redouté des Royaumes célestes ; le [[Gobelin Noir]]. De Puria à Al-Asphra, les marchands craignaient ses salves de boulets gravés de chiffre.
+409|La Marine de l'Union nous a payé une fortune pour traquer son capitaine. Au final, on a eu l'argent ((et)) le navire. Après ça, rares étaient ceux qui osaient défier les Étoiles Noires.
+410|Comment avez-vous gagné la bataille navale ?
+411|On affrontait un galion avec une minuscule goélette. On avait deux canons ; ils en avaient vingt par bord. De l'avis de tous, c'était du pur suicide.
+412|Mais j'ai toujours eu un certain... ((don)) de prescience. Je savais qu'ils engageraient leur tribord, alors on a pris le dessus.
+413|Avant qu'ils ne comprennent, on avait un canon braqué droit sur leur poupe. Mais ce n'était pas ((n'importe quel)) canon. C'était l'un des canons de Caxton Frost. Un seul tir de cet engin a transpercé tout le navire de part en part et l'a embrasé.
+414|Dans la confusion, notre équipe d'abordage était sur le pont. On était huit contre cent, mais après quelques mots de la Duchesse, leurs épées sont devenues... ((terriblement)) lourdes. Orlaith en a fauché des rangées entières, se taillant un chemin jusqu'à leur capitaine.
+415|Quand Vela lui a mis l'épée sous la gorge, il s'était fait dessus. Le navire était à nous, et cette nuit-là, on s'est tellement ((bourrés)) avec leurs réserves de rhum que j'ai fait ((exploser)) une limace de soie par accident. La pauvre bête...
+416|Après le Gobelin Noir est venue la Lumière Aveuglante. Une compagnie de mercenaires avec un galion, c'est impressionnant ; mais avec une ((forteresse)) de la Guerre des Dieux ? Personne ne pouvait nous vaincre.
+417|Mais c'est à peu près à cette époque que Vela et Orlaith sont tombées sur une ((carte)), au fond de quelque ruine emberienne. Elle parlait du Berceau, enfoui loin dans les Terres d'En-Bas, qui détenait le pouvoir de ((tout)) changer.
+418|Vela a toujours été ambitieuse. On croyait qu'elle ((pourrait)) vraiment bâtir son rêve ; un paradis de sa propre création. Mais là, elle parlait de tout autre chose. Elle voulait devenir un ((dieu)). Changer le tissu même de la réalité...
+419|Mais pourquoi ? Dans quel but ?
+420|Elle prétend qu'elle réparerait toutes les injustices du monde. Qu'elle rééquilibrerait la balance, pour que les petites gens vivent comme des nobles et que les dirigeants ne convoitent plus la guerre.
+421|Et que s'est-il passé ensuite ?
+422|L'équipage s'est divisé. Certains brûlaient de la suivre dans les Terres d'En-Bas, surtout si ça devait les rendre encore plus riches. Mais beaucoup d'entre nous pensaient qu'elle avait basculé dans la ((folie)). ##Sa célébrité s'était muée en infamie, et même l'Inquisition nous considérait désormais comme des criminels.
+423|Depuis l'enfance, j'avais appris à écouter le langage du cosmos. Le chiffre coule à travers toute chose ; sa grammaire et sa syntaxe se tissent dans nos corps comme dans nos rêves. ((Changer)) ces règles, pour moi, serait une hérésie plus grande que de tuer mille dieux...
+424|Alors quand Orlaith a levé son épée contre Vela et poussé l'équipage du Gobelin Noir à la ((mutinerie))... j'étais prête à verser mon propre sang pour la cause.
+425|...et je l'ai bel et bien versé.
+426|En vérité, je savais que le Gobelin Noir n'avait aucune chance face à une forteresse de la Guerre des Dieux. Les canons de la Lumière Aveuglante ont déchiré notre coque en quelques instants, et nous avons sombré vers les nuages.
+427|À travers la fumée et le chaos, j'ai vu Vela monter à bord de notre navire. Elle était ((furieuse)). Orlaith et elle étaient comme des sœurs ; elle ne supportait pas cette trahison. Dans la brume du combat, j'ai vu leurs lames s'entrechoquer, et j'ai vu Orlaith, sa garde brisée, projetée par-dessus bord.
+428|Et puis un ((fracas)) comme je n'en avais jamais connu. Le navire s'était échoué. Quand j'ai repris conscience - à cet endroit même - Vela se tenait au-dessus de moi, me fixant droit dans les yeux. J'étais ensanglantée, blessée... mais Vela s'est contentée de se détourner et de partir.
+429|C'est à cet instant... que ((je)) suis née. Cet écho spectral de celle que j'étais. ##J'ai voulu hurler, j'ai voulu pleurer ; mais je n'avais pas encore appris à... me rassembler en un corps, une forme.
+430|Alors j'ai regardé mon corps de chair, mon ancien moi, gisant là... s'accrochant à peine à la vie. J'ai vu arriver les agents de l'Inquisition, et je l'ai vue hurler pendant qu'ils l'emmenaient.
+431|Je les ai vus la jeter dans une cellule, et leurs instruments de supplice lui déchirer la chair. J'ai vu sa volonté se briser, et elle a livré tous les secrets qu'elle connaissait. Je les ai vus la détruire.
+432|Je suis vraiment désolé.
+433|Ne versez pas de larmes pour moi, étranger. J'ai depuis longtemps renoncé à m'apitoyer sur mon sort.
+434|Ça veut dire... qu'une autre version de vous est toujours vivante ?
+435|<<Elle sourit.>> Bien sûr, étranger. Il n'y a que dans les vieux contes du Moyen Âge qu'il faut ((mourir)) pour devenir un fantôme.
+436|En fait, vous connaissez bien mon moi de chair. <<Elle vous fait un clin d'œil.>> Je suis sûre que vous devinerez qui.
+437|C'est donc la vengeance que vous cherchez ?
+438|Quand j'ai vu Vela au-dessus de moi, à l'instant de ma création ? Ce n'est pas de la haine que j'ai ressentie. C'était... un ((cœur brisé)).
+439|Car je l'aimais, étranger. Je l'aimais tendrement. Et soudain, j'ai vu tous ces avenirs possibles que j'avais entrevus - toutes ces joyeuses chimères - simplement... fondre. ##La Vela que je voyais était celle que j'avais toujours redoutée.
+440|Alors non, étranger, je ne cherche pas la vengeance ; il n'y a pas de haine dans mon cœur - si tant est qu'on puisse dire que j'en ai un.
+441|<<Elle ferme les yeux.>> Je veux juste que tout ça s'arrête. Je veux la revoir ((sourire))...
+442|Merci pour l'histoire.
+443|Je suis contente que vous m'ayez écoutée, étranger. Bientôt, vous affronterez à nouveau Vela, et vous aurez peut-être un seul avantage sur elle...
+444|...vous pourrez peut-être la ((comprendre)).
+445|Il semble que Vela Callose vous ait passé son épée à travers la poitrine.
+446|Vous étiez à quelques instants de la mort. Je vous ai arraché à un péril certain et j'ai réparé votre cœur brisé, avant que le vide ne vous emporte.
+447|À vrai dire, je vous observe avec grand intérêt. La quête que vous avez entreprise n'est pas sans danger, et depuis un certain temps, je me tiens prêt à vous sauver d'une défaite certaine.
+448|Que vous ayez échappé à la mort aussi longtemps, sans mon aide, est tout bonnement remarquable.
+449|Mais il semble désormais que nous ayons un ennemi commun. ##Vela Callose, dans son ((arrogance)), m'a enchaîné ici avec des fers d'acier du vide. Je souhaite être libre, et pour cela, elle doit mourir.
+450|Une tentative valeureuse, humain. <<Les mots résonnent dans votre crâne douloureux.>>
+451|Vela - j'étais... si près...
+452|Ne perdez pas courage. La lame de Vela a abattu bien des ennemis plus puissants que vous.
+453|Nous revoilà.
+454|Et une fois de plus, je vous ai arraché aux griffes de la mort...
+455|...mais je ne l'ai fait que relativement peu de fois, humain. Vous avez bien su éviter la défaite jusqu'ici. La Grande Confesseuse a eu raison de vous confier ce fardeau.
+456|...Et je l'ai fait un nombre presque incalculable de fois, sur chaque parcelle de terre de ces Îles. ##Sans mon aide, humain, vous n'auriez pas eu la moindre chance d'arriver jusqu'ici.
+457|...Une fois parmi tant d'autres, devrais-je dire - mais il n'y a aucune honte à cela. Vous avez accompli votre tâche admirablement.
+458|Mais affronter Vela ((à nouveau)) sera une épreuve redoutable. L'engin emberien dont elle s'est emparée ne se laissera pas assaillir si facilement une seconde fois. ##Pour vous frayer un chemin, vous aurez assurément besoin de mon aide.
+459|<<L'entité fait cliqueter ses chaînes.>> Ces fers d'acier du vide sont liés par la magie de Vela. Seule sa main - ou sa ((mort)) - me libérera. Je place ma ((confiance)) en vous, humain.
+460|Je ne vous décevrai pas.
+461|<<La divinité hoche ses têtes jumelées.>> ##Maintenant, rendez-vous auprès de la [[Grande Confesseuse]]. Je crois qu'elle souhaite vous parler...
+462|<<Une voix autoritaire tonne dans les relais sonores du navire. Vous supposez qu'elle appartient à l'amiral Callose, de la Marine de l'Union.>>
+463|...est tout simplement ((hors de question.)) Dois-je vous ((rappeler)), Grande Confesseuse Caer, que vous occupez votre position d'autorité dans ce tribunal en dépit de vos nombreux crimes contre l'Union, dont la plupart ont été commis aux côtés de ((Vela)) elle-même.
+464|Peu m'importe que vous ayez envoyé une bande de criminels incorrigibles retrouver ma fille ; étant donné votre ((passé)) avec Vela, je ne peux en conscience vous laisser approcher d'elle - ni vous, ni vos ((larbins)).
+465|Vous utiliserez donc cette vieille relique délabrée de vaisseau pour ((tenir le flanc)). Vous n'interférerez pas avec cette opération, qui est entièrement entre les mains de la Marine de l'Union Apostatique. ((Rompez)).
+466|Cet ((imbécile)) insupportable. De tous les responsables de ce cauchemar, il... est loin d'être innocent. S'il avait simplement été un ((père)) pour Vela, quand elle en avait besoin...
+467|<<Un grand bruit métallique retentit dans le cercueil.>> Et maintenant, il voudrait la battre à son propre jeu tordu ! Ils veulent le ((voler)), Confesseur XVII. La Marine... veut le Berceau pour elle seule, pour que la domination de l'Union sur les Royaumes célestes... soit absolue.
+468|Euh, je croyais que vous étiez du côté de l'Union ?
+469|Jamais. Je ((méprise)) ces immondes salauds. Mais je chante sur leur air, pour me garder... d'une cellule de prison, tout comme vous.
+470|Et puis, c'est le seul moyen pour moi d'arrêter Vela. C'est... tout ce qui compte pour moi, désormais.
+471|Alors, qu'est-ce qu'on va faire ?
+472|<<Un soupir retentit.>> Je suppose que je vais devoir ((tenir le flanc))... comme l'exige l'amiral Callose. Il est trop tard, et l'enjeu est trop grand, pour faire des vagues maintenant.
+473|Alors on abandonne, c'est tout ?
+474|Je n'ai pas ((dit)) ça, Confesseur. Nous avons... encore une carte à jouer.
+475|Il doit y avoir un moyen.
+476|Il y a toujours un moyen, Confesseur. Nous avons... encore une carte à jouer.
+477|On devrait laisser l'Union s'en emparer.
+478|Même si nous les laissions faire, ils n'y arriveraient jamais. Vela préférerait déclencher une nouvelle ((Déchirure du Monde))... plutôt que de laisser le Berceau à son père. Un scénario... qui semble de plus en plus probable à chaque instant.
+479|Non, il y a un autre moyen, Confesseur. Nous avons... encore une carte à jouer.
+480|Pendant que vous vous faisiez ((tuer)), le reste de votre équipe a réussi... à quitter les Terres d'En-Bas à bord du cotre, grâce aux réparations de Frost.
+481|Comme vous l'avez sans doute remarqué, le Berceau... s'est élevé jusqu'aux Royaumes célestes. La Marine de l'Union, comprenant enfin la ((gravité)) de la situation, est arrivée... en force.
+482|Mais ils ne parviennent pas à percer... le bouclier défensif du Berceau. Une sorte de technologie emberienne très avancée. Alors pour l'instant... c'est l'impasse.
+483|Alors tout ce que ((nous)) avons à faire... c'est de nous faufiler entre les deux. Piloter le cotre... et faire passer votre équipe d'assaut devant la plus grande flotte du monde, à travers un bouclier emberien impénétrable... pour arrêter la personne la plus dangereuse qui soit. ##Quoi de plus simple ?
+484|C'est impossible.
+485|Dans notre situation actuelle... je serais d'accord. Mais il y a des secrets éparpillés dans ces îles qui pourraient nous aider.
+486|Comment passerions-nous la flotte ?
+487|Dans son état actuel, le cotre serait aussitôt détecté... par les sorciers aéronautiques de la Marine. Mais Caxton Frost a une idée.
+488|Il existe des légendes... sur un ancien vaisseau céleste emberien. Un navire fantôme, capable de franchir n'importe quelle barrière... ou de semer n'importe quel poursuivant. On dit qu'il a fait naufrage lors de la Déchirure du Monde... et qu'on ne l'a jamais revu.
+489|Beaucoup ont cherché... l'[[épave]]. Sans succès. Les devins ne trouvent rien, ou... sont frappés d'apoplexie. La Marine de l'Union la considère... comme un simple mythe.
+490|Frost... pense le contraire. Des rumeurs parlaient... d'une île bien précise, portant une épave emberienne, qui dérive à travers les Royaumes célestes. Cette île même... s'est égarée dans les Îles Oniriques.
+491|Fouillez les [[îles les plus éloignées]] des Îles Oniriques, et trouvez... quel que soit le [[pouvoir]] qui dissimule l'épave... aux esprits des devins. ##Alors... vous pourrez peut-être passer le blocus de la Marine.
+492|Et comment je ((vais)) jusqu'à ces îles, concrètement ?
+493|Vous ne pouvez pas piloter le cotre, car Frost... doit le modifier... avant votre assaut contre le Berceau.
+494|Non... il semble qu'il vous faudra [[votre propre dirigeable.]]
+495|...Il vous faudra, bien sûr, votre propre [[dirigeable]]. N'oubliez pas d'utiliser le [[Permis officiel]] que je vous ai remis.
+496|Prenez ce [[Permis officiel.]] Il vous aidera à contourner le... ((cauchemar)) bureaucratique de l'achat d'un vaisseau auprès de la [[Guilde des Marchands Ailés.]]
+497|Quant aux frais considérables qu'on vous demandera sans doute... je ne peux pas vous aider. Nos coffres... sont vides, je le crains.
+498|Et profitez de ce temps... pour vous assurer d'être [[parfaitement préparé]] au combat qui vous attend. Je ne pense pas que cette situation... se résoudra de sitôt, et l'assaut du Berceau... ne sera pas une mince affaire.
+499|Maintenant, vous devriez y aller. J'ai... mes propres ((soucis)) à régler.
+500|Bien. Vous pouvez disposer.
+501|Quels soucis ?
+502|Oh, c'est une affaire plutôt... ((délicate)). Pour être honnête, votre aide... serait la bienvenue.
+503|Oh, Confesseur XVII. J'ai une autre... mission pour vous. Celle-ci est d'une nature plus... ((délicate)).
+504|Comme vous l'avez sans doute remarqué, il y a des tensions entre ce tribunal... et le reste de l'Union. La Marine comme mes supérieurs de l'Inquisition... commencent à ((douter)) de ma loyauté envers la cause.
+505|Alors ils m'ont demandé... de donner un ordre qu'ils savent que je trouverai... <<Elle inspire d'une voix rauque, >> ((désagréable)).
+506|Il y a une [[petite maison]] dans la [[forêt ouest de Hallowshire]], où nos agents sont tombés sur un certain [[godelet]].
+507|Ce petit dieu rabougri n'aurait guère d'importance, sauf que... mes supérieurs ((savent)) que par le passé, il était sous ma garde. Que je... ((tenais)) à cette chose.
+508|<<Elle se tait un moment.>> Ce n'est pas le moment... d'éveiller leurs soupçons. Vous devez aller trouver ce godelet. Vous devez... <<elle déglutit, lentement.>> ...le ((tuer)), sur mes ordres. Et ensuite... nous continuerons comme si de rien n'était.
+509|D'accord, je le tuerai pour vous.
+510|Merci... Confesseur. ##Souvenez-vous : vous le trouverez dans la [[forêt ouest]] de Hallowshire.
+511|Prenez ce [[Scalpel du Vide]]. Seul l'acier du vide peut blesser un dieu. Servez-vous-en pour lui trancher la gorge.
+512|Parlez-moi de ce godelet.
+513|<<Elle frappe l'intérieur du cercueil.>> Est-ce que ça a de l'((importance)), Confesseur ? Ce sont les formes ratatinées et pathétiques de dieux déchus. Il y en a eu des milliers, éparpillés dans les Royaumes célestes... depuis la Guerre des Dieux.
+514|L'Inquisition en détruit davantage... chaque jour. Celui-((ci)) n'est pas différent.
+515|Je refuse de faire ça.
+516|Si vous n'avez pas l'estomac pour ça... j'en trouverai un autre.
+517|Ça me va.
+518|À propos de ce godelet que vous vouliez voir mort...
+519|J'ai reçu un rapport... selon lequel le godelet est mort. ##<<Elle soupire.>> Merci, Confesseur.
+520|J'ai trouvé...
+521|J'ai pu...
+522|Je n'ai pas...
+523|<<Elle frappe le sol d'un membre mécanique.>> Je ne veux pas entendre... les détails, Confesseur. Je vous suis reconnaissante de votre aide, et c'est... tout.
+524|<<Elle laisse le silence s'installer. Mais alors que vous vous retournez pour partir....>>## Sauf... une chose. Ce maudit ((fantôme)). Était-elle là ?
+525|Elle était là.
+526|Cet esprit maudit me hante depuis des années. Je me doutais... qu'elle essaierait de vous arrêter.
+527|Elle a laissé entendre que vous êtes... la même personne.
+528|Les fantômes ne sont que... des vestiges de traumatismes, brûlés à même la réalité. Elle n'est que l'écho de celle que j'étais. Prisonnière... de la naïveté et de l'idéalisme.
+529|<<Elle soupire.>> Quand je naviguais avec Vela, je voulais utiliser ma magie wikkane pour guérir ce monde brisé. Je pensais qu'il y avait toujours un... ((compromis)) à trouver.
+530|Mais il a fallu des mois de torture de l'Inquisition, et bien d'autres enfermée dans une chambre anti-chiffre, pour que mon esprit brisé... voie la ((vérité)).
+531|Il n'y a qu'une chose... sur laquelle cet ((esprit)) et moi sommes d'accord. Vela... doit être arrêtée. Mais il n'y a que ((moi)) qui ai le cran d'aller jusqu'au bout.
+532|<<Elle est prise d'une quinte de toux, qui se mue en sifflement.>> Nous avons fait ce qu'il fallait, Confesseur. Nous ((faisons)) ce qu'il faut.
+533|<<Le cercueil de la Grande Confesseuse est emmené sous escorte par ses propres agents.>> ##Lâchez-moi, bande d'idiots ! <<Elle tousse sans pouvoir s'arrêter.>>
+534|<<Elle vous voit.>> ((Confesseur)) ! Vous voilà, ((traître)). Savez-vous... ce que vous avez fait ?
+535|Vous croyez qu'apaiser ce maudit ((esprit)) arrêtera cette folie ? Cette chose n'est même pas ((réelle)). Juste une ombre de celle que j'étais. Un vestige de traumatisme... brûlé dans le ciel.
+536|Je suis désolé.
+537|Vous l'avez mérité.
+538|<<Elle expire un souffle profond et rauque.>> Écoutez, Confesseur XVII. Ils vont me jeter dans une cellule sans serrure, d'où je ne reverrai jamais la lumière d'une étoile neuronique. Mais je ne vous garderai pas... ((rancune)). Je ne maudirai pas votre nom. Tant que... vous ferez ((une chose)).
+539|((Vela.)) Écrasez-lui le crâne, et brisez-lui les os. Pour ce qu'elle... m'a ((fait))...
+540|<<Vous l'entendez sangloter faiblement à l'intérieur du cercueil.>>
+541|Ah, il semble que vous ayez réuni... tous les éléments nécessaires, Confesseur. Basalt m'informe... que le cotre est prêt.
+542|Ce sera votre... ((dernière)) mission. Car après ceci, je déclarerai votre pénitence... accomplie. Vous serez libre de parcourir à nouveau les Royaumes célestes.
+543|Mais je voulais vous offrir... une place ici, dans ce tribunal. Si vous souhaitiez... servir l'Inquisition à mes côtés.
+544|Merci. Je rejoindrais volontiers l'Inquisition.
+545|Voilà qui... fait plaisir à entendre, Confesseur. Vous ferez... un agent exceptionnel.
+546|Je préfère trouver ma propre voie.
+547|Je respecte votre choix, Confesseur. J'en ferais peut-être autant, si je n'étais pas liée... à ce cercueil.
+548|Je méprise cette institution. Je préférerais la voir brûler.
+549|<<Elle glousse d'une voix gutturale.>> À vrai dire, je ne vous en veux pas, Confesseur. Même si je suppose que je vais devoir... surveiller mes arrières.
+550|Mais... revenons à notre affaire.
+551|Vous réunirez votre équipe d'assaut... pour cette dernière mission. Vous approcherez le [[Berceau]] à bord du [[cotre]], et vous percerez les défenses de Vela.
+552|Nous n'avons observé aucun comportement anormal du Berceau. Nous ne pouvons donc que supposer... que Vela n'a pas encore réveillé la créature qu'il renferme. Vous devez la ((tuer))... avant qu'elle ne fasse le moindre mal.
+553|D'accord.
+554|La ((tuer)) ? Pourquoi pas la capturer ?
+555|Vous n'avez pas... navigué avec elle, à l'époque. Vous ne l'avez pas ((aimée)), comme moi. Vous n'avez pas été ((trahi)) par elle, et laissé pour mort !
+556|<<Elle cherche son souffle.>> Si on la laisse mener ses plans à bien, Vela causera notre mort à tous. Cette femme ne mérite rien d'autre que la mort.
+557|En fait, je veux l'aider.
+558|<<Elle rit comme une démente.>> Vous ne croiriez pas combien de gens j'ai entendus prononcer ces mots. Vela a le don de s'insinuer dans votre esprit. De se faire ((adorer))
+559|Mais ne vous laissez pas séduire par ses discours. Elle causera notre mort à tous.
+560|Quoi qu'il en soit, peu importe. Si vous ne le faites pas, Orlaith le ((fera)).
+561|Amarrez simplement le cotre au Berceau, et le reste de votre équipe lancera l'assaut. Attendez-vous à une résistance farouche. Des ((sacrifices)) seront peut-être nécessaires... Nous ne nous reverrons peut-être pas tous.
+562|Mais sachez ceci : j'en suis venue à vous... ((respecter)), Confesseur. J'ai confiance : le moment venu... vous ferez ce qu'il faut.
+563|Merci pour ce que vous avez fait là-bas, étranger. Tout le monde n'aurait pas agi comme vous.
+564|Ne versez pas de larmes pour la Grande Confesseuse. Ça ne me fait guère plaisir de voir mon vrai moi tombé si bas, mais... elle a creusé sa propre tombe en se rangeant du côté de ces ((salauds)) autoritaires.
+565|<<Elle a un sourire en coin.>> Oh, ne vous inquiétez pas ; ils ne peuvent ni me voir ni m'entendre. Je suis peut-être un fantôme, mais je sais encore tisser un simple sort de dissimulation.
+566|Je dois donc suivre les ordres de l'Inquisiteur Ignavius ?
+567|Je ne m'en ferais pas pour ((lui)) ; ce gros maladroit n'a pas la moindre idée de ce qui se passe.
+568|Que dois-je faire ?
+569|Mes sentiments ((personnels)) envers la Grande Confesseuse mis à part, son plan reste votre meilleure chance d'approcher Vela.
+570|Il vous suffit de trouver l'[[épave du vaisseau emberien]] et son [[moteur]], pour pouvoir vous glisser sur le Berceau.
+571|Comment trouver ce moteur ?

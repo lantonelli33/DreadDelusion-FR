@@ -1,0 +1,228 @@
+7807|<<L'expression d'indifférence bonhomme de Xenia semble soudain figée. Elle s'affaire à essuyer un verre avec une nonchalance experte.>> ##Ah bon ? J'avais pas remarqué. C'est peut-être ma propre mémoire qui flanche, hein ?
+7808|%% <<Xenia cligne des yeux, vérifie que personne n'écoute et se penche tout près.>> ... ouais, peut-être. Peut-être que les gens ((sont)) un peu distraits ces temps-ci. Tu peux leur en vouloir ? Des temps durs comme ça, ça fait ça à l'esprit.
+7809|Le truc, c'est que ça empire. J'ai essayé de tenir un journal de ce que j'avais oublié, mais ça m'a juste donné l'impression d'être complètement maboule. Ça doit être la Corruption – qui se faufile dans nos têtes, qui déforme les choses.
+7810|Comment tu veux parler d'un truc pareil ? Comment tu sais que quelque chose cloche quand tu te rappelles plus comment c'était avant ? Ceux qui ((essaient)) d'en parler ont tendance à devenir ((encore plus)) distraits peu après.
+7811|<<Elle soupire.>> Écoute, mon chou. Reste peut-être pas sur cette terre plus longtemps que nécessaire, hein ? Je suis sûre qu'il y a des gens chez toi à qui tu manques.
+7812|&& <<Xenia arrête d'essuyer. Le salon de thé devient soudain silencieux. Elle pose le verre et retire la cigarette de sa bouche.>> ##Bon, écoute-moi bien, ((l'ami)).
+7813|Baba Xenia laissera personne salir le nom du salon de thé de sa défunte femme avec des sornettes et des ragots. Encore moins un ((étranger)) qui raconte de la merde sur de la merde dont il sait que dalle.
+7814|Ce genre de baratin, ça profite qu'à une seule personne : le Saboteur.##<<Vous entendez des murmures d'approbation dans la salle.>>
+7815|Je crois qu'on se comprend, maintenant, pas vrai, mon chou ?##<<Xenia sourit de nouveau.>>
+7816|<<Xenia hoche la tête, faisant tomber la cendre du bout de sa cigarette.>> Bénédiction du Roi, mon chou.
+7817|Oh ouais, ça fait la une de la Dépêche. Cette capitaine cinglée – Velma, c'était ça ? Viola ? – cause toutes sortes d'ennuis à l'Union. Tant mieux pour elle, que je dis.
+7818|Remarque, si tu cherches des gens des Étoiles Noires par ((ici)), je vais devoir te décevoir. Mais y a eu cet aventurier qui est passé de leur côté, y a dix ou quinze ans maintenant...
+7819|[[Frost]], c'était ça. [[Caxton Frost]].##C'était un héros du Royaume. À la fin, ses propres compagnons d'équipage l'ont planté à mort dans une sorte de mutinerie. Ça a fait la une de la Dépêche cette semaine-là. Beaucoup de gens ont pensé qu'il avait eu ce qu'il méritait.
+7820|<<Elle tire sur sa cigarette.>>##Moi, je trouve ça dommage. Dommage qu'un gars si talentueux ait pensé qu'il serait mieux avec une bande de vauriens du ciel qu'ici, dans le Royaume.
+7821|Enfin, qui joue avec le feu finit par se brûler.
+7822|Avez-vous des chambres à louer ?
+7823|Pourquoi est-ce que je ne voudrais pas y dormir ?
+7824|J'ai décidé de m'en passer, merci.
+7825|Ça ira pour l'instant, merci.
+7826|Quelque chose à boire, s'il vous plaît.
+7827|Parlez-moi des visions en bouteille.
+7828|J'aimerais quelque chose à boire.
+7829|Voyons ce que vous avez.
+7830|Rien pour l'instant, merci.
+7831|Quoi de neuf dans le Royaume Mécanique ?
+7832|Alors cette île n'a pas toujours fait partie des Îles Oniriques ?
+7833|Vous avez dit que beaucoup de gens venaient ici avant. Pourquoi ?
+7834|Parlons d'autre chose.
+7835|Que puis-je faire à Ferropolis ?
+7836|C'est moi, ou beaucoup de gens ici ont des problèmes de mémoire ?
+7837|@@ Xenia, je sais déjà qu'il se passe quelque chose de bizarre. Il est évident que vous savez quelque chose, vous aussi.
+7838|... Je comprends parfaitement.
+7839|Je vais m'en aller, maintenant.
+7840|Bien sûr, ça doit être ça.
+7841|Parlons d'autre chose.
+7842|Au fait, pourquoi cet endroit s'appelle-t-il la Roue qui Grince ?
+7843|Savez-vous quelque chose sur un mercenaire des Étoiles Noires ?
+7844|Et VOUS, vous pensez qu'il le méritait ?
+7845|Eh bien, merci pour l'histoire.
+7846|<<Les autres clients se tiennent à bonne distance de cette femme, comme si elle était porteuse d'une maladie contagieuse.>>##Qu'est-ce que tu regardes ? T'attends de voir s'il me pousse une deuxième tête ?
+7847|C'est tout ?##Sans vouloir te vexer, je serai peut-être bientôt morte, et j'ai pas envie de passer mes dernières heures avec toi.
+7848|Le thé est vraiment si mauvais ici ?
+7849|<<Elle rit, puis se plie en deux quand le rire se transforme en une lourde toux.>>##Presque. Mais ce truc a un goût de paradis après ce que j'ai vu.
+7850|Qu'avez-vous vu ?
+7851|Vous m'intriguez. Parlez-moi de vous.
+7852|Je vais vous laisser tranquille.
+7853|Je paierais pour voir ça.
+7854|<<Elle fronce les sourcils, puis se plie en deux et tousse lourdement.>>##Garde ton argent, bêcheur. Le Royaume me paie bien. Pas assez bien pour voir ce que j'ai vu, cela dit.
+7855|Désolé, je vais vous laisser tranquille.
+7856|<<Elle tousse de nouveau, et boit une longue gorgée dans sa tasse.>>##Je m'appelle [[Doyle]]. Je suis une [[nettoyeuse]] royale. Tu sais, la lutte contre la [[Corruption]] ? Une héroïne du Royaume, qu'on m'appelle. Plus de médailles que t'as mangé de repas chauds.
+7857|Et c'est quoi, ma récompense ? Les enfants se cachent ou me dévisagent partout où je vais. Les commerçants essuient chaque surface que je touche. Quand j'aurai fini ici, la patronne enterrera ma tasse – pour que je ne ((contamine)) pas d'autres clients.
+7858|<<Elle vous fusille du regard.>>##Alors quoi ? Tes amis t'ont mis au défi de venir me parler ? Tu viens bafouiller des conneries sur ta gratitude pour mes services ? Ou t'en as juste marre d'être humain ?
+7859|Honnêtement, je ne sais pas grand-chose. Je suis nouveau ici.
+7860|Continuez à me prendre de haut et je vous botte les fesses.
+7861|<<Elle rit en toussant de nouveau.>>##Eh bien, suis mon conseil : si jamais on t'enrôle dans une équipe de nettoyage, saute d'un pont pour te casser les deux jambes.
+7862|Je n'ai pas peur. J'étais juste curieux.
+7863|<<Elle rit en toussant de nouveau.>>##T'as pas peur de la Corruption, hein ? Eh bien, suis mon conseil : tu devrais.
+7864|Encore deux semaines de permission, et je retourne dans les Terres Corrompues. Maudit soit le Roi, ce n'est jamais assez.
+7865|En fait, j'aimerais vous poser quelques questions.
+7866|Reparlez-moi de vous.
+7867|<<Doyle renifle.>> Et moi, j'aimerais partir d'ici sur un tapis volant. Et alors ?
+7868|Maintenant, dégage, tu veux ? Sinon je vais commencer à regretter de pas déjà être de retour dans les Terres Corrompues.
+7869|Vous ai-je vraiment entendue maudire le Roi tout à l'heure ?
+7870|<<Elle vous adresse un sourire creux.>> Qu'ils m'exécutent. De là où je suis, ça ressemble à une promotion. ##Tu serais surpris de tout ce que je peux me permettre, le bleu. Peu de gens peuvent faire mon boulot.
+7871|C'est une menace ?
+7872|<<Elle hausse les épaules en buvant une gorgée de thé.>> Juste une observation.
+7873|Je m'en souviendrai.
+7874|À quel point devrais-je vraiment m'inquiéter d'être assis avec vous ?
+7875|<<Elle vous jauge du regard.>>##On a des procédures. Une semaine de quarantaine avant de revenir à Ferropolis. Trois séries de rituels de purification. Tous nos vêtements incinérés chaque mois.
+7876|Mais on parle de la Corruption. Elle reste jamais en place. Alors je suppose que ça dépend de la confiance que t'as dans la sagesse de la Guilde des Machinistes.
+7877|Comment quelqu'un pourrait-il entrer dans les Terres Corrompues ?
+7878|<<Elle pose sa tasse avec fracas et vous dévisage.>>##Tu te fous de moi ? C'est pour ça que t'es venu à ma table ? Tu crois que c'est un jeu, hein ? Une grande ((aventure)) ?
+7879|@@ Pas du tout. Je vais peut-être devoir y aller, et je prends votre expertise très au sérieux.
+7880|%% <<Elle plisse les yeux.>>##Ah ouais ? Eh ben... t'as bien raison. ##Officiellement, les Terres Corrompues sont strictement interdites. Officieusement, on en a rien à foutre d'arrêter les touristes suicidaires.
+7881|La plupart des gens arrivent pas à traverser le ravin au sud-est d'ici. Mais j'ai vu une vieille [[foreuse]] abandonnée qui traîne encore. Si t'avais un [[insigne de Machiniste]], ou un bon sens du bricolage, je pense que tu pourrais te faire ton propre pont.
+7882|Bien sûr, tu pourrais toujours t'engager chez nous pour une vie palpitante.##<<Elle sourit de toutes ses dents.>>
+7883|&& <<Elle plisse les yeux.>>##Tu sais, il y a plein de trésors dans les Terres Corrompues. Des villes abandonnées, des maisons vides. Certains pensent tenter leur chance. Ils n'ont aucune idée de ce à quoi ils ont affaire.
+7884|Oubliez ce que j'ai dit.
+7885|Je vais vous laisser tranquille maintenant.
+7886|Je suis Interprète. Nous étudions les commandements et les proclamations du Roi pour comprendre ses véritables souhaits.
+7887|Vous avez besoin d'autre chose ? J'ai ((pas mal)) de lecture à faire.
+7888|Vous avez besoin de quelque chose ? J'ai ((pas mal)) de lecture à faire.
+7889|Oh, vous la connaissez ?
+7890|Aphra n'est pas une mauvaise patronne, comme patronnes vont. Très passionnée. Travaille tard. Beaucoup de ses idées sont bloquées par [[Sunil]], mais elle nous défend quand d'autres départements essaient de nous marcher dessus.
+7891|Attendez, c'était ((vous)) ? <<Cette personne attrape un parchemin pour prendre des notes.>> ##Qu'a dit Sa Majesté ? N'omettez aucun détail – ce qui peut vous sembler sans importance vaut de l'or pour nous !
+7892|Le Devoir Sacramentel... ? Hein. C'est nouveau. Ou peut-être un vestige de l'un des vieux traités politiques que nous avons consultés pour construire le Roi. ##Il n'y avait pas d'autres détails ?
+7893|Ha, bien sûr. Il faut vraiment un [[Modérateur crânien]] pour lire la plupart de ce qu'il produit. Et même là, Sa Majesté peut être un peu – disons, énigmatique.
+7894|Un dispositif mécanique magique greffé sur votre cerveau. Vous voyez mon œil mécanique ? Il me permet de lire le langage chiffré Sextuple du Roi aussi facilement qu'une ballade bon marché. Malheureusement, les mystères de Sa Majesté vont plus loin que le simple langage.
+7895|Eh bien... vous pourriez passer les examens d'entrée de la Guilde, finir dans le premier sixième, passer un audit politique, suivre trois ans de formation, et prêter un serment de loyauté magiquement contraignant. Sinon, je ne sais pas trop.
+7896|Peut-être que l'[[Interprète en chef Aphra]] pourrait vous aider, mais nous autres Interprètes ne sommes pas vraiment censés parler aux étrangers.
+7897|<<L'air inquiet.>>## Sunil ? Comme dans, le Porte-Parole du Roi... ? Bien sûr, bien sûr, je m'excuse. Oubliez ma question.
+7898|Désolé, citoyen, ce n'est pas le bon moment. Le Roi vient de nommer un nouvel Interprète en chef, et nous nous démenons tous pour nous faire bien voir de lui. Apparemment, il est convaincu que tout notre département est gangrené par la déloyauté...
+7899|C'est étrange, pourtant. Je n'arrive pas à me rappeler qui ((était)) le dernier Interprète en chef. Je suppose que c'était quelqu'un de facile à oublier.
+7900|<<Ce Machiniste a l'air absolument terrifié.>> ##Attendez, vous dites que ((j'ai)) un mode débogage ? Il doit y avoir une erreur – je ne suis qu'un PNJ1 secondaire
+7901|Bien sûr ! Je m'en occupe tout de suite ! Priorité absolue ! ##Euh, il y a autre chose ?
+7902|<<Il semble se détendre.>> Oh, Dieu merci... enfin, Roi merci. Je ne me souviendrai de rien de tout ça, hein ?
+7903|Alors vous travaillez pour l'Interprète en chef Aphra ?
+7904|En fait, j'ai moi-même eu une audience avec le Roi.
+7905|Il m'a dit d'accomplir le « Devoir Sacramentel », quoi que ce soit.
+7906|Seulement un tas de symboles bizarres.
+7907|Je crois, mais je n'ai pas pu le lire.
+7908|Qu'est-ce qu'un Modérateur crânien ?
+7909|Où pourrais-je m'en procurer un ?
+7910|Merci, je suppose.
+7911|Je ne pense pas que Sunil voudrait que j'en parle.
+7912|Je suis Commitologue. Nous rédigeons les pétitions que la Guilde envoie au Roi et veillons à ce qu'elles soient dans le bon langage chiffré.
+7913|Maintenant, puis-je retourner travailler, s'il vous plaît ?
+7914|Des demandes d'action. Vous savez – ordres de production, changements de règles, demandes de modification. Nous ne pouvons pas dire à Sa Majesté quoi faire, mais nous pouvons demander. Parfois, il écoute.
+7915|Oh, n'importe quoi. Le mauvais verbe ici, et on obtient une patinoire au lieu d'une ferme. Une virgule mal placée là, et c'est la mauvaise maison qui disparaît.
+7916|Plus important encore, je pourrais rater des distinctions de la Guilde cette année.
+7917|<<On vous jette un regard étrange.>>## Je ne suis pas doué pour parler aux profanes. De plus, les témoignages individuels sont invariablement obscurcis par la partialité ou les préjugés. La plupart des gens ne voient pas la situation d'ensemble comme nous.
+7918|Merci.##<<Le ton manque d'enthousiasme.>>
+7919|Qu'est-ce qu'une « pétition », exactement ?
+7920|Que se passe-t-il si le langage n'est pas correct ?
+7921|Consultez-vous parfois les gens concernés par vos pétitions ?
+7922|Quelle tragédie ce serait.
+7923|Ça a l'air important. Bonne chance.
+7924|Vous ne voyez pas que je suis occupé ? Sunil veut que cette prochaine pétition soit bouclée avant la prochaine lueur d'étoile pour pouvoir la vérifier d'abord.
+7925|Oh, ((moi)), je suis parfaitement dans les temps. Mais on attend toujours ces fichus Invocateurs. Moins d'un jour avant la validation finale et ((eux)) n'ont même pas verrouillé leurs runes. Des amateurs.
+7926|Comment ça avance ?
+7927|<<Ce Machiniste sursaute quand vous le dérangez.>>##Oh ! Ce n'est que vous. Ce salaud de Commitologue me traque encore...
+7928|<<Ce Machiniste sursaute quand vous le dérangez.>>##Aaaagh !
+7929|YAAAAaagh !!
+7930|<<Il frissonne mais se reprend.>>##Ça suffit ! Par les ongles de pied du Roi, assez, assez ! Prenons tous les deux... une grande inspiration... et calmons-nous.
+7931|<<Il inspire profondément.>> Je vous en prie. Par les ongles de pied du Roi, je suis nerveux aujourd'hui...
+7932|Par les ongles de pied du Roi, je vous ((avais)) dit de ne pas vous glisser derrière moi comme... ##<<Il vous examine.>> Attendez, vous n'êtes pas un Machiniste.
+7933|Je vous ai pris pour l'un des Commitologues. Ce salaud me traque toute la journée, pour presser mon travail. Je travaille aussi vite que je peux !
+7934|Je suis Invocateur. Nous entretenons les sorts chiffrés qui transportent les marchandises à travers le Royaume – de la ferme à l'entrepôt à la station d'invocation, ou dans l'autre sens.
+7935|D'autres questions ?
+7936|C'est très simple. Il suffit d'approcher de la machine, de visualiser ce que vous voulez, et d'appuyer sur « utiliser ». Si vous ne recevez pas la bonne chose, c'est sans doute que vous ne l'avez pas visualisée correctement.
+7937|Ces sorts sont invoqués des milliers de fois par jour. Une seule petite erreur dans cette pièce se répercutera à travers tout le Royaume. Vous voyez maintenant pourquoi on ne peut pas se presser ?
+7938|<<Il hausse les épaules.>>##Je laisse ça aux philosophes. Nous, on est occupés à changer le monde.
+7939|Si quelqu'un vous demande où je suis, dites-lui que je suis avec le Porte-Parole du Roi. En réunion ((privée)).
+7940|Pouvez-vous me reparler de votre travail ?
+7941|Je ne vous dérange pas davantage.
+7942|Aaaaaaagh !
+7943|AAAAAAAGH !!!
+7944|Désolé. Recommençons.
+7945|Bouh.
+7946|Désolé de vous avoir fait peur. Tout va bien ?
+7947|Qu'est-ce qui cause le retard ?
+7948|Comment utilise-t-on une station d'invocation ?
+7949|Ça a l'air très compliqué.
+7950|Vous ne devriez peut-être pas avoir ce pouvoir.
+7951|Je vois ce que vous voulez dire.
+7952|Ne me parlez pas. Je suis en enfer. Sans aucun doute, c'est l'enfer.
+7953|Oui, c'est l'enfer.
+7954|<<On vous jette un regard noir.>>##Je suis dans l'enfer du ((chiffre)), espèce de porc. L'enfer des charmes. L'enfer des invocations. L'enfer de la contagion. L'enfer des transpositions. Citez un enfer, j'y suis.
+7955|<<Un soupir.>>##Ma seule hypothèse, c'est que le dernier Machiniste à avoir travaillé sur ce sort a conclu un terrible marché avec une puissance immonde : mon âme contre sa liberté.
+7956|Maintenant, je me retrouve avec le bazar qu'il a laissé, et rien n'a de sens. C'est comme essayer de démêler une pelote de ficelle quand votre seul outil est un autre bout de ficelle. Ou une nouille mouillée.
+7957|Je ne sais pas, vous savez reconjuguer un charme chiffré de 274 lignes pour un jeu de runes à faible contagion tout en maintenant l'écho-consonance avec un canon hérité écrit par un crétin paresseux qui ne prenait jamais de notes ?
+7958|Alors fichez le camp et laissez-moi à mon supplice.
+7959|Oh, allez vous faire cuire un œuf.
+7960|Je croyais qu'on était à Ferropolis.
+7961|Qu'est-ce que ça veut dire, bon sang ?
+7962|Oubliez ma question.
+7963|Puis-je faire quelque chose pour vous aider ?
+7964|<<[Mentir]>> Oui.
+7965|Désolé de l'apprendre. Adieu.
+7966|<<Ce citoyen débraillé marmonne tout seul en ratissant la boue et la fange sous la ville.>>
+7967|<<Il sursaute.>> Oh, salut l'ami. Fais pas attention à moi, je gratte juste de quoi vivre. ##Tu serais surpris de ce qui descend jusqu'ici depuis les gens bien au chaud de Ferropolis. Certains appellent ça des déchets, mais moi ? J'appelle ça des trésors.
+7968|<<Il vous lance un regard noir.>> Sois pas stupide. C'est des fichus ((déchets)).##Je dis ça juste pour que les gens de la ville daignent me parler. Tout le monde aime voir un paysan qui a l'((esprit d'entreprise)).
+7969|Bonjour.
+7970|Vous appelez vraiment ça des trésors ?
+7971|Bonne chasse.
+7972|<<[Le laisser tranquille]>>
+7973|Bienvenue au bout du monde, citoyen. La bouffe est infecte, mais la vue est imbattable.
+7974|Le dernier avant-poste de la réalité normale. Ou du moins – ##<<Ses paroles sont couvertes par une voix métallique assourdissante venant du bâtiment principal.>>
+7975|Ouais. Le dernier avant-poste de la réalité normale. Ou du moins – ##<<Ses paroles sont couvertes par une voix métallique assourdissante venant du bâtiment principal.>>
+7976|"<<"NETTOYEUR FLOREZ, PRÉSENTEZ-VOUS À MON BUREAU. JE RÉPÈTE, FLOREZ À MON BUREAU. HUANG, TERMINÉ.">> ##... normale pour nous, en tout cas."
+7977|Je dois y aller. Si vous avez besoin de quelque chose, demandez à quelqu'un d'autre.
+7978|Qu'est-ce que c'est que cet endroit, exactement ?
+7979|C'est le camp de nettoyage ?
+7980|Merci, je crois.
+7981|Grattez vos fichues bottes, voulez-vous ? La boue ici peut ronger le fer forgé.
+7982|<<Ce nettoyeur dévore un quignon de pain noir comme un chien enragé. Il ne répond qu'en vous faisant un geste obscène.>>
+7983|Tu devrais peut-être pas monter, l'ami. Le chef est d'une humeur massacrante... ##<<Il lève soudain les yeux tandis qu'une voix métallique tonne d'en haut.>>
+7984|"<<"ATTENTION À TOUT LE PERSONNEL. APPEL DANS 36 MINUTES. JE RÉPÈTE, 36 MINUTES. PAS DE TRAÎNARDS CETTE FOIS ! HUANG, TERMINÉ.">> ##... remarque, il l'est toujours, non... ?"
+7985|Tu devrais peut-être pas monter, l'ami. Le chef est d'une humeur massacrante...
+7986|<<Ce nettoyeur porte un étrange appareil à son côté.>> ##Hé là, l'ami. Personne voit le chef sans un contrôle. Ouvre la bouche, s'il te plaît.
+7987|Encore toi, hein ? Bon, voyons voir si t'as eu de la chance. Tu connais la routine... ##<<Il agite joyeusement sa sonde vers vous.>>
+7988|Eh bien, eh bien, si c'est pas l'esquiveur de malédictions en chair et en os ! Le chef s'est pas encore lassé de toi ? Ou t'es revenu juste pour me voir ?
+7989|Vous êtes allé dehors. Qu'en pensez-vous ?
+7990|<<Il enfonce une longue sonde fine dans votre bouche, puis la passe de haut en bas sur tout votre corps. L'appareil connecté émet de petits gazouillis et trilles.>> ##C'est bon, t'es propre. Pour l'instant.
+7991|T'es propre. Pour l'instant.##Vas-y.
+7992|Beurk, si vous le dites...
+7993|Quel plaisir de vous revoir.
+7994|Il faut vraiment qu'on arrête de se rencontrer comme ça.
+7995|Est-ce vraiment nécessaire ?
+7996|Vous marquez un point.
+7997|Je ne crois pas avoir besoin de voir le chef, finalement.
+7998|<<Sa voix est métallique et déformée par son casque.>> ##N'importe qui ou n'importe quoi pourrait être Corrompu par ici. Alors t'as intérêt à garder tes distances, touriste.
+7999|<<Sa voix déformée résonne dans son casque.>> ##Tu te balades dans les Terres Corrompues ? J'espère bien que t'as fait ton testament.
+8000|<<Le casque sans visage du nettoyeur vous observe en silence. L'espace d'un instant fou, vous vous demandez s'il y a même quelqu'un là-dedans.>>
+8001|<<Un soupir métallique sort de son casque.>> ##La réalité est plus ce qu'elle était par ici.
+8002|<<Sa voix paniquée est métallique et déformée par son casque.>> ##Oh non non non ((non)), tu peux pas me tromper. Je sais ce que t'es. Reste en arrière, t'entends ? ((Vous tous)), restez en arrière !
+8003|<<Le nettoyeur marmonne tout seul, comme si vous n'étiez même pas là.>> Sois un héros, qu'ils disaient. Sauve le Royaume, qu'ils disaient. Et il a fallu que tu les écoutes, hein ?
+8004|<<Sa voix est métallique et déformée par son casque.>> ##Tente rien de louche ou t'es cuit. Et je parle de bien carbonisé.
+8005|<<Il vous donne une grande tape sur l'épaule, peut-être censée être amicale.>> ##T'inquiète pas, l'ami. Si t'es ici sans protection, t'es déjà mort.
+8006|<<Même à travers son casque, vous entendez la panique dans sa voix.>> ##Je te le dis. Je connaissais ce visage. Je sais que c'est impossible mais je ((connaissais)) ce visage.
+8007|<<Le nettoyeur parle avec tendresse à son coéquipier.>> ##Doucement, mon gars, doucement. C'est juste un tour de l'esprit. La frousse du premier mois, on l'a tous.
+8008|<<Sa voix sort, dure et autoritaire, de son casque.>> ##T'as assez reluqué ? T'en as eu ton compte ? Si t'avais un peu de respect, tu te tirerais vite fait à Ferropolis.
+8009|<<Vous voyez un homme balafré avec une barbe de plusieurs jours, mâchonnant un cigare éteint en examinant une carte. Il jure et se penche vers un appareil en forme de trompette qui sort du mur.>>
+8010|Attention, équipe de réserve. La patrouille Zêta est en retard. Je veux une équipe de relève prête dans 36 minutes. Huang, terminé.##<<Pendant qu'il parle, vous entendez faiblement ses paroles magiquement amplifiées tonner à travers le camp, derrière la fenêtre.>>
+8011|<<Il se tourne vers vous en fronçant les sourcils.>>##C'est quoi, ça ? Un touriste ? Désolé, on va devoir sauter la grande visite. Ou tu vas me dire que tu t'es trompé de chemin ?
+8012|Ah ouais ? Quelle chance on a. Pardonne-moi si je fais pas la génuflexion. Mon genou est complètement foutu à force d'avoir failli crever en nettoyant derrière vous autres génies.
+8013|<<Il renifle.>> T'es un peu hors de ta route. J'imagine que t'as jamais entendu parler de tous les « trésors » des Terres Corrompues ?
+8014|<<Il vous regarde d'un air dubitatif.>> Ah ouais ? J'ai une mauvaise nouvelle. Si ton ami a fini dans les Terres Corrompues, y a des chances qu'il en reste pas grand-chose.
+8015|Mettons une chose au clair, mon mignon. Je suis le [[Chef nettoyeur Huang]], et c'est mon camp de nettoyage. Ça veut dire que chaque connard ici suit mes règles et obéit à mes ordres, peu importe ce que dit un bricoleur de Ferropolis avec de la merde dans la cervelle. Compris ?
+8016|<<Le Chef nettoyeur Huang lève les yeux de ses cartes en fronçant les sourcils, le cigare à la bouche.>> ##Parle vite ou dégage, mon mignon. La Corruption n'attend personne.
+8017|Bon, qu'est-ce que tu fous dans mon bureau ?
+8018|Formidable. Bon, pourquoi t'es encore dans mon bureau ?
+8019|Tu sais, tous les jours je suis assis là à me dire : « Ah, si seulement un abruti débarquait dans mon bureau pour poser des questions inutiles, ça illuminerait ma journée. »
+8020|Bon, ce sera tout, Votre Altesse ?
+8021|On compare notre patriotisme, hein ? Regarde par cette fenêtre, mon mignon. C'est le terminus. Tous vos sorts malins et vos beaux discours, tous ces petits articles malins dans la Dépêche. C'est là qu'ils mènent, et là qu'ils finissent.
+8022|Une fois que t'auras fini ici, tu vas te tirer à Ferropolis et te réquisitionner un bon bain chaud. Mais notre combat, lui, s'arrête pas. Chaque jour, on met notre âme en jeu pour notre Roi. Et toi, t'as fait quoi ?
+8023|Tu vois, je parie que Sa Majesté pourrait te remplacer en un clin d'œil. Je parie que tu le sais, toi aussi. Alors si tu veux m'arrêter, je te suivrai sans faire d'histoires. Tôt ou tard, ils manqueront de gens à envoyer ici à ta place.
+8024|C'est drôle, j'espérais que tu me le dirais. Vous les petits génies de la Guilde, vous avez pas encore compris ? Bien sûr, la dernière fois qu'un de tes collègues nous a honorés de sa présence, il a pas trop apprécié ma ((franchise)).
+8025|Tout ce que je sais, c'est qu'elle se propage comme un champignon, qu'elle murmure dans tes rêves comme une amante vengeresse, et qu'elle tue cinq de mes gars chaque mois.
+8026|La Corruption est imprévisible, tu vois. Elle se déplace pas en ligne droite, elle suit pas de règles.##Les modes d'infection changent chaque année. De nouvelles formes de masse et de nouvelles créatures tous les mois environ. Rusée, en plus. Elle a une volonté propre. Des signes de coordination, de planification même.
+8027|Y a quelques mois, elle a attiré une de mes nettoyeuses dans une vieille écurie en imitant un bébé qui pleure.##La semaine dernière, elle en a eu un autre en imitant ((ma voix))...
+8028|Bref, fais confiance à rien de ce que tu vois ou entends là-dehors. Y compris toi-même.
+8029|J'ai pas le temps de m'occuper de chaque pilleur de tombes à deux sous ou laquais de sorcier qui « se perd » dans une zone interdite.##Tu sauras si t'es mort ou pas quand tu repasseras le poste de contrôle de Ferropolis.
+8030|La ville ? Tu veux dire [[Progrès]] ? J'aimerais bien l'oublier.
+8031|Un endroit célèbre, autrefois. C'était un chantier naval pendant la Guerre des Dieux. Le Roi y avait une grande usine, et plein de petits ateliers. De bons boulots. De bonnes gens.
+8032|D'après ce qu'on sait, c'était le point zéro. Avant l'épidémie de Progrès, la Corruption était un problème mineur. Les rouages – pardon, la ((bénie Guilde des Machinistes)) – ont mis tout le monde en quarantaine à l'intérieur.##Tu vois à quoi ça a servi.
+8033|<<Huang retire le cigare de sa bouche et vous dévisage en plissant les yeux.>>##T'es complètement ((débile)), mon mignon ? Personne entre à Progrès. Personne en sort non plus. Toute la ville est scellée plus hermétiquement que le porte-monnaie de mon ex-femme. Et tu sais qui l'a scellée ?
+8034|<<Il pointe le bout de son cigare vers son cœur.>> Ton serviteur, putain !##Je laisse même plus mes nettoyeurs y aller. J'ai perdu trop de bonnes gens dans ce putain de piège mortel. Alors si tu crois que je vais ((te)) donner le mot de passe, oublie.

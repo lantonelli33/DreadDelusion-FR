@@ -1,0 +1,100 @@
+2448|Nadja, la fille de Yasmeen, a sombré dans un sommeil sans fin à cause de son addiction aux visions en bouteille, laissant sa famille au bord de la ruine. ##Vous êtes arrivé à la Fabrique Royale de Visions en quête d'un remède, mais la réceptionniste refuse de vous laisser voir le Docteur Pripp. Persuadez-la, ou trouvez un autre moyen d'entrer.
+2449|Nadja, la fille de Yasmeen, a sombré dans un sommeil sans fin à cause de son addiction aux visions en bouteille, laissant sa famille au bord de la ruine. ##Vous avez trouvé un moyen d'entrer dans la Fabrique Royale de Visions, où l'on vous a dit que vous trouveriez peut-être un remède pour Nadja. Cherchez maintenant le Docteur Pripp.
+2450|Nadja, la fille de Yasmeen, a sombré dans un sommeil sans fin à cause de son addiction aux visions en bouteille, et ce mal est incurable. ##Le Docteur Pripp a proposé à Nadja une place à la Fabrique Royale de Visions, où ses rêves seront récoltés à échelle industrielle. ##Sinon, Yasmeen pourrait acheter une « couronne de rêves » et mettre elle-même en bouteille les visions de Nadja chez elle. ##Retournez voir Yasmeen à Ferropolis et voyez ce qu'elle en pense.
+2451|Nadja, la fille de Yasmeen, a sombré dans un sommeil sans fin à cause de son addiction aux visions en bouteille, et ce mal est incurable. ##Le Docteur Pripp vous a promis une commission si vous persuadez Yasmeen de faire admettre Nadja à la Fabrique Royale de Visions. ##Sinon, vous pourriez donner de l'argent à Yasmeen pour acheter une « couronne de rêves », afin qu'elle mette elle-même en bouteille les visions de Nadja chez elle. ##Faites part de votre décision à Yasmeen.
+2452|Yasmeen a décidé d'envoyer sa fille Nadja à la Fabrique Royale de Visions, où ses rêves seront récoltés jusqu'à ce qu'on trouve un remède à son mal. ##Pour vous remercier, Yasmeen vous a donné le titre de propriété de la maison familiale, à l'extérieur de Ferropolis. ##Récupérez votre commission auprès de Vidal, le marchand de visions, pour clore cette affaire.
+2453|Yasmeen a décidé d'envoyer sa fille Nadja à la Fabrique Royale de Visions, ce qui lui permettra de vivre confortablement des revenus des rêves de Nadja jusqu'à ce que son mal soit guéri. ##Pour vous remercier, Yasmeen vous a donné le titre de propriété de la maison familiale, à l'extérieur de Ferropolis, ce qui vous offre une base permanente dans le Royaume Mécanique.
+2454|Vous avez donné de l'argent à Yasmeen pour qu'elle s'installe comme productrice indépendante de visions en bouteille, vendant depuis chez elle les visions de Nadja jusqu'à ce que son mal soit guéri. ##Pour vous remercier, Yasmeen vous a donné le titre de propriété de la maison familiale, à l'extérieur de Ferropolis, ce qui vous offre une base permanente dans le Royaume Mécanique.
+2455|Secrets et spores
+2456|Au village de Pwyll, vous avez rencontré un jeune homme nommé Lludd, qui vous a parlé des mauvaises récoltes de Pwyll - et de la façon dont les villageois sont poussés vers le culte illégal des dieux. ##Le Maître des Poids Culwych tente d'y mettre fin ; vous devriez lui parler pour en savoir plus.
+2457|Au village de Pwyll, vous avez rencontré le Maître des Poids Culwych, qui refuse de vous parler tant que vous ne vous serez pas pesé sur son énorme balance. ##Vous feriez sans doute mieux de lui faire plaisir.
+2458|Au village de Pwyll, vous avez rencontré le Maître des Poids Culwych, qui refusait de vous parler tant que vous ne vous seriez pas pesé sur son énorme balance. ##Vous vous êtes pesé ; vous devriez donc aller le lui dire.
+2459|Au village de Pwyll, vous avez rencontré le Maître des Poids Culwych, qui craint que les mauvaises récoltes ne poussent certains à des pratiques illégales. ##Vous devriez chercher dans le village des signes de culte des dieux et de sectarisme.
+2460|Au village de Pwyll, vous avez rencontré le Maître des Poids Culwych, qui veut que vous cherchiez dans le village des signes de culte des dieux et de sectarisme. ##Dans la cave de la Maire Olwen, vous avez trouvé des artefacts wikkans suspects.
+2461|Au village de Pwyll, vous avez rencontré le Maître des Poids Culwych, qui veut que vous cherchiez dans le village des signes de culte des dieux et de sectarisme. ##On vous a laissé entendre que quelqu'un à la Compagnie du Voyanchampi pourrait savoir quelque chose d'utile.
+2462|Au village de Pwyll, vous avez rencontré le Maître des Poids Culwych, qui veut que vous cherchiez dans le village des signes de culte des dieux et de sectarisme. ##On vous a laissé entendre que quelqu'un rôde peut-être la nuit - vous pourriez donc essayer de dormir dans le lit de la Compagnie du Voyanchampi jusqu'à la tombée de la nuit.
+2463|Au village de Pwyll, vous avez rencontré le Maître des Poids Culwych, qui veut que vous cherchiez dans le village des signes de culte des dieux et de sectarisme. ##Vous avez croisé une silhouette suspecte qui rôdait après la tombée de la nuit. Vous devriez la suivre pour voir ce qu'elle mijote.
+2464|Au village de Pwyll, vous avez trouvé des preuves d'un culte des dieux au fond des grottes sous la ville. Le Maître des Poids Culwych voudra sûrement l'apprendre.
+2465|Au village de Pwyll, vous avez trouvé des preuves d'un culte des dieux, et le Maître des Poids Culwych pense qu'un sacrifice occulte pourrait avoir lieu dans le Champignon Sacré, au nord-ouest. Il vous a demandé d'entrer dans le champignon géant pour enquêter.
+2466|Dans le Champignon Sacré de Pwyll, vous avez découvert un jeune homme partiellement digéré, entouré d'instruments occultes. Vous devriez essayer de lui parler.
+2467|Dans le Champignon Sacré de Pwyll, vous avez trouvé Lludd en train de se sacrifier pour le bien du village. ##Vous l'avez laissé mourir afin que le village prospère. Vous devriez informer Culwych de ce qui s'est passé.
+2468|Dans le Champignon Sacré de Pwyll, Lludd s'est sacrifié pour que l'antique dieu Anguin accorde de nouveau une récolte fertile à la région.
+2469|Dans le Champignon Sacré de Pwyll, vous avez trouvé Lludd en train de se sacrifier pour le bien du village. ##Vous l'avez empêché de gâcher sa vie. Vous devriez informer Culwych de ce qui s'est passé.
+2470|Dans le Champignon Sacré de Pwyll, vous avez empêché Lludd de se sacrifier pour le bien du village.
+2471|Les Oignons Pourris
+2472|Au village de Pwyll, un jeune homme nommé Lludd vous a dit que sa mère - la maire - s'inquiète beaucoup à cause d'un certain monstre. Vous devriez lui rendre visite.
+2473|À Pwyll, vous avez rencontré un garde de la compagnie de mercenaires de l'Oignon Pourri, qui a mentionné qu'ils menacent la maire du village de Pwyll avec un monstre géant. ##Vous devriez peut-être en parler à la maire.
+2474|Olwen, la maire du village de Pwyll, vous a dit qu'une compagnie de mercenaires menace la ville avec un monstre géant. ##Elle vous a demandé d'enquêter sur leur camp, au sud-est, et de trouver un moyen de les arrêter.
+2475|Olwen, la maire du village de Pwyll, vous a dit qu'une compagnie de mercenaires menace la ville avec un monstre géant. ##L'ancien mercenaire Nudd vous a conseillé la prudence - car il ne pense pas qu'un monstre de ce genre existe. Serait-ce du bluff ?
+2476|Vous avez découvert que les mercenaires de l'Oignon Pourri, qui menaçaient le village de Pwyll avec un monstre, bluffaient depuis le début - le monstre n'est en fait qu'une illusion. ##Vous devriez rapporter vos découvertes à la maire Olwen.
+2477|Vous avez découvert que les mercenaires de l'Oignon Pourri menaçaient Pwyll avec un monstre illusoire, et ne représentaient aucune vraie menace. ##Vous avez réglé la situation sans trop d'effusion de sang, et la maire de Pwyll vous en est très reconnaissante.
+2478|Vous avez tué le chef des mercenaires de l'Oignon Pourri, qui menaçaient le village de Pwyll. ##La maire du village voudra sûrement l'apprendre.
+2479|Vous avez réglé le cas des mercenaires de l'Oignon Pourri qui menaçaient le village de Pwyll, même s'il vous a fallu verser un peu de sang pour faire disparaître le problème.
+2480|Une dette impayée
+2481|Au sud-est de Pwyll, vous avez rencontré un mercenaire de l'Oignon Pourri qui affirme que la maire du village ne les a pas payés. ##Il dit que si vous volez le registre de la maire, on vous laissera entrer dans le camp de l'Oignon Pourri.
+2482|Au sud-est de Pwyll, vous avez rencontré un mercenaire de l'Oignon Pourri qui affirme que la maire du village ne les a pas payés. Il dit que si vous volez le registre de la maire, on vous laissera entrer dans le camp de l'Oignon Pourri. ##Il a ajouté que le mieux, pour trouver le registre, serait de vous faufiler chez elle la nuit.
+2483|Au sud-est de Pwyll, vous avez rencontré un mercenaire de l'Oignon Pourri qui affirme que la maire du village ne les a pas payés. ##Vous avez volé le registre de la maire, comme le demandait le mercenaire - rapportez-le-lui pour accéder à leur camp.
+2484|Vous avez accédé au camp des mercenaires de l'Oignon Pourri, au sud-est de Pwyll, après avoir volé le registre de la maire et le leur avoir remis.
+2485|Vous avez accédé au camp des mercenaires de l'Oignon Pourri, au sud-est de Pwyll, en flattant le garde.
+2486|Vous avez accédé au camp des mercenaires de l'Oignon Pourri, au sud-est de Pwyll, en tuant le garde à l'entrée.
+2487|Agriculture militante
+2488|Vous avez détruit une machine déchaînée au sud-est de Pwyll. Les habitants des environs vous en seront peut-être reconnaissants ?
+2489|Au sud-est de Pwyll, vous avez trouvé un étrange appareil qui semblait contrôler une machine déchaînée. ##Vous êtes parvenu à éteindre l'appareil - les habitants des environs vous en seront peut-être reconnaissants ?
+2490|Au sud-est de Pwyll, vous avez trouvé un étrange appareil qui semblait contrôler une machine déchaînée. ##Vous êtes parvenu à modifier les protocoles de l'appareil pour la rendre amicale - les habitants des environs vous en seront peut-être reconnaissants ?
+2491|Au sud-est de Pwyll, vous avez rencontré un fermier dont les récoltes sont pillées par une machine déchaînée. ##Il vous a demandé de la neutraliser, par la violence ou par des moyens moins directs.
+2492|Vous avez détruit l'automate qui pillait les fermes de Pwyll. Retournez voir le fermier au sud-est de l'île pour réclamer votre récompense.
+2493|Vous avez éteint l'automate qui pillait les fermes de Pwyll. Retournez voir le fermier au sud-est de l'île pour réclamer votre récompense.
+2494|Vous avez pacifié l'automate qui pillait les fermes de Pwyll. Retournez voir le fermier au sud-est de l'île pour réclamer votre récompense.
+2495|Vous avez éteint l'automate qui pillait les fermes de Pwyll.
+2496|Vous avez modifié les protocoles de l'automate qui pillait les fermes de Pwyll, pour qu'il aide les fermiers de la région au lieu de leur nuire.
+2497|La Sphère de Rasmussen
+2498|Pour affronter Vela dans le Berceau, il vous faudra équiper le cotre d'un appareil capable de percer ses puissants champs de force. ##La Grande Confesseuse a entendu dire qu'un tel appareil aurait été perdu dans une épave emberienne sur une [[île lointaine]] ; mais il vous faudra un [[dirigeable]] pour le chercher.
+2499|Pour affronter Vela dans le Berceau, il vous faudra équiper le cotre d'un appareil capable de percer ses puissants champs de force. ##Vous avez trouvé une [[île déserte]] au [[sud]] des Îles Oniriques, où un ancien vaisseau emberien s'est échoué ; serait-ce ce que vous cherchez ?
+2500|Pour affronter Vela dans le Berceau, il vous faudra améliorer le cotre. ##Sur une île déserte, vous avez trouvé un homme qui se dit descendant de naufragés emberiens ; il affirme que si vous trouvez [[deux interrupteurs]] dans les différentes cabanes de l'île, vous pourrez ouvrir l'[[épave emberienne]] et récupérer sa puissante [[Sphère de Rasmussen.]]
+2501|Pour affronter Vela dans le Berceau, il vous faudra équiper le cotre d'un appareil capable de percer ses puissants champs de force. ##Vous avez trouvé une [[île déserte]] au [[sud]] des Îles Oniriques, où un ancien vaisseau emberien s'est échoué, et avez actionné un mystérieux interrupteur qui n'a apparemment rien fait. Vous devriez explorer davantage.
+2502|Pour affronter Vela dans le Berceau, il vous faudra améliorer le cotre. ##Sur une île déserte, vous avez trouvé un homme qui se dit descendant de naufragés emberiens ; il affirme que si vous trouvez [[un dernier interrupteur]] dans les différentes cabanes de l'île, vous pourrez ouvrir l'[[épave emberienne]] et récupérer sa puissante [[Sphère de Rasmussen.]]
+2503|Pour affronter Vela dans le Berceau, il vous faudra équiper le cotre d'un appareil capable de percer ses puissants champs de force. ##Vous avez trouvé une [[île déserte]] au [[sud]] des Îles Oniriques, où un ancien vaisseau emberien s'est échoué, et avez actionné deux interrupteurs qui ont désactivé les systèmes de sécurité de l'épave. Vous devriez fouiller l'intérieur.
+2504|Pour affronter Vela dans le Berceau, il vous faudra améliorer le cotre. Sur une île déserte, vous avez trouvé une [[Sphère de Rasmussen]] emberienne, qui devrait permettre au cotre de franchir le champ de force protecteur du Berceau. ##Retournez voir la Grande Confesseuse avec votre trouvaille.
+2505|Pour affronter Vela dans le Berceau, il vous faudra améliorer le cotre. Sur une île déserte, vous avez trouvé une [[Sphère de Rasmussen]] emberienne, qui devrait permettre au cotre de franchir le champ de force protecteur du Berceau.
+2506|Vers les cieux
+2507|Pour poursuivre votre traque de Vela Callose, il vous faudra un [[dirigeable.]] ##La Grande Confesseuse vous a remis une Autorisation officielle qui vous permettra d'en acheter un. Rendez-vous dans l'une des [[tours de la Guilde des Marchands Ailés]], au village de Pwyll, à Hallow, au Sépulcre ou à Ferropolis.
+2508|Pour poursuivre votre traque de Vela Callose, il vous faudra un [[dirigeable.]] ##Vous devez amasser [[200 pièces]] avant d'en acheter un dans une [[tour de la Guilde des Marchands Ailés]], au village de Pwyll, à Hallow, au Sépulcre ou à Ferropolis.
+2509|Vous avez acheté un dirigeable, et vous voilà un véritable capitaine des cieux.
+2510|Récits de guerre
+2511|Drangorg, un vieux vétéran de la Guerre des Dieux à Hallow, vous a parlé du [[Rocher d'Aristide]] - théâtre d'une bataille légendaire. Vous ne pourrez cependant pas vous y rendre sans dirigeable.
+2512|Vous avez trouvé un pendentif d'argent dans l'énorme machine du Rocher d'Aristide, qui semble appartenir à l'officier dont Drangorg vous a parlé.##Rapportez-le à Drangorg, dans sa maison de [[Hallow.]]
+2513|Vous avez trouvé un pendentif d'argent, qui semblait appartenir à l'officier dont Drangorg vous a parlé.## Vous l'avez rapporté à Drangorg et avez réclamé votre récompense.
+2514|Dans le ventre de la bête
+2515|À l'intérieur d'une créature colossale, vous avez trouvé une note qui mentionne une pioche magique. ##Elle pourrait être utile - vous devriez vous enfoncer davantage dans les entrailles du mollusque pour en savoir plus.
+2516|À l'intérieur d'une créature colossale, vous avez trouvé une note qui parle de la Pioche Temporelle. Apparemment, cette pioche peut défier le temps lui-même pour extraire du minerai de filons épuisés depuis longtemps. ##Elle est conservée au fond des Mines Intestinales de la créature géante.
+2517|À l'intérieur d'une créature colossale, vous avez trouvé la Pioche Temporelle. Vous pouvez maintenant retourner aux filons épuisés pour y trouver davantage de minerai.
+2518|Les pillards de l'île à la dérive
+2519|Sur une petite île au nord-ouest, un aventurier vous a chargé d'ouvrir une porte antique. ##Vous devez actionner le levier de l'île, puis trouver dix interrupteurs secrets dans les Îles Oniriques avant la fin du temps imparti.
+2520|Sur une petite île au nord-ouest, un aventurier vous a chargé d'ouvrir une porte antique. ##Vous devez actionner le levier de l'île, puis trouver dix interrupteurs secrets dans les Îles Oniriques avant la fin du temps imparti. Il semble que les interrupteurs soient une sorte de crâne de cristal.
+2521|Sur une petite île au nord-ouest, un aventurier vous a chargé d'ouvrir une porte antique. ##Vous avez activé tous les crânes de cristal à temps ; retournez maintenant sur l'île pour ouvrir la porte...
+2522|Sur une petite île au nord-ouest, un aventurier vous a chargé d'ouvrir une porte antique. ##Il n'y avait aucun trésor : toute l'entreprise était donc vaine. L'aventurier vous a cependant offert sa précieuse cabine de navire en dédommagement.
+2523|Objet inconnu
+2524|Cet objet est inconnu. Qui sait ce que vous pourriez obtenir ?
+2525|Aucun objet
+2526|Aucun objet pertinent.
+2527|Un outil pour crocheter les serrures. Se brise en cas d'échec du crochetage.
+2528|Munitions
+2529|Un assortiment de munitions pour armes à distance. Nécessaire pour tirer à l'arc et autres armes semblables.
+2530|Minerai de fer
+2531|Un minerai de qualité correcte qui permet d'améliorer les armes rouillées. #La plupart des mines des Îles ont été abandonnées après la Guerre des Dieux, mais le minerai y est toujours, à qui veut le prendre.
+2532|Minerai raffiné
+2533|Un minerai éblouissant de qualité parfaite qui permet d'améliorer les armes en acier. #Surtout présent dans les mines des Infinis, ce minerai scintille de veines d'un curieux cristal.
+2534|Minerai emberien
+2535|Un métal incroyablement rare, souvent trouvé dans les ruines emberiennes. #Les Emberiens, par un procédé perdu depuis longtemps, fabriquaient des métaux bien plus solides que tout minerai naturel.
+2536|Minerai de Tissechampi
+2537|Une pierre chatoyante où poussent des champignons. Améliore une arme emberienne en Tissechampi.
+2538|Minerai mécanique
+2539|Un amalgame de rouages mécaniques ; cette étrange matière permet d'améliorer une arme emberienne en arme mécanique. #Elle tictaque et vrombit entre vos mains, un mécanisme en quête de sa machine.
+2540|Minerai du Vide
+2541|Cette pierre troublante améliore une arme emberienne en Acier du Vide. #Sa surface est plus noire que le noir, et semble absorber toute lumière. C'est l'acier du Vide qui a rendu la Guerre des Dieux possible (et, on peut le soutenir, inévitable).
+2542|Fil de soie
+2543|Une soie robuste produite par l'omniprésente limace de soie. Permet d'améliorer divers vêtements. #Bien que doux au toucher, ce fil est remarquablement résistant.
+2544|Soie glorieuse
+2545|Une soie magnifique produite par le ver bosilwok, cousin plus gros et plus laid de la limace de soie. Permet d'améliorer divers vêtements.#Bien que doux au toucher, ce fil est remarquablement résistant.
+2546|Esprit faible
+2547|Les restes d'une expérience d'alchimie ratée. #Bien qu'inutile en soi, un reste de potentiel magique subsiste dans le liquide, ce qui le rend utile pour des transmutations grossières - et pour distiller de la gnôle bon marché.

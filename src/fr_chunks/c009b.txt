@@ -1,0 +1,62 @@
+2194|Vous avez trouvé la ville de Rustburg, au sud-est de Hallowshire. ##Votre clé devrait ouvrir une vieille ruine quelque part en ville, là précisément où se rend l'Emberienne...
+2195|Vous avez trouvé l'Emberienne dans la ruine de Rustburg, se reposant près d'une porte scellée. Peut-être pouvez-vous l'aider à l'ouvrir...
+2196|Vous avez ouvert la porte scellée de la ruine de Rustburg. ##Sa quête accomplie, l'Emberienne sera peut-être plus disposée à vous aider.
+2197|Vous avez rallié l'Emberienne à votre cause, et elle vous a rejoint dans l'ancienne forteresse de Vela, la Lumière Aveuglante.
+2198|Vous avez rallié l'Emberienne à votre cause, et elle vous a rejoint dans l'ancienne forteresse de Vela, la Lumière Aveuglante. ##Vous l'avez convaincue de se venger de son ancienne camarade, Vela.
+2199|Vous avez rallié l'Emberienne à votre cause. ##Vous l'avez convaincue qu'il existe peut-être un moyen de se réconcilier avec Vela.
+2200|Vous avez rallié l'Emberienne à votre cause, mais elle n'approuve pas votre intention déclarée d'aider Vela.
+2201|La Duchesse infinie
+2202|Vous avez entendu parler d'une mercenaire de l'Étoile Noire connue seulement sous le nom de « la Duchesse ».
+2203|Jack Basalt vous a parlé de « la Duchesse » - une ancienne membre de l'équipage de Vela, puissante sorcière infinie. ##Basalt pense qu'elle est retournée dans sa demeure ancestrale du Royaume Infini ; vous devriez commencer par là.
+2204|En cherchant la Duchesse, vous avez appris que l'ancienne membre de l'Étoile Noire réside dans le manoir familial, à la lisière sud du Royaume Infini.
+2205|En cherchant les camarades de Vela, vous avez appris qu'une ancienne membre de l'Étoile Noire - la Duchesse - réside dans son manoir, à la lisière sud du Royaume Infini. ##Vous avez parlé à son jardinier, qui vous a prévenu que des squelettes et des énigmes magiques barrent le chemin.
+2206|Dans un manoir abandonné à la lisière sud du Royaume Infini, vous avez trouvé une sorcière qui pourrait être l'ancienne camarade de Vela : la Duchesse. ##Vous devriez parler à cette sorcière pour en savoir plus.
+2207|Vous avez parlé à la Duchesse, qui a promis de vous aider à traquer Vela si vous retrouvez sa fille. ##Vous devez rencontrer un contact au Cercueil Pourri, au Sépulcre, qui porte une armure complète. Il pourra vous aider davantage.
+2208|Vous avez parlé à la Duchesse, qui a promis de vous aider à traquer Vela si vous retrouvez sa fille. ##Vous avez rencontré un contact au Cercueil Pourri, au Sépulcre, qui exige un échantillon de votre chair. Il n'y a peut-être pas d'autre moyen...
+2209|En cherchant la fille de la Duchesse, vous avez obtenu une clé qui ouvre les niveaux supérieurs du Donjon des Cadavres. ##Le Donjon se trouve à la pointe nord du Royaume Infini.
+2210|En cherchant la fille de la Duchesse, vous êtes arrivé au Donjon des Cadavres, à la pointe nord du Royaume Infini. La clé obtenue devrait activer un ascenseur quelque part - qui vous mènera à l'île où la fille est retenue.
+2211|En cherchant la fille de la Duchesse, vous avez trouvé sa main tranchée sur l'île au-dessus du Donjon des Cadavres - mais vous ne l'avez pas ramassée. ##Vous devriez retourner chercher la main.
+2212|En cherchant la fille de la Duchesse, vous n'avez pu récupérer que sa main tranchée. ##Retournez voir la Duchesse, dans son manoir à la lisière sud du Royaume Infini, pour lui dire ce que vous avez trouvé.
+2213|Pour vous récompenser de vos efforts, la Duchesse vous a remis un doigt spectral. Parlez-lui davantage pour la rallier à votre cause.
+2214|Vous avez rallié la Duchesse à votre cause, et elle s'est installée dans l'ancienne forteresse de Vela - la Lumière Aveuglante.
+2215|Vous avez rallié la Duchesse à votre cause, et elle s'est installée dans l'ancienne forteresse de Vela, la Lumière Aveuglante. ##Vous l'avez convaincue qu'en se rangeant du côté de Vela, les Infinis pourraient obtenir une vraie mort.
+2216|Vous avez rallié la Duchesse à votre cause, et elle s'est installée dans l'ancienne forteresse de Vela, la Lumière Aveuglante. ##Vous l'avez convaincue qu'en se rangeant du côté de Vela, le sortilège des Infinis pourrait être réparé, offrant une véritable immortalité.
+2217|Vous avez rallié la Duchesse à votre cause, et elle s'est installée dans l'ancienne forteresse de Vela, la Lumière Aveuglante. ##Vous l'avez convaincue qu'en s'opposant à Vela, elle pourrait se forger son propre avenir.
+2218|Le murmure des fantômes
+2219|Vous avez reçu la visite d'un fantôme, qui semble s'intéresser à votre sort.
+2220|Vous avez reçu la visite d'un fantôme qui affirme avoir connu Vela dans son ancienne vie. ##Elle dit que si vous voulez comprendre la femme à qui votre destin est lié, vous devriez chercher un [[manoir détruit]] quelque part à la [[lisière nord-est de Hallowshire]].
+2221|Un fantôme a promis de vous révéler les motivations de Vela. ##Vous l'avez suivie jusqu'au [[manoir détruit]] à la [[lisière nord-est de Hallowshire]] ; il ne reste plus qu'à entrer.
+2222|Un fantôme a promis de vous révéler les motivations de Vela. ##Elle vous a donné rendez-vous dans une [[Crique aux dirigeables]] sur la [[lisière ouest du Royaume Infini]], où elle poursuivra son récit.
+2223|Un fantôme a promis de vous révéler les motivations de Vela. ##Vous l'avez suivie jusqu'à la [[Crique aux dirigeables]] sur la [[lisière ouest du Royaume Infini]] ; entrez maintenant pour entendre la suite.
+2224|Un fantôme a promis de vous révéler les motivations de Vela. ##Elle vous a donné rendez-vous sur l'épave du [[dirigeable du Gobelin Noir]], qui dérive au [[nord-ouest du Royaume Mécanique]].
+2225|Un fantôme a promis de vous révéler les motivations de Vela. ##Vous l'avez suivie jusqu'à l'épave du [[dirigeable du Gobelin Noir]], qui dérive au [[nord-ouest du Royaume Mécanique]] ; approchez-la maintenant à la proue du navire pour qu'elle achève son récit.
+2226|Vous avez reçu la visite d'un fantôme qui a connu Vela dans son ancienne vie. ##Elle vous a raconté l'histoire de Vela et des Étoiles Noires, expliquant que Vela est hantée par la mort de sa sœur, Isabet.
+2227|Une vieille amie
+2228|La Grande Confesseuse vous a demandé de régler une affaire personnelle. ##Une petite maison de la [[forêt ouest de Hallowshire]] abrite un godelet. Elle vous a demandé de le tuer avec un Scalpel du Vide spécial.
+2229|La Grande Confesseuse vous a demandé de régler une affaire personnelle en tuant un certain godelet. ##Vous vous êtes rendu à la petite maison de la [[forêt ouest de Hallowshire]], mais un fantôme vous a supplié de ne pas commettre cet acte.
+2230|Vous avez réglé une affaire personnelle pour la Grande Confesseuse en tuant son godelet, au grand désespoir de son propre fantôme, Caer. ##Retournez voir la Grande Confesseuse à bord de la Lumière Aveuglante.
+2231|Vous avez réglé une affaire personnelle pour la Grande Confesseuse en tuant son godelet, au grand désespoir de son propre fantôme, Caer.
+2232|La Grande Confesseuse vous a demandé de tuer un godelet, mais vous avez refusé et brisé ses chaînes à la place. Le fantôme de la Grande Confesseuse - Caer - vous en est reconnaissant. ##Retournez à la Lumière Aveuglante.
+2233|La Grande Confesseuse vous a demandé de tuer un godelet, mais vous avez refusé et brisé ses chaînes à la place. ##Toute cette épreuve était un test de loyauté, que la Grande Confesseuse a échoué ; elle a été emmenée par des agents de l'Inquisition. Vous devriez parler au fantôme, Caer.
+2234|La Grande Confesseuse vous a demandé de tuer un godelet, mais vous avez refusé et brisé ses chaînes à la place. ##Toute cette épreuve était un test de loyauté, que la Grande Confesseuse a échoué ; elle a été emmenée par des agents de l'Inquisition.
+2235|Un sacrément bon thé
+2236|L'Inquisiteur Ignavius vous a demandé de lui rapporter du [[thé de Voyanchampi]] de la région de Pwyll. ##Si vous voulez lui faire plaisir, rendez-vous au [[village de Pwyll]] et essayez d'en acheter.
+2237|Vous avez rapporté du thé de Voyanchampi à l'Inquisiteur Ignavius, qui l'a déclaré [[sacrément bon.]].##Vous avez soudain une curieuse envie de relire le feuilleton des Doubles Pics de D. Hange.
+2238|Une simple livraison
+2239|Une fille vous a confié une caisse de « Soieries de Byonne » et vous a demandé de la livrer à la Caboche Branlante. ##Un homme nommé Bardolph devrait se trouver dans la petite pièce, à gauche en entrant.
+2240|Une fille vous a confié une caisse de « Soieries de Byonne » et vous a demandé de la livrer à la Caboche Branlante. ##Un homme nommé Bardolph devrait se trouver dans la petite pièce, à gauche en entrant. ##En chemin, un garde vous a arrêté pour inspecter la caisse ; mais vous êtes parvenu à l'esquiver.
+2241|Une fille vous a confié une caisse de « Soieries de Byonne » et vous a demandé de la livrer à la Caboche Branlante, mais un garde a confisqué la marchandise. ##Vous devriez tout de même aller voir Bardolph à la Caboche Branlante pour lui dire que vous avez perdu la livraison.
+2242|Vous avez livré la caisse de « Soieries de Byonne » à Bardolph, à la Caboche Branlante. ##Il vous a conseillé de passer un jour à la Bourse Perdue ; cherchez simplement un crâne suspect dans un bâtiment abandonné de Hallow.
+2243|Vous avez dit à Bardolph, à la Caboche Branlante, que ses « soieries » avaient été confisquées. ##Il vous a conseillé de passer un jour à la Bourse Perdue ; cherchez simplement un crâne suspect dans un bâtiment abandonné de Hallow.
+2244|Sous son nez
+2245|Vous avez retrouvé Innogen à la Bourse Perdue. Parlez-lui de nouveau quand vous serez prêt à travailler.
+2246|Innogen, à la Bourse Perdue, vous a demandé de voler un précieux artefact à Vernon Berwig, de la Guilde des Marchands Ailés. ##Sa maison se trouve dans la grand-rue, mais elle comporte une pièce verrouillée accessible uniquement depuis l'extérieur.
+2247|Vous avez volé un artefact au nez et à la barbe de Vernon Berwig. Innogen, à la Bourse Perdue, sera intéressée.
+2248|Vous avez volé l'artefact de Vernon Berwig à son nez et à sa barbe, et réclamé votre récompense à Innogen, à la Bourse Perdue.
+2249|Rêver, peut-être
+2250|Vous avez rencontré un homme étrange, hanté par ses rêves. Il vous a demandé de retrouver son journal perdu. ##Vous devriez vous renseigner sur l'endroit où il pourrait être.
+2251|Vous avez rencontré un homme étrange, hanté par ses rêves. Il vous a demandé de retrouver son journal perdu. ##Il pense qu'il lui a été volé par des gobelins dans les montagnes, à l'est de la forteresse voisine.
+2252|Vous avez trouvé un journal rempli de rêves. Vous devriez le rendre à son propriétaire.
+2253|Vous avez rendu le journal de rêves à son propriétaire.
+2254|Le Golden Typhos
+2255|Vous avez entendu dire que le chef de la Guilde des Marchands Ailés cherche des aventuriers. Rendez-vous à la maison de Hallow qui arbore une enseigne de dirigeable.

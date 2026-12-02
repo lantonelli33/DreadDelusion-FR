@@ -1,0 +1,87 @@
+4188|Bon, vous pouvez arrêter de me suivre maintenant.
+4189|Hmpf, j'ai entendu parler de vous. Bon à rien pourri. Allez, déguerpissez.
+4190|Vous voulez que je vous suive au combat ? Vous plaisantez. Je ne vous suivrais même pas dans une taverne.
+4191|Salut, paysan. L'Union Apostatique brille sur nous aujourd'hui.
+4192|Désolé, l'ami - je ne peux pas prêter mon épée à n'importe qui. Seulement à ceux qui ont un certain statut au sein de l'Union.
+4193|%%Hmm, bon, je suppose que ça ne peut pas faire de mal... ((juste)) pour cette fois. Passez devant.
+4194|&&Désolé, le règlement, c'est le règlement. Allez, circulez.
+4195|Ah, j'ai entendu parler de vous. Vous avez fait de grandes choses à Hallowshire, je dois dire.
+4196|S'il y a du grabuge, je vous crois sur parole. Montrez-moi le chemin.
+4197|On dirait que notre travail est terminé, alors.
+4198|Hé, t'es ce salopard, hein ? Eh ben, tu peux aller te faire foutre.
+4199|J'te planterais plutôt mon couteau dans le bide. Dégage avant que je le fasse pour de bon.
+4200|Hmpf. J'ai rien à dire aux gens de ton espèce.
+4201|Tu crois que j'vais prendre des ordres de quelqu'un comme toi ? Allez - fous le camp.
+4202|%%Bon, s'il y a du butin à la clé, autant voir de quoi il retourne.
+4203|&&J'te planterais plutôt mon couteau dans le bide. Dégage avant que je le fasse pour de bon.
+4204|Hé, j'ai entendu parler de toi. T'es réglo, tu sais ça ?
+4205|Aha, eh ben s'il se trame quelque chose, j'veux ma part du gâteau, c'est sûr.
+4206|D'accord. On s'est bien marrés, hein.
+4207|Nous avons entendu parler de vous. Vous avez commis de grands méfaits contre notre cercle. Je n'en dirai pas plus.
+4208|D'un geste du poignet, je pourrais remplir vos orbites d'asticots. Ne m'importunez plus.
+4209|Je suis un acolyte du Cercle Wikkan du Ver. Pardonnez-moi, étranger, si je ne m'attarde pas ; bien des choses occupent mes pensées.
+4210|Je crains de ne pouvoir prêter assistance à n'importe qui. J'espère que vous comprenez.
+4211|%% Mon ver intérieur me murmure que vos paroles ont du poids. Très bien. Je vous accompagnerai.
+4212|&& Mon ver intérieur me dit de ne pas vous faire confiance. Allez, partez.
+4213|Ah, j'ai entendu des récits sur vous. Vous avez rendu un grand service à Paeguth ; et pour cela, je vous suis à jamais redevable.
+4214|Je vous aiderai volontiers, l'ami.
+4215|Très bien. J'espère avoir été utile.
+4216|Salutations, voyageur. ##Avez-vous vu les [[coquilles divines]] hérissées de piquants dans les parages ? Je collectionne les précieux [[godelets]] qui y demeurent.
+4217|J'ai des godelets à vendre.
+4218|Merveilleux. Pour chaque godelet que vous me donnerez, le [[Cercle Wikkan du Ver]] vous accordera sa faveur.
+4219|Voici un godelet.
+4220|Voici cinq godelets.
+4221|Prenez tous mes godelets.
+4222|Ah, un don des plus généreux. Je vous en prie, prenez ceci en récompense ; le Cercle Wikkan du Ver vous est ((très)) reconnaissant.
+4223|En fait, j'ai changé d'avis.
+4224|Je vous en prie, prenez soin de ces godelets, voyageur. Nous espérons que vous reconsidérerez...
+4225|Euh, c'est quoi exactement, un godelet ?
+4226|Dans les siècles passés, les royaumes célestes regorgeaient de dieux en tout genre. Chaque cité, chaque bourg était sous l'emprise d'une divinité, et nous, les Wikkans, négociions les contrats entre dieux et mortels.
+4227|Mais pendant la Guerre des Dieux, tant de dieux ont été abattus. Tant de perdus ! ##Cela dit... il est très difficile de vraiment ((tuer)) un dieu, tant que la foi demeure...
+4228|Alors nous ramenons ces divinités perdues vers une forme physique. Les [[coquilles divines]] protègent la gestation ; et quand elles sont prêtes, nous récoltons leur précieux fruit.
+4229|Salutations, très vénérable ami. Le [[Cercle Wikkan du Ver]] vous observe depuis un certain temps ; et nous sommes fort satisfaits.
+4230|Je vous en prie, faites comme chez vous. Ce lieu est réservé à ceux qui sont fidèles à notre cause.
+4231|Le [[grimoire]] là-bas sera d'un grand secours pour votre compétence d'[[Érudition]]. Vous pouvez aussi vous reposer dans le [[lit]] en bas, et vous servir de tous les [[objets]] que vous trouverez ici.
+4232|Tes bottes ont l'air bien usées, l'ami. ##T'aurais pas vu des [[coquilles vertes à piquants]] dans le coin, par hasard ? J'cherche à acheter les [[p'tites bestioles]] qu'il y a dedans. Des godelets, qu'on les appelle.
+4233|Ah, j'savais que t'étais du genre à comprendre. Bon, fais voir ; j'te donnerai un bon prix, et j'glisserai même un mot gentil à [[des amis à moi]].
+4234|Ça fera très bien l'affaire. Bon, voilà ta paie. Continue d'en ramener et ça pourrait t'ouvrir des portes, l'ami.
+4235|Écoute, t'auras pas de meilleure affaire ailleurs, tu vois ? Alors j'serai là quand tu changeras d'avis.
+4236|Tu sais, j'en ai pas la moindre idée. <<Elle laisse échapper un rire rauque.>>
+4237|Tout c'que j'sais, c'est que l'Union et les Wikkans en veulent à tout prix. Et ((ça)), ça veut dire que ça vaut quelque chose. Alors ramène-moi d'autres bestioles et j'veillerai à ce que t'aies ta part du profit.
+4238|Héhé, c'est ça qui passe pour un [[hors-la-loi]] de nos jours ? <<Il crache par terre à vos pieds.>>
+4239|Bah, peu importe. Les chefs disent que t'es réglo. Alors j'suppose que t'es réglo.
+4240|Tu voudras sûrement t'entraîner au [[Crochetage]] sur le coffre là-bas. Ou piquer un somme dans le [[lit]] ici. Sers-toi de [[tout ce qui pourrait]] t'être utile.
+4241|Salut, paysan. Cherchez-vous du travail ? ##Des [[coquilles divines]] ont été trouvées dans la région. Elles contiennent des [[godelets]] ; des spécimens occultes et dangereux. Nous voulons qu'on nous les rapporte. ((Tous)).
+4242|Excellent ; remettez-les-moi. Sachez que l'[[Union Apostatique]] récompense ses sujets les plus loyaux.
+4243|Oui, oui ; cela m'a l'air correct. Voici votre argent. J'ai noté votre contribution dans mon registre.
+4244|Dois-je vous rappeler que ces godelets représentent une grave menace ? Vous devez les remettre immédiatement !
+4245|Un godelet est le pitoyable vestige d'une entité autrefois terrible - un dieu. Bien que nous en ayons détruit beaucoup pendant la Guerre des Dieux, ils ont tendance à repousser comme de la mauvaise herbe.
+4246|Des poches de résistance wikkane subsistent à Hallowshire, et il semble qu'elles essaient de ranimer leurs divinités les plus immondes et les plus néfastes.
+4247|Inutile de dire que c'est une menace pour la sécurité des Îles Oniriques, et de l'Union Apostatique tout entière. Il est de notre devoir d'éradiquer cette vermine de godelets.
+4248|Ah, bienvenue. Cette pièce est normalement réservée aux dignitaires en visite de Riova, mais je crois comprendre que le polymathe a fait une exception en raison de vos... ((services)) rendus à l'[[Union Apostatique]].
+4249|Le masque enchanté là-bas renforcera votre compétence de [[Charme]], si besoin. Vous pouvez aussi profiter des [[commodités]], ou vous reposer dans le [[lit]] là-bas.
+4250|Seulement - auriez-vous l'obligeance, euh, de retirer vos chaussures si ((élégantes)) ? Nous ne voudrions pas mettre de la boue partout sur le mobilier, n'est-ce pas... ?
+4251|Tu peux rester, mais si t'entends ces petits salauds attaquer les barricades, tu donnes un coup de main, hein ? Pas de parasites ici.
+4252|Des gobelins qui veulent notre peau, des œufs de mites sur tout ce qui bouge, jamais voir la lumière du jour... remarque, ça pourrait être pire. Au moins, ici, on est nos propres patrons.
+4253|C'était une mite ?! Attrape-la, attrape-la, écrase-moi ce truc !
+4254|Tu viens goûter à notre célèbre hospitalité, hein ? C'est pas grand-chose, mais c'est... une mine abandonnée.
+4255|Attention à ta tête. Et à tes arrières.
+4256|Peux pas parler. Je suis de garde.
+4257|Tu me payes un verre ? Le patron m'a coupé les vivres.
+4258|Tu viens nous regarder de haut, c'est ça ? Comment ça se passe là-haut, alors, avec l'Inquisition sur le dos et chaque île plus morte que la précédente ? Tu devrais peut-être rester un peu, apprendre à quoi ressemble la liberté.
+4259|Qu'est-ce que vous faites ici ? Si vous ne savez pas atténuer l'effet de retard de courbure d'un sortilège de vélocité défini par champ - et à vous voir, je parie que non - alors vous ne pouvez pas m'aider, donc ôtez-vous de mon chemin.
+4260|Vous allez voir le sorcier ? Il est en haut. Montez, je m'en fiche.
+4261|Hm. J'imagine que t'es pas une menace. Mais crois pas que j'hésiterai à changer d'avis s'il le faut.
+4262|Je me demande s'il existe un sort pour faire apparaître un lit de plumes ?
+4263|Sa Sorcellerie n'aime pas trop les visiteurs - c'est pour ça qu'on est là.
+4264|T'inquiète, j'vais pas te planter ça dans le bide. On me paie pas assez pour ça. Les gars plus haut sur la route seront peut-être pas aussi gentils, par contre, et j'ai idée qu'il y a pas que l'argent qui les pousse. Mais c'est pas mes affaires, j'suppose.
+4265|Rustberg est à nous maintenant. C'est pas comme si quelqu'un d'autre en voulait, de toute façon.
+4266|Circule. C'est ça.
+4267|Tu viens chercher un trésor enfoui, c'est ça ? Eh ben, t'arrives trop tard. Primo, tout est à nous, et deuzio, c'est pas un trésor, c'est de la ferraille.
+4268|Doucement.
+4269|Si t'es juste de passage, alors passe. Sinon, fais demi-tour.
+4270|Les gens de Rustberg gagnaient leur vie avec la ferraille, tu sais. Maintenant y a plus que nous, et nous on gagne notre vie avec la bagarre. Héhé.
+4271|D'où tu viens, alors ? Tu veux échanger avec moi ? J'irai explorer le vaste monde et toi tu resteras assis ici à te laisser rouiller le cul.
+4272|C'est une jolie petite planque qu'on a là, alors va pas le raconter à tout le monde.
+4273|Regarde comment ces salauds de riches vivaient ! L'endroit où j'ai grandi était plus petit que les latrines d'ici. Enfin, c'est à nous maintenant...
+4274|<<La femme vous lance un regard indifférent.>> Salutations, voyageur. Bienvenue au... Ah... <<Elle bâille, puis se masse les tempes.>> ...Au port de Pwyll de la Guilde des Marchands Ailés. ##Je suis la capitaine du port. Puis-je vous aider ?

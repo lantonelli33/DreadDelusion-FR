@@ -1,0 +1,100 @@
+2928|Ce contrat donne accès à l'ameublement du Royaume Infini pour redécorer une propriété. #Il est signé par le propriétaire du Chaudron Moisi, au Sépulcre, qui fournira les articles. Notez que redécorer une propriété coûte généralement une petite somme.
+2929|Ameublement mécanique
+2930|Ce contrat donne accès à l'ameublement du Royaume Mécanique pour redécorer une propriété. #Il est signé par le propriétaire d'une boutique de Ferropolis, qui fournira les articles. Notez que redécorer une propriété coûte généralement une petite somme.
+2931|Ameublement hors-la-loi
+2932|Ce contrat donne accès à l'ameublement des hors-la-loi pour redécorer une propriété. #Il est signé par le propriétaire de la boutique de la Bourse Perdue, qui fournira les articles. Notez que redécorer une propriété coûte généralement une petite somme.
+2933|Couteau de lancer
+2934|Un couteau d'acier bien équilibré, conçu pour être lancé. #À Slev, voleurs et voyous aiment enduire la lame d'extrait de graine frémissante pour mordre davantage.
+2935|Couteau de lancer empoisonné
+2936|Un couteau d'acier bien équilibré, trempé dans du poison de graine frémissante.
+2937|Shuriken
+2938|Arme de jet mortelle, le shuriken est à la fois plus dangereux et plus difficile à fabriquer qu'un simple couteau de lancer.
+2939|Shuriken empoisonné
+2940|Arme de jet mortelle, le shuriken est à la fois plus dangereux et plus difficile à fabriquer qu'un simple couteau de lancer. #Les lames tranchantes comme des rasoirs de celui-ci ont été trempées dans du poison de graine frémissante.
+2941|Une clé antique, taillée il y a bien longtemps. Ouvre l'ancienne structure emberienne au-dessus de [[Rustburg]], après les terres agricoles de Hallow. #On dit que les clés emberiennes marquaient le statut social chez les Emberiens, et tenaient la populace à l'écart des lieux importants.
+2942|Clé de l'Hymnaire
+2943|Une clé reçue du porte-clés des [[Enfants du Cristal]], qui la tenait lui-même du sculpteur d'en bas.#Ouvre les portes menant à la [[Chambre de l'Hymnaire]], dans la partie haute des cavernes.
+2944|Prisme terminal
+2945|Un appareil rare créé par les érudits de l'Union Apostatique. Seuls des inquisiteurs d'un certain calibre se voient confier un outil aussi coûteux et spécialisé. #Capable de [[tuer un dieu naissant]] à ses tout premiers stades.
+2946|Clé du Donjon des Cadavres
+2947|Une vieille clé rouillée, couverte de sang séché. On dit qu'elle actionne un ascenseur quelque part au fond du [[Donjon des Cadavres]]. #Chacun sait que les Cadavres s'adonnent à des désirs déviants, ce qui pourrait expliquer la crasse particulière de cette clé.
+2948|Moignon sanglant
+2949|Votre doigt a été [[tranché]], ne laissant qu'un moignon sanglant. #Votre main lance à chaque battement de cœur ; [[vos capacités]] seront [[entravées]] tant que vous n'y aurez pas remédié.
+2950|Main d'Ellyn
+2951|La main tranchée d'Ellyn, la fille de la Duchesse.#Vous devriez la rapporter au plus vite à sa mère.
+2952|Doigt spectral
+2953|Votre doigt a été remplacé par un fac-similé chiffré. #Ce nouveau doigt pulse d'énergie magique et est d'une dextérité surnaturelle. Il devrait s'avérer utile pour [[crocheter les serrures]]...
+2954|Clé triangulaire
+2955|Une lourde clé à tige triangulaire.#Trouvée dans la cité corrompue du Progrès, dans le Royaume Mécanique.
+2956|Clé carrée
+2957|Une lourde clé à tige carrée.#Trouvée dans la cité corrompue du Progrès, dans le Royaume Mécanique.
+2958|Clé rouge
+2959|Une vieille clé de métal, rougie par l'oxydation.#Ouvre le [[manoir délabré]] au pied du grand [[château]] de Hallowshire.
+2960|Trousseau de l'usine
+2961|Un trousseau trouvé dans l'usine itinérante des terres agricoles du nord du Royaume Mécanique.#Ouvre son [[usine jumelle]] au [[sud-est]]. Perdue à cause de la Corruption, la seconde usine est aujourd'hui abandonnée...
+2962|Cylindre de boîte à musique
+2963|Un fin cylindre de laiton hérissé de minuscules aiguilles, conçu pour une boîte à musique mécanique. [[Horace Metcalfe]] en saura peut-être plus. #Les premiers Machinistes imaginaient un nouveau genre de luxe quotidien : « du pain pour tous, mais aussi des roses ».
+2964|Clé du Cimetière des Objets
+2965|Une clé anguleuse façonnée avec une précision troublante, qui ouvre la grille du [[Cimetière des Objets]] dans le Royaume Mécanique. #Sa Majesté a ordonné à toutes les institutions royales d'installer des serrures à cartes perforées d'ici la fin du Siècle 0, mais beaucoup sont en retard.
+2966|Permis de voyage mécanique
+2967|Un document très recherché qui permet de franchir les [[ponts-portails]] aux frontières du Royaume Mécanique. #Il porte un monogramme royal et l'avertissement : « TOUTE FALSIFICATION SERA PUNIE D'ANNIHILATION, PAR ORDRE DE MACHINUS REX. »
+2968|Passeport de Mikhail
+2969|Une parodie grossièrement dessinée de passeport de l'Union Apostatique, avec une caricature de votre visage. La couverture indique : « Passage sûr avec Micha, garanti ! » #Permet à son porteur de voler entre Hallowshire et le Royaume Mécanique avec Mikhail, le marin du ciel.
+2970|Message en bouteille de Youssef
+2971|Une bouteille de verre enveloppée de toile de jute bon marché, portant le nom « Yasmeen » tracé à l'encre d'une écriture soignée et bouclée. #Les visions en bouteille font l'objet de débats moraux enflammés dans les capitales de l'Union, certains érudits affirmant qu'un usage prolongé coupe de la réalité.
+2972|Vision de Metcalfe
+2973|Une vision en bouteille tirée de la réserve personnelle d'[[Horace Metcalfe]], qui contient un [[indice]] sur son passé perdu.#Pour voir ce qu'elle contient, il vous faudra [[consommer]] la bouteille vous-même.
+2974|Vision en bouteille inquiétante
+2975|Une copie parfaite d'un unique rêve saisissant. #Ces fantasmes criards font l'objet de débats moraux enflammés dans l'Union. Celui-ci est signé « B. Morozov », et contient des scènes de divinité surréaliste et d'effroi modéré.
+2976|Vision en bouteille douce-amère
+2977|Une copie parfaite d'un unique rêve saisissant. #Ces fantasmes criards font l'objet de débats moraux enflammés dans l'Union. Celui-ci est signé « Anonyme », et contient des scènes de tendresse et de chagrin d'amour dévastateur.
+2978|Vision en bouteille terrifiante
+2979|Une copie parfaite d'un unique rêve saisissant. #Ces fantasmes criards font l'objet de débats moraux enflammés dans l'Union. Celui-ci est signé « A. Quarshie », et contient des scènes universitaires et une paranoïa sévère.
+2980|Vision en bouteille passionnée
+2981|Une copie parfaite d'un unique rêve saisissant. #Ces fantasmes criards font l'objet de débats moraux enflammés dans l'Union. Celui-ci est signé « B. Morozov », et contient de la nostalgie aristocratique et des scènes de nature érotique.
+2982|Vision en bouteille perplexe
+2983|Une copie parfaite d'un unique rêve saisissant.#Ces fantasmes criards font l'objet de débats moraux enflammés dans l'Union. Celui-ci est signé « Carl von Pripp », et contient des scènes d'anxiété légère et des araignées.
+2984|Vision en bouteille palpitante
+2985|Une copie parfaite d'un unique rêve saisissant.#Ces fantasmes criards font l'objet de débats moraux enflammés dans l'Union. Celui-ci est signé « Horace Metcalfe », et contient des scènes de péril modéré et de fréquentes témérités.
+2986|Calculateur emberien
+2987|Un appareil de l'antique Emberia qui augmente définitivement votre Érudition. #Le mécanisme cliquette au rythme de milliers de calculs secrets par seconde, battant la mesure d'une civilisation réduite au silence depuis longtemps.
+2988|Augmentation de charisme
+2989|Spectaculairement utile, quoiqu'un peu intrusif, cet appareil augmente définitivement votre Charme. #Après tout, qui ne serait pas plus charismatique avec une pointe de métal ensorcelée de chiffre enfoncée par le conduit auditif jusque dans le cervelet ?
+2990|Canine du commerce
+2991|Une dent en or gravée de sorts chiffrés de chance et d'argent, qui augmente définitivement votre Marchandage. #Bien sûr, il vous faudra avoir - ou vous faire - une alvéole dentaire libre dans la mâchoire, mais imaginez les économies !
+2992|Chaussettes de pas vif
+2993|Ces chaussettes maintes fois reprisées augmentent définitivement votre Agilité. #Enveloppant chaudement vos orteils, elles semblent savoir mieux que vous où poser les pieds.
+2994|Accumulateur arcanique
+2995|Une pièce complexe de machinerie chiffrée qui augmente définitivement votre capacité d'incantation. #L'écriture du métachiffre - un chiffre qui renforce d'autres chiffres - est peut-être le plus abstrus et le plus élevé des arts magiques.
+2996|Éclat de cristal d'époque
+2997|Un éclat de véritable cristal d'époque ; ce trésor accorde votre corps au réseau de cristaux des îles, si bien que votre santé est restaurée quand vous utilisez un point de cristal.
+2998|Masque du dormeur
+2999|Un masque de bois grossier, comme ceux que portent les Infinis pour cacher leur visage. Celui-ci se porte pour dormir et supprime tout risque d'être attaqué dans un lit peu sûr. #Le sommeil des morts, dit-on, est infiniment paisible.
+3000|Anneau siphon de sang
+3001|Cet anneau épouse votre doigt et picote au combat, puisant dans votre santé pour augmenter vos dégâts. #Le passer donne l'impression troublante de mettre le doigt dans la gueule d'un serpent et d'attendre qu'il morde.
+3002|Anneau siphon d'esprit
+3003|Cet anneau puise dans les pouvoirs de l'esprit et les convertit en quelque chose de plus cinétique, échangeant du mana contre davantage de dégâts au combat. #L'anneau a faim : chaque fois que vous réfléchissez intensément, vos doigts se tordent et s'agitent violemment, comme autour de gorges invisibles.
+3004|Sangsue de vérité
+3005|Se lier à cette sangsue frétillante vous ouvre les yeux sur les mystères de l'invisible et de l'illusoire, pour un faible coût continu en mana.#Les pièces buccales luisantes de la créature, à la base de votre crâne, font l'effet du baiser prolongé d'un être aimé.
+3006|Amulette apostatique
+3007|En portant cet emblème de l'Union Apostatique, vous sentez votre endurance se restaurer, tandis que votre mana s'écoule loin de vous. #Les soldats les plus zélés de la Guerre des Dieux, désireux d'afficher leur mépris du surnaturel, les arboraient bien en vue.
+3008|Requête rapide de Myrmidon
+3009|Une demande d'[[assistance]] officielle adressée au Roi Mécanique, pré-approuvée mais exigeant un lourd gage de [[sang]]. #Vu la pénurie persistante de Myrmidons non schismatiques, la délivrance de cet appareil témoigne d'une faveur considérable de Sa Majesté.
+3010|Mot énigmatique
+3011|Un mot manuscrit : #« Nous devons parler, mais des yeux hostiles nous observent. Retrouvez-moi après la [[tombée de la nuit]] dans le [[parc]] de [[Ferropolis-Haute]]. Je vous attendrai sous le [[kiosque]].#Venez seul. NE FAITES CONFIANCE À PERSONNE. - Un ami »
+3012|Clé de la maison d'Aphra
+3013|Une fine bande de métal plate percée de dizaines de petits trous. Pas vraiment une clé ordinaire. #Ouvre une porte dans les Conduits - la partie basse de Ferropolis.
+3014|Carte perforée d'Aphra
+3015|La fine feuille de métal chatoie comme une flaque d'huile, criblée de centaines de petits trous. #Cette carte perforée mécanique encode un sort de réforme, que l'Interprète en chef [[Aphra]] vous a demandé d'insérer dans le [[Roi Mécanique]].
+3016|Carte perforée de la Saboteuse
+3017|Le métal est terne et légèrement corrodé, enveloppé d'une couche protectrice de chiffons colorés. #Cette « carte perforée » mécanique encode un sort d'autodestruction, que [[Reza]] la Saboteuse veut que vous insériez dans le [[Roi Mécanique]].
+3018|Colis de Morozov
+3019|Un colis volumineux, taché de sang et adressé à B. Morozov.
+3020|Modérateur crânien
+3021|Dans votre crâne, ses minuscules rouages cliquettent et tournent. Parfois, leur mouvement vous empêche de dormir. #Les courtisans du Roi Mécanique utilisent ces implants mécaniques pour comprendre la langue de leur suzerain.
+3022|Insigne de la Guilde des Machinistes
+3023|Une broche dentelée en alliage terne, portée par la toute-puissante Guilde des Machinistes du Royaume Mécanique. #Celle-ci désigne son porteur comme membre de l'Ordre des Interprètes. L'Interprète en chef Aphra vous a supplié de ne pas abuser de son autorité.
+3024|Musique de machine métallique
+3025|Une « carte perforée » mécanique utilisée par les serviteurs du Roi Mécanique, qui encode une suite de musique d'un autre monde. #L'Interprète en chef Aphra veut que vous l'insériez dans l'appareil au sommet du vieux phare royal des Terres Corrompues.
+3026|Transcription des bruits du cimetière
+3027|Une transcription griffonnée à la hâte de nombres et de mots qui résonnaient d'une étrange boîte jaune du cimetière des objets du Royaume Mécanique. #L'Interprète en chef Aphra voudra voir ça.

@@ -1,0 +1,173 @@
+5143|Rien qui vienne de cette ancienne grotte, bien sûr - mais vous pourrez avoir quelque chose de [[vraiment inestimable]] de mon navire marchand en récompense.
+5144|Il vous suffit de [[tirer ce levier]] ici, ce qui déclenchera une sorte de minuterie. Ensuite, il faut trouver [[dix interrupteurs secrets]] qui déverrouilleront le mécanisme de la porte, avant que le [[temps ne soit écoulé]].
+5145|Seulement, il y a un hic : il semble que les [[interrupteurs]] avaient eux-mêmes une certaine valeur, et ont été pillés par les gens du coin. Pour ce qu'on en sait, ils pourraient être [[éparpillés dans toutes les Îles Oniriques.]]
+5146|Une sacrée énigme, hein ? Mais souvenez-vous - si vous parvenez à ouvrir cette porte, vous ne le regretterez pas, et bien plus encore.
+5147|<<L'aventurier hurle de rage.>> ((Fiente de calmar ! Crotte de typhos ! Fils de limace de soie ! Que le diable emporte tout !))
+5148|Le trésor ! C'est... c'est...
+5149|((C'est une fichue reconnaissance de dette !))
+5150|Regardez, cette tablette. Dans l'écriture préhistorique des tribus célestes, ça se traduit à peu près par...
+5151|((Le grand trésor de...)) euh, je crois que ça se traduit par ((la tribu des Chevaucheurs de Nuages))... ##((... a été prêté à nos frères des Îles Dérivantes, en échange de l'usage de leurs... sources chaudes ?))
+5152|... ces salauds l'ont ((donné !))
+5153|<<Il soupire.>> Bon, vous avez ouvert ce satané truc, alors je suppose que je dois honorer notre marché.
+5154|Vous pouvez prendre ma [[Cabine d'Aventurier]], et tout ce qu'elle contient. J'ai ordonné à mes serviteurs de la démonter pour le transport.
+5155|Maintenant, laissez-moi. Il reste peut-être une pierre précieuse dans la terre, quelque part...
+5156|On m'a envoyé surveiller ce céphalok géant. Il n'est apparu que récemment, et il inquiète quelques huiles de Hallowshire.
+5157|Apparemment, les légendes parlent de Wikkans qui auraient construit un château dans la coquille d'un céphalok - mais ça me paraît absurde. Et qu'est-ce que je suis censé faire, ramper dans sa gorge ?
+5158|Quête de la potion
+5159|Trouvez la potion magique ! (Scénario principal)
+5160|Ceci est une sous-quête.
+5161|Que savez-vous de Vela Callose ?
+5162|<<Le masque enchanté est d'une immobilité de mort, mais ses yeux impassibles vous suivent à votre approche.>> ##L'[[Académie Érudite]] est fermée à tous, hormis quelques élus. Présentez votre recommandation, ou partez.
+5163|Voici ma recommandation.
+5164|<<Le masque reste longtemps silencieux. Au moment où vous allez dire quelque chose, il répond.>> ##Recommandation acceptée. Vous pouvez entrer.
+5165|Comment obtenir une recommandation ?
+5166|Ce sort chiffré ne peut pas répondre aux questions. Veuillez adresser vos demandes, par lettre écrite, au Service administratif de l'Académie Érudite à Riova. Le délai de réponse moyen est actuellement de... ##<<Une pause.>> Sept ans, trois mois et deux jours.
+5167|<<L'érudit semble absorbé par sa longue-vue. Il regarde à travers, griffonne quelque chose dans son carnet, puis regarde de nouveau. Il ne vous regarde pas.>> ##Un voyageur, hm ? Désolé - je suis en mission pour l'Académie, et cette carte ne va pas se faire toute seule...
+5168|<<L'érudit semble plongé dans ses études.>> ##Ah, vous êtes l'apprenti cartographe, c'est ça ? Pas ((perdu)), j'espère ?
+5169|Puis-je avoir une copie de votre carte ?
+5170|Écoutez, je n'ai pas le temps de satisfaire tous vos caprices. Le Cartographe en chef en a besoin de toute urgence... ##<<Il se tourne vers vous, puis marque une pause - comme s'il venait de comprendre quelque chose.>>
+5171|En fait, vous savez quoi ? Vous ((pouvez)) peut-être avoir une copie. À condition d'être prêt à travailler pour.
+5172|Je peux faire ça. De quoi avez-vous besoin ?
+5173|Nous faisons un nouveau genre de carte. Une carte magique qui suit les mouvements changeants de ces îles et... se ((corrige)) d'elle-même.
+5174|Le vrai travail réside dans ce sort chiffré que nous tissons ensemble. Mais j'ai besoin de quelqu'un pour aller ancrer le sort à des points de repère précis.
+5175|Prenez ce [[Carnet de cartographie]]. Quand vous arrivez à un point de repère, [[équipez-le]], et [[utilisez-le]] pour faire un relevé chiffré. La carte apparaîtra dans votre journal.##((Si vous obtenez une ))[[boussole]]((, vous pourrez aussi vous voir sur la carte.))
+5176|À propos de ces relevés chiffrés que je fais...
+5177|Quand vous arrivez à un point de repère, [[équipez]] votre carnet de cartographie, et [[utilisez-le]] pour faire un relevé chiffré. La carte apparaîtra dans votre journal.##((Si vous obtenez une ))[[boussole]]((, vous pourrez aussi vous voir sur la carte.))
+5178|Nous sommes quatre érudits à travailler sur cette carte, moi compris. Ensemble, nous couvrons [[Hallowshire]], le [[Royaume Infini]], le [[Royaume Mécanique]] et [[Pwyll]]. Vous devriez aussi rendre visite à mes collègues, pour voir de quels points de repère ils ont besoin.
+5179|Alors, de quels points de repère avez-vous besoin dans cette région ?
+5180|Hallowshire est vaste. Au centre, il nous faudra la [[tour de l'horloge de Hallow]], au milieu de la ville. Ensuite, à l'est, nous voudrons [[la plus grande ferme]].
+5181|Puis il y a une [[ruine enlacée par un arbre]] à l'ouest. Et enfin, au sud, trouvez l'endroit où la [[rivière se sépare en deux]].
+5182|Alors, il y a une récompense ?
+5183|Eh bien, vous aurez accès à la [[carte]] elle-même. Mais je suppose qu'on peut aussi ajouter quelques pièces pour chaque relevé chiffré.
+5184|Et si vous parvenez à cartographier la [[région de Hallowshire]], j'envisagerais de vous donner [[une recommandation]] pour l'[[Académie Érudite]]. Vous la voyez, qui vole là-haut dans le ciel ? Y avoir accès est un vrai privilège, croyez-moi.
+5185|D'accord, compris.
+5186|Vous êtes sûr ? Très bien.
+5187|En fait, je passe mon tour.
+5188|Comme vous voudrez.
+5189|J'ai des relevés chiffrés à remettre.
+5190|Excellent. Oui, ils feront très bien l'affaire. Le niveau de détail est impressionnant, pour quelqu'un de votre... expérience limitée. ##Je vous en prie, prenez ceci en récompense.
+5191|Ah, très impressionnant. Vous vous révélez un sacré atout pour cette entreprise. ##Je vous en prie, prenez ceci en récompense.
+5192|D'autres relevés parfaits. Je n'en attendais pas moins de quelqu'un de votre talent. Je ne sais pas ce que nous ferions sans vous.
+5193|On dirait que vous avez accumulé une sacrée collection de relevés chiffrés, n'est-ce pas ? Je dois avouer que je suis impressionné. ##Prenez ceci ; c'est une [[lettre de recommandation]] qui vous permettra d'entrer à l'[[Académie Érudite]].
+5194|Vous devriez parler au [[Cartographe en chef]]. Je suis sûr qu'il aura du travail pour quelqu'un comme vous.
+5195|C'est quoi, cette Académie dont vous avez parlé ?
+5196|L'[[Académie Érudite]] ? Ce n'est que l'institution universitaire la plus prestigieuse de l'Union. Vous pouvez la voir, là-haut dans le ciel - c'est une île volante qui voyage à travers l'Union Apostatique, là où on a le plus besoin d'elle.
+5197|Nous sommes stationnés dans ces Îles Oniriques depuis environ un an. Il y a une plateforme élévatrice qui vous mènera sur l'île, mais vous ne pouvez pas entrer sans [[une recommandation]] d'un érudit comme moi.
+5198|Pouvez-vous me parler de cette île ?
+5199|Cet archipel s'appelle les [[Îles Oniriques]], et se trouve aux confins du territoire de l'Union Apostatique. La plupart des gens considéreraient l'endroit comme un ((trou perdu)), mais il a un certain charme rustique, vous ne trouvez pas ?
+5200|Une petite [[étoile neuronique]] aux reflets rougeâtres tourne autour de ces îles. Plutôt curieux, n'est-ce pas ? Bien différent des étoiles jumelles de ma Venna natale, qui baignent les terres de rayons dorés en dansant.
+5201|Vous êtes actuellement sur l'île la plus centrale de [[Hallowshire]]. Juste là - <<il fait un vague geste de la main>> - se trouve la ville principale, [[Hallow]]. Elle a été fondée par des réfugiés après la Déchirure du Monde, il y a quelque quatre cents ans.
+5202|À l'époque, les gens vénéraient un dieu de la fertilité appelé... ((Paeguth)), je crois. Mais après la Guerre des Dieux, l'Union Apostatique a débarqué et mis fin à tout ça. Maintenant, tout est bien laïque.
+5203|... Du moins, c'est ce que l'Union voudrait vous faire croire. À vrai dire, il y a encore plein de gens dans le coin qui suivent les ((anciennes)) voies. ##Un conseil : je surveillerais mes arrières, l'ami.
+5204|Ah, et on dirait que vous avez complété une région entière de la carte. Bravo ; j'ajoute quelques pièces pour vos efforts.
+5205|<<L'érudite a un œil collé à sa longue-vue ; son visage crispé en une grimace.>> ##Quel endroit misérable, hein ? Même les arbres s'accrochent à peine à la vie...
+5206|Je ne comprends pas pourquoi on m'a envoyée ((ici)), entre tous les endroits, faire cette fichue carte. Pourquoi devons-nous cartographier ces îles ? L'Académie compte se mettre à creuser des tombes ? Il n'y a rien d'autre à faire !
+5207|Par les dieux, j'aimerais être n'importe où ailleurs. Même ((Slev)) ferait l'affaire.
+5208|J'ai repéré quelques points d'intérêt avec ma longue-vue, mais je répugne à quitter mon poste. La faune locale semble... ((peu recommandable)).
+5209|Vous voyez ce tas de bâtiments en pierre là-bas ? C'est le [[Sépulcre]], la seule ville du Royaume Infini qui soit en surface. Il faut le relever, pour commencer.
+5210|Ensuite, il y a un [[mausolée]] tout au sud de l'île qui fera très bien l'affaire. Et enfin, au nord, j'ai repéré une énorme cuve de chair informe. Je suppose que c'est une de ces [[Fermes à chair]] dont j'ai entendu parler.
+5211|Vous êtes dans le [[Royaume Infini]], un endroit abandonné des dieux. Quelque temps avant la Déchirure du Monde, ce n'était qu'un trou perdu des royaumes célestes comme un autre - jusqu'à ce que leur monarque rate un sort et transforme tout le monde en cadavres ambulants.
+5212|Longtemps, les Infinis ont été en guerre contre les vivants ; vous connaissez sûrement les vieilles comptines sur les [[Croisades des Cadavres]]. Ce n'étaient pas que des contes de bonne femme - les Infinis mangeaient vraiment des gens. <<Elle frissonne.>>
+5213|Mais les temps ont changé. Les Infinis disent qu'ils se sont amendés et ne mangent plus que de la ((viande décérébrée)), quoi que ce soit.
+5214|Et comme les Infinis sont si misérables que même leurs ((dieux)) les ont abandonnés, ça en fait des alliés de circonstance de l'Union Apostatique.
+5215|Quand même, ce n'est pas parce qu'on nous tolère ici qu'on doit ((aimer)) cet endroit. La première personne que j'ai rencontrée ici, je jure que j'ai entendu son ((estomac gargouiller.)) À la première occasion, je retourne à l'Académie.
+5216|Oh là là, c'est quoi, tout ce raffut là-bas ? On dirait que je suis complètement ((perdu.))
+5217|J'ai acheté une carte de ces [[Îles Oniriques]] à Riova, mais on dirait qu'elle a des décennies de retard. <<Il ronchonne.>> C'est le problème avec ces îles des confins, toutes les quelques décennies elles ont dérivé ailleurs...
+5218|Suivez mon conseil, voyageur - si vous comptez explorer, trouvez-vous une [[carte]] fiable !
+5219|Savez-vous où je peux trouver une carte ?
+5220|Eh bien, j'ai remarqué que l'[[Académie Érudite]] survole [[Hallowshire]], au sud d'ici. Vous la voyez, là-haut dans le ciel ? Elle voyage dans toute l'Union Apostatique, à ce que j'ai entendu dire...
+5221|J'ai rencontré un de leurs érudits dans une [[tente rouge]] dans la forêt sous le [[village de Pwyll]], mais j'en ai vu [[ailleurs]] aussi. Croyez-le ou non, ils travaillent en ce moment sur une carte de la région, seulement... elle n'est pas tout à fait prête.
+5222|Quand même, j'essaierais de leur demander. Ça vaut le coup, non ?
+5223|Où essayez-vous d'aller ?
+5224|Oh, j'essaie d'aller au [[Royaume Infini.]] On dit que c'est un endroit où les gens ne meurent jamais, même si la chair se détache de leurs os !
+5225|Quand j'étais petit, ma mère me faisait peur avec les histoires des Croisades des Cadavres ; quand les Infinis chassaient les vivants et se repaissaient de leurs corps encore chauds. Ça me terrifiait, mais quand même... j'ai toujours rêvé d'y aller, un jour.
+5226|Et je tiens de source sûre qu'ils se sont amendés. Ils ne mangent que de la viande non consciente, et sont en bons termes avec l'Union Apostatique. Alors je me suis dit, qu'est-ce que j'ai à perdre ?
+5227|<<Il déglutit.>> Bon, je suppose qu'ils pourraient encore me manger.
+5228|Après un long et pénible voyage, je suis enfin ((ici !)) L'ancien royaume de Verdant, désormais tordu par un chiffre cruel en une terre d'((infinis))...
+5229|Mais on dirait que les rumeurs sont vraies ; ils ferment ((vraiment)) boutique quand l'[[étoile neuronique est à son plus brillant]] dans le ciel.
+5230|Hélas, j'espérais obtenir une potion d'Anéantissement des Ampoules. J'ai les pieds en compote...
+5231|on dirait que les rumeurs sont vraies - les infinis ferment ((vraiment)) boutique quand l'[[étoile neuronique est à son plus brillant]] dans le ciel.
+5233|<<Le jeune homme tripote une tasse, une cuillère et un assortiment d'autres objets, qui semblent tous flotter.>> ##Ces fichus sorciers reconnaîtraient pas un bon sort même s'il... hmm ? <<Les objets tombent par terre avec fracas.>>
+5234|Vous essayez d'entrer à l'Académie, vous aussi ? Je prendrais pas cette peine. Vous pourriez enchanter une limace de soie pour qu'elle chie de l'or, ils vous ignoreraient quand même. Ils vous laisseront pas entrer sans recommandation.
+5235|C'est quoi, cette histoire d'Académie ?
+5236|L'Académie Érudite. Vous en avez jamais entendu parler ? Eh bien, elle est juste au-dessus de nous - ce gros morceau de rocher au-dessus de nos têtes.
+5237|L'Académie vole partout dans l'Union Apostatique, juste pour que ses sorciers prétentieux puissent se moquer de tous les pauvres crétins ((talentueux)) qu'ils laissent pas entrer.
+5238|Euh, ils doivent sûrement faire plus que ça ?
+5239|<<Il ricane.>> Eh bien, soi-disant, ils créent les sorts chiffrés les plus avancés de l'Union. Riova leur donne carte blanche pour pratiquer le genre de magie qui enverrait la plupart des érudits dans une prison de l'Inquisition.
+5240|Alors, comment on y entre ?
+5241|Eh bien, il s'avère qu'être un scribe du chiffre ((exceptionnel)) ne compte pas pour eux. Pour visiter l'Académie, il faut une recommandation d'un érudit accrédité.
+5242|J'ai vu certains de leurs érudits explorer les îles voisines. Vous pourriez essayer de leur demander une recommandation, mais moi, je refuse de lécher les bottes d'universitaires prétentieux.
+5243|D'accord, je comprends.
+5244|Pas de problème. <<Il se remet à jouer avec son assortiment d'objets.>>
+5245|Euh... pourquoi vous jouez avec tous ces ((trucs)) ?
+5246|Eh bien, ce sont des démonstrations de mes sorts chiffrés les plus sophistiqués ! Vous voyez cette cuillère ? <<Il vous fourre la cuillère dans la main. Elle est humide, trempée.>> ##J'ai créé un sort qui fait ((transpirer)) n'importe quel objet. Incroyable, non ? Les applications sont... ((illimitées.))
+5247|Je ne vois pas une seule utilité à des cuillères en sueur.
+5248|Eh bien, ça en dit surtout long sur votre manque d'imagination.
+5249|Attendez, c'est... de la sueur humaine ?
+5250|Bien vu. Le sort détourne le liquide et le sel du ((propre corps)) du lanceur vers l'objet en question. Le seul inconvénient, c'est que ça donne très soif.
+5251|Mais ce n'est qu'((un)) de mes sorts. Vous voyez cette tasse ? Mettez-la contre votre oreille et vous entendrez un homme pleurer. C'est un vrai homme, mais je n'ai aucune idée d'où il est. Oh, et ce marteau ? C'est le marteau le plus sûr du monde, puisqu'il ne peut rien frapper du tout...
+5252|<<Il continue ainsi un bon moment. Finalement, vous saisissez une occasion d'interrompre son monologue.>>
+5253|Je vous ai vu aller et venir de l'Académie. C'est pas juste ! Vous avez enchanté un caillou pour qu'il chante, ou quoi ?
+5254|Hmpf, eh bien ((vous)), vous y êtes allé.
+5255|Je vais y aller. Vous avez l'air... occupé.
+5256|<<L'agente de l'Inquisition vous toise de haut en bas avec mépris.>> ##Un nouveau visage ? Vous n'êtes pas encore un de ces érudits geignards, si ?
+5257|Cet endroit me dégoûte. Une bande d'idiots égocentriques, qui jouent avec des pouvoirs qu'ils ne comprennent ni ne maîtrisent.
+5258|Mais dernièrement, j'ai eu vent de quelque chose qui pourrait enfin causer leur perte. Cet endroit abrite un sombre secret - et j'ai bien l'intention de le découvrir.
+5259|<<Elle vous jette un coup d'œil, l'expression impénétrable.>> ##Hm. Vous revoilà.
+5260|Quel est ce secret que vous cherchez ?
+5261|Je cherche de quoi les compromettre depuis des mois. L'Académie joue avec le feu ; elle bafoue les règlements de l'Union à tout bout de champ, mais le Conseil - dans son incompétence - ferme toujours les yeux.
+5262|Mais récemment, mon équipement a détecté quelque chose : ((une entité divine de classe D)). Juste un faible signal, alors mes supérieurs l'ont mis sur le compte d'un équipement défectueux. Mais si c'est ((vrai)) ? Le culte d'un dieu est un crime grave. Le Conseil ((serait)) obligé d'agir !
+5263|S'ils abritent vraiment une sorte de dieu mineur, il serait bien caché. L'aide d'un étranger comme vous me serait vraiment utile.
+5264|Le seul avantage que nous ayons, c'est que la plupart de ces vieux fous maladroits ne semblent pas beaucoup s'apprécier. Je n'ai pas eu beaucoup de chance en leur parlant - ils ont l'air de me détester autant que je les déteste. Mais renseignez-vous, et vous pourriez glaner quelque chose qui m'a échappé.
+5265|Je me suis renseigné. Beaucoup de chamailleries, mais rien de concret.
+5266|Hmm, ça ne va pas. Il nous faut des preuves tangibles.
+5267|Vous pourriez peut-être essayer cette Infinie - celle qui ressemble à un cadavre ambulant. Elle est à l'Académie depuis le plus longtemps - qui sait ce qu'elle a vu ici ?
+5268|L'un des érudits abritait un dieu. J'ai des preuves.
+5269|<<Elle vous arrache le carnet des mains. Elle le feuillette en silence, son visage passant lentement de sa moue impassible à un sourire démentiel.>>
+5270|Et ce dieu - vous l'avez vu ? Oui. ((Oui.)) Cela fera très bien l'affaire. ##Tenez, prenez ce butin en récompense. Vous avez rendu un grand service à l'Inquisition.
+5271|Je vais faire appréhender ce scélérat, et d'ici peu, toute la puissance de l'Inquisition s'abattra sur cet endroit. Ils ne pourront plus ((éternuer)) sans qu'on inspecte ce qui en sort.
+5272|Pourquoi détestez-vous autant l'Académie ?
+5273|Savez-vous ce qu'((est)) la magie chiffrée ? C'est l'acte de modifier le langage même de l'univers. Oui, elle peut s'avérer utile dans certaines situations, mais mal utilisée - elle peut détruire ce putain de monde. ((Encore.))
+5274|Si vous voulez mon avis, que nous laissions ces abus grossiers de la réalité avoir lieu dans les universités de l'Union est déjà assez grave, mais au moins l'Inquisition peut garder ((ces)) idiots-là dans le rang. Mais ((cet)) endroit ?
+5275|Le Conseil de Riova a levé toutes les restrictions sur les recherches de l'Académie Érudite, sauf les plus sévères. Oubliez les Wikkans - ce maudit endroit est la plus grande menace qui pèse sur l'Union Apostatique.
+5276|D'accord, j'ouvrirai l'œil.
+5277|Ah, vous faites vraiment honneur à l'Union Apostatique. ##Je vous en prie, revenez me voir si vous trouvez quoi que ce soit d'intéressant.
+5278|Je préfère pas.
+5279|Hmpf. Je ne peux pas vous forcer à aider. Mais je vous demanderais quand même de rester vigilant - pour le bien de l'Union.
+5280|<<À votre approche, le visage de l'homme se tord en une expression macabre.>> ##Vraiment, c'est ((ça)) qui passe pour un érudit, de nos jours ? Je vous en prie, abstenez-vous de salir le sol avec vos chaussures boueuses.
+5281|<<Il se détourne et soupire.>> Bon, puisque vous êtes là, vous pourriez peut-être être utile. À Venna, j'avais douze serviteurs - dans ce maudit endroit, pas une âme ne lève le petit doigt pour aider. Vous êtes peut-être différent, hm ?
+5282|Je suis Giovanni Borri, de la famille Borri. Je suis destiné à de grandes choses - c'est père qui le dit - mais pour l'instant, je ne suis que le Cartographe en chef de ce misérable endroit.
+5283|Ah, vous revoilà. Je vois que vous avez apporté encore de la... ((boue)) avec vous.
+5284|Vous savez, tous ces inquisiteurs me font étrangement me sentir chez moi. C'est comme être de retour à Riova. Et pourquoi pas ? Je n'ai rien à cacher.
+5285|J'aimerais aider à cartographier l'île.
+5286|Ah, excellent ! Nous avons besoin de toute l'aide possible. Il est impératif d'impressionner le Conseil par nos efforts, pour élever mon... je veux dire le statut ((de l'Académie)).
+5287|Nos érudits cartographient déjà les îles avec des relevés chiffrés dynamiques du terrain. Mais je veux aussi des points de repère prestigieux pour embellir la carte. Cela montrera vraiment au Conseil que nous sommes sérieux, hmm ? Qu'en dites-vous ?
+5288|Prenez un carnet et visitez les lieux suivants : /LOCATIONS
+5291|Revenez me voir quand vous aurez fini. Je vous paierai pour chacun, mais il y a une belle récompense si vous les trouvez tous.
+5292|Quels sont les lieux dont vous avez besoin, déjà ?
+5293|Ah, splendide ! Oui, laissez-les simplement sur le bureau, je les examinerai quand j'aurai un moment. ##<<Il éparpille quelques pièces sur la table.>> Voilà ! Content, oui ? Maintenant, laissez-moi tranquille, je vous prie.
+5294|J'ai trouvé tous vos ((points de repère prestigieux)).
+5295|<<Au moment où vous allez partir, il vous fait signe de vous arrêter.>> ##Attendez, un instant. On dirait que vous avez trouvé ((tous)) les points de repère !
+5296|C'est vraiment merveilleux. Je savais que je pouvais compter sur vous. Dès que vous êtes entré, j'ai su que vous étiez une personne de ((qualité)).
+5297|Je vous en prie, prenez ceci en récompense. Je ne manquerai pas d'inclure votre nom dans mon rapport au Conseil - peut-être dans une note de bas de page quelque part.
+5298|Que fait l'Académie avec la cartographie ?
+5299|Traditionnellement, pas grand-chose. C'est une tâche plutôt subalterne, pour les navires de la marine et les cartographes marchands. Mais le problème quand on vit sur des bouts de rocher flottants, c'est qu'ils ont tendance à bouger - et les vieilles cartes deviennent inutiles. Alors l'Académie travaille sur une solution plus ((inventive)).
+5300|Quoi, genre... des cartes magiques ?
+5301|Aha, vous avez un temps d'avance, je vois. ##Comme les îles centrales de l'Union Apostatique sont maintenues en place par une puissante magie, on n'a pas eu grand besoin de cartographie enchantée - jusqu'à récemment.
+5302|Voyez-vous, ces Îles Oniriques se trouvent aux confins du territoire de l'Union. Elles dérivent, se percutent... se brisent même. De nouvelles cartes sont produites et diffusées en permanence, mais malgré tout - les capitaines ne peuvent pas s'y fier, par ici.
+5303|Alors l'Académie travaille sur un réseau de sorts chiffrés pour suivre les mouvements d'une île, afin de mettre à jour les cartes ((instantanément)). Plutôt ingénieux, ne trouvez-vous pas ? Bien sûr, ce sont les érudits d'ici qui font tous les calculs astucieux. Moi, je fournis... l'impulsion.
+5304|Comment êtes-vous devenu Cartographe en chef ?
+5305|Eh bien, c'est assez drôle. Je ne m'intéressais pas vraiment aux cartes avant ce poste. Des choses compliquées, vous ne trouvez pas ? Tous ces dessins minuscules, et si faciles à mettre à l'envers...
+5306|Hum. Mais quand père a décidé qu'il me fallait une expérience universitaire pour poursuivre ma carrière politique, le seul poste qu'il a pu obtenir était celui de Cartographe en chef de cet endroit lugubre.
+5307|Honnêtement, j'aurais de loin préféré être Commandant éthériste. Au moins, les étoiles neuroniques sont un peu plus amusantes.
+5308|Enfin, autant faire contre mauvaise fortune bon cœur, hm ? J'ai envoyé nos jeunes érudits cartographier ces Îles Oniriques. C'est peut-être un trou perdu et morne, mais au moins il y a des découvertes à faire.
+5309|Content de l'entendre.
+5310|Avez-vous été témoin de quelque chose d'étrange, ou de... ((interdit)), dernièrement ?
+5311|Hmm, qu'est-ce que c'est ? Un soudain intérêt pour l'... intégrité de notre établissement ? Si je ne vous connaissais pas, je dirais que cette agente de l'Inquisition vous tient sous sa coupe...
+5312|<<Il affiche un sourire.>> Peu importe. Entre nous, ma loyauté va davantage au Conseil et à son Inquisition qu'à la plupart des vieux schnocks poussiéreux de cet endroit. Je suis sûr qu'ils bafouent les règlements de l'Union à tout va !
+5313|J'irais voir cet idiot d'éthériste là-haut dans la tour. Il n'arrête pas de jacasser sur l'importance du cosmos, et sur la façon dont il a volé dans le ciel nocturne avant que la plupart d'entre nous soient même nés. S'il y a un hors-la-loi, c'est lui.
+5314|La région la plus importante à cartographier est [[Hallowshire]]. Je noterai ces lieux dans votre [[journal]] - car je suis sûr que celui qui les relèvera sera [[récompensé.]]
+5315|<<L'érudit a l'air nerveux à votre approche.>> ##Grâce aux étoiles, j'ai cru que vous étiez un des sbires du Roi. On ne vous a pas vu venir ici, au moins ?
+5316|Comme vous l'avez sans doute déjà compris, ma présence sur cette île est de la plus haute confidentialité. L'Inquisition a cruellement besoin de renseignements à jour sur le Royaume Mécanique, tandis que l'Académie a l'expertise cartographique et un besoin sans fond de financement...
+5317|Alors un marché a été conclu, et me voilà à jouer au fichu ((espionnage)). J'ai intérêt à être titularisé pour ça.
+5318|Vous ne devez parler de notre présence à ((personne)) ici, compris ?

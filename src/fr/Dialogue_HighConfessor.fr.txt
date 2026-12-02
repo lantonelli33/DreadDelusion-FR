@@ -1,0 +1,35 @@
+p1|Au revoir.
+p0|Adieu.
+pq1|Je peux vous poser quelques questions ?
+pq2|D'accord, je crois que j'ai compris.
+pq3|Compris.
+pq4|En fait, j'avais d'autres questions.
+pq5|C'est tout ce que je voulais savoir.
+hc1|<<L'appareil tangue sur des pattes instables, un sang épais suintant de ses jointures à chaque mouvement saccadé. >>
+hc2|<<Une voix de femme, rauque et éraillée, résonne depuis l'intérieur de l'appareil.>>##On ((requiert))... vos services, prisonnier XVII.
+p10|Ce n'est pas mon nom.
+hc3|<<Un ricanement s'achève en une quinte de toux.>> ##Vous avez perdu... le ((droit)) à un nom, en trahissant... l'[[Union Apostatique.]] Un numéro, voilà tout ce que vous méritez.
+hc4|Mais je vous offre une chance de pénitence. L'occasion d'expier... vos crimes vulgaires.
+p11|Je ne vais pas recevoir d'ordres d'un cercueil.
+p12|Euh... vous avez besoin d'aide ?
+hc5|<<Un ricanement s'achève en une quinte de toux.>> ##Ce cercueil de fer est un honneur, un ((privilège.)) La douleur qu'il m'inflige... ne fait qu'aiguiser ma raison.
+hc6|Vos vils crimes contre l'[[Union Apostatique]] ne mériteraient pas... un tourment aussi exquis. Mais je peux vous offrir une rédemption d'une... autre nature.
+hc7|Je suis la [[Grande Confesseuse]] de ce... tribunal de combat de l'[[Inquisition]]. Nous traquons les criminels les plus dangereux. ##Et ((vous))... allez nous aider.
+p13|Et comment, au juste ?
+p14|Hors de question que j'aide l'Inquisition.
+hc8|<<Elle respire avec un sifflement.>> Oh, mais vous le ((ferez)). Votre peine... vous oblige à ce service militaire. Un refus entraînerait... d'((indicibles)) horreurs infligées à votre personne. ##Alors... écoutez bien.
+p15|Et qu'est-ce que j'y gagne ?
+hc9|<<Elle respire avec un sifflement.>> Vous devriez vous réjouir d'une occasion aussi... ((vertueuse)) de faire pénitence. Mais la réussite pourrait avoir ses avantages. Même votre ((liberté.)) ##Alors... écoutez bien.
+hc10|L'emplacement de notre cible est connu... depuis un certain temps. Un archipel perdu aux confins mêmes... du territoire de l'Union.
+hc11|Connues sous le nom d'[[Îles Oniriques]], ces îles volantes... abritent toutes sortes de parias et de malfrats. ##Nous sommes arrivés il y a quelques heures, mais nous avons rencontré... une résistance farouche.
+hc12|Notre cible... se trouve dans la forteresse de la [[Lumière Aveuglante]] ; le dernier bastion des [[Mercenaires de l'Étoile Noire...]]
+hc13|...car notre proie est leur cheffe, la tristement célèbre... [[Vela Callose]].
+p16|Je suppose que je n'ai pas le choix.
+p17|Jamais entendu parler d'elle.
+hc14|C'est la fille de l'amiral Callose. Elle était destinée au commandement, mais elle est partie de son côté fonder une bande... de voleurs et de pirates.
+hc15|L'Union tolérait les Étoiles Noires, jusqu'à ce que Vela soit envoûtée par... des délires de grandeur. Elle prétendait pouvoir créer... une sorte de ((paradis)).
+hc16|((Vela Callose ?)) C'est du suicide !
+hc17|Pas du tout. Il est vrai que nos agents ont rencontré... une résistance farouche. Mais mes drones calculent une... chance de succès d'une sur trois cent soixante-quatre. C'est ((tout à fait)) possible.
+hc18|Avant de partir, prenez ce [[Journal de l'Inquisition.]] ## <<Un bras mécanique pousse un étrange appareil vers vous.>>## Il suivra le déroulement de votre mission.
+hc19|Mes [[drones]] peuvent vous guider. Et plus près de la Lumière Aveuglante, l'[[Inquisiteur Ignavius]] pourra vous aider davantage.
+hc20|Oh, et... n'essayez pas de fuir. Ces [[îles volantes]] sont... instables, et bien des imbéciles ont fait une chute mortelle.

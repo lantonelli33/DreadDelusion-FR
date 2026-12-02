@@ -1,0 +1,120 @@
+3028|Bougie d'Oleg
+3029|Une colonne hexagonale de cire d'abeille teinte en vert, avec le nom « Aphra Olegovna Myshkin » gravé à la base. #Ses arêtes vives, d'une perfection anormale, trahissent une fabrication mécanique.
+3030|Clé de contrebandier mécanique
+3031|Une « carte perforée » mécanique que vous a donnée Oleg le garde-frontière.#Elle ouvrirait une [[capsule de fret]] sur l'un des atolls isolés du Royaume Mécanique.#L'îlot est cependant sans doute [[inaccessible]] sans votre propre [[dirigeable]]...
+3032|Médaillon d'Oleg
+3033|Un médaillon bon marché en plaqué or, serti d'une pierre verte, ou peut-être seulement de verre vert. Au dos sont gravés les mots : « À mon père ». #Oleg le garde-frontière vous a donné ce médaillon pour vous aider à retrouver son enfant disparu.
+3034|Tête marinée
+3035|Son visage flétri est figé dans une expression de contrariété volcanique, tandis que ses yeux - entièrement révulsés, contemplant quelque éternel paysage saumâtre de l'esprit - ressemblent à des œufs durs.
+3036|Kit de bienvenue de la Fabrique de Visions
+3037|Un parchemin de la Fabrique Royale de Visions contenant tout le nécessaire pour vous engager, vous ou un proche, dans une vie de sommeil sans fin.
+3038|Clé des appartements de Vela
+3039|Une clé qui ouvre les appartements de Vela Callose.
+3040|Clé de la Jumelle Lune
+3041|La déesse de la lune et sa sœur jumelle ont peu à peu été effacées de la mémoire humaine par la magie chiffrée du Roi. Elles ont péri, oubliées même l'une de l'autre.#Ensemble, les clés des jumelles ouvrent le tombeau souterrain de la déesse mère.
+3042|Clé de la Jumelle Soleil
+3043|Après l'enterrement de leur mère, la déesse du soleil et sa sœur jumelle se sont cachées. Pour elles, il n'y aurait pas d'enterrement aussi fastueux.#Ensemble, les clés des jumelles ouvrent le tombeau souterrain de la déesse mère.
+3044|Clé du Champignon Sacré
+3045|Une clé antique qui devrait ouvrir la chambre la plus haute du Champignon Sacré de Pwyll, au nord-est de l'île. #La légende dit qu'autrefois, d'innombrables villageois y furent sacrifiés pour satisfaire le dieu tyran Anguin.
+3046|Registre de la Maire Olwen
+3047|Le registre de comptes d'Olwen, la maire du village de Pwyll. #La dernière entrée mentionne la dépense liée à l'embauche de la bande de mercenaires de l'Oignon Pourri. En dessous, quelqu'un a griffonné : « Ridiculement nuls. Ne plus jamais embaucher. »
+3048|Clé de contrebandier
+3049|Une clé quelconque, que vous a donnée Dwynn au village de Pwyll. #Elle ouvrirait une pièce cachée dans la cave du moulin, où les contrebandiers mènent leur commerce illicite.
+3050|Clé du désert
+3051|Une clé usée qui semble avoir été martelée à partir d'un bout de ferraille, trouvée sur une île lointaine.
+3052|Clé de la Guerre des Dieux
+3053|Une clé rouillée à laquelle est encore noué un lambeau de tissu, arraché à une bannière de l'époque de la Guerre des Dieux.
+3054|Sphère de Rasmussen
+3055|Libérée de son logement, la sphère de Rasmussen ne crépite plus d'énergie, mais quand on la touche, une légère vibration parcourt le bout des doigts et tout le corps, écho de la force immense qu'elle renferme.
+3056|Clé à la dent du tortionnaire
+3057|Une lourde clé de fer portant l'emblème d'une dent gravé dans le métal. #On dit que sous le château du Cercle du Mollusque se trouve un terrifiant cachot, où toutes sortes d'abominations ont été commises.
+3058|Clé au doigt du tortionnaire
+3059|Une clé effilée portant l'emblème d'un doigt gravé dans le métal. #Les mineurs de Dragueville évoquent à voix basse le cachot du château du Cercle du Mollusque ; car leurs maîtres wikkans punissent l'insubordination avec la plus grande sévérité.
+3060|Voiles de sloop
+3061|Des voiles du plus beau fil de limace de soie, pour capter les vents qui sifflent sans fin entre les îles.
+3062|Coque de sloop
+3063|Dans un monde de forêts de champignons, le vrai bon bois est rare, mais cette coque finement poncée est authentique.
+3064|Cabine de sloop
+3065|La place est comptée sur les navires célestes, mais cette cabine vous offrira une précieuse intimité et assez d'espace pour faire tourner - pas un chat, mais au moins un bon gros rat.
+3066|Voiles infinies
+3067|Ces voiles rapiécées et en lambeaux - autrefois noires, aujourd'hui délavées en un gris terne - n'inspirent guère confiance : jusqu'à ce que le vent les gonfle et que des lueurs de chiffre brillent dans les trous. De puissants enchantements maintiennent ces fils fragiles.
+3068|Coque infinie
+3069|Balafré et piqué par d'anciennes batailles et de cruelles tempêtes, le bois sombre de cette coque fend encore le ciel comme une hache de bourreau.
+3070|Cabine infinie
+3071|La lumière perce à peine l'intérieur lugubre de cette cabine, laissant son vaste espace dans un fouillis d'ombres et de boiseries ouvragées.
+3072|Titre de dirigeable
+3073|Frappé de l'insigne officiel de la Guilde des Marchands Ailés, ce titre certifie que vous êtes le propriétaire légitime du dirigeable indiqué.
+3074|Autorisation aérienne
+3075|Selon la loi de Riova, il vous faut une autorisation pour acheter un dirigeable : une autorisation exactement comme celle-ci, justement. Il ne vous reste plus qu'à trouver l'argent pour en acheter un.
+3076|Bombe leucosique
+3077|Une fiole de fine poudre blanche, distillée par des procédés alchimiques. #Extrêmement instable, le flacon explose à l'impact quand on le lance.
+3078|Bombe xanthosique
+3079|Encore améliorée par les mystères de l'alchimie, la poudre jaune de ce flacon explose avec une force considérable quand on l'agite ou qu'on la lance.
+3080|Bombe iosique
+3081|Les plus profonds arcanes de l'alchimie donnent accès à des pouvoirs qui dépassent l'imagination de la plupart des mortels. #Ces pouvoirs peuvent aussi servir à faire de très grosses explosions.
+3082|Robe de mage
+3083|Obtenir le pouvoir de mage
+3084|Chapeau de vagabond
+3085|Un chapeau conique assez râpé, comme en portent les scribes du chiffre. #Bien qu'élimé, le porter semble stimuler vos pensées ; comme s'il restait un enchantement dans le tissu.
+3086|Chapeau d'érudit
+3087|Un chapeau d'érudit bien usé, parfait pour un aspirant scribe du chiffre. #Un tel chapeau n'est pas qu'une affaire de mode ; même le plus humble couvre-chef universitaire a de petits charmes et sorts tissés dans son étoffe, pour stimuler l'esprit de son porteur.
+3088|Chapeau de mage
+3089|Un magnifique chapeau de mage ; non seulement élégant, mais débordant d'énergies magiques. #On voit rarement un mage sans son chapeau ; car les charmes et sorts qu'il confère aident à garder l'intellect vif et l'esprit aiguisé.
+3090|Siphon de mana
+3091|Une amulette mystérieuse qui absorbe du mana lors des attaques physiques.
+3092|Menottes magiques
+3093|Ces lourds bracelets - relique de quelque sombre marché, en fer noir veiné de chiffre - emplissent vos mains de pouvoir magique tout en les alourdissant. #Le porteur attaque lourdement, mais ses sorts sont grandement renforcés.
+3094|Focalisateur indicible
+3095|Une amulette emberienne, imprégnée de toute la puissance et de toute l'arrogance de cet antique empire : portée, elle renforce vos sorts mais réduit vos capacités défensives. #Les vrais puissants oublient ce que c'est que d'être vulnérable : jusqu'à ce qu'il soit trop tard.
+3096|Pendentif de la Guerre des Dieux
+3097|Un petit pendentif d'argent, marqué de l'un des premiers symboles de l'Union. Il semble avoir appartenu à Cornelius des Gardes de Grase.#Le fermoir est cassé : on ne peut pas le porter. Il a sûrement une valeur sentimentale pour quelqu'un...
+3098|Étoile chiffrée
+3099|Déclenche une immense explosion d'énergie chiffrée centrée sur le lanceur. #Non approuvé par l'Académie Érudite, ce sort est souvent le dernier recours du lanceur, et presque toujours la dernière chose que voient ceux qui sont alentour.
+3100|Réembarquement d'urgence
+3101|Vous ramène instantanément à votre dirigeable. Depuis que la loi impose ce sort à bord des dirigeables, les morts par chute par-dessus bord ont baissé des deux tiers.
+3102|Envoûtement
+3103|Ce sort singulier puise dans la force de caractère du lanceur, plutôt que dans son savoir arcanique, pour rallier d'anciens ennemis à sa cause. #Très étudiée par les mages universitaires, la nature de ce sort reste en partie un mystère, mais sa puissance ne fait aucun doute.
+3104|Tenue élimée
+3105|L'habit fait le moine, et ceux-ci, fabriqués il y a longtemps en Emberia, le rendent resplendissant : ils permettent à leur porteur d'[[Envoûter]] des ennemis plus puissants. #Tout délavés et déchirés qu'ils soient, les fils de chiffre qui parcourent ces robes ouvragées gardent leur pouvoir hypnotique.
+3106|Tenue envoûtante
+3107|Rendus à une partie de leur gloire passée, reteints et recousus, ces vêtements permettent à leur porteur d'[[Envoûter]] des ennemis encore plus puissants. #Ils dégagent désormais encore plus d'autorité et de charisme, plaçant instantanément leur porteur au centre de l'attention.
+3108|Tenue ensorcelante
+3109|La tenue parfaite exige quelques accessoires, et la voici : toute la splendeur emberienne, les robes riches en chiffre rehaussées de quelques touches finales. #Ainsi vêtu, vous êtes d'un intérêt presque irrésistible, et capable d'[[Envoûter]] des ennemis vraiment redoutables.
+3110|Broche hypnotique
+3111|Cela semble n'être qu'un petit nœud de brindilles et de fleurs fanées - jusqu'à ce que vous ne puissiez plus en détacher les yeux, captivé. #Les autres la trouvent tout aussi fascinante, et resteront sous l'effet de votre sort d'[[Envoûtement]] plus longtemps que d'habitude.
+3112|Fausse monstrance
+3113|Cet enchevêtrement pervers de fil d'argent bon marché forme une rune étrange qui emplit les [[Envoûtés]] d'une ferveur et d'une férocité accrues pour leur fausse cause, les poussant à combattre avec une [[Puissance d'attaque]] accrue.
+3114|Scalpel du Vide
+3115|Fabriqués pendant la Guerre des Dieux, quand les armes du Vide manquaient cruellement et que la qualité passait au second plan, ces éclats de métal du Vide fins comme des hosties se brisent après un seul usage. Mais, comme bien des dieux l'ont découvert, un seul usage suffit souvent.
+3116|Cape cosmique
+3117|Une cape sombre, mouchetée d'étoiles, qui enveloppe son porteur d'ombre et le rend plus difficile à repérer. #Tissée du fil de limaces de soie élevées dans des enclos voilés spéciaux, qui ne leur laissent voir que le cosmos tournoyant au-dessus d'elles.
+3118|Clé de la chambre forte emberienne
+3119|Une lourde clé ouvragée, enveloppée d'une note. #La note est griffonnée à la hâte en vieil emberien. Vous parvenez à déchiffrer un seul mot : Royaumes célestes.
+3120|Pioche Temporelle
+3121|L'exploitation minière est, au fond, une forme de voyage dans le temps : on descend dans les strates anciennes de la terre pour les extraire. #Cette curieuse pioche rend simplement le procédé un peu plus direct, permettant d'extraire ce qui était là autrefois, en plus de ce qui y est encore.
+3122|Voiles d'escargot céleste
+3123|Les membres pendants d'un escargot céleste, enchantés de magie chiffrée pour fonctionner indépendamment de leur corps. #Moins rapides que des voiles classiques, ces membres stabilisateurs améliorent la maniabilité de tout vaisseau.
+3124|Coque d'escargot céleste
+3125|Un escargot céleste adulte équipé d'une énorme coque-selle. #Si l'on élève souvent les escargots célestes comme bêtes de somme en raison de leur flottabilité aérienne, rares sont ceux qui atteignent une telle taille. Moins aérodynamique que d'autres coques, un escargot bien dressé se manœuvre pourtant sans peine.
+3126|Cabine d'escargot céleste
+3127|Cette majestueuse coquille a été aménagée en cabine de navire. #Avant même la Déchirure du Monde, la coutume voulait depuis longtemps dans les royaumes célestes qu'on évide les coquilles d'escargots célestes pour s'en servir d'abris.
+3128|Voiles mécaniques
+3129|Ces ingénieuses « voiles » n'en sont en réalité pas du tout. Un moteur chiffré complexe lance un nombre incompréhensible de petits sorts par seconde ; une réaction qui propulse le vaisseau tout en générant une chaleur et une énergie perdue immenses.
+3130|Coque mécanique
+3131|Les coques produites dans le Royaume Mécanique sont équipées de toutes sortes d'appareils supplémentaires utiles pour la direction, l'amarrage, le rangement et ainsi de suite - si vous arrivez à comprendre à quoi servent tous les boutons.
+3132|Cabine mécanique
+3133|Une cabine au singulier design à double hublot en dôme, courant sur les vaisseaux kardovans pendant la Guerre des Dieux. Certains navires du Royaume Mécanique utilisent encore cette disposition aujourd'hui.
+3134|Cabine splendide
+3135|Une cabine vraiment magnifique, qui ferait sûrement l'envie de tout capitaine céleste qui se respecte. #Aménagée selon les dernières tendances décoratives de Riova, ce luxe est sans égal. Elle dispose même de sa propre bibliothèque.
+3136|<<Le visage qui vous scrute à travers une tignasse emmêlée exprime l'incompréhension et la méfiance, puis s'éclaire soudain d'un sourire émerveillé et inattendu, auquel il manque des dents.>>
+3137|Approchez donc. Je ne vais quand même pas tuer le premier interlocuteur que j'ai eu en trente ans.##Laissez-moi vous ((regarder)).
+3138|Vous êtes ((réel)), n'est-ce pas ?##Pas une autre décharge entropique de la [[sphère]] ?
+3139|Eh bien, vous ne seriez certainement pas le premier cas...
+3140|Enfin, vous ((semblez)) réel. Moi aussi, la plupart du temps. Je m'appelle [[Rasmussen]].
+3141|Certains jours - certaines années - je me le demande. Mais supposons que je le sois.##Je m'appelle [[Rasmussen]].
+3142|Ma foi, vous avez l'air plutôt réel. Oui, bienvenue.##Je m'appelle [[Rasmussen]].
+3143|<<Tandis qu'il s'approche, vous voyez que les vêtements de Rasmussen, tout en lambeaux qu'ils sont, étaient autrefois une resplendissante tenue de robes de vieil Emberien : ou plutôt plusieurs, apparemment toutes rapiécées et reprisées ensemble en un unique et bizarre ensemble.>>
+3144|Vous êtes vraiment réel...##J'étais si sûr que nous allions tous nous éteindre avant que quiconque ne revienne.
+3145|Je pensais que nous allions tous nous éteindre avant que quiconque ne revienne.
+3146|Ici, c'est... enfin, ça n'a pas vraiment de nom. C'est juste... là où nous avons échoué.
+3147|Nous, le [[clan Rasmussen]]. Mes ancêtres. Ceux qui ont construit le [[navire]] que vous avez sans doute repéré, juste au-dessus de nous.

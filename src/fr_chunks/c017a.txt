@@ -1,0 +1,115 @@
+3427|Non, je n'ai pas entendu parler de vous.
+3428|<<Il s'étrangle avec sa boisson et crachote.>>##Eh bien, je... je suppose que ((tout le monde)) ne connaît pas les histoires, hein ?
+3429|Le capitaine Basalt ? La honte de la Marine de l'Union...
+3430|Ouais, lui-même.
+3431|Est-ce que ça compte ?
+3432|Le nom ? Je suppose que non. ##Mais si on doit traquer Vela, vous devriez savoir une ou deux choses.
+3433|Un temps, j'ai été le capitaine le plus respecté de la Marine de l'Union. Je recevais mes ordres directement de l'[[Amiral Callose]] - ((le père de Vela.)) ##Et pendant cinq ans, j'ai formé Vela à bord de mon navire.
+3434|Quand Vela a défié son père et s'est enfuie pour devenir mercenaire - je l'ai suivie. J'ai renoncé à mon grade, à mon poste, à mon ((navire)), pour passer mes années à frayer avec des Wikkans et des pirates. La ((honte)) de la Marine de l'Union, qu'ils m'ont surnommé...
+3435|<<Il fixe le fond de son verre.>>##Mais je l'ai gardée ((en vie)). N'était-ce pas ((aussi)) mon devoir ?
+3436|Alors vous avez ((formé)) Vela ?
+3437|Ouais, Vela et... l'Emberienne. Elles avaient été instruites à l'Académie, mais leur père voulait qu'elles suspendent leurs hamacs et fassent leurs nœuds comme de vrais loups de mer.
+3438|Et c'est ce qu'elles ont fait ; à travers blizzards, tempêtes de chiffre et salves de canon. Ces deux sœurs s'épanouissaient, jusqu'au... ##jusqu'au ((massacre de Dyshaan.))
+3439|<<Il passe le pouce sur le bord de son verre.>> Je n'en parlerai pas ici. Pas ici. Mais c'est ce jour-là que Vela a décidé de quitter la marine, et son père. C'est ce jour-là qu'on est devenus mercenaires.
+3440|Alors pourquoi la traquez-vous ?
+3441|Il faut comprendre, j'aime cette fille comme si c'était la mienne. Je l'ai vue passer d'une enfant têtue à une capitaine redoutable, et il fut un temps - quand on naviguait ensemble comme Étoiles Noires - où j'ai cru qu'elle serait peut-être la ((plus grande)) de tous.
+3442|Alors la voir sombrer dans la barbarie et la scélératesse... a été ((dur)). Je ne peux pas tolérer ce qu'elle a fait, ni ce qu'elle ((va faire)). Elle cherche à nous sauver, mais elle risque bien de nous ((condamner)).
+3443|Alors je dois l'arrêter, vous voyez ? Pour son ((propre)) bien.
+3444|Bien, alors comment va-t-on trouver Vela ?
+3445|Hah, c'est à ((moi)) que vous demandez ? Comme je l'ai dit à vos maîtres, je ne peux fournir que des bribes d'informations. Le reste, ce sera à vous.
+3446|Ce que j'ai pour vous, ce sont [[trois noms]]. Les noms d'anciens mercenaires de l'Étoile Noire, qui ont quitté l'équipage de Vela après [[la mutinerie]]. Ensemble, peut-être qu'on pourra la retrouver.
+3447|C'est quoi, cette histoire de mutinerie ?
+3448|Il y a quelques années, Vela a trouvé une carte. Une carte qui menait à quelque chose... d'((impossible)).
+3449|Elle s'en servirait pour faire des royaumes célestes un ((paradis)), disait-elle. Changer le tissu même de la réalité, pour que les gens ne connaissent plus la pauvreté, ni l'injustice - ni même la ((mort.))
+3450|Je suis sûr qu'elle y croyait. Qu'elle y croit ((encore)). Mais beaucoup d'entre nous, les Étoiles Noires, ça nous a fichu une trouille bleue. On ne va pas ((trafiquer)) des choses pareilles - à moins de vouloir mourir en hurlant.
+3451|On a essayé de la convaincre - de lui faire entendre raison. Mais elle nous a quand même emmenés dans les Terres d'En-Bas, dans cette quête insensée... ##Alors on s'est mutinés, et les Étoiles Noires ont versé leur propre sang sur ces navires célestes.
+3452|Au bout du compte, Vela s'est échappée avec ceux qui lui étaient loyaux ; et nous autres, on s'est dispersés pour panser nos plaies. Une sale époque.
+3453|D'accord, parlez-moi de ces mercenaires.
+3454|D'abord, il y a l'[[Emberienne]]. On l'appelle comme ça parce que les gens disent qu'elle est la ((dernière)) des leurs. Évidemment, c'est de la pure fiente de calmar - si elle était emberienne, elle aurait quatre cents ans. J'ai entendu dire qu'elle est quelque part à [[Hallowshire.]]
+3455|Ensuite, il y a la [[Duchesse infinie]], une puissante magicienne du chiffre. Elle est retournée dans sa demeure ancestrale du [[Royaume Infini]] - et comme tous ceux que vous y trouverez, elle est maudite et ne peut jamais vraiment mourir. ##<<Il ricane.>> Ce qui veut dire qu'((elle)), elle a ((vraiment)) des centaines d'années.
+3456|Enfin, il y a [[Caxton Frost]]. Un génie du [[Royaume Mécanique]] ; cet homme pourrait construire un navire céleste avec un sac de ferraille. Aux dernières nouvelles, il était retourné dans sa patrie.
+3457|Et vous êtes sûr qu'ils nous aideront ?
+3458|Si je suis ((sûr)) qu'ils vous suivront vers une mort certaine ? Évidemment que non, idiot ! Ils essaieront sans doute de vous couper la tête.
+3459|Mais si vous voulez trouver Vela, il va falloir ((demander gentiment.))
+3460|Et s'ils ((acceptent)) ?
+3461|Vous avez bien pris la forteresse de Vela, la [[Lumière Aveuglante]] - c'est ça ? J'ai entendu les canons d'ici. ##Je vais vous dire, j'irai là-bas moi-même, après notre petite discussion. Et si vous trouvez l'une de ces Étoiles Noires ? Envoyez-les là-bas aussi.
+3462|<<Il vous fixe d'un regard sombre.>> Et cette ((chose)) que cherche Vela ?
+3463|Elle ne doit pas s'en servir. Personne ne doit ((jamais)) s'en servir. Vous m'entendez ? Si vous avez un peu de bon sens, vous ferez en sorte qu'elle reste ((enterrée)) là-dessous.
+3464|<<Il remue, soudain nerveux.>> Bon. Eh bien, je crois qu'on a fini.
+3465|Puis-je vous demander quelque chose ?
+3466|Et quoi donc ?
+3467|À propos des Étoiles Noires que je cherche...
+3468|Bien. Vous voulez plus d'infos ?
+3469|Parlez-moi encore de l'Emberienne.
+3470|L'Emberienne - c'est comme ça que les gens l'appellent, mais moi je l'ai connue sous le nom d'[[Orlaith]]. Elle est proche de Vela depuis des années, et c'est l'une des rares à pouvoir rivaliser avec elle à l'épée.
+3471|Elle a été parmi les toutes premières Étoiles Noires. Au début, il n'y avait que moi, Vela et Orlaith, à partir sur un sloop branlant. À la fin, Orlaith était capitaine du [[NAVIRE]], et seconde seulement de Vela.
+3472|Elle porte une antique armure emberienne, et à cause de ça, les gens aiment dire qu'((elle)) aussi a quatre cents ans. Évidemment, c'est des balivernes...
+3473|Après la mutinerie, elle est partie de son côté. J'ai entendu murmurer qu'elle a installé son camp quelque part à [[Hallowshire]], mais je ne peux pas vous en dire plus.
+3474|Parlez-moi encore de la Duchesse infinie.
+3475|La [[Duchesse infinie]] - c'est une puissante magicienne du chiffre. Elle est retournée dans sa demeure ancestrale du [[Royaume Infini]] - et comme tous ceux que vous y trouverez, elle est maudite et ne peut jamais vraiment mourir.
+3476|Parlez-moi encore de Caxton Frost.
+3477|Frost se disait « techno-archéologue » - et si vous en riiez, il vous donnait une leçon brutale. C'est pour ça qu'on l'avait surnommé le Professeur.
+3478|Cet homme a toujours été un drôle d'oiseau. Distant, mélancolique. On ne savait jamais vraiment à quoi il pensait. Mais personne n'en savait plus que lui sur les anciennes machines emberiennes - ni sur les modernes, d'ailleurs.
+3479|Pour ce qui est de le trouver... eh bien, il parle comme un snob prétentieux, mais jure comme un charretier. Il ne supporte pas les imbéciles, mais alors pas du tout. Il a [[du mal à marcher]].##Ah, et il a un [[papillon de nuit tatoué]] sur la fesse gauche.
+3480|Bon, d'après la rumeur qui circule chez les Étoiles Noires, Frost est mort. Deux membres d'équipage l'ont vu sauter par-dessus bord une nuit, en plein ciel. Après, ils ont trouvé une lettre. Il s'était rangé du côté de Vela pendant la mutinerie, voyez-vous, et il ne se remettait pas de ce qu'il avait fait.
+3481|Mais moi ? Bah. Je n'y croirai pas tant que je n'aurai pas écrasé mon cigare dans son œil mort et froid. ##Frost a toujours été un patriote dans l'âme. S'il est vivant, il y a de fortes chances qu'il soit retourné au [[Royaume Mécanique]].
+3482|Comment connaissez-vous son tatouage ?
+3483|<<Basalt ricane.>> Je laisse ça à votre imagination, Confesseur.
+3484|Merci pour les renseignements.
+3485|Bon, d'accord.
+3486|À propos de votre passé...
+3487|Hmph, on remue ça, hein ?
+3488|Parlez-moi de votre temps comme capitaine.
+3489|Parlez-moi de la mutinerie de l'Étoile Noire.
+3490|À propos de Vela Callose...
+3491|Quoi, à son sujet ?
+3492|Pourquoi la traquez-vous ?
+3493|Que cherche-t-elle, dans les Terres d'En-Bas ?
+3494|À propos d'autre chose...
+3495|Et quoi donc, maintenant ?
+3496|Bon, c'est tout. J'y vais.
+3497|Bien. Je serai à la [[Lumière Aveuglante]].
+3498|Seulement... quelque chose me dit que vous ne pourrez pas les trouver tout de suite. Appelez ça une intuition.
+3499|D'accord. J'serai là si vous avez besoin de moi.
+3500|Bien entendu. Autre chose ?
+3501|<<Il hoche la tête.>> Confesseur.  ##Qu'est-ce que j'peux faire pour vous ?
+3502|Oh. Et qui ça pourrait bien être ?
+3503|<<Il glousse.>> Vous me prenez pour quel genre d'aubergiste ? J'ai entendu plus d'histoires sur Vela que j'pourrais en raconter...
+3504|Ses mercenaires de l'Étoile Noire ont combattu dans la Mutinerie slevienne, à la Bataille des Mages Pleureurs, et des ((deux côtés)) du soulèvement wikkan de Hawkney. Ils ont pris l'argent des conseillers de Riova comme des villages d'occultistes...
+3505|<<Il s'accoude au comptoir.>>##Et quand les gens se versaient pas le sang les uns des autres, ils allaient piller ; des ruines emberiennes, des sanctuaires wikkans... Et vous connaissez le tombeau du Roi Dynaste Immortel ? C'est ((eux)) qui lui ont volé son visage.
+3506|<<Il se penche si près que vous sentez son haleine.>>##Y en a qui disent que c'est une sainte, qui va réparer les torts de l'Union. D'autres disent que c'est un ((démon)), qui laisse le chaos dans son sillage. Mais vous savez quoi ?
+3507|<<Il tape du doigt sur la table, les yeux écarquillés.>>##Elle est venue ici, une fois. Y a deux ans, elle et un paquet de son équipage. Ils ont viré tout le monde ; ils devaient être une ((cinquantaine)) de ces salopards, à se bourrer comme des poissons-volants.
+3508|Et j'ai vu que c'était pas une sainte. C'était pas un démon. C'était...
+3509|((Une poivrote complètement bourrée.))
+3510|<<Il éclate de rire en essuyant une larme.>> J'l'avais ((bien)) prévenue pour le rhum de typhos. On a fait plus d'argent cette nuit-là que la plupart des semaines, j'crois bien.
+3511|Pas de quoi.
+3512|Je cherche quelqu'un. On l'appelle l'((Emberienne))...
+3513|<<Il fronce les sourcils.>> Ah ouais ? Et qui c'est qui demande ?
+3514|Je suis de l'Inquisition.
+3515|<<Son froncement se crispe davantage.>> Écoutez, l'étranger. Les gens d'ici apprécient pas trop qu'on mentionne... ((ceux-là)).
+3516|D'habitude, quand les toutous de l'Union débarquent, ça va vite et ça va fort. Des verres renversés, des nez cassés - et quelqu'un qu'on traîne dehors en hurlant.
+3517|Et vous avez vraiment pas l'((air)) d'un de leurs agents. Alors j'redemande - ((qui c'est qui demande ?))
+3518|Je suis sérieux. Je suis de l'Inquisition.
+3519|<<Il vous fixe un bon moment.>> Bon. J'dis pas que j'vous crois. Mais...
+3520|Je suis juste curieux de savoir si les histoires sont vraies.
+3521|Hum. Les gens aiment bien jacasser, par ici...
+3522|De temps en temps, depuis un an à peu près, on a une fille dans une énorme armure rouillée qui passe.
+3523|Dès qu'elle ouvre la porte à la volée, tout le monde se tait. P't-être à cause de son regard sombre, ou p't-être à cause de son espadon plus grand ((qu'elle))...
+3524|Ou p't-être à cause des histoires. Vous voyez, les gens disent qu'elle traînait avec l'équipage de Vela - les ((Étoiles Noires)). ##Ils disent qu'elle était capitaine d'un de leurs navires, et qu'elle portait une armure emberienne antique complète...
+3525|Mais les gens disent que c'est pas que l'((armure)) qui est emberienne. Ils disent qu'((elle)) arpente les royaumes célestes depuis la Déchirure du Monde, qu'elle erre depuis ((des centaines d'années...))
+3526|<<Il glousse.>> Mais les gens disent beaucoup de choses, hein ?
+3527|Savez-vous où la trouver ?
+3528|Y en a qui disent qu'elle vit dans un château. D'autres, dans une grotte humide. Mais j'crois pas que quelqu'un soit jamais allé lui ((demander))...
+3529|Mais vous savez quoi ? Elle arrive souvent toute boueuse et sentant l'épinette. Alors j'parierais que c'est quelque part dans la [[forêt à l'ouest...]]
+3530|Bon, gardez ça entre nous, hein ? J'veux pas que cette fille me prenne en grippe...
+3531|Bien sûr. Qu'est-ce que vous voulez ?
+3532|Bon, ce sera tout ?
+3533|Oh ? Eh bien, je peux certainement essayer de vous être utile.
+3534|Ah, mais oui, tout à fait. Elle fait beaucoup parler d'elle en ville ; bien des gens l'ont vue arpenter les rues dans cette armure antique.
+3535|En fait, elle est passée à la boutique il n'y a pas si longtemps. J'ai essayé de savoir où elle s'était procuré cet équipement emberien, mais elle est restée très discrète à ce sujet.
+3536|Savez-vous où je peux la trouver ?
+3537|Eh bien, je lui ai ((bien)) demandé où elle logeait - je dois l'avouer, je suis comme ça, un peu curieux - et elle m'a confié que le luxe de la ville n'était pas à son goût, sans en dire plus.
+3538|Mais après son départ, je l'ai vue par ma fenêtre, qui repartait. Elle s'est enfoncée dans la [[forêt]], à l'[[ouest]] de Hallowshire.
+3539|Bien sûr, vu son intérêt pour tout ce qui est emberien, je parierais qu'elle s'intéresse à cette petite ruine dans la forêt. Celle avec la [[vieille turbine rouillée]], qu'on voit dépasser des arbres...
+3540|Oh, mais je ne devrais vraiment pas vous dire tout ça, n'est-ce pas ? La confidentialité des clients, et tout ça. Gardons ça entre nous, hmm ?
+3541|Merci pour l'information.

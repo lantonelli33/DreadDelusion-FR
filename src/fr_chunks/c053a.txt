@@ -1,0 +1,154 @@
+11239|Je suis désolée, le [[Docteur Pripp]] est extrêmement occupé en ce moment et ne reçoit que sur rendez-vous. Puis-je vous aider pour autre chose ?
+11240|Bien, puis-je vous aider pour autre chose ?
+11241|<<La réceptionniste semble troublée.>> Oh ! Toutes mes excuses, votre honneur. Pourquoi ne pas l'avoir dit plus tôt ?
+11242|Néanmoins, j'ai bien peur de devoir voir une sorte d'ordre du Roi. C'est écrit dans nos lettres patentes, voyez-vous ? ##<<Elle désigne un document d'aspect officiel fièrement affiché au mur.>>
+11243|Bien sûr, votre honneur. J'((aurai)) besoin de voir une sorte d'ordre du Roi. C'est écrit dans nos lettres patentes, voyez-vous ? ##<<Elle désigne un document d'aspect officiel fièrement affiché au mur.>>
+11244|&& <<La réceptionniste semble mal à l'aise.>> Je suis vraiment désolée, votre honneur, mais je n'ai tout simplement pas cette latitude. Si ça ne vous dérange pas d'attendre, je suis sûre que le Docteur Pripp sera ravi de vous aider quand il sera disponible.
+11245|<<Elle se reprend.>> Oh ! Et longue vie au Roi, bien sûr.
+11246|%% <<La réceptionniste vous lance un regard entendu.>> Ah, ((bien sûr)), votre honneur. Le bon docteur est au [[dernier étage]] – je suis sûre qu'il sera ravi de vous aider.
+11247|<<La réceptionniste cligne des yeux tandis que vous vous détournez.>> Pardon, votre ((propre)) moyen d'entrer ? Mais les visiteurs ne sont pas autorisés... ##Euh, excusez-moi. Citoyen ? Où allez-vous ?
+11248|<<La réceptionniste cligne des yeux tandis que vous vous détournez.>> Pardon, votre ((propre)) moyen d'entrer ? Mais les visiteurs ne sont pas autorisés... ##Euh, excusez-moi. Votre honneur ? Où allez-vous ?
+11249|Une plainte ? De qui ? Pardon, qui êtes-vous exactement ?
+11250|&& <<La réceptionniste vous interrompt avec un aplomb rodé.>> ##Laissez-moi vous arrêter là, « inspecteur ». Nous avons une ((procédure)) pour ça. Il me faut un formulaire de plainte signé et tamponné, sinon je ne peux pas vous aider.
+11251|%% <<La réceptionniste cligne des yeux, déstabilisée par votre aura d'assurance bureaucratique inébranlable.>> ##Le BRR ? Qu'est-ce que ça veut dire ? Je n'en ai jamais entendu –
+11252|Je... euh, tout ceci est très irrégulier. Avez-vous une preuve de votre – ?
+11253|Excusez-moi, puis-je revoir ce papi – attendez, qui est Gertrude ?
+11254|<<La réceptionniste semble troublée.>> Pardon, vous avez dit que la ((Guilde des Machinistes)) est impliquée ?
+11255|<<La réceptionniste est maintenant pratiquement en panique.>> ##Oui, oui, d'accord ! Euh, veuillez monter au [[dernier étage]]. Le Docteur Pripp va vous recevoir immédiatement.
+11256|Veuillez monter au [[dernier étage]]. Le Docteur Pripp va vous recevoir immédiatement.
+11257|Euh... pour moi-même ?
+11258|Pour moi-même.
+11259|Pour quelqu'un d'autre.
+11260|En fait, je m'en allais.
+11261|Combien dure un mois standard Mécanique, déjà ?
+11262|Pardon, de quoi parlons-nous exactement ?
+11263|Laissez tomber. Je dois voir le Docteur Pripp.
+11264|Pourriez-vous me réexpliquer comment ça marche ?
+11265|Je vais y réfléchir et je vous dirai.
+11266|Où avez-vous dit que je trouverais le Docteur Pripp ?
+11267|Je dois parler au Docteur Pripp.
+11268|En fait, j'((aimerais)) parler de devenir travailleur.
+11269|Merci, ce sera tout.
+11270|Je ne suis pas ici pour parler de devenir travailleur.
+11271|Écoutez, faites comme si j'étais un enfant. Qu'((est-ce)) que cet endroit ?
+11272|En fait, je suis ici pour voir le Docteur Pripp.
+11273|Pas d'échantillons pour moi pour l'instant, merci.
+11274|Madame, j'ai bien peur qu'il y ait eu une plainte. Je dois voir Pripp en personne.
+11275|<<[Montrer l'insigne de Machiniste]>> Conduisez-moi à Pripp, ou le Roi en entendra parler.
+11276|Laissez tomber. Je trouverai mon propre moyen d'entrer.
+11277|@@ Je suis ici pour une affaire très ((délicate)). Mieux vaut pour tout le monde que ça reste hors des registres, non ?
+11278|@@ Je suis du BRR, madame. Je ne suis pas libre de nommer le plaignant, mais nous avons le devoir de prendre ça au sérieux.
+11279|Le Bureau de Régulation des Rêves, madame. Nous sommes une branche du bureau du Facteur Royal – enfin, techniquement nous faisons partie de la Milice, mais est-ce que j'ai l'air de savoir manier une épée ? Bref –
+11280|<<[Agiter un bout de papier trop vite pour qu'elle puisse l'examiner]>> Absolument, madame. Alors, ce matin le Facteur me dit qu'il faut que je parle à Pripp et seulement à Pripp. « Gertrude », que je lui dis –
+11281|« Gertrude », que je lui dis – c'est son nom, voyez-vous, mais elle est très discrète là-dessus alors ne le répétez pas – « Gertrude, ils vont pas me laisser le voir. » Et elle me dit : « Et alors ? Dans ce cas on refile ça à la Guilde et c'est plus notre problème – »
+11282|Possible, madame. Voyez-vous, d'abord ça passe par notre bureau, et si on n'avance pas, on pétitionne le Roi. Puis le Roi envoie la Milice et ouille, quel gâchis font ces gars-là ! Alors je lui dis : « Gertrude – »
+11283|Dans un éclair de lumière aveuglant, l'ange est arraché à l'existence. Un instant, vous le voyez basculer dans la folie fractale du Vide, juste avant que la déchirure de la réalité ne se referme d'un coup sec.
+11284|Le Berceau tangue autour de vous. Privé de sa source d'énergie, il commence à retomber vers les Terres d'En-Bas.
+11285|C'est uniquement grâce au pilotage agile de Jack Basalt que vous êtes tiré de l'épave. Vous regardez sa carcasse de métal tomber sous les nuages, emportant ce qui reste de Vela et de ses anciens camarades.
+11286|C'est uniquement grâce au pilotage agile de Jack Basalt que vous êtes tiré de l'épave. Ignorant ses protestations frénétiques, vous poussez aussi Vela à bord – et tous trois, vous regardez le Berceau tomber sous les nuages.
+11287|Vous restez silencieux pendant le voyage du retour, ne pensant qu'à Orlaith, à la Duchesse et à Caxton Frost, pour qui le Berceau sera à jamais un tombeau.
+11288|Dans les années qui suivent, vous gravissez les échelons de l'Inquisition, semant la peur partout où vos bottes se posent.
+11289|Votre nom acquiert bientôt une réputation redoutable, murmuré avec crainte et révérence à travers toute l'Union Apostatique.
+11290|Votre pénitence accomplie, vous êtes libéré de l'Inquisition. Vos démêlés ultérieurs avec l'autorité vous amènent à rejoindre les mercenaires mêmes que vous combattiez autrefois – les Étoiles Noires.
+11291|Vous ne tardez pas à gagner respect, infamie et même commandement, comme Vela avant vous. ##Certains vous traitent de tyran ; d'autres, de libérateur. Mais une chose est sûre : dans tous les Royaumes célestes, votre nom est connu.
+11292|Votre pénitence accomplie, vous êtes libéré de l'Inquisition. Enfin libre, vous partez seul, sans vous soucier d'où le vent vous mène.
+11293|Dans les années qui suivent, on raconte à travers les Royaumes célestes l'histoire d'un vagabond solitaire dont la seule présence semble déclencher d'étranges événements.
+11294|Jack Basalt se retire du mercenariat et passe le reste de ses jours à errer de taverne en taverne, divaguant ivre sur ses exploits passés.
+11295|Avec le temps, les noms de ses anciens camarades sont oubliés, et on ne voit plus en lui qu'un vieux fou de plus.
+11296|Frost n'épouse jamais son amant, Sammol. Il reste un traître aux yeux de sa patrie.
+11297|La Duchesse, déchiquetée et dispersée aux quatre vents, trouve une étrange paix nouvelle en tant que témoin fragmenté de la vie secrète des Terres d'En-Bas.
+11298|L'armure de l'Emberienne repose, sans rouiller, à la base du monde, tandis que sa chair retourne à la terre.
+11299|Leur sacrifice est gravé sur l'obélisque commémoratif d'un noir de jais qui se dresse dans les jardins de la Citadelle du Doute, à Riova.
+11300|Et Vela ? Elle ne vit plus que dans les livres d'histoire, et dans de méchantes comptines pour effrayer les enfants.
+11301|Et Vela ? Vous avez échangé peu de mots pendant votre fuite. Le lendemain, elle était partie, et personne ne l'a revue ni n'a eu de ses nouvelles depuis.
+11302|L'ange vous fait signe. Tandis que vous basculez dans son esprit, votre conscience se tord, se tend et éclate, se répandant dans l'univers.
+11303|Vous le voyez maintenant, pour la première fois. Une tapisserie de mots, de lignes et de vers s'enfile dans chaque recoin de l'existence. De quelques torsions de votre langue, vous pourriez tout changer.
+11304|Et vous le faites.
+11305|Vos mots résonnent à travers la réalité. Quelques paroles renversent le caractère définitif de la mort et la linéarité glacée de l'existence mortelle. D'une autre phrase, vous accordez à chaque personne la plus infime goutte de votre nouveau pouvoir.
+11306|Partout dans les Royaumes célestes, chacun – du noble au miséreux – ressent un afflux de compréhension supérieur à celui de n'importe quel sorcier chiffreur.
+11307|Les morts de longue date, silencieux depuis des siècles ou plus, découvrent qu'il leur suffit d'ouvrir les yeux et de respirer.
+11308|Parmi eux se trouvent vos compagnons. Basalt, Orlaith, Frost et la Duchesse se tiennent sur le rivage, assistant à votre ascension vers quelque chose au-delà de la divinité.
+11309|Et ici, dans les Îles Oniriques, vous concevez une cité resplendissante pour veiller sur cette nouvelle ère.
+11310|Vous comprenez qu'avec ses nouveaux dons, l'humanité se tordra et se débattra comme des nouveau-nés. Sans votre main pour la guider, le chaos pourrait engloutir le monde.
+11311|Alors vous nommez cette cité le Paradis ; où des tours de guet chiffrées veillent sans ciller, et où des légions de gardiens angéliques se tiennent toujours prêtes à protéger ce que vous avez bâti.
+11312|Et ici, dans les Îles Oniriques, vous plantez la graine d'une nouvelle cité qui grandira en cette ère de possibilités infinies.
+11313|Vous nommez cette cité le Paradis, pour qu'elle soit un carrefour de changement et de croissance, sous votre regard toujours présent.
+11314|Bien que vous refusiez de vous abaisser au niveau de l'Inquisition en l'effaçant simplement de l'existence, votre cité de dissidents et d'hérétiques devient un désaveu tapageur de tout ce qu'elle représente, et un catalyseur de transformation à travers les Royaumes célestes.
+11315|Et ici, dans les Îles Oniriques, vous vous enfermez dans une matrice chiffrée. Une cité ne tarde pas à se propager autour de vous, mais vous n'y prêtez aucune attention.
+11316|Vous laissez le nouveau monde des possibles s'épanouir comme des pétales, en intervenant le moins possible. Des chemins s'étendent devant, vers des lieux ensoleillés comme obscurs, et même votre nouvelle vision ne peut voir lequel l'humanité choisira.
+11317|Jack Basalt se retire du mercenariat, dérivant à travers les Royaumes célestes dans un vieux bateau branlant. On l'aperçoit parfois dans un port ou un autre, captivant les enfants avec des histoires de cape et d'épée qui semblent trop extravagantes pour être vraies.
+11318|Frost épouse son amant, Sammol ; et ils élèvent leurs enfants en leur racontant des aventures dans les cieux, sur une petite île tranquille aux confins des Royaumes célestes.
+11319|La Duchesse, sa jeunesse retrouvée, entreprend un voyage pour retrouver sa fille – qui la mène dans les Terres d'En-Bas. Dans un bosquet d'arbres nouvellement en fleurs, elle voit enfin ce sourire radieux.
+11320|Et l'Emberienne dépose enfin son armure, laissant le fardeau de ses ancêtres quitter enfin ses épaules.
+11321|Et Vela ? Vous n'avez jamais pu déceler sa force vitale dans les pulsations de la réalité. Il semble qu'au bout du compte, elle n'ait pas eu la volonté d'embrasser son propre rêve.
+11322|Et Vela ? La dernière fois que vous avez posé les yeux sur elle, elle étreignait sa sœur, les larmes aux yeux toutes les deux.
+11323|Grâce à votre aide, l'Union Apostatique parvient à purger les cercles wikkans de chaque recoin de Hallowshire.
+11324|La région connaît une nouvelle ère de stabilité et d'ordre, mais malgré de nombreux appels à l'aide adressés au continent de l'Union, la famine se prolonge plusieurs années.
+11325|Avec votre statut d'agent de l'Inquisition, vous supervisez personnellement ce processus, et ce sont vos efforts qui font que les dieux de cette région deviennent de simples légendes.
+11326|Sous votre commandement, les Étoiles Noires deviennent une épine persistante dans le pied de l'Union, cultivant un réseau criminel impitoyable sous son nez.
+11327|Avec le temps, l'Union Apostatique parvient à arracher le contrôle de Hallowshire aux cercles wikkans.
+11328|Grâce à votre aide, Paeguth et les cercles wikkans chassent l'Union Apostatique de Hallowshire.
+11329|Des rumeurs se répandent sur de terribles afflictions qui tordent et déforment la population de la région, mais une chose est sûre : leurs récoltes sont abondantes et leurs ventres toujours pleins.
+11330|En tant que membre de l'Inquisition, vous en venez à regretter vos actes passés ; Hallowshire est considérée comme le plus grand échec de l'organisation.
+11331|Sous votre direction des Étoiles Noires, le culte de Paeguth devient un client régulier ; et vos mercenaires passent bien des nuits folles et délirantes dans les rues jonchées de spores de Hallow.
+11332|Grâce à votre aide, l'Union Apostatique parvient à se maintenir au pouvoir à Hallowshire, malgré la transition chaotique vers cette nouvelle réalité.
+11333|Tandis que la région se transforme en un pays des merveilles surréaliste et changeant, l'Union parvient à en tempérer les excès tout en assurant un semblant d'ordre et de normalité.
+11334|Elle est aidée par votre œil toujours vigilant, car quand les événements menacent de dégénérer en tumulte, les gardiens du Paradis réagissent vite et à fond.
+11335|Bien que vous tentiez d'encourager une répartition plus égalitaire du pouvoir, l'Union se montre tenace.
+11336|Grâce à votre aide, Paeguth devient la puissance dominante à Hallowshire, présidant à la transformation de la région en un royaume de fécondité anarchique.
+11337|Avec le temps, les gens d'ici se défont de leur peau mortelle et prennent une profusion de formes extravagantes, captivés par leurs propres rituels décadents et singuliers.
+11338|Depuis votre siège au Paradis, vous observez ce chaos débridé d'un œil méfiant, et intervenez régulièrement pour écraser les éléments qui menacent le bien commun.
+11339|Bien que tous soient égaux au Paradis, vous ne pouvez vous empêcher de favoriser ces nouveaux citoyens, les présentant comme de brillants exemples de cette ère nouvelle.
+11340|Profitant de cette nouvelle réalité, Paeguth devient la puissance dominante à Hallowshire, présidant à la transformation de la région en un royaume de fécondité anarchique.
+11341|Dans le Royaume Infini, vos manigances permettent à l'Emmuré de vaincre la Reine d'Argent et son conseil.
+11342|Le royaume tout entier est bientôt déchiré par des magies violentes, alimentées par les agonies et les rancœurs de ses habitants.
+11343|Sur les quelques petites îles qui restent, une poignée d'Infinis survivants s'accrochent à une existence misérable, avec pour seul réconfort l'espoir que leurs frères ont trouvé une forme de paix.
+11344|L'Emmuré, pourrissant sous le Sépulcre, finit par détrôner la Reine d'Argent et son conseil.
+11345|Après avoir pris le contrôle de Hallowshire, l'Union Apostatique ferme ses frontières aux réfugiés Infinis. Ceux qui parviennent encore à traverser sont traités avec mépris et dérision.
+11346|Paeguth regarde ces survivants avec pitié, offrant à beaucoup une place dans la Hallowshire nouvellement libérée.
+11347|Certains Infinis trouvent même leur misère soulagée par les effets transformateurs de la magie wikkane.
+11348|En apaisant la rage de l'Emmuré, vous avez assuré que la Reine d'Argent régnera sur le Royaume Infini pour bien des siècles encore, tandis que ses sujets reposent en sécurité dans la pénombre paisible de leurs mausolées.
+11349|Et en aidant la Pénitente Thaw dans son dilemme de la chair consciente, les Infinis parviennent à rester autosuffisants. Ils continuent de se repaître d'une viande qui est (pour autant qu'on sache) dépourvue d'esprit propre.
+11350|Les relations avec l'Union Apostatique continuent de s'améliorer, et avec le temps les deux voisins sont connus comme des alliés solides et fidèles, unis dans leur absence de dieux.
+11351|Avec Paeguth aux commandes de Hallowshire, les deux voisins forment une alliance insolite, ouvrant la voie à des mystères et magies arcaniques au grand dam de l'Union Apostatique.
+11352|Mais bientôt, il devient évident que les fermes de chair des Infinis ne sont pas une source de subsistance viable. Le seigneur Rhydder parvient à convaincre les Infinis de reprendre les Croisades des Cadavres, et les Infinis se repaissent à nouveau de chair mortelle.
+11353|L'Union Apostatique riposte par une déclaration de guerre, et tout le courroux de la Marine de l'Union s'abat sur le Sépulcre, qui est rasé.
+11354|Pourtant, les Infinis se montrent tenaces, et pendant de nombreuses années les mortels des Royaumes célestes vivent dans la crainte des Corsaires Cadavres.
+11355|Hallowshire, riche en chair grâce au nouveau règne de Paeguth, devient un terrain de chasse favori des Infinis. Ce conflit embrase les Îles Oniriques pendant de nombreuses années.
+11356|Sa présence amplifie les agonies et les rancœurs de l'île. En cette nouvelle ère de puissance magique, leur malaise finit par consumer la région – jusqu'au jour où le Royaume Infini disparaît tout simplement, sans prévenir ni cérémonie.
+11357|Dans la Hallowshire voisine, les gens ordinaires de l'Union Apostatique remarquent à peine cet étrange événement ; et ceux qui le remarquent n'arrivent pas vraiment à se rappeler ce qu'il y avait sur ces îles.
+11358|Avec le temps, très peu mentionnent les Infinis, et les érudits qui cherchent des réponses dans leurs bibliothèques tombent souvent sur des pages étrangement blanches.
+11359|Dans la Hallowshire voisine, les gens du nouveau domaine de Paeguth remarquent à peine cet étrange événement ; et ceux qui le remarquent n'arrivent pas vraiment à se rappeler ce qu'il y avait sur ces îles.
+11360|Certains prêtres wikkans essaient même d'interroger leurs dieux, mais la réponse est toujours la même : l'antique royaume de Verdant a été détruit il y a longtemps, sans laisser la moindre trace.
+11361|Dans le Royaume Infini, la présence de l'Emmuré amplifie les agonies et les rancœurs de l'île.
+11362|En cette nouvelle ère de puissance magique, leur malaise finit par consumer la région – jusqu'au jour où le Royaume Infini disparaît tout simplement, sans prévenir ni cérémonie.
+11363|En apaisant la rage de l'Emmuré, vous avez permis à la Reine d'Argent de mener son peuple dans cette ère des possibles avec un espoir renouvelé.
+11364|Et de fait, les habitants du Royaume Infini trouvent bientôt leur peau un peu plus lisse, leur gorge un peu moins rauque. Certains remarquent même de jeunes pousses parmi les arbres morts.
+11365|Les relations avec Hallowshire s'améliorent considérablement, car les gens ordinaires de l'Union Apostatique semblent nourrir moins de préjugés envers ceux qui ont du sang aux joues.
+11366|Avec le temps, le Royaume de Verdant, ainsi rebaptisé, et l'Union voisine sont connus comme des alliés solides, partageant commerce et culture.
+11367|Avec le temps, le royaume est connu sous le nom de Royaume de Verdant, et considéré dans tous les Royaumes célestes comme un lieu de beauté et de paix.
+11368|Ironie du sort, ce sont maintenant les habitants de Verdant qui observent leurs voisins avec curiosité et dégoût ; car les pratiques bizarres de la Hallowshire de Paeguth leur semblent abominables.
+11369|Le plan de réforme d'Aphra ayant échoué, et sans le pouvoir de l'Ange sur lequel s'appuyer, le Royaume Mécanique s'effondre bientôt et est englouti par la Corruption.
+11370|Comme Aphra l'avait prédit, il reste inhabitable pendant des siècles : une terre de cauchemars, souvent citée dans les comptines d'avertissement et visitée seulement par les chasseurs de trésors les plus courageux.
+11371|Sans le pouvoir de l'Ange sur lequel s'appuyer, et sans plan de réforme viable, le Royaume Mécanique s'effondre bientôt et est englouti par la Corruption.
+11372|Il reste inhabitable pendant des siècles : une terre de cauchemars, souvent citée dans les comptines d'avertissement et visitée seulement par les chasseurs de trésors les plus courageux.
+11373|Après qu'une flambée de Corruption à Hallowshire a été réprimée à grand prix, la Marine de l'Union attache des voiles gigantesques à l'île et la lâche sur les alizés. Pendant des générations, elle dérive de façon imprévisible à travers les Royaumes célestes, semant la terreur sur son passage.
+11374|Le culte de Paeguth semble étrangement imperturbable face à l'horreur à sa porte, et on murmure même qu'il y aurait une « diplomatie » avec les Corrompus – bien que peu croient une telle chose possible.
+11375|Grâce à votre aide, le Roi Mécanique retrouve la raison, et l'amnésie de ses citoyens recule. Après quelques remous, les réformistes d'Aphra prennent les commandes et démantèlent l'ancien État policier, présidant à un optimisme naissant tandis que les gens explorent leur nouvelle liberté de changer.
+11376|Dans les années qui suivent, il devient de plus en plus difficile pour les étrangers de comprendre le Royaume. Le monarque et ses sujets se remodèlent sans cesse les uns les autres en boucles de rétroaction toujours plus étranges, tandis que les critiques affirment que la population a renoncé à son humanité. Pourtant, les résultats technologiques – et les indicateurs de bonheur – parlent d'eux-mêmes.
+11377|Grâce à votre aide, le Roi Mécanique meurt sans héritier, et ses courtisans sont violemment renversés. Bien que de nombreux citoyens périssent durant ce premier hiver brutal, cette fois un printemps naturel lui succède – accompagné d'un sentiment de solidarité mutuelle qui s'épanouit.
+11378|La direction des Saboteurs veille à ce que les gens affrontent la crise ensemble, et bientôt les vieilles chansons – toutes les vieilles chansons – reviennent dans les salons de thé et les temples. Cela crée aussi un refuge pour les escrocs et les trafiquants du marché noir, qui deviennent vite indispensables à la société.
+11379|En réponse, l'Union fait venir des troupes de Hallowshire et occupe l'île, annonçant son intention de rétablir l'ordre. Une longue lutte de résistance s'achève par la proclamation de la Nouvelle Kardova, république nomade, flibustière et turbulente.
+11380|De nombreuses vies sont sauvées par l'aide généreuse de la Hallowshire wikkane, dont les cultistes flairent une occasion de répandre l'évangile de Paeguth. La religion redevient un point de tension dans l'ancien Royaume, les apostats locaux recevant un soutien secret de l'Union.
+11381|Le Royaume Mécanique est sur le point de s'effondrer quand le pouvoir de l'Ange se propage à travers le cosmos, sauvant le Roi de ses propres erreurs et l'investissant d'un nouveau pouvoir insondable.
+11382|Ayant déjoué la tentative de réforme d'Aphra, Sunil et sa vieille garde sont libres de réécrire la réalité à leur guise, créant une petite dictature parfaite où la dissidence est littéralement inimaginable.
+11383|Les voix réformistes étant dispersées et désorganisées, les courtisans du Roi sont libres de réécrire la réalité à leur guise, créant une petite dictature parfaite où la dissidence est littéralement inimaginable.
+11384|Dans le Royaume Mécanique, le pouvoir de l'Ange propulse les réformes d'Aphra au-delà de ses rêves les plus fous. Après une période de chaos total, le Royaume rebaptisé Nouvelle Kardova devient un phare d'ingéniosité radicale, où tout est possible et où les gens ordinaires se réinventent sept fois avant le petit-déjeuner.
+11385|La société kardovienne devient vite incompréhensible pour tous les étrangers, sauf les plus ouverts d'esprit, répandant des machines folles et des anomalies persistantes de la réalité à travers les Royaumes célestes. Les anciens avertissent que ceux qui y émigrent perdront leur humanité même ; mais pour un nombre surprenant de gens, c'est justement l'attrait.
+11386|Le Roi Mécanique est à l'agonie quand le pouvoir de l'Ange le traverse, perturbant le sort de Reza et transformant l'arrêt ordonné en une dévastatrice Déchirure du Monde miniature. Grâce au sacrifice héroïque des Saboteurs, la majeure partie de la population s'échappe.
+11387|Les survivants découvrent qu'ils ont reçu des pouvoirs extraordinaires – mais au prix de perturber le tissu de la réalité partout où ils vont. Alors ils errent à travers les Royaumes célestes en nomades, parfois accueillis, parfois rejetés, portant la nouvelle Kardova dans leur cœur et dans les chansons qu'ils transmettent à leurs enfants.
+11388|Alors ils errent à travers les Royaumes célestes en nomades, parfois accueillis, parfois rejetés, portant la nouvelle Kardova dans leur cœur et dans les chansons qu'ils transmettent à leurs enfants.
+11389|La Grande Confesseuse passe le reste de ses jours dans une cellule de l'Inquisition, où ses dernières forces s'épuisent.
+11390|La Grande Confesseuse n'est pas témoin de cette ère nouvelle, car bien qu'un nouveau pouvoir s'éveille en elle, elle ne voit aucune raison de quitter la pénombre humide de sa prison.
+11391|Après l'Incident du Berceau, l'ingéniosité de la Grande Confesseuse est enfin reconnue. Avec le temps, elle s'élève jusqu'au sommet de l'Inquisition, devenant Grande Inquisitrice.
+11392|Dans cette ère nouvelle, le corps de la Grande Confesseuse est guéri ; et elle sort de son cercueil en redevenant Caer.

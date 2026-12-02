@@ -1,0 +1,76 @@
+3148|Oh, ça va faire quarante ans, depuis la mort de mes parents. Je crois que c'est ça, du moins ; c'est un peu dur de tenir le compte.##Nous sommes ici - la famille, je veux dire - depuis... eh bien, depuis toujours, en somme. Bien avant ma naissance.
+3149|Vous savez ! Vous êtes au courant ! Le savoir perdure encore. Oui. Oui, vraiment.
+3150|Je devrais vous demander comment vous m'avez trouvé, j'imagine, mais j'ai tellement de questions plus intéressantes ! Tant de choses que j'ai entendues sur le monde de là-bas...##Mon grand-père me disait que vous viviez tous dans des champignons géants : ça ne sent pas un peu mauvais ? Avez-vous encore des serpents ? J'ai toujours voulu un serpent de compagnie.
+3151|Mais où sont mes manières ? Pardonnez-moi, ça fait trente ans que je n'en ai pas eu besoin. Mes questions peuvent attendre : vous devez en avoir pour ((moi)).
+3152|J'essayais de vous expliquer, non ? C'est... c'était... c'est notre foyer. Ce n'était pas prévu. Mais les Rasmussen, nous...
+3153|Avec plaisir ! Bon, alors. Mon arrière-arrière-arrière-arrière-arrière-arrière-arrière-arrière-grand-mère était ingénieure. D'un talent inouï.##Jeune, elle s'est convaincue qu'un terrible cataclysme approchait, et elle a construit un navire pour nous emmener loin, un nouveau moteur capable de distancer la destruction.
+3154|Ça... ça a presque marché. Nous nous sommes échappés. Mais si le moteur était une merveille, quelque chose a cloché avec la direction, et au lieu d'aller bien loin, le navire a sombré, s'est écrasé, ici.
+3155|Mes ancêtres ont récupéré des pièces du navire, l'ont démonté puis remonté, et se sont servis du [[moteur]] pour se protéger plutôt que pour se propulser.##Il grillait tout gros navire qui s'approchait, et au bout d'un moment, plus personne n'a essayé. Sans doute que les gens ont pris peur. Jusqu'à... enfin. Jusqu'à maintenant.
+3156|Et nous sommes donc restés ici depuis. Rien que nous. Et maintenant... maintenant je suis le seul, le tout dernier.##Le dernier Rasmussen.
+3157|J'espérais... que quelqu'un viendrait, tant que je pourrais encore lui parler.##Mais j'imagine que vous voulez en savoir plus sur le moteur.
+3158|Ah, d'accord. Oui, je suppose que... je suppose qu'il fallait s'y attendre.
+3159|Le moteur était - est - révolutionnaire. Il fonctionne toujours, vous savez. Je suis le seul à l'entretenir maintenant. Mais je ne sais plus trop ((pourquoi)) je l'entretiens.
+3160|En tout cas, le moteur marche. Il est là-haut, dans l'[[épave]] du navire, mais sans rien à faire, il produit simplement de plus en plus d'énergie.##Mais vous pourriez l'[[enlever]], si vous le vouliez. C'est pour ça que vous êtes venu, non ?
+3161|Ne vous en faites pas. Je sais que vous n'êtes pas venu juste pour m'écouter.
+3162|La [[sphère]] est là-haut, mais vous ne pourrez pas l'atteindre comme ça. Elle dégage trop d'énergie pour qu'on s'en approche.##Mais il existe un moyen de la couper - deux [[interrupteurs]], ailleurs sur l'île, séparés l'un de l'autre. Des sécurités.
+3163|Si vous parvenez à les actionner tous les deux, la [[sphère]] se déconnectera.##Vous pourrez la sortir, la déplacer.
+3164|Je... oui. Allez-y. Seulement... revenez une dernière fois, voulez-vous ? Avant de partir ?
+3165|Quoi, vous croyez que je vais vous en empêcher ? Vous croyez que je pourrais seulement essayer ?
+3166|Et de toute façon, à quoi sert-elle ici, maintenant ? À me protéger ? De quoi ?
+3167|Et quand je ne serai plus là, elle ne protégera plus rien du tout.##Non. Bien mieux qu'elle retrouve sa fonction d'origine.
+3168|Eh bien alors, vous savez déjà ce que vous faites ! Si vous trouvez l'autre, l'affaire est dans le sac.
+3169|<<Il sourit, un peu tristement.>> ## Je m'en doutais. Pardonnez à un vieil homme son petit plaisir de converser, voulez-vous ? Je voulais juste entendre une autre voix un moment.
+3170|Vous pouvez y aller maintenant, monter dans le navire. La sphère est là-haut.
+3171|Oh, vous revoilà. Je n'ai pas l'habitude de toute cette conversation, vous savez. Je l'ai déjà dit ? Ah oui ? Ça prouve bien ce que je dis.##De quoi aviez-vous besoin ?
+3172|Avec plaisir ! Avec plaisir. J'ai eu le temps de m'entraîner, on pourrait dire.##Bon, alors. La famille Rasmussen. Famille, clan, entreprise, appelez ça comme vous voudrez, ils étaient tout ça à la fois : une lignée d'ingénieurs et de constructeurs de navires.
+3173|Mon arrière-arrière-arrière-arrière-arrière-arrière-arrière-arrière-grand-mère était une ingénieure particulièrement douée.##On dit qu'elle voyait des machines en rêve : des machines, et d'autres choses aussi.
+3174|Jeune, elle a vu quelque chose arriver dans ces rêves, quelque chose d'effroyable. [[L'Éclatement]], comme on l'a toujours appelé.##Elle a vu venir une terrible destruction, alors elle a pris ses plans les plus avancés, ceux qui devaient placer les Rasmussen loin devant leurs concurrents une fois pour toutes, et elle en a fait à la place le plan d'un vaisseau d'évasion.
+3175|Ça... ça a presque marché. Ça a marché. Nous nous sommes échappés, nous avons survécu. Les Rasmussen se sont construit un moteur, et une arche autour, et ils ont décollé juste à temps, toute la famille.##Mais - c'est du moins ce que racontait mon grand-père, même si on n'a jamais trop aimé parler de ce qui s'était passé - si le moteur était une merveille, quelque chose a cloché avec la direction.
+3176|Au lieu d'aller bien loin, le navire a sombré, s'est écrasé, ici. Assez loin pour échapper à l'Éclatement... et assez loin pour ne jamais rejoindre le monde.
+3177|Mes ancêtres se doutaient que quelque chose avait survécu dans le reste du monde. Nous voyions parfois des navires, mais rien ne s'approchait, et nous n'avions aucun moyen de repartir, et avec le temps... avec le temps, c'est devenu ce qu'ils préféraient.
+3178|Oui. Me voilà toujours.
+3179|Nous - ils, mes ancêtres, pardonnez-moi, ils me semblent toujours si... présents. Ils ont récupéré des pièces du navire, l'ont démonté puis remonté, et se sont servis du moteur pour se protéger plutôt que pour se propulser.##Avec le temps, nous en sommes venus à redouter l'idée que quelqu'un s'approche, mais personne n'est jamais venu. Jusqu'à... enfin. Jusqu'à maintenant.
+3180|Et nous sommes donc restés ici depuis. Rien que nous.##Ce grand-père dont je viens de parler... c'était le seul que j'avais. Je crois que la plupart des gens en ont plus. Et maintenant... maintenant je suis le seul, le tout dernier. Le dernier Rasmussen.
+3181|J'espérais... que quelqu'un viendrait, tant que je pourrais encore lui parler. Merci de m'avoir laissé raconter mon histoire.
+3182|Le [[moteur]] est - était - révolutionnaire. Son cœur est ce que nous appelions la [[Sphère de Rasmussen]].##C'est une sorte de puits de récursion énergétique : il reconditionne l'entropie naturelle d'un moteur ordinaire en... eh bien, en davantage d'énergie. Ne me demandez pas comment.
+3183|Mes grands-parents prétendaient comprendre : à l'époque de mes parents, plus personne n'en était sûr.##Je n'y suis pas monté depuis des années, mais ils m'ont appris à manier toutes les commandes, même si je serais bien incapable de vous dire comment ça marche.
+3184|Mais vous pourriez l'enlever, si vous le vouliez. C'est pour ça que vous êtes venu, non ? Ne vous en faites pas. Je sais que vous n'êtes pas venu m'écouter.##La sphère est là-haut, dans l'épave, mais vous ne pourrez pas l'atteindre comme ça. Elle dégage trop d'énergie.
+3185|Il existe un moyen de la couper - deux interrupteurs, ailleurs sur l'île, séparés l'un de l'autre. Des sécurités. Si vous parvenez à les actionner tous les deux, la sphère se déconnectera. L'énergie sera toujours là, mais vous pourrez la sortir, la déplacer.
+3186|C'est fait. Inutile de me le dire, je le sens. Ou plutôt je ne le sens plus, je ne sens plus l'énergie.##Hm. Bien joué. Cette fichue chose est restée au même endroit pendant des siècles.
+3187|Il est temps qu'elle vole de nouveau. Temps qu'elle fasse ce pour quoi les Rasmussen l'ont conçue.
+3188|Ah, et qu'est-ce que je ferais, alors ? Il n'y a rien pour moi là-bas. J'espérais vivre assez longtemps pour que quelqu'un vienne m'adresser quelques mots gentils, et c'est arrivé. Ça me suffit.##Laissez-moi ici, et je rejoindrai bien assez tôt mes ancêtres. Allez. Faites-en bon usage.
+3189|Adieu, alors. Volez vite. Souvenez-vous des Rasmussen.
+3190|Qui est là ? Qui c'est ? J'ai senti... je ne sens... plus rien. C'est parti.
+3191|Vous l'avez ? La [[Sphère de Rasmussen]]. L'œuvre de mes ancêtres ?
+3192|Ah, à quoi bon tout expliquer. Vous l'avez maintenant, et sans mon aide. Vous n'avez pas besoin d'un vieux qui radote.##Allez, partez.
+3193|Besoin d'autre chose ?
+3194|C'est... la première fois qu'on m'accuse de ça.
+3195|Je suis réel. Et vous ?
+3196|<<Approcher sans rien dire.>>
+3197|Qui donc est en train de s'éteindre ?
+3198|Quel est cet endroit ?
+3199|Vous êtes ici seul depuis combien de temps, au juste ?
+3200|Je cherche... un moteur ? Une sphère, m'a-t-on dit ?
+3201|Désolé, je ne comprends pas. Il va falloir m'expliquer.
+3202|Laissez tomber tout ça. Parlez-moi du moteur.
+3203|Bien. J'y vais, alors.
+3204|Ça ne vous dérange vraiment pas que je l'enlève ? Que va-t-il vous arriver ?
+3205|Je crois que j'ai déjà actionné l'un de ces interrupteurs.
+3206|Je les ai déjà trouvés : ils sont tous les deux coupés.
+3207|Reparlez-moi de votre famille, les Rasmussen.
+3208|Je vois. Et vous voilà toujours ici.
+3209|Continuez...
+3210|Reparlez-moi de la sphère.
+3211|Je peux vous emmener, vous faire quitter cette île.
+3212|J'en ferai bon usage.
+3213|<<Un grand [[interrupteur]], semblable à un disjoncteur, est encastré dans une console devant vous.>>##<<L'ensemble, comme la cabane qui l'entoure, semble avoir été assemblé à partir d'un assortiment hétéroclite, quoique impressionnant, de pièces qui accusent désormais leur âge.>>
+3214|<<La console comporte un unique gros interrupteur, comme un disjoncteur.>>##<<À l'image de la cabane, la console paraît à la fois bricolée et ancienne, branlante et de haute technologie : un assemblage maladroit de composants élégants, la rouille fleurissant dans les interstices.>>
+3215|<<L'interrupteur est dur, et ne bouge qu'avec un grincement.>>##<<Quand il retombe en place avec un bruit sourd, rien ne change autour de vous dans l'immédiat.>>
+3216|<<L'interrupteur est très rouillé, mais cède en forçant.>>##<<Quand il s'enclenche, vous entendez... rien, un bourdonnement dans les oreilles : l'étrange silence résonnant d'un son que vous n'entendiez plus et qui s'arrête soudain, et le vrai silence qui envahit l'île.>>
+3217|<<Maintenant qu'il est coupé, il n'y a plus rien à faire avec l'appareil.>>
+3218|Actionner l'interrupteur
+3219|Laisser
+3220|<<L'homme dans la coquille est aussi noueux que son logis encombré. Il vous fixe d'un regard dur et silencieux, presque comme s'il voyait à travers vous quelque chose de l'autre côté.>>
+3221|%%Le regard de l'homme se détourne de vous, se pose un instant derrière vous, puis il vous tourne le dos. Ce congé, tout silencieux qu'il soit, ne pourrait être plus clair.
+3222|%%Ah. Un visiteur.##Mais... un visiteur pour moi ?
+3223|Autant que les morts d'en haut vivent sur le champ des tombés, je suppose. Oui, je passe mon temps ici, et parfois d'autres y dépensent leur or.

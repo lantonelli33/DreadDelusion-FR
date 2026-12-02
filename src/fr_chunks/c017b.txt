@@ -1,0 +1,109 @@
+3542|Il n'y a pas de quoi. Bien, y avait-il autre chose ?
+3543|Je cherche une clé emberienne.
+3544|On cherche des antiquités emberiennes, hein ? Eh bien, vous êtes au bon endroit.##J'ai une petite collection de bricoles, de la relativement modeste... <<il brandit un morceau de ferraille rouillée,>> à la franchement ((exquise.)) <<Il brandit un autre morceau de ferraille.>>
+3545|C'est quoi, toute cette ferraille rouillée ?
+3546|<<Il bafouille, offusqué.>> Mais... sachez que ce sont des ((artefacts inestimables)), créés par les légendaires forges-usines emberiennes avant la Déchirure du Monde. Nous ne reverrons jamais un tel savoir-faire !
+3547|Oui, mais ((qu'est-ce que c'est)), au juste ?
+3548|Eh bien, celui-ci est... une sorte de... composant ? Et celui-là, eh bien, c'était manifestement une sorte de... tige de métal élaborée ! Comme je le disais - ((inestimable !))
+3549|Ah, je vois maintenant. Oui, exquis en effet.
+3550|Je suis ravi que vous sachiez reconnaître la qualité !
+3551|J'ai besoin d'une clé, pour ouvrir une ruine voisine.
+3552|Ah, oui - on me demande souvent des clés.##Bien des vieilles ruines emberiennes - bien qu'elles aient des centaines d'années - ont résisté aux spéléologues et aux pilleurs. Alors les chasseurs de trésors en herbe placent leurs espoirs dans une clé...
+3553|... mais il existe d'innombrables vieilles clés, et d'innombrables vieilles portes. Comme je le dis à la plupart des pilleurs de tombes débutants, en ouvrir une relèverait d'une chance inouïe ! ##Quoique...
+3554|Une femme est passée, il n'y a pas longtemps, qui semblait savoir ((exactement)) ce qu'elle cherchait.
+3555|Cette femme - qui était-ce ?
+3556|En ville, on semble la connaître sous le nom d'[[Emberienne]]. Les gens ont l'air de croire qu'elle est ((elle-même)) une relique de cette époque - ce qui, bien sûr, n'est que commérage.
+3557|Elle semble cependant être une collectionneuse passionnée.##L'armure qu'elle porte ? Je n'ai jamais vu une relique aussi bien conservée. Elle éclipse tout ce que contient ma modeste collection, c'est certain.
+3558|Qu'a-t-elle acheté ?
+3559|Elle a acheté une clé. Elle l'a décrite dans les moindres détails.
+3560|Savez-vous ce qu'ouvre cette clé ?
+3561|Hah ! Si je le savais, j'aurais fermé boutique et serais parti m'en servir depuis longtemps !
+3562|Mais à vrai dire, j'ai souvent eu envie d'essayer ma collection de clés sur cette [[structure emberienne]] à l'[[est]] de Hallowshire ; si seulement la [[ville]] alentour ne grouillait pas de bandits.
+3563|Pouvez-vous me parler de cette ruine emberienne ?
+3564|Eh bien, elle est là depuis avant la Déchirure du Monde, bien sûr. Pour autant que je sache, la ville de [[Rustburg]] s'est développée autour, tandis que les gens tentaient de l'ouvrir pour piller ses trésors...
+3565|... mais ils n'y sont jamais parvenus. Le métal emberien est gravé de chiffre, après tout - pour le rendre quasi impénétrable.
+3566|La ville a fini par être détruite pendant la Guerre des Dieux, pour avoir abrité des Wikkans. Elle sert depuis de repaire à toutes sortes de crapules et de voyous, mais je doute sincèrement qu'ils aient eu plus de chance avec les ruines emberiennes.
+3567|Avez-vous une autre clé ? Je veux en acheter une.
+3568|<<Il fouille dans une boîte de pièces de métal disparates.>> Ah-ha ! Vous avez de la chance, mon ami. Cette [[clé emberienne]] ressemble remarquablement à celle que j'ai vendue il n'y a pas longtemps.
+3569|À propos de cette clé emberienne...
+3570|Ah, oui - cette [[clé emberienne]] ressemble remarquablement à celle que j'ai vendue il n'y a pas longtemps à cette femme en armure emberienne.
+3571|Bien sûr, vu qu'elle est si ((demandée)), je ne pourrais pas la céder à moins de [[vingt pièces.]]
+3572|D'accord, voici l'argent.
+3573|Splendide, splendide ! La voici ; dans un état remarquable, vous en conviendrez.
+3574|Personnellement, j'ai toujours voulu l'essayer dans ces [[ruines emberiennes]] de [[Rustburg,]] à l'est.##J'ai comme l'intuition que ma ((précédente)) cliente a eu la même idée...
+3575|@@ Vingt ? Vous l'avez dit vous-même, elle ne marchera sans doute pas...
+3576|%% Hmph, vous avez sans doute raison. Je vais vous dire : pour cette fois, vous pouvez l'avoir gratuitement. ##Mais si, par quelque ((miracle)), vous trouvez un trésor grâce à elle, laissez-moi vous en débarrasser... pour un ((prix juste)), bien sûr.
+3577|Personnellement, j'ai toujours voulu l'essayer dans ces [[ruines emberiennes]] au-delà de [[Rustburg.]] J'ai comme l'intuition que ma ((précédente)) cliente a eu la même idée...
+3578|&& Néanmoins, même si elles sont peut-être inutiles, ces clés sont des reliques irremplaçables. Ce sera vingt pièces.
+3579|Je vais y réfléchir.
+3580|Je vous en prie. Bien, y avait-il autre chose ?
+3581|Il n'y a pas de quoi.
+3582|Ah... vraiment désolé, mais il semble que vous n'ayez pas assez.
+3583|Bien, y avait-il autre chose ?
+3584|Oh, je l'ai vue une fois, traverser la ville comme si elle lui appartenait. Je ne dis pas que toutes les histoires sont vraies, mais il y a sûrement quelque chose d'((étrange)) chez cette femme...
+3585|Elle n'est jamais venue ici, mais j'ai entendu dire qu'elle a acheté quelque chose à l'[[Emporium des Curiosités]], au bout de la rue. Celui à la flèche de cristal.
+3586|Ah, cette mercenaire de l'Étoile Noire ? Je ne lui ai jamais parlé, mais je l'ai vue passer devant la vitrine, une fois.
+3587|Je vous jure, tout le monde dans la rue s'est figé sur place - même les gardes. Quelque chose dans sa ((démarche)), et cette ((armure.)) Je n'aimerais pas la croiser à la nuit tombée, croyez-moi !
+3588|<<Elle pousse un soupir exagéré.>> Malheureusement, j'ai ((bien)) entendu parler de ces sornettes. Une guerrière de quatre cents ans, c'est ça ? Qui a survécu à la Déchirure du Monde et erre depuis, en tapant sur des choses avec son épée ?
+3589|Je vous en prie, ne m'ennuyez pas avec ces bavardages ; je n'ai vraiment pas le temps.
+3590|Entendu ((parler)) d'elle ? Elle est venue dans c'te boutique, plus d'une fois !
+3591|Elle m'a fichu une trouille bleue, j'vous l'dis. Ce regard - et cette ((armure)). Elle a quelque chose. J'entretiens de l'équipement depuis que j'suis gamin, mais j'ai jamais vu ((quoi que ce soit)) d'une telle facture.
+3592|La dernière fois, elle a demandé à utiliser l'établi. Je l'ai vue retirer une de ses spalières et bricoler dessus. C'était plein des mécanismes les plus complexes - et elle savait ((exactement)) ce qu'elle faisait.
+3593|Si vous voulez mon avis, les histoires sont vraies, et elle a ((vraiment)) quatre cents ans. Après tout, les Infinis vivent éternellement, non ? Qui dit que les Emberiens avaient pas trouvé le truc, eux aussi ?
+3594|Hé, écoute. C'est ((mon)) arbre, et c'est ((mon)) butin. Alors dégage, t'entends ?
+3595|Encore toi ?
+3596|Euh, vous habitez ici ?
+3597|Ouais, j'suis là depuis ((soixante ans,)) d'puis avant que ces fichus ((apostats)) réduisent l'endroit en miettes.
+3598|Quelle est cette ville ?
+3599|Dans le temps, cette ville s'appelait [[Rustburg]], à cause de tous les marchands qui vendaient de la camelote emberienne.
+3600|Tu vois, y a une vieille [[ruine emberienne]] là-haut ; et plein de débris. Mais en tout l'temps que la ville a existé, ils ont ((jamais)) réussi à ouvrir les grandes portes. Une partie de ce métal magique tient bon, peu importe combien de boulets on lui tire dessus.
+3601|Pourquoi cet endroit est-il en ruine ?
+3602|Ben, y a une quarantaine d'années, y a eu la Guerre des Dieux. Les apostats - ((j'suppose qu'on dit l')) Union ((maintenant)) - ils ont eu vent de quelques Wikkans planqués, et ils ont pilonné toute la ville avec un vaisseau-forteresse.
+3603|Hallow, elle, s'en est bien tirée, alors la plupart des gens sont partis là-bas. Personne a jamais reconstruit Rustburg.
+3604|Pas d'souci.
+3605|Connaissez-vous un moyen d'entrer en ville ?
+3606|Faut que t'entres dans cette grande tour de pierre, là. Mais y a deux chemins, vois-tu. Tu peux prendre le long chemin - avec tous les gobelins et les papillons de nuit - ou tu peux prendre le chemin ((spécial)).
+3607|@@Pouvez-vous me dire le chemin ((spécial)) ?
+3608|%%Bon, t'as l'air d'un type correct.
+3609|Quand y avait des Wikkans qui vivaient ici, ils ont caché le [[pont]] voisin avec de la magie. Il est juste là, mais faut une [[Potion de vérité]] pour le voir. Ça permet de passer en douce devant tous les gobelins, impeccable.
+3610|&&Ben, si j'le disais à tous les crétins qui passent, ce serait plus ((spécial)), hein ? Alors tu peux aller te faire voir.
+3611|D'accord, merci.
+3612|<<Il grogne.>>
+3613|Je vous laisse tranquille.
+3614|J't'avais pas dit de dégager ?
+3615|<<La femme, en armure complète, bricole un assortiment de ferraille. Elle tourne brusquement la tête à votre approche.>>
+3616|On dirait que vous vous êtes ((perdu)), vagabond. Si vous tenez à votre peau, allez vous perdre ((ailleurs.))
+3617|Attendez - vous êtes l'Emberienne, n'est-ce pas ?
+3618|Je cherche une mercenaire de l'Étoile Noire.
+3619|Je vais me faire discret, alors.
+3620|<<Elle se tourne vers vous en grimaçant et cale son espadon sur son épaule avec un fracas.>> ##Hmph. Encore un chasseur de primes ?
+3621|Comme je l'ai dit au dernier de vos semblables, je ne navigue plus avec les Étoiles Noires - mais je peux quand même vous fendre en deux.
+3622|Basalt m'envoie. Nous sommes du même côté.
+3623|Basalt ? Alors c'est ce vieux salaud qui vous a mis sur ma piste, hein ? Ce vieux crétin a ((jamais)) su tenir sa langue.
+3624|Holà - je veux votre aide, pas votre tête.
+3625|C'est Vela que je poursuis.
+3626|<<Vous sentez son regard tandis qu'elle serre son épée.>>
+3627|Ah ouais ? Et pourquoi, au juste, auriez-vous besoin de ma petite ((personne ?))
+3628|Je cherche Vela. Nous devons l'arrêter.
+3629|<<Au nom de Vela, elle tressaille.>> ##((Vela ?)) J'en ai ((fini)) avec ce démon, vous m'entendez ?
+3630|Si vous voulez l'arrêter, ne vous gênez pas. Découpez-la en morceaux - foncez sur son cadavre avec un navire céleste ! Faites-le avec ma bénédiction, mais je n'y prendrai aucune part.
+3631|Je cherche Vela. Je veux l'aider.
+3632|Et si vous voulez l'aider dans son plan insensé, vous êtes pire que ces misérables chasseurs de primes - mais la suivre vers le néant vous tuera plus sûrement que je ne pourrais jamais le faire.
+3633|Si je ne trouve pas Vela, je suis mort.
+3634|Et si vous croyez que je vais la traquer juste pour sauver votre peau, vous vous trompez ((mortellement)).
+3635|Mais je croyais que Vela et vous étiez camarades ?
+3636|((Camarades ?)) Hah ! Vela était plus qu'une camarade. ##<<Elle plante sa lame à la verticale avec fracas.>> C'était une ((sœur)) pour moi. Je dois la ((vie)) à cette fille.
+3637|On dirait que vous avez ((peur)) d'elle.
+3638|Pah ! ((Peur !?)) ##<<Elle se penche vers vous, l'épée raclant contre l'armure.>>
+3639|Et comment, que j'ai peur. Et vous devriez avoir peur aussi.
+3640|Vous croyez qu'elle s'est fait sa réputation avec des ((paroles sévères)) ? Je l'ai vue battre une taverne entière de voyous avec son bon bras dans le dos. Je l'ai vue trancher la tête d'une bête du Vide sans transpirer. Je l'ai vue tenir tête à un ((dieu)).
+3641|Mais... elle était aussi ((plus)) que tout ça. C'était une sœur pour moi. Je dois la ((vie)) à cette fille.
+3642|Si c'est un tel démon, pourquoi l'idolâtriez-vous ?
+3643|<<Elle remue et détourne le regard.>> ##Il fut un temps où je croyais qu'elle pouvait vraiment rendre le monde meilleur. Petit à petit, à force de sang, de sueur et de cran, je croyais qu'on y ((arrivait))...
+3644|<<Elle inspire.>> ##Mais ensuite elle l'a trouvée.
+3645|Que s'est-il passé entre vous ?
+3646|<<Elle soupire.>> Elle a trouvé quelque chose. Avant ça, je pensais... qu'on pouvait peut-être vraiment rendre le monde meilleur. Mais ensuite... on l'a trouvée, intacte depuis des centaines d'années...
+3647|Une carte. Enfouie dans un tombeau emberien, qui menait à quelque chose d'impossible. Je lui ai dit de la ((laisser)). De ne pas placer sa foi dans des choses anciennes et maudites. ##Elle me l'avait ((promis)).
+3648|Mais elle nous a quand même menés à notre perte. Vela a plongé les Étoiles Noires sous les nuages avec nos meilleurs navires - notre vaisseau amiral et notre galion - à la poursuite d'un artefact emberien plus susceptible de ((détruire)) le monde que de le sauver.
+3649|Ce jour-là, elle n'était plus ma sœur.
+3650|En tant que capitaine du ((Gobelin Noir)), j'ai ordonné à mon équipage de tirer sur nos camarades. Nos canons ont fracassé la coque du navire de Vela, puis on est montés à l'abordage et on a croisé le fer.##C'était une mutinerie. Un ((fratricide))...

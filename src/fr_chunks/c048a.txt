@@ -1,0 +1,203 @@
+10210|La Guilde adore dévorer les siens, mais tous les autres ingénieurs crâniens ont été dévorés depuis longtemps. Vas-y, dénonce-moi : ils adorent aussi tuer le messager.
+10211|Écoute, mon chou, t'as pas demandé, mais crois-moi : le Royaume Mécanique est condamné. Si t'es malin, tu feras comme moi, tu trouveras un endroit sûr où te terrer, et tu bougeras plus jusqu'à ce que tout s'écroule.
+10212|Oh, t'as toujours le droit d'espérer, mon chou. Fais-toi plaisir.
+10213|Je vais pas mentir, c'est le truc le plus dingue que j'aie jamais entendu – et je suis ((Machiniste)). Mais qui suis-je pour t'empêcher de courir après l'arc-en-ciel ? De toute façon, je te dois bien ça pour mon colis.
+10214|Tu veux ((quoi ?)) ##... ouah, t'es sérieux en plus. D'accord, cours après ton arc-en-ciel. Mais moi, j'y gagne quoi ?
+10215|J'attends une ((livraison)). Deux semaines de retard maintenant. Y a des chances que le coursier soit passé de vie à trépas en essayant de traverser cette [[vieille usine en ruine]] sur le chemin. ##Ramène-moi ce [[colis]], et on discutera.
+10216|%% <<Elle vous jauge.>> ##Pff, tu sais négocier, toi. D'accord, laisse Tata Morozov t'arranger ça, si ça peut te faire déguerpir...
+10217|Pff, tu sais négocier, toi. D'accord, laisse Tata Morozov t'arranger ça, si ça peut te faire déguerpir...
+10218|&& Bien essayé, mon chou. Personne qui est déjà au chaud et en sécurité à Ferropolis va faire ce trajet sur une rumeur – et s'ils essaient, ils se feront hacher menu par des machines renégates. Mais j'aime ton style, alors je vais te faire une contre-offre.
+10219|Écoute bien, mon chou : faire accepter à ton cerveau un gros morceau d'engrenages comme une partie de lui-même, c'est pas une partie de plaisir. J'ai besoin d'un morceau de ta viande qui a des connexions profondes avec tout le reste.
+10220|Choisis une personne – quelqu'un que t'as vraiment chéri, tu vois, quelqu'un qui a fait de toi ce que t'es. Tu vas l'oublier, et je mettrai le [[Modérateur crânien]] à sa place. Il te sera aussi cher qu'elle l'était, hé hé.
+10221|Me parle pas d'elle – je m'en fiche. Pense juste à elle. Fais tes adieux, hein ?
+10222|Ahhhh, rabat-joie. Bon, t'es pas le premier à te dégonfler. Si tu changes d'avis, tu sais où me trouver.
+10223|C'est ça, comme ça... viens voir maman... ##<<Vous tombez dans un lieu noir et hors du temps.>>
+10224|<<Quand vous reprenez conscience, votre tête vous semble plus lourde qu'avant.>> ##... saleté de truc, où je l'ai mis... ##Eh ben dis donc ! Regardez qui est réveillé. Comment ça va, mon chou ?
+10225|Jamais paroles plus vraies n'ont été prononcées, mon chou. Bon, on dirait que le Modérateur est entré tout en douceur. Félicitations ; t'es en partie machine.
+10226|Tout ça a du sens pour toi ?
+10227|Maintenant tu peux comprendre la langue chiffrée Sextuple de notre glorieux Roi. La lire, l'écrire, la parler, l'entendre – ou te la carrer où je pense, j'en ai rien à faire.
+10228|Oh, bien sûr. Gare aux migraines, convulsions, surdité, cécité, anévrismes, cauchemars, rêves prophétiques, déclin mental, amnésie partielle ou totale, paranoïa, délires de se croire mort, extase et/ou agonie religieuse, expériences de sortie du corps, Idiotie de Wycliffe, gangrène...
+10229|Faudra passer pour un contrôle tous les quelques ans ; certains de ces métaux sont un peu toxiques. ##Le pire de tout : chaque fois que quelqu'un aura un problème avec la magie du Roi, c'est à ((toi)) qu'on demandera de le régler.
+10230|Pff, j'aurais dû élever des limaces à soie.
+10231|Y a pas de quoi, mon chou. Non vraiment, n'en parle pas. En fait, quitte ma tour et me parle plus jamais. Rien de personnel, mais j'ai un rencard brûlant avec une meule de fromage que je mettais de côté.
+10232|Hé, toute vente est définitive, pas de retour.
+10233|... hé, attends une putain de seconde ! Je l'ai ((déjà)) installé, ton Modérateur, espèce de crétin fini. ##Bon, t'inquiète pas, mon chou – un peu d'amnésie, c'est parfaitement normal après l'opération. Même si ça dure pas si longtemps, d'habitude...
+10234|Bien sûr, bien sûr. J'imagine que techniquement c'est mon « boulot » ou un truc du genre. ##Toutes mes condoléances pour être devenu sa nouvelle recrue. Si tu veux mon avis, la Guilde est un navire qui coule.
+10235|<<Morozov écoute votre récit avec une incrédulité croissante, et de fréquentes interjections.>>
+10236|... Tu ((quoi ?)) ##... Putain, sans ((déconner)) ! ##... T'es sérieux ?!
+10237|<<Une fois que vous avez fini, elle éclate de rire.>> ##Mon chou, comment le dire gentiment ? T'es cinglé. Complètement, officiellement, une araignée au plafond, six dents de moins sur le rouage, barjo au-delà de l'arc-en-ciel.
+10238|Tu veux que je détourne des ressources royales pour pratiquer une opération techno-chirurgicale strictement réglementée sur un inconnu non autorisé qui fait ((même pas)) partie de la Guilde des Machinistes, tout ça pour retrouver un pauvre paumé disparu ?
+10239|<<Elle ricane.>> J'adore ! Écoute, j'ai dû installer ces implants dans des ((centaines)) de jeunes crétins. Et pour quoi ? Pour qu'ils passent le reste de leur vie à donner des ordres aux gens et à téter la mamelle de cuivre du Roi.
+10240|<<Morozov vous ignore et commence à rassembler livres, notes et instruments médicaux à l'air inquiétant.>>
+10241|Ah, merde. On dirait que Tata [[Morozov]] est en mode débogage. Alors ? Qu'est-ce que tu veux, bon sang ?
+10242|Ouais, comme tu veux. Plus vite je retourne à mon travail, mieux c'est. C'est tout ?
+10243|Allez, advienne que pourra...
+10244|Euh, c'est vous qui m'avez fait entrer ?
+10245|Je suis l'inspecteur officiel des serrures. Vous avez échoué.
+10246|Je suis prêt pour l'installation du Modérateur crânien.
+10247|Voici votre colis. Le coursier n'a pas survécu.
+10248|Aphra veut que je me procure un... « Modulateur crânien » ?
+10249|J'ai besoin d'un implant crânien de Machiniste pour parler aux Corrompus.
+10250|Je vous laisse à votre, euh, « travail ».
+10251|Pas encore. J'ai encore à faire avec vous.
+10252|Je cherche un enfant dont personne ne se souvient.
+10253|Vous la connaissez bien ?
+10254|C'est quoi, au juste, le « Problème de Sydovski » ?
+10255|Alors vous allez m'aider ?
+10256|Parlez-moi davantage de vous.
+10257|Alors vous êtes dans le commerce des visions ?
+10258|Que faites-vous si loin de tout ?
+10259|Vous êtes... remarquablement franche sur les problèmes du Royaume.
+10260|Pensez-vous vraiment qu'il n'y a aucun espoir ?
+10261|Merci du conseil, j'imagine.
+10262|De quoi avez-vous besoin ?
+10263|@@ Si vous refusez, je dirai à tout Ferropolis que vous offrez le gîte et le couvert. Et que votre porte ne marche pas.
+10264|<<[Oublier vos parents. Vous avez renoncé à vous faire comprendre d'eux.]>>
+10265|<<[Oublier votre premier amour. Inutile de porter ce chagrin plus longtemps.]>>
+10266|<<[Oublier votre meilleur ami. Ça fait mal de penser à quel point vous vous êtes éloignés.]>>
+10267|<<[Oublier votre mentor. Vous sentez encore la morsure de sa déception.]>>
+10268|En fait, je ne crois pas pouvoir faire ça.
+10269|Argh.
+10270|Bleurgh.
+10271|Glrrrgh.
+10272|Que puis-je faire maintenant qu'il est installé ?
+10273|Y a-t-il des inconvénients ?
+10274|Merci. Je suppose qu'on en a fini.
+10275|J'espère que vous serez très heureux ensemble.
+10276|En fait, nous devons parler d'autre chose.
+10277|J'ai encore des questions sur le Modérateur crânien.
+10278|Pas avant que vous ayez installé cet implant crânien.
+10279|Bien sûr, une fois que vous aurez fait ce que vous avez promis.
+10280|Je ferai tout ce qu'il faut pour atteindre la vérité.
+10281|Dit comme ça, ça a l'air un peu fou.
+10282|Je vous promets que je ne ferai pas ((ça)).
+10283|Attendez, le Roi a vraiment... ?
+10284|Eh bien, mon enfant, voyez-vous autre chose qui vous intéresse ?
+10285|<<Vous voyez une personne d'âge mûr à la peau brun clair, avec un bandeau sur l'œil, vêtue d'un patchwork éclectique de tissus colorés. Vous n'arrivez pas vraiment à déterminer son genre, ce qui semble délibéré.>>
+10286|Tiens, bonjour, mon enfant. Vous venez flâner ?
+10287|<<La personne au costume bariolé vous dévisage en plissant l'œil, puis jette un regard à gauche et à droite pour vérifier que personne n'écoute. Elle vous fait signe d'approcher...>>
+10288|Eh bien, des charmes et des babioles pour attirer la faveur du Roi Mécanique – ou détourner le mécontentement de Sa Majesté. Regardez ici...
+10289|Ce rouage a été arraché au ventre même du Roi, gravé du sacré chiffre Sextuple. Porté autour du cou, il vous portera chance aux stations d'invocation.
+10290|Ou cet encens. Brûlez-le en écrivant une pétition au Roi, et il accélérera votre requête...
+10291|On m'appelle [[Reza]], mon enfant. Diseur de bonne aventure, marchand de babioles, et oreille attentive à bien des rumeurs. Contre paiement, je peux vous vendre des talismans de chance et de protection, ou même vous donner quelques conseils pour vos problèmes.
+10292|<<Reza vous adresse un sourire en coin.>> Nous sommes tous des enfants du cosmos, non ?
+10293|Que les bénédictions du Roi vous accompagnent, mon enfant.
+10294|Les problèmes de chacun sont différents, mon enfant. Pour vraiment aider quelqu'un, il faut de la ((confiance)), hmm ?
+10295|&& Hélas, mon enfant, vous n'êtes pas la seule personne à avoir des raisons de se méfier. Avec le temps, j'espère, nous apprendrons à mieux nous connaître.
+10296|%% <<Reza vous examine, puis son expression s'adoucit.>> ##Je suis désolé, mon enfant. Je ne peux qu'imaginer. Ce n'est pas un bon endroit pour les voyageurs, n'est-ce pas ?
+10297|Tout le monde doit avoir affaire au Roi de temps en temps. Dans ma longue vie, j'ai eu la chance d'apprendre un peu des manières de Sa Majesté. Alors j'aide les gens avec leurs problèmes, du mieux que je peux. Rien d'illégal – juste des conseils.
+10298|Je peux vous apprendre à rédiger un appel que la Guilde traitera comme « hautement prioritaire ». Diagnostiquer une magie défaillante dans la machine de chauffage de votre immeuble. Interpréter une proclamation royale incompréhensible, peut-être même vous orienter vers un Machiniste bienveillant...
+10299|Je ne triche jamais – non, non. J'aide seulement les gens à trouver le chemin où tout le monde finit content. ##Alors voyez-vous, mon enfant : moi aussi, à ma façon, je sers le Roi.
+10300|<<Reza écoute votre récit.>> ##Oh, mon enfant. Toute une épreuve, hm ? Montrez-moi votre main...
+10301|<<Reza suit doucement de ses doigts osseux les lignes de votre paume, fredonnant un air hypnotique et balançant d'avant en arrière un tube à vide gravé de chiffres au bout d'une chaîne de pignons.>>
+10302|Le Roi a senti qu'un terrible destin vous traque, réglant son pas sur le vôtre. Vous poursuivez une étoile étrange. Votre proie cherche à exhumer la tombe de l'histoire et à réécrire la musique du temps...
+10303|Peut-être que Sa Majesté croit que vous avez aussi un rôle à jouer ici, dans le Royaume. ##<<Reza lâche votre main avec un sourire bienveillant.>> Ou peut-être est-ce une erreur. Le Roi en fait, vous savez.
+10304|<<Reza se coule sans transition dans une attitude de gracieuse docilité.>> ##Mon enfant, pourquoi ne pas l'avoir dit ? Bien sûr, le vieux Reza est un livre ouvert pour la bienheureuse Guilde des Machinistes...
+10305|Qui vous a dit de venir ici ? Vous a-t-on suivi ?
+10306|Hrmpf. Bien. ##<<Reza vous jauge de son œil restant.>>
+10307|Hrmpf. Vous êtes du genre insolent, je vois. ##<<Reza vous jauge de son œil restant.>>
+10308|Alors c'est vous qui aidez Aphra. Je vois qu'elle vous a bourré la tête de mécanismes, comme un bon petit Machiniste. ##Dites-moi, vous a-t-elle expliqué ce que ((fait)) un [[Modérateur crânien]] ?
+10309|Ha ! J'en suis sûr. Alors personne ne vous a prévenu qu'un Modérateur crânien déforme votre façon de penser ? Qu'il lisse toute idée ((irrationnelle)) ? Qu'il vous fait voir le monde comme un Machiniste, comme un puzzle à résoudre ?
+10310|Vous avez à peine mis la patte sur cet [[insigne de Machiniste]] que vous bousculez déjà les gens. Peut-être n'aviez-vous pas besoin d'être beaucoup poussé pour agir comme eux, hmm ?
+10311|Les plus grands changements prendront quelques années, mais retenez bien ce que je dis, ils viendront. ##C'est pourquoi je me suis débarrassé du mien.
+10312|Oui, pendant de nombreuses années. J'ai même écrit une partie de la magie chiffrée qui permet au Roi de modifier les gens. Alors je parle en connaissance de cause quand je dis que d'((innombrables)) vies dépendent de votre refus du plan d'Aphra.
+10313|<<Reza vous saisit le poignet avec une force surprenante.>> Mon enfant, c'est votre dernière chance d'entendre toute la vérité. Une fois que vous entrerez dans la salle d'audience du Roi, vous ne me reverrez jamais – comme tous ces gens que le Roi a fait disparaître.
+10314|Ne vous méprenez pas. Aphra est une gentille fille. Nous étions très proches, autrefois. Elle croit ((absolument)) faire ce qui est juste. ##Malheureusement pour nous tous, elle a tort.
+10315|Regardez autour de vous, mon enfant. Voyez comme nous sommes tous à la merci de cette machine infernale, que même les Machinistes ne contrôlent pas. Pouvez-vous honnêtement dire que ce qu'il nous faut, c'est ((plus)) de Roi Mécanique ?
+10316|Aussi brillant que soit le sort d'Aphra, il ne peut pas régler les problèmes du Roi – parce que le problème, ((c'est)) le Roi.
+10317|<<Reza vous adresse un sourire en coin et vous tend quelque chose de lourd, enveloppé de chiffons colorés.>> ##Je suis content que vous posiez la question.
+10318|Voici [[une autre sorte de sort]]. Inséré à la place de celui d'Aphra, il déclenchera une cascade de pannes incontrôlable qui [[éteindra le Roi]] progressivement mais irrévocablement, avec un minimum de destruction.
+10319|<<Reza sourit d'un air énigmatique.>> Le Saboteur n'existe pas, mon enfant. Il n'y a qu'un groupe de gens animés des mêmes idées, qui aiment cette terre et ne voient rien de bon à laisser son destin à une horloge de grand-père trop grande.
+10320|Alors, nous nous comprenons ? Ou voulez-vous en savoir plus ?
+10321|Comme vous voudrez. Le moins que je puisse faire, c'est répondre.
+10322|Qu'en est-il, mon enfant ?
+10323|Avez-vous encore des questions, mon enfant ?
+10324|Aphra nourrit ces plans depuis longtemps. Nous veillions si tard, à échanger des idées folles. Elle croit avoir eu de la chance, et veut la même chose pour les autres. J'admire cela chez elle, vraiment.
+10325|Mais demandez-lui ceci : avec son plan, les gens seront-ils vraiment libres de choisir les changements qu'ils veulent ? Ou y aura-t-il une limite ? Le Roi sera-t-il neutre sur les changements que nous ferons, ou aura-t-il un parti pris ?
+10326|Aphra est une enfant de la Guilde. Elle croit de toute son âme qu'à force de bricoler, elle peut concevoir un système parfait. ##Si seulement elle comprenait tout ce qu'ils lui ont volé.
+10327|<<Reza grimace.>> Je ne prétendrai pas le contraire. Il y aura le chaos, beaucoup de souffrance, et certainement des morts. Je vous demande seulement de considérer combien d'autres pourraient mourir si vous maintenez le Roi en place.
+10328|Nous ne saurons jamais combien de gens le Roi a modifiés pour en faire de « meilleurs travailleurs ». Mes anciens collègues voyaient les instincts les plus bas des gens comme un frein au progrès, alors ils ont choisi de mettre les gens au rebut et d'en construire d'autres.
+10329|Mais, mon enfant, dans mon métier, on apprend beaucoup sur les gens. La plupart ((veulent)) s'entraider. C'est cette ignoble machine qui leur souffle dans le cou qui les en empêche. Qui nous fait nous craindre, nous envier, nous dénoncer les uns les autres pour un jour de pain de plus.
+10330|Sans le Roi, notre sort reposera de nouveau sur les épaules les uns des autres. Il n'y a aucune œuvre chiffrée en laquelle j'aie plus confiance. C'est tout ce que nous avons vraiment, et tout ce dont nous avons besoin.
+10331|Je vous dirai tout ce que je peux sans mettre mes camarades en danger.
+10332|<<Reza ricane.>> Balivernes ! Mon enfant, je sais de quoi le Roi est fait. Je pourrais réciter par cœur chaque syllabe de son noyau chiffré, même si ce serait fort imprudent.
+10333|Sabotons-nous le Roi quand nous pensons que ça fera du bien ? Certainement. Détournons-nous des biens royaux pour les distribuer équitablement dans nos communautés ? Oui, parfois. Mais sommes-((nous)) la racine de la folie du Roi ? Ne me faites pas rire.
+10334|Nous pourrions trimer pendant des décennies et causer moins de pannes que le Roi n'en génère lui-même avant le petit-déjeuner. Seul un Machiniste vraiment stupide pourrait croire que nous sommes autre chose qu'une excuse à leurs échecs.
+10335|<<Reza sourit en coin.>> Voilà que vous posez les bonnes questions. ##Oui, j'accepte ma part de responsabilité dans le gâchis où se trouve ce Royaume. Heureusement, je ne travaille pas seul.
+10336|Bien que ce sort ait été rédigé de mes mains, il est l'œuvre de nombreux esprits. La plupart de mes camarades, que vous ne rencontrerez jamais, sont des gens ordinaires. Je mets ma magie à leur service, pas l'inverse.
+10337|Savez-vous pourquoi on m'a choisi pour vous donner cette carte perforée ? Parce que je suis le plus sacrifiable. Les Machinistes savent déjà très bien qui je suis.
+10338|<<Reza soupire profondément.>> ##Mon enfant, avez-vous déjà entendu ce vieux conte du garçon qui reçut un éclat de miroir dans l'œil ? Qui le rendit froid et cruel, ne voyant plus que le pire en toute chose ?
+10339|Le Roi détient un pouvoir inimaginable – bien trop pour un seul être. Dans ma jeunesse, je pensais que cela rendait la Guilde ((plus)) importante ; que nous avions le devoir d'utiliser ce pouvoir avec sagesse.
+10340|Mais quand on prend tant de décisions de vie ou de mort chaque jour... quand on voit les secrets les plus sombres des gens, empilés chaque matin dans les archives royales comme autant de bûches fraîchement coupées...
+10341|On s'y engourdit. On oublie les enjeux. ##Je n'aimais pas ce que je voyais reflété dans les yeux de mes collègues, ni dans les miens.
+10342|<<Reza ricane.>> Une récompense ? Mon enfant, le temps que vous entriez dans cette salle d'audience, je serai parti – mort ou caché.
+10343|Peut-être la Guilde vous a-t-elle parlé de tous les sacs d'or que nous recevons de l'Union Apostatique ? Je n'en ai jamais vu un sou, ni mes camarades.
+10344|Toutes les ressources que nous possédons seront nécessaires dans les jours à venir. Vous devez le faire parce que c'est juste, ou pas du tout.
+10345|C'est tout ce que je demande, mon enfant. Ne faites pas confiance à Aphra, et ne me faites pas confiance non plus. Faites simplement ce que vous pensez juste.
+10346|Ah, mon enfant. Je me suis toujours demandé si je vivrais assez pour voir mon [[mode débogage]]. Ne vous inquiétez pas, je connais bien le fonctionnement. ##Alors. Que ferez-vous de cette île étrange dans la causalité, ce temps hors du temps ?
+10347|Soit. Retournons au monde, comme l'a dit un jour le poète Cohen. ##Je veux dire le nettoyeur Cohen, naturellement. Nous autres non-binaires devons nous serrer les coudes, non ?
+10348|Si vous le dites, mon enfant. Sachez juste que ce n'est qu'une illusion de pouvoir, rien de plus.
+10349|Je cherche la septième lettre.
+10350|Que vendez-vous ?
+10351|J'ai encore des questions sur votre carte perforée.
+10352|Non merci, je ne fais que passer.
+10353|Je dois y aller.
+10354|Quel genre de problèmes voulez-vous dire ?
+10355|Vous n'arrêtez pas de m'appeler « mon enfant », mais j'ai au moins votre âge.
+10356|Pas de talismans pour moi, merci.
+10357|@@ Je suis nouveau ici, et cet endroit me terrifie et me déroute. Je serais heureux d'avoir vos conseils.
+10358|En fait, j'ai eu une rencontre déroutante avec le Roi tout récemment...
+10359|<<[Montrer l'insigne de Machiniste]>> Voudriez-vous que cette conversation devienne une affaire ((officielle)) ?
+10360|C'est de bonne guerre, j'imagine.
+10361|Pourquoi ne pas me le dire vous-même, puisque vous suivez apparemment mes progrès ?
+10362|Misha vous salue.
+10363|Non, on ne m'a pas suivi.
+10364|Elle a dit qu'il me permettrait de parler le chiffre Sextuple.
+10365|Morozov a mentionné quelques effets secondaires – migraines, convulsions.
+10366|Honnêtement, elle a un peu survolé la question.
+10367|Vous étiez Machiniste, vous aussi ?
+10368|<<[Essayer de partir]>> J'en ai assez des complots et des conspirations.
+10369|D'accord, je vous écoute.
+10370|Quelle est votre alternative ?
+10371|Et qu'est-ce que je suis censé y faire ?
+10372|Attendez – vous êtes le Saboteur, n'est-ce pas ?
+10373|Alors c'est ((vous)), ce mystérieux méchant dont j'entends sans cesse parler.
+10374|À propos de votre sort...
+10375|Qu'y a-t-il de si dangereux dans le sort d'Aphra ?
+10376|Tout le monde ici dépend du Roi. Si vous le tuez, beaucoup de gens mourront.
+10377|À propos de vous et de votre cause...
+10378|Les Machinistes disent que c'est ((vous)) la cause des problèmes du Roi.
+10379|Vous étiez Machiniste aussi. Qu'est-ce qui vous rend meilleur qu'Aphra ?
+10380|Pourquoi avez-vous quitté la Guilde des Machinistes ?
+10381|Qu'est-ce que j'y gagne, si je suis votre plan ?
+10382|Très bien. Je vais réfléchir à ce que vous avez dit.
+10383|<<Cette femme trapue d'âge mûr inscrit méthodiquement des chiffres dans un registre. Elle ne lève pas les yeux.>> ##Votre ticket, s'il vous plaît.
+10384|<<Elle continue d'écrire, les yeux rivés sur son livre.>>##Eh bien, citoyen Javed, vous avez beaucoup changé depuis la semaine dernière. Par exemple, votre jambe manquante a repoussé.
+10385|<<Elle continue d'écrire, les yeux rivés sur son livre.>>##Nous avons un système ici, citoyen. Tout le monde prend un ticket, et tout le monde attend son tour. Alors ce ne serait pas juste de vous laisser passer devant, n'est-ce pas ?
+10386|<<Elle lève enfin les yeux vers vous par-dessus ses lunettes. Son expression est étonnamment bienveillante.>> ##Je sais que c'est très frustrant d'attendre comme ça. J'imagine que vous venez de loin.
+10387|Mais nous venons d'avoir une nouvelle vague d'évacués de Pin-Nuage, et chacun d'eux a besoin d'un vrai lit.##Alors vous n'êtes pas le seul à avoir une affaire urgente avec le [[Facteur Royal]] aujourd'hui, voyez-vous ?
+10388|<<Le Facteur Royal continue d'écrire, ses petites lunettes cerclées de fil de fer perchées sur son nez.>> ##Vous aviez une autre affaire ? J'ai bien peur que vous ne deviez attendre votre tour comme tout le monde.
+10389|<<Le Facteur Royal continue d'écrire, ses petites lunettes cerclées de fil de fer perchées sur son nez.>> ##J'ai bien peur que vous ne deviez attendre votre tour, citoyen. En bas.
+10390|<<Elle hausse la voix pour s'adresser à son commis.>> Monsieur Gallo, trouvez une chaise à cette personne dans la salle d'attente, voulez-vous ? Une des belles, avec encore ses quatre pieds.
+10391|Maintenant, ((je vous en prie)), ne m'obligez pas à faire sortir la Milice de sa bonne caserne bien chaude. Ils seraient d'une humeur exécrable.
+10392|Eh bien, c'est dommage, n'est-ce pas ? J'ai bien peur que certains de vos concitoyens attendent depuis bien plus longtemps que vous. Parfois, c'est comme ça que la galette s'émiette, voyez-vous ?
+10393|Oh là là, je suis désolée de l'entendre. Monsieur Gallo, voulez-vous nous apporter un formulaire de pétition ? Pétition 107-F, plainte contre un haut serviteur du Roi. Vous êtes un amour.
+10394|<<Elle sourit d'un air contrit.>>##Ça risque de prendre un moment, alors vous feriez mieux d'attendre en bas. Monsieur Gallo vous apportera la pétition une fois qu'il l'aura dénichée. Aurez-vous besoin que quelqu'un vous la lise à voix haute ?
+10395|Je suis le [[Facteur Royal]] de Ferropolis.##Je m'occupe de toutes ces petites questions d'administration qui ne requièrent pas l'attention du Roi Mécanique, ni de la bienheureuse Guilde des Machinistes.
+10396|Alors comme vous pouvez l'imaginer, je suis très occupée, voyez-vous ?
+10397|<<Elle vous examine vraiment pour la première fois.>> ##C'est ((Misha)) qui vous envoie ? Eh bien, pourquoi ne pas l'avoir dit ? Monsieur Gallo, suspendez tous les tickets, s'il vous plaît !
+10398|Bon, voyons ce [[« passeport »]]... ##Hé. Ce n'est vraiment pas mal ressemblant, hein ? Il a parfaitement saisi votre nez.
+10399|<<Elle sort un parchemin d'aspect officiel et commence à le remplir.>>##Alors, vous voulez un permis de voyage ? Pas d'inquiétude – il résistera à l'examen. Après tout, il est tout à fait authentique, voyez-vous ?
+10400|&& <<La plume du Facteur ne s'arrête pas.>> ##Une théorie intéressante, citoyen, mais j'ai bien peur de ne pas commenter les spéculations oiseuses. D'ailleurs...
+10401|<<Elle tamponne le parchemin et vous adresse un sourire radieux.>> ##Si quelqu'un doit une faveur à Misha, je dirais que c'est vous, voyez-vous ?
+10402|%% <<La plume du Facteur s'arrête. Elle vous lance un regard d'avertissement, puis la pose doucement.>> ##Misha et moi avons une bonne relation de travail. À notre façon, nous servons tous deux le Roi.
+10403|Chacun de nous a des objectifs à atteindre. ((Lui)) a accès à des marchandises sujettes à un déséquilibre temporaire entre l'offre et la demande ici, dans le Royaume. Tandis que ((moi)), j'ai une ville à nourrir et à vêtir, voyez-vous ?
+10404|Alors c'est tout Ferropolis qui doit une faveur à Mikhail... ##<<Elle tamponne le parchemin et vous adresse un sourire radieux.>> ... à commencer par vous.
+10405|<<Avec une efficacité sans cérémonie, elle tamponne le parchemin.>>
+10406|Eh bien, je crois que tout est en ordre. Les [[ponts-portes]] vous seront ouverts désormais.##Embrassez Misha pour moi, voulez-vous ?
+10407|<<Le Facteur Royal lève les yeux vers vous par-dessus ses petites lunettes cerclées de fil de fer.>> ##Grâce à votre aide, ma position ici est maintenant tout à fait assurée. Et je me souviens ((toujours)) de ceux qui me rendent service, voyez-vous ?
+10408|Repassez donc si vous avez besoin de quoi que ce soit. Inutile de faire la queue.
+10409|<<Elle vous rend le passeport.>> ##Vous voulez donc un [[permis de voyage]] ? Je crois pouvoir vous aider. Mais vu votre moyen d'arrivée ((peu conventionnel)), j'aurai besoin d'un ((tout petit)) test de loyauté. Une main lave l'autre, voyez-vous ?
+10410|<<Elle plisse le nez.>> Je n'allais rien dire là-dessus. Avec la moitié des conduites d'eau de cette ville encore gelées, vous n'êtes pas le citoyen le plus malodorant que j'aie vu cette semaine.
+10411|<<Elle sourit.>> Ce que je veux dire, citoyen, c'est qu'un peu de renvoi d'ascenseur fait tourner le monde. Ici, dans le Royaume, nous appelons ça la « courtoisie ».
+10412|Il y a quelques jours, une [[caravane de marchandises]] a été attaquée dans le Yansk alors qu'elle se rendait à Ferropolis. Le seul survivant est mort de ses blessures avant de pouvoir nous dire qui était le coupable.

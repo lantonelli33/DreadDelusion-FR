@@ -1,0 +1,239 @@
+1493|Redécorer la propriété dans ce style ?
+1494|Cette propriété sera redécorée dans le style de l'Union Apostatique. Êtes-vous sûr ?
+1495|Cette propriété sera redécorée dans le style des voyous et des hors-la-loi. Êtes-vous sûr ?
+1496|Cette propriété sera redécorée dans le style macabre des Infinis. Êtes-vous sûr ?
+1497|Cette propriété sera redécorée dans le style du Royaume Mécanique. Êtes-vous sûr ?
+1498|Améliorer cette partie de la propriété ?
+1499|Améliorer la maison principale ?
+1500|Améliorer l'atelier ?
+1501|Améliorer la bibliothèque ?
+1502|Améliorer le jardin ?
+1503|Cette partie de la propriété est encore en construction.
+1504|Cette partie de la propriété est entièrement améliorée.
+1505|Voici le coût pour redécorer la propriété. Choisissez un style pour confirmer.
+1506|Vous ne pouvez pas améliorer cette propriété : elle ne vous appartient pas.
+1507|Vous n'avez débloqué aucun style d'ameublement.
+1508|Vous êtes en train de redécorer.
+1509|Il vous manque les matériaux nécessaires pour acheter cette amélioration.
+1510|Il vous manque les pièces nécessaires pour redécorer.
+1511|Vous possédez déjà cet ameublement.
+1512|Vous n'avez débloqué aucun trophée pour ce présentoir.
+1513|Vous n'avez aucun autre trophée pour ce présentoir.
+1514|Vous n'avez pas d'arme équipée.
+1515|Vous devez être en bons termes avec cette faction pour entrer.
+1516|Haï
+1517|Ennemi
+1518|Mal vu
+1519|Neutre
+1520|Accepté
+1521|Amical
+1522|Adoré
+1523|L'Union Apostatique
+1524|Wikkans
+1525|Hors-la-loi
+1526|Mercenaires de l'Étoile Noire
+1527|Royalistes Infinis
+1528|Cadavres Infinis
+1529|Ferropolis
+1530|Rebelles Mécaniques
+1531|Emberiens
+1532|Dieu de la Mort
+1533|Gobelins
+1534|Morts-vivants
+1535|Machines
+1536|Enfants du Cristal
+1537|Mercenaires de l'Oignon Pourri
+1538|L'Union Apostatique s'est formée il y a une quarantaine d'années, après que ses différents royaumes membres eurent vaincu les Wikkans lors de la Guerre des Dieux. Ils partagent la conviction que, pour que l'humanité prospère, les dieux et leurs adorateurs doivent être chassés de la société humaine. Dans l'Union, traiter quelqu'un de « dévot » est une véritable insulte.
+1539|Avant même la Déchirure du Monde, les cercles wikkans dominaient les royaumes célestes. Les différents cercles wikkans négociaient de pieux contrats entre les hommes et les dieux, tenant chacun à un code de conduite strict. L'Union Apostatique, désireuse d'étudier librement la magie chiffrée, a vaincu les Wikkans lors de la Guerre des Dieux ; et leur pouvoir est désormais bien diminué.
+1540|Terme fourre-tout désignant les divers brigands et voyous qui peuplent les Îles Oniriques. Situées aux confins du territoire de l'Union Apostatique, ces îles sont restées relativement sans loi jusqu'à récemment ; de nombreux gangs criminels y ont trouvé refuge. Bien qu'ils soient souvent en concurrence, les nouvelles circulent vite parmi les gangs de hors-la-loi, et il est possible de s'y forger une réputation de mercenaire notable.
+1541|Bande de mercenaires menée par Vela Callose, la Compagnie de l'Étoile Noire est tristement célèbre dans toute l'Union Apostatique pour ses méfaits. On dit qu'ils feraient n'importe quoi pour de l'argent, et qu'ils ont amassé une fortune considérable. Ils ont été vus pour la dernière fois sur les Îles Oniriques.
+1542|Loyaux envers la Reine d'Argent, les Royalistes Infinis s'efforcent d'honorer la volonté de leur monarque. Cela implique de se nourrir de la viande décérébrée de Penitent Thaw plutôt que de chair consciente. Cette position a contribué à réparer les relations avec les factions mortelles des royaumes célestes depuis un siècle environ.
+1543|Les Cadavres Infinis forment une bande obscure, vaguement organisée sous le commandement du Seigneur Rhydder. Ils rêvent de revenir aux jours sombres des Croisades Cadavériques, lorsque les Infinis envahissaient les îles voisines pour se repaître de chair mortelle. Cela irait, bien sûr, à l'encontre totale des volontés de la Reine d'Argent.
+1544|Étranges créatures humanoïdes, les gobelins sont originaires des Îles Oniriques. On les voit souvent porter des masques de bois sculpté, une tenue que l'on dit portée en pénitence pour quelque méfait passé. Ils vivent en harmonie avec la forêt et apprécient tout particulièrement les papillons de nuit géants qu'on y trouve.
+1545|Fantômes et assemblages squelettiques. Il est bien établi qu'il est impossible de ramener un être vivant d'entre les morts par la magie chiffrée ; mais cela n'empêche pas certaines âmes de s'accrocher à l'existence, dans une pitoyable parodie de vie.
+1546|Assemblages artificiels, souvent hostiles à la vie. De nombreuses machines ont été produites à Kardova pendant la Guerre des Dieux, et cet héritage s'est perpétué depuis la fondation du Royaume Mécanique. Si ces terribles machinations avaient un quelconque but utile, il est oublié depuis longtemps ; elles errent librement, attaquant toute menace détectée par leurs capteurs.
+1547|Adeptes d'une nouvelle déesse, tout au fond du Royaume Infini. Des cristaux poussent en eux.
+1548|vous considèrent désormais :
+1549|vous considère désormais :
+1550|Vous n'avez plus de munitions pour cette arme.
+1551|Vous avez épuisé cet objet. Trouvez-en d'autres, ou déséquipez-le.
+1552|Vos statistiques sont réduites par la Fatigue. Vous devriez vous reposer.
+1553|Vous devez cibler un cristal de transit pour vous téléporter.
+1554|Vous ne pouvez pas utiliser cet objet maintenant.
+1555|Vous ne pouvez pas faire ça maintenant.
+1556|Vous ne pouvez pas utiliser ça maintenant.
+1557|Obtenu
+1558|Dérobé
+1559|{0} pièce dérobée.
+1560|{0} pièces dérobées.
+1561|{0} crochet dérobé.
+1562|{0} crochets dérobés.
+1563|Perdu
+1564|{0} pièce perdue.
+1565|{0} pièces perdues.
+1566|Vous ne pouvez pas faire ça en combat.
+1567|Accepté
+1568|Succombé
+1569|une potion de santé.
+1570|une potion de mana.
+1571|Vous avez des Délires non dépensés. Augmentez vos Attributs dans le Journal.
+1572|Vous avez accepté un Délire. Utilisez-le pour augmenter un Attribut.
+1573|Vous avez entrevu une Lueur de Délire. Rassemblez-en davantage pour obtenir un Délire complet.
+1574|pour un Délire.
+1575|Vous ne pouvez pas faire ça.
+1576|pièce.
+1577|pièces.
+1578|pièce ?
+1579|pièces ?
+1580|Serrure crochetée !
+1581|Échec du crochetage. Crochet brisé.
+1582|De justesse : crochet intact.
+1583|Vous ne pouvez pas porter plus de crochets.
+1584|Vous n'avez aucun crochet.
+1585|crochet
+1586|crochets
+1587|Il vous manque les matériaux requis.
+1588|Vous n'en avez pas assez.
+1589|Vous n'avez pas assez de pièces.
+1590|Vous ne pouvez pas ranger cet objet.
+1591|Il vous faut deux ingrédients.
+1592|Cet objet doit repousser.
+1593|Cette créature n'a aucun objet.
+1594|Votre compétence d'Érudition est trop faible.
+1595|Cela s'active ailleurs.
+1596|Pas assez de mana.
+1597|Vous ne pouvez pas vous reposer ici.
+1598|Ce lit appartient à quelqu'un d'autre ; vous ne pouvez pas l'utiliser.
+1599|Quelque chose a changé...
+1600|Le portier vous refoule. Il vous faut
+1601|en Charme pour négocier votre entrée.
+1602|Objet obtenu :
+1603|Objet retiré :
+1604|pièce économisée. Bonne affaire !
+1605|{0} pièce économisée. Bonne affaire !
+1606|{0} pièces économisées. Bonne affaire !
+1607|Ce mécanisme semble nécessiter une clé.
+1608|Ce Portail de l'Académie est désormais actif.
+1609|Votre carte a été mise à jour.
+1610|Aucun repère à proximité à marquer sur votre carte.
+1611|Vous vous sentez sobre. Enfin, vous croyez.
+1612|Vous vous sentez légèrement éméché.
+1613|Vous êtes plutôt ivre.
+1614|Vous êtes complètement bourré.
+1615|VouS êtEs Trrrès Beau. Ouaiiis, vouS l'êtEs. *Hic*.
+1616|Ce filon a été épuisé il y a longtemps.
+1617|Voilà un repère qui semble intéressant.
+1618|Vous avez obtenu un bonus temporaire :
+1619|Vous traversez le miroir et apparaissez... ailleurs.
+1620|Les volets ne bougent pas. Cela doit s'activer ailleurs.
+1621|Ce miroir est irréparable.
+1622|On dirait qu'il manque quelque chose ici.
+1623|On dirait qu'il pourrait encore manquer quelque chose ici.
+1624|Il vous faut plus d'Incantation pour débloquer cet emplacement de Sort.
+1625|Un Sort a été déséquipé.
+1626|Vous ne pouvez pas lancer ce sort maintenant.
+1627|Vous ne pouvez pas invoquer ici.
+1628|Vous avez atteint votre limite d'invocations.
+1629|Ce cotre doit être réparé.
+1630|Ce cotre ne peut pas être piloté tant que le quai est fermé ; la Lumière Aveuglante doit être en vol.
+1631|Parlez d'abord à la Grande Confesseuse.
+1632|L'ancre du navire ne peut pas être jetée ici.
+1633|Quête commencée :
+1634|Quête terminée :
+1635|Quête mise à jour :
+1636|La porte est barrée de l'autre côté.
+1637|La porte nécessite une clé.
+1638|La porte est fermée hermétiquement.
+1639|La porte est scellée par un mécanisme invisible.
+1640|La porte nécessite une clé... ou peut-être qu'un coup puissant suffirait.
+1641|La porte nécessite une clé... ou peut-être qu'un mécanisme invisible ferait l'affaire.
+1642|La porte est scellée par un mécanisme invisible... ou peut-être qu'un coup puissant suffirait.
+1643|Requis
+1644|Test de Charme réussi.
+1645|Test de Charme échoué.
+1646|Parfum envoûtant : test de Charme réussi.
+1647|Test de Charme échoué. Pas de chance...
+1648|Vous manquez de Force pour briser ceci.
+1649|Impossible de faire passer le temps ici ; la zone est instable.
+1650|L'ascenseur est déjà là.
+1651|L'ascenseur n'est pas encore actif.
+1652|Cet ascenseur nécessite une clé.
+1653|Utilisé
+1654|La forteresse doit être réparée avant que cela fonctionne.
+1655|La forteresse est déjà en mouvement.
+1656|Le fruit juteux vous revigore
+1657|Vous devez acheter un titre de propriété de dirigeable avant de pouvoir l'améliorer.
+1658|Incantation critique !
+1659|Mode triche activé !
+1660|Mode triche désactivé.
+1661|Mode départ alternatif activé.
+1662|Mode départ alternatif désactivé.
+1663|Mode débogage activé !
+1664|Mode débogage désactivé.
+1665|Gravité désactivée. Pavé num. 8 et 2 pour voler. LS + A/B à la manette.
+1666|Gravité activée.
+1667|Partie sauvegardée.
+1668|Mode dieu activé - PV et mana infinis, les ennemis ne vous attaquent pas.
+1669|Mode dieu désactivé.
+1670|Vous avez maintenant une tonne d'objets. AMUSEZ-VOUS
+1671|SUCCÈS STEAM RÉINITIALISÉS !
+1672|L'Emberienne
+1673|Orlaith
+1674|Jack Basalt
+1675|Chiasma
+1676|Penitent Thaw
+1677|La Reine d'Argent
+1678|Le Sénéchal
+1679|Porte à crocs
+1680|Ver des cryptes
+1681|L'Emmuré
+1682|Chemin de Toute Chair
+1683|Maggotson
+1684|Seigneur Rhydder
+1685|Tavernier
+1686|Vieux Pourri
+1687|Haggles
+1688|Chaffer
+1689|Fantôme
+1690|Myghar
+1691|Érudit de l'Académie
+1692|Aspirant étudiant
+1693|Youssef
+1694|Agent de l'Inquisition
+1695|Giovanni, Cartographe en chef
+1696|Jerome, Éthériste en chef
+1697|Dohn, Alchimiste suprême
+1698|Natalya, Ingénieure en chef
+1699|Ghlem, Historien en chef
+1700|Polymathe de l'Union
+1701|Alchimiste de Hallow
+1702|Greffier du Conseil
+1703|Tailleur de Hallow
+1704|Propriétaire de l'Emporium
+1705|Forgeron d'armes
+1706|Gardien
+1707|Vierme
+1708|Ezra Thornwood
+1709|Vernon Berwig
+1710|Seigneur Romulous Chairon VII
+1711|Lucia, Sculptrice sacrée
+1712|Courtier en chair
+1713|La Duchesse
+1714|Main d'Ellyn
+1715|Jardinier
+1716|Portier
+1717|Garde cadavre
+1718|Sammol
+1719|Horace
+1720|Caxton Frost
+1721|Vidal, Marchand de visions
+1722|Mikhail
+1723|Directeur Huang
+1724|Quarshie
+1725|Jaczemir
+1726|Madame Lascaux
+1727|Baba Xenia
+1728|Shady Mac
+1729|Sa Majesté, le Roi
+1730|Sunil, Porte-parole du Roi
+1731|Aphra, Interprète en chef

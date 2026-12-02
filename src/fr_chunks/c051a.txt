@@ -1,0 +1,209 @@
+10836|[[An 10]] : Affectée au service en usine à Ferropolis. Réprimandée pour négligence. ##[[An 11]] : Pétition pour un permis médical (tonique de graine-frisson). ACCORDÉ. ##[[An 14, Mois 2]] : Permis RÉVOQUÉ pour raisons d'approvisionnement.
+10837|[[An 14, Mois 3]] : Réprimandée pour simulation. ##[[An 15]] : Renvoyée pour négligence & insolence. ##[[An 16]] : Affectée au Projet Royal [[MMCCCIX]] (HOROSCOPE).
+10838|[[An 18]] : Affectée à des tâches subalternes à Ferropolis, conformément aux paramètres du projet. ##[[An 21]] : Arrêtée pour infraction aux lois somptuaires. Deux jours au pilori. ##[[An 22, Mois 0]] : Pétition pour changement de nom commun. ACCORDÉE, conformément aux paramètres du projet.
+10839|##[[An 22, Mois 4]] : Pétition pour transfiguration corporelle (changement de sexe). REFUSÉE, conformément aux paramètres du projet. ##[[An 23, Mois 1]] : Appel de la pétition précédente. REFUSÉ, conformément aux paramètres du projet.
+10840|[[An 23, Mois 3]] : Affectée au service agricole dans l'oblast d'Istrik, conformément aux paramètres du projet. ##[[An 25]] : Pétition pour réaffectation à Ferropolis. REFUSÉE, conformément aux paramètres du projet. ##[[An 27]] : ((HÉLAS, FAUTE DE VÉRIFICATION DE STATUT.))
+10841|##[[An 28]] : ((HÉLAS, FAUTE DE VÉRIFICATION DE STATUT.)) ##[[An 29]] : ((HÉLAS, FAUTE DE VÉRIFICATION DE STATUT.)) ##<<C'est tout. Vous feriez mieux de demander à la bibliothécaire ce qu'elle en pense.>>
+10842|<<Après quelques recherches, vous trouvez un registre qui a échappé au voile de secret du Porte-Parole Sunil – même s'il soulève autant de questions qu'il n'apporte de réponses.>>
+10843|[[SUJET V – CONCLUSIONS FINALES]] : ##Ce sujet et ses branches furent de loin les plus variables des anciens du Projet Horoscope. La branche 0, l'original, obtint le plus bas Score Combiné d'Aptitude & de Patriotisme (SCAP) de toute la cohorte...
+10844|... en raison de déficits en Foi et en Conformité qui l'emportèrent sur ses mérites en Études et en Invention. La plupart des modifications produisirent de fortes instabilités, menant à des issues défavorables pour ces branches.
+10845|Cependant, la branche V obtint par la suite le plus haut SCAP de tous les anciens d'Horoscope, ce qui lui valut d'être admise dans la Guilde des Machinistes. Depuis, elle a apporté des contributions décisives qui la recommandent pour de plus hautes fonctions.
+10846|Les enseignements pour la future doctrine de modification sont exposés dans notre rapport complet. ##SIGNÉ : ((Sunil Khan, Invocateur en chef, Siècle 0, An 23, Mois 3, Jour 14))
+10847|<<La machine vrombit de sorcellerie. Une plume y est attachée par une chaînette d'argent.>> ##BIENVENUE À LA [[BIBLIOTHÈQUE DU MENSONGE]]. CETTE INCARNATION EST MAINTENANT EN [[MODE DÉBOGAGE]].  ##((Attention ! Tout accès non autorisé est puni d'annihilation contrôlée.))
+10848|VEUILLE PATIENTER... ##[[REQUÊTE RÉSOLUE]]. VEUILLE INSCRIRE TA REQUÊTE SUIVANTE.
+10849|INVOCATION DE L'INCARNATION PRIMAIRE... ##... ##...
+10850|Montrez-moi votre dossier sur Oleg Igorovich Myshkin.
+10851|Montrez-moi votre dossier sur Geneviève Myshkin.
+10852|Montrez-moi votre dossier sur Geneviève Myshkin, branche I.
+10853|Montrez-moi votre dossier sur Igor Myshkin.
+10854|Dites-m'en plus sur le troisième enfant inconnu de Geneviève.
+10855|Dites-m'en plus sur le troisième petit-enfant inconnu d'Igor.
+10856|Montrez-moi à nouveau ces dossiers du Projet Horoscope.
+10857|Pas d'autre requête.
+10858|Montrez-moi la liste des proches de cette personne.
+10859|Dites-m'en plus sur l'histoire de cette personne.
+10860|Terminer cette requête et revenir au début.
+10861|Qu'est-ce que le Projet Horoscope ?
+10862|Pouvez-vous me montrer ((quoi que ce soit)) lié à cette personne ?
+10863|Je ne comprends pas. Qui sont tous ces gens ?
+10864|Que signifie « impossible de faire apparaître le vers » ?
+10865|Qu'est-il arrivé au Sujet V original ? Montrez-moi son histoire.
+10866|<<[Essayer d'en apprendre plus sur le Projet Horoscope.]>>
+10867|Montrez-moi à nouveau les conclusions finales de Sunil.
+10868|Montrez-moi à nouveau l'histoire du Sujet V original.
+10869|<<[Lire toute l'histoire de cette personne.]>>
+10870|<<[Sauter à la fin et chercher des indices sur son sort.]>>
+10871|<<[Continuer à lire.]>>
+10872|<<[Sauter à la fin.]>>
+10873|Revenir au dossier du Sujet V.
+10874|<<Vous sentez le mécanisme dans votre crâne se mettre en branle furieusement pour traduire les paroles du Corrompu...>>
+10875|<<Ce Corrompu débite à toute vitesse un flot ininterrompu de syllabes inconnues. Essayer d'en tirer un son reconnaissable vous donne mal à la tête.>>
+10876|<<Vous trouvez des lambeaux de vieille dentelle, peut-être d'une robe de soirée ou d'un tablier de servante. Une fente au-dessus de la hanche gauche de la créature s'ouvre sur une large cavité pleine de cils ou de polypes ondulant doucement, semblables à des doigts sans articulations.>>
+10877|<<La créature continue de babiller, sans aucun signe de reconnaissance.>>
+10878|... DONNE-NOUS AUJOURD'HUI NOS POUSSIÈRES ERRANTES. PARDONNE-NOUS NOS PETITES OFFENSES COMME NOUS PARDONNONS À MME BARKER DU 37 RUE CRUNDLE, PROGRÈS, RIEN NULLE PART JAMAIS.
+10879|[[CHIMÈRE]] : QU'ENTENDAIT-IL PAR LÀ ? ISTRIKSBURG S'EFFONDRE, S'EFFONDRE, S'EFFONDRE...
+10880|<<Ce Corrompu psalmodie en rythme par de multiples bouches réparties sur tout son corps, passant de l'une à l'autre. Essayer d'en tirer un son reconnaissable vous donne mal à la tête.>>
+10881|<<La créature est couverte de cicatrices et de plaies, peut-être reçues lors de sa capture. Ses bouches semblent toutes appartenir à des personnes différentes. De si près, il y a une étrange beauté dans la façon dont elles chantent ensemble.>>
+10882|... DÉAMBULER PROPREMENT DANS LE VIOLET, QUA. [[RÉIFICATION]] : INSTILLER INSTILLER SURSIS INSTILLER. [[NOSTALGIE]] : DOUCEMENT CONTES DES DIEUX MINEURS & TASSE DANSANTE & TRAÎNÉES DE PLUIE.
+10883|DONNE-NOUS UN SIGNE Ô TERRE NOURRICIÈRE, QUA QUA QUA. [[CONFESSION]] : NOUS ÉTIONS SI JEUNES...
+10884|<<Vous ne voyez aucun indice qu'il s'agisse de l'enfant d'Oleg.>>
+10885|<<[Examiner le Corrompu de plus près.]>>
+10886|<<[Brandir le médaillon d'Oleg]>> Reconnais-tu ceci ?
+10887|<<[Laisser celui-ci tranquille.]>>
+10888|<<Ce Corrompu marmonne des incohérences avec de brusques changements de ton et de volume. Essayer d'en tirer un son reconnaissable vous donne mal à la tête.>>
+10889|<<La moitié supérieure d'un tablier de protection déchiré pend encore au cou de la créature, et un bracelet de laiton bon marché fabriqué à la machine orne son troisième poignet. Sa peau est imprimée de centaines, peut-être de milliers de minuscules symboles chiffrés, comme si elle avait poussé ainsi.>>
+10890|<<La créature fixe le médaillon, comme hypnotisée.>> ##{{🜒🝋🜌🜒🝋🜌 🜒🜍🜞🜒🜍🜌 🜒🜍🜫🜌🜫🝋 🜒🜌🜞🜌🜫🝋 🜒🜌🜍🜌🜫🜌 🜌🜫🝋🜒🝋🝋 🜒🝋🝋🜌🝋🜞 🜍🜫🜒🜒🜌🜒 🜌🜞🜫🜌🜌🜞 🜌🜌🜞🜌🜌🜞}}...
+10891|<<La créature fixe le médaillon, comme hypnotisée.>>
+10892|<<Le Corrompu devient visiblement agité dans ses mouvements et ses paroles, mais vous ne comprenez rien. Cette créature aurait-elle pu être autrefois l'enfant d'Oleg ?>>
+10893|<<Peut-être que le nettoyeur Cohen pourra vous en dire plus.>>
+10894|... COMMENÇANT PAR LA FIN FAUTE DE FINITUDE. [[APORIE]] : LES FAITS SEULEMENT S'IL VOUS PLAÎT. [[HÉLAS]], LA BATTEUSE III NE PEUT ÊTRE SAUVÉE. POURQUOI TU N'ÉCOUTES PAS ? DANS UNE AGITATION CATATONIQUE ENCORE & ENCORE. FÉLICITATIONS VOUS AVEZ ÉTÉ ACCEPTÉE.
+10895|HISSE ET HO HISSONS ENSEMBLE. DANS LE PROJET ROYAL [[MMCCCIX]] (HOROSCOPE). [[HÉLAS]], LA BATTEUSE III A ÉPROUVÉ UN DÉSIR INDIGNE DE SON RANG. SALAUDS FOUTUS SALAUDS INUTILES. [[ÉDIT]] : PERSONNE N'ÉCOUTE.
+10896|<<Elle fixe le médaillon, comme hypnotisée.>> ##[[LIMÉRENCE]] : PA...
+10897|<<La Corrompue devient visiblement agitée dans ses mouvements et ses paroles.>> ##... [[ÉDIT]] : TIENS-TOI DROITE ! L'EAU RUISSELLE DOUCEMENT DANS LE PARC. ÉCOUTE S'IL TE PLAÎT. [[HÉLAS]], FAUTE DE VÉRIFICATION DE STATUT. DÉVERROUILLER, REMBOÎTER.
+10898|IL T'AIME MA CHÉRIE MÊME S'IL NE LE MONTRE PAS. [[HÉLAS]], NE PEUT EXISTER. SUJET [[CCXLII/CCLIII]], TA PÉTITION EST PAR LA PRÉSENTE ACCORDÉE. ÉCOUTE S'IL TE PLAÎT. [[SUPPLIQUE]] : NOUS AVONS LE REGRET DE VOUS INFORMER.
+10899|REFUSÉE & TROIS FOIS REFUSÉE. [[À TOUS LES TRAVAILLEURS]] : CECI EST UNE ALERTE CATASTROPHE. JE VOULAIS TOUJOURS ÉCRIRE AVANT SEULEMENT.
+10900|[[PÉTITION]] : SOUILLE-TOI PUIS PENDS-TOI. DÉVERROUILLER, REMBOÎTER. [[HÉLAS]], CONFORMÉMENT AUX PARAMÈTRES DU [[PROJET HOROSCOPE]]. ÉCOUTE S'IL TE PLAÎT.
+10901|CHER PAPA JE T'ÉCRIS POUR TE DIRE. NETTOYER CHAQUE TÊTE DE CRISTAL TROIS FOIS PAR JOUR, JUSQU'À. [[RAPPORT DE FAUTE]] : AIDEZ-NOUS NOUS SOMMES PERDUS. & JOINS CE MÉDAILLON, QUI JE L'ESPÈRE TE RAPPELLERA TOUJOURS. ÉCOUTE S'IL TE PLAÎT.
+10902|[[ÉDIT]] : TOUS LES NOMS COMMUNS ANTÉRIEURS SONT PAR LA PRÉSENTE ANNULÉS & SERONT COMME POUSSIÈRE. ALLEZ VIENS IL FAUT Y ALLER. SINCÈREMENT TA FILLE AIMANTE [[APHRA MYSHKIN]].
+10903|<<On ne sait pas si elle peut vous comprendre.>>
+10904|[[ATTENTION]] : VEUILLEZ ÉVACUER IMMÉDIATEMENT POUR VOTRE PROPRE. ALORS NOUS N'IRONS PLUS VAGABONDER. AIDEZ-NOUS S'IL VOUS PLAÎT. [[HÉLAS]], NE PEUT EXISTER. APHRA IL N'Y A PLUS LE TEMPS. DÉVERROUILLER, REMBOÎTER.
+10905|<<Ce qui reste d'Aphra Myshkin tient le médaillon d'Oleg à deux mains, apparemment fascinée. Elle ne parle plus.>>
+10906|... [[CRÉPUSCULE]] : CHÉRIS CHAQUE FANTÔME. POURRAIS-TU M'AIDER À TROUVER ? BIEN QUE LE CŒUR SOIT TOUJOURS AUSSI AIMANT. [[HÉLAS]], C'EST UNE CATASTROPHE. DÉVERROUILLER, REMBOÎTER.
+10907|<<La créature semble d'abord perplexe. Puis elle le prend délicatement à deux mains, apparemment fascinée, et ne parle plus.>>
+10908|<<Vous avez fait ce qu'Oleg vous a demandé, et il attendra de savoir ce que vous avez trouvé.>> ##<<Mais peut-être devriez-vous d'abord essayer d'apprendre toute la vérité.>>
+10909|<<Quel était le but du Projet Horoscope ? Quel rôle a-t-il joué dans le sort d'Aphra Myshkin ? Et quel est son lien avec l'autre Aphra que vous avez rencontrée ?>>
+10910|<<Quel était le but du Projet Horoscope ? Pourquoi Aphra Myshkin y a-t-elle été recrutée ? Et quel rôle a-t-il joué dans son sort ?>>
+10911|<<Le seul qui pourrait répondre à ces questions est l'homme dont le nom était tamponné partout sur les dossiers Horoscope : Sunil Khan, le Porte-Parole du Roi.>>
+10912|<<[Lui montrer le médaillon d'Oleg]>> Reconnais-tu ceci ?
+10913|<<[Lui montrer le médaillon d'Oleg]>> Ton père m'envoie. Je suis là pour t'aider.
+10914|Peux-tu me dire ton nom ?
+10915|Pff, c'est inutile.
+10916|... tu as dit Aphra ? Comme l'Interprète en chef Aphra ?
+10917|Je suis désolé. Je ne sais pas comment t'aider.
+10918|Je te le promets, je vais dire à Oleg où tu es.
+10919|<<[Offrir le médaillon d'Oleg]>> Tiens. C'est à toi qu'il doit revenir.
+10920|<<[Garder le médaillon pour le rendre à Oleg.]>>
+10921|Attention à vous, citoyen. Si ces monstres s'agitent trop, je ferme la cage – que vous soyez encore dedans ou non.
+10922|Reculez, citoyen ! Ces monstres sont endormis pour l'instant, mais ils pourraient se réveiller à tout moment. Et s'ils vous plantent leurs griffes dedans, vous deviendrez le problème de tout le monde.
+10923|Vous croiriez qu'ils étaient autrefois des citoyens comme vous et moi ? Une fois que la [[Corruption]] vous prend, il n'y a pas de retour.
+10924|<<Cohen vous jauge.>> C'était vous, hein ? J'imagine que vous avez ((effectivement)) une drôle d'allure. Sans vouloir vous vexer.
+10925|Entrez donc – c'est votre enterrement. Enfin, vous n'auriez pas d'enterrement, remarquez.
+10926|Vous avez perdu la boule ? Personne n'a le droit d'entrer là-dedans sans – ##<<Soudain ses paroles sont noyées par une voix métallique assourdissante venant du bâtiment principal.>>
+10927|<<« À TOUT LE PERSONNEL. LA RELÈVE EST RETARDÉE DE 72 MINUTES. JE RÉPÈTE, 72 MINUTES. HUANG, TERMINÉ. »>>
+10928|... comme je disais. Pas d'entrée sans ordre du chef.
+10929|<<Le nettoyeur semble peiné.>> Merde. Je suis... désolé pour votre gosse, vraiment. Mais mes ordres sont stricts. On ne peut pas risquer que quelqu'un ramène la Corruption à Ferropolis.
+10930|... hmm. C'est vrai que la paie est maigre pour un travail aussi dangereux. Et la moitié du temps, ils nous paient en retard...
+10931|<<Cohen jette un œil aux Corrompus dans la cage.>> ##Mais ça ne vaut pas ma vie.
+10932|Ah, ((merde)). Pourquoi c'est toujours sur moi que ça tombe ? ##Je suis désolé, votre honneur, mais j'ai ordre strict de ne laisser entrer ((personne)) sans la bénédiction du chef. Aucune exception.
+10933|Écoutez, si vous y tenez tant, parlez au [[Chef nettoyeur Huang]]. Il est dans le bâtiment principal, dernier étage. ##Mais ne lui dites pas que c'est moi qui vous envoie – il a un caractère de chien.
+10934|Comme je l'ai dit, parlez au [[Chef nettoyeur Huang]] si vous voulez regarder dans la cage. Il est dans le bâtiment principal, dernier étage. ##Mais ne lui dites pas que c'est moi qui vous envoie – il a un caractère de chien.
+10935|Qu'est-ce que c'est que ces choses ?
+10936|Vous êtes Cohen, c'est ça ? Huang a dit que je pouvais regarder dans la cage.
+10937|Puis-je jeter un œil dans la cage ?
+10938|<<[Mentir]>> Je vous en prie. J'ai des raisons de croire que l'un d'eux est mon enfant.
+10939|<<[Offrir des pièces]>> Vous pourriez bien regarder ailleurs une minute ?
+10940|<<[Montrer l'insigne de Machiniste]>> C'est une affaire de la Guilde. Je dois entrer.
+10941|Comment ça s'est passé là-dedans ? Le dernier avait l'air de vouloir faire de vous de la charpie.
+10942|Sextuple ? Vous voulez dire que vous avez ((compris)) ce charabia ? ##Je vois. Vous avez un de ces [[implants crâniens]] de Machiniste. J'espère que le dialogue a été édifiant ?
+10943|Toujours humain ? Pas mal, par ici.
+10944|Bref, que puis-je faire d'autre pour vous ?
+10945|Oh, bien sûr. Ce charabia qu'ils parlent... ##<<Les paroles de Cohen sont noyées par une voix métallique qui tonne à travers le camp.>>
+10946|<<« ATTENTION, NETTOYEUR PNIN. OÙ EST MON FICHU DÎNER ? HUANG, TERMINÉ. »>>
+10947|Hum. Ce charabia est une sorte de dialecte chiffré. Seuls les Machinistes peuvent y comprendre quelque chose – et seulement s'ils ont un de ces [[implants crâniens]].
+10948|En avoir un ? Enfin, c'est censé être réservé aux rouages. Paraît que la liste d'attente est plus longue que le zizi d'une vouivre de terreur – la plupart de nos ingénieurs crâniens ont été purgés il y a des années. ##Cela dit...
+10949|Vous le sauriez mieux que moi, votre honneur. Ou on ne vous l'a pas encore dit ? Paraît que la liste d'attente est plus longue que le zizi d'une vouivre de terreur. ##Bon, je vais vous dire ce que je sais...
+10950|Je montais la garde au Machinarium, à Ferropolis. Je me suis retrouvé dans une, euh, disons une ((liaison amoureuse)) avec une rouage nommée [[Morozov]]. Complètement toquée, qu'elle était. Une vraie force de la nature...
+10951|<<Cohen s'interrompt et fixe le vide un moment.>>
+10952|<<Cohen hausse les épaules d'un air gêné.>> C'était orageux, disons-le comme ça. ##Bref, le fait est : c'est ((elle)) qui installait aux Machinistes stagiaires leur nouvelle tuyauterie crânienne.
+10953|<<Cohen secoue la tête comme pour s'éclaircir les idées.>> Oh, pardon. Période orageuse de ma vie. ##Le fait est, c'est ((elle)) qui installait aux Machinistes stagiaires leur nouvelle tuyauterie crânienne.
+10954|Morozov vit dans une [[tour]] dans les montagnes, [[au nord de Ferropolis]]. Si vous mentionnez mon nom, ça vaudra peut-être quelque chose ? ##C'était il y a une éternité, remarquez – je ne peux pas dire si elle tourne encore.
+10955|<<Cohen hausse les épaules.>> Pas que je sache. Personnellement, tous les trésors de Puria ne me convaincraient pas de laisser un rouage cinglé fourrer ses doigts huileux dans ma caboche. ##Mais si vous y tenez absolument...
+10956|<<Cohen hausse les épaules.>> Pas que je sache. Tous les trésors de Puria ne ((me)) convaincraient pas de laisser un rouage cinglé fourrer ses doigts huileux dans ma caboche. Sans vouloir vous vexer, votre honneur. ##Mais si vous y tenez absolument...
+10957|<<Cohen remarque votre Modérateur crânien.>> ##... mais je vois que vous avez déjà une longueur d'avance. Alors : essayez de reparler à ces [[Corrompus]]. Avec votre nouvelle tuyauterie, vous pourriez même apprendre quelque chose.
+10958|Vous pouvez essayer. Franchement, ils restent un sacré mystère pour moi.
+10959|Autre chose que vous voulez savoir ?
+10960|<<Cohen semble troublé.>> ##Son ((nom)) ? Vous êtes sûr d'avoir bien entendu ?
+10961|C'est ((vraiment)) bizarre. J'imagine que ça appuie ma théorie de la « mémoire résiduelle ». En supposant que ce ne soit pas juste un nom entendu dans le camp.
+10962|Écoutez, je sais que c'est troublant, mais ils font ça parfois. Le dernier Machiniste qu'on a vu ici pensait que c'était une sorte de réflexe, comme la rigidité cadavérique. Essayez de ne pas trop en perdre le sommeil, hein ?
+10963|Hmm. C'est rare, mais pas inconnu. Parfois, ils semblent attirés par des endroits précis – des maisons, des places, des fontaines en ruine. Ma théorie, c'est que certains gardent des souvenirs résiduels de leur vie.
+10964|Ehhh, en quelque sorte. Il y ((a eu)) ce rouage qui est venu l'an dernier. Il a passé des heures à les écouter, à prendre des notes. Jamais vu quelqu'un écrire aussi vite. Il avait un de ces implants, lui aussi.
+10965|Il était plutôt muet, mais j'ai cru comprendre qu'il n'avait pas appris grand-chose. Il disait que c'était comme parler à un fou, ou à un de ces gros insectes qui imitent ta voix. Ils disent des mots, mais il n'y a pas de sens profond. Du bruit et de la fureur, quoi.
+10966|Je crois qu'ils me parlaient, mais je n'ai rien compris.
+10967|Vous ne m'aviez pas dit que les Corrompus parlaient le chiffre Sextuple.
+10968|Puis-je vous poser quelques questions sur les Corrompus ?
+10969|Où avez-vous dit que je trouverais cette « ingénieure crânienne » ?
+10970|Prenez soin de vous, Cohen.
+10971|Où trouverais-je un tel implant crânien ?
+10972|N'y a-t-il pas un autre moyen ?
+10973|Si bien que ça, hein ?
+10974|Si mal que ça, hein ?
+10975|<<[Claquer des doigts]>> Concentrez-vous, Cohen.
+10976|L'une d'eux m'a dit son nom. Je crois qu'elle me demandait de l'aide.
+10977|L'un des Corrompus a semblé reconnaître mon médaillon.
+10978|Les Machinistes savent-ils parler à ces choses ?
+10979|Merci pour votre temps.
+10980|<<Vous trouvez le nettoyeur Cohen en train de chantonner un étrange air doux-amer, qui parle d'un soldat-musicien tentant d'éclairer l'esprit des gens au milieu d'un conflit brutal.>>
+10981|Tiens tiens. Reza m'avait prévenu du [[mode débogage]], mais j'imagine que je n'y croyais pas. ##Alors ? C'est quoi tout ce cirque ?
+10982|Très bien. Que puis-je faire d'autre pour vous ?
+10983|Retour à rien de spécial, hein ? Je l'affronterai comme un... enfin, comme un Cohen, j'imagine.
+10984|<<Cette jeune femme est bordée dans son lit, avec cette paix enfantine et inconsciente qui bénit tous ceux qui dorment profondément.>> ##<<Un léger sourire flotte sur ses lèvres, comme devant une satisfaction secrète.>>
+10985|<<Cette jeune femme est bordée dans son lit, avec cette paix enfantine et inconsciente qui bénit tous ceux qui dorment profondément.>> ##<<Son visage est plissé par une expression de malaise, comme aux prises avec une impasse secrète.>>
+10986|<<Quelqu'un a soigneusement brossé ses cheveux en arrière, pour qu'ils ne lui tombent pas dans les yeux.>>
+10987|<<Une mèche de cheveux en bataille lui tombe sur les yeux, couvrant en partie son visage. Personne ne semble s'en être soucié.>>
+10988|<<Voilà. Bien propre.>>
+10989|<<C'est étrange de voir Nadja dans ce cadre industriel, entassée avec d'autres rêveurs comme des petits pois dans une cosse – ou des tonneaux dans un entrepôt.>>
+10990|<<Néanmoins, un léger sourire flotte sur ses lèvres, comme devant une satisfaction secrète.>>
+10991|<<[Lui écarter doucement les cheveux des yeux.]>>
+10992|<<[La laisser tranquille.]>>
+10993|Désolé l'ami, pas le temps de bavarder. J'ai ((plein)) de bassins à vider et à nettoyer avant la fin de mon service, et ce n'est pas les légumes qui vont me donner un coup de main.
+10994|<<Ce technicien observe un des dormeurs d'un air pensif.>> ##Vous savez, parfois je me demande ce qu'ils vivent. Ça doit être incroyable, à sa façon.
+10995|De l'extérieur, on dirait qu'ils roupillent aussi profondément qu'un bébé à qui on a donné du gin pour le faire taire. Mais à l'intérieur, ils vivent des vies qu'on peut à peine imaginer, pleines d'émerveillement et de terreur.
+10996|Moi ? Oh non, je n'y touche jamais. Mes amis me trouvent bizarre, mais peut-être qu'ils penseraient pareil après avoir travaillé ici.
+10997|Vous n'avez jamais essayé une de leurs visions ?
+10998|<<Ce citoyen endormi s'adresse à vous avec une cohérence saisissante, bien que ses yeux restent fermés.>> ##Le moteur. Tu dois démarrer le moteur. Je ne peux pas le faire moi-même.
+10999|Il y a un hyperprisme à sept dimensions encastré dans le flanc du mont Carrick. Tu devrais pouvoir t'en charger ; tu n'as jamais reçu la Marque.
+11000|<<Le dormeur sourit pour lui-même.>> Rapporte un palanquin du Pays des Songes. On te donnera une médaille pour avoir froissé en silence.
+11001|Mmhhmm. Les missions, c'est ((dur)). J'en ai fait 87 avec ma grand-mère. Tu pourrais lui passer le bonjour ?
+11002|Emmène un scarabée de trait pour tirer le sarcophage. Les charançons t'attendent à l'intérieur. Ils sont gentils mais il ne faut pas insulter leur intelligence.
+11003|<<Le dormeur bâille longuement, mais ne répond plus.>>
+11004|<<Ce citoyen a les yeux mi-clos, et ses pupilles pivotent pour croiser les vôtres.>> ##Mmphh... où je suis ?
+11005|Hein. <<Le dormeur regarde autour de lui d'un air vaseux.>> ##Ohhh. C'est vrai. Ch'uis à la Fabrique de Visions.
+11006|Dis, Mandip va bien ? Je veux être sûr qu'elle... a eu l'argent...
+11007|<<Le dormeur sourit et ferme les yeux.>> Bien. C'est bien. ##Dis-lui... de s'rappeler c'que j'lui ai dit. J'vais... la r'voir bientôt...
+11008|<<Le dormeur soupire et ferme les yeux.>> Mmrhmm. J'espère qu'elle va bien. ##Dis-lui... de s'rappeler c'que j'lui ai dit. J'vais... la r'voir bientôt...
+11009|Ohhh ouais... c'est vrai. Ça me soulage.
+11010|<<Le dormeur sourit et ferme les yeux.>> ##Bon alors. T'es un gentil rêve.
+11011|<<Ce citoyen endormi se tourne et se retourne en proie à quelque affreux fantasme. Son front est plissé d'inquiétude et de peur.>>
+11012|<<Ce citoyen endormi murmure doucement pour lui-même. Vous ne distinguez pas ce qu'il dit, s'il y a seulement des mots.>>
+11013|<<Ce citoyen endormi affiche une expression de contentement. Un bon rêve, espérons-le.>>
+11014|Mrrph... non... veux pas porter la perruque... ##Maman ! Dis-lui de la brûler !
+11015|<<Ce citoyen endormi ronfle comme une ruche, sans aucun signe extérieur d'activité intérieure.>>
+11016|<<Ce citoyen endormi griffe l'air avec une expression émerveillée.>>
+11017|Zzzz... ch'uis l'opérateur d'une machine à calculer domestique... C'est à moi. Tu peux pas l'avoir.
+11018|<<À côté de son lit, un liquide lumineux goutte et bouillonne à travers une série de tuyaux et de récipients de verre.>>
+11019|Quel moteur ?
+11020|Bien sûr. Où le trouver ?
+11021|<<[Le laisser tranquille.]>>
+11022|Je ferai de mon mieux.
+11023|Désolé l'ami, je suis ici pour une autre mission.
+11024|Honnêtement, je n'en suis vraiment pas sûr.
+11025|Vous êtes à la Fabrique Royale de Visions.
+11026|Ne vous inquiétez pas. Ce n'est qu'un rêve.
+11027|Oui, elle va bien.
+11028|J'ai bien peur de ne pas savoir.
+11029|<<Une odeur de jasmin flotte autour de cet homme excessivement soigné. De petites lunettes rondes encadrent son visage cadavérique, et une moustache bien taillée se niche sur sa lèvre supérieure.>>
+11030|Tiens, tiens ! Voilà une chose qu'on ne voit pas tous les jours : un visiteur mystère. Je connais tous les noms et visages des visiteurs habituels de mes travailleurs, alors je parierais que vous êtes ici pour me voir.
+11031|<<Il vous adresse une petite révérence théâtrale.>> ##Docteur [[Carl von Pripp]], à votre service. Médecin, artisan de visions, et intendant attitré de tous les rêveurs industrieux qui servent ici.
+11032|Ah, le vengeur armé est de retour. Avez-vous d'autres exigences ?
+11033|Rebonjour, visiteur. Comment puis-je vous aider ?
+11034|Alors, qu'est-ce qui vous amène à la Fabrique Royale de Visions aujourd'hui ?
+11035|En quoi puis-je encore vous être utile ?
+11036|Très bien. Pendant que vous êtes là, avez-vous d'autres exigences ? J'ai bien peur que la plupart de nos liquidités soient conservées hors des locaux.
+11037|Une prison ? Au contraire, la plupart de nos travailleurs viennent ici de leur plein gré. Les autres ont depuis longtemps dépassé le stade où ils peuvent prendre leurs propres décisions.
+11038|Certains viennent de situations désespérées, et souhaitent sortir leurs proches d'un gouffre financier. D'autres travaillent à se constituer un avenir. Parfois, un débiteur défaillant a le choix de venir ici plutôt que d'aller en prison.
+11039|Une poignée d'entre eux sont, pour être franc, simplement las de vivre. J'espère que même mes détracteurs conviendraient que mon Élixir de Sommeil Éternel breveté est bien préférable au suicide.
+11040|Nous jouissons des lettres patentes de notre glorieux Roi Mécanique, qui nous accordent le monopole légal de l'exportation des visions en bouteille hors du Royaume.
+11041|Par ailleurs, je préside le Comité de Surveillance Onirique, qui réglemente le commerce des visions, délivre les licences aux artisans de visions, et veille à ce que les bouteilles dangereuses pour la moralité publique soient retirées des étals.
+11042|C'est un devoir que je prends extrêmement au sérieux.
+11043|C'est noble de votre part. Très bien : quel est votre plan pour évacuer les invalides ? Environ un tiers d'entre eux souffrent d'onirisme chronique ; les autres auront du mal à marcher pendant au moins un mois.
+11044|Et naturellement, je présume que vous connaissez le régime alimentaire et alchimique requis pour réhabituer progressivement leur système digestif à la nourriture solide sans leur faire éclater l'estomac ?

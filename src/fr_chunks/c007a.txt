@@ -1,0 +1,150 @@
+1343|<<Puis vous voyez du vin versé dans un étrange récipient serpentin. Quand le verre se brise, le vin demeure et en garde la forme. Fusionner changerait aussi l'Ange, en le dotant de toutes vos manies et de toutes vos valeurs.
+1344|<<Des fleurs éclosent et se fanent en même temps. Des nuages s'évaporent, enflent et éclatent. Un papillon de nuit bat des ailes et des tours s'effondrent ; il bat de nouveau des ailes et les tours se sont toujours dressées fièrement. Incertitude : l'Ange ne peut dire avec certitude ce qu'il adviendra de votre monde.>>
+1345|<<Un sentiment de responsabilité vous envahit. Vous pensez que cela signifie... que ((vous)) devez être prudent. Si vous fusionnez, vous ne ferez plus qu'un ; et le pouvoir que vous détiendrez sera terrifiant.>>
+1346|<<Vous ressentez la nostalgie de quelque chose comme un foyer ; l'étendue du Vide infini. Mais une vague d'angoisse vous submerge : il n'y aura pas de retour en arrière après cette décision.>>
+1347|<<Toute la pitié et le désespoir, le tumulte et le sang ; la cruauté cyclique, et le vol pieux. Tout cela continuera, aux côtés de la joie que les habitants des Royaumes célestes parviendront à tailler dans la branche tordue de la simple existence. Est-ce là votre volonté ?>>
+1348|<<Votre corps est englouti par un picotement chaud qui devient bientôt une douleur déchirante, atroce. Votre vision se déforme, puis semble se mêler à vos autres sens ; comme si votre conscience même se dissolvait dans l'eau.>>
+1349|<<L'Ange emprunte votre essence mortelle, afin de pouvoir quitter cette réalité. Votre dernière pensée cohérente est l'espoir désespéré d'avoir fait le bon choix.>>
+1350|<<Une sensation apaisante vous enveloppe. L'Ange attend patiemment.>>
+1351|<<Vous ressentez une occasion à saisir ; l'excitation de l'inconnu, et d'un nouveau départ. Mais une vague d'effroi vous submerge : il n'y aura pas de retour en arrière après cette décision.>>
+1352|<<Même si l'humanité survit, nous reconnaîtrons-nous ? Et pourquoi serait-ce à vous de choisir pour eux ? Êtes-vous si juste, si vertueux, pour fixer le modèle de leur existence ? Êtes-vous prêt à revendiquer ce pouvoir ?>>
+1353|<<Vous fusionnez avec l'Ange, si bien que deux ne font plus qu'un. Votre dernière pensée cohérente est l'espoir désespéré d'avoir fait le bon choix.>>
+1354|<<Une chaleur vous envahit. L'Ange attend votre question.>>
+1355|<<Une sensation de calme. L'Ange ne ressent aucune urgence, semble-t-il. Si seulement il en était de même pour vous.>>
+1356|<<Un frisson d'anticipation parcourt votre corps. L'Ange attend votre décision.>>
+1357|Sortez de ma ((tête !))
+1358|((Serrer les dents.))
+1359|Qu'((êtes))-vous ?
+1360|Pourquoi êtes-vous ici ?
+1361|C'est vous qui avez causé la Déchirure du Monde, n'est-ce pas ?
+1362|Je veux que vous partiez.
+1363|Je veux utiliser votre pouvoir.
+1364|Alors... que se passe-t-il maintenant ?
+1365|Laissez-moi vous demander autre chose.
+1366|Si nous fusionnons... qu'adviendra-t-il de ((moi)) ?
+1367|Cela pourrait-il causer une nouvelle Déchirure du Monde ?
+1368|Je veux vous renvoyer dans le Vide.
+1369|Je veux fusionner avec vous, et créer mon propre Paradis.
+1370|J'ai besoin d'en savoir plus avant de choisir.
+1371|J'ai encore besoin d'en savoir plus avant de choisir.
+1372|En fait, attendez. J'ai encore des questions.
+1373|J'ai besoin d'y réfléchir.
+1374|En fait, j'ai besoin d'y réfléchir.
+1375|Oui, vous devez retourner dans le Vide.
+1376|Non, laissez-moi y réfléchir.
+1377|Non, attendez, laissez-moi y penser.
+1378|Oui, je créerai mon propre Paradis.
+1379|Je crois que je suis prêt à choisir.
+1380|Réseau de chiffre coupé : Défaillance critique de la mémoire : Niveaux d'énergie dangereusement bas.
+1381|EN OUTRE : Multiples anomalies organiques détectées : Distorsion de la réalité en cours. ##Informations supplémentaires réservées aux citoyens de Classe C et supérieure.
+1382|@@Regarde autour de toi, machine. Tout le monde est mort. Tu veux quelqu'un de ((classe)) ? Je suis ce que tu auras de mieux.
+1383|%%ANALYSE : La déclaration de l'interlocuteur est exacte. Population drastiquement réduite. Situation critique.
+1384|DEMANDE D'INFORMATIONS SUPPLÉMENTAIRES ACCORDÉE.
+1385|Diminution de la population de la ville d'Albertus : Estimée à 99,99 %. ##Croissance fongique dans les limites de la ville : Saturation critique.##ANOMALIE DÉTECTÉE : Analyse en cours.
+1386|Certains champignons contiennent du matériel génétique humain : Traces de canalisation de chiffre détectées : La réalité est déformée à proximité.
+1387|CONCLUSION : L'interlocuteur doit prêter une attention particulière à l'environnement des champignons humanoïdes. Tout n'est peut-être pas ce qu'il paraît. ##Fin de la communication.
+1388|&&ANALYSE : L'interlocuteur n'est pas un citoyen : Classe Z estimée (Étranger ; Immigrant ; Etcetera). ##Fin immédiate de la communication.
+1389|C'est inutile.
+1390|Réseau du BERCEAU compromis : Protocoles de sécurité écrasés : Contrôle des humanoïdes mécaniques coupé.
+1391|EN OUTRE : Confinement compromis pour le Spécimen Primaire (CODE : ANGE) : L'entité tente de se répliquer. Accès à la MATRICE DU BERCEAU scellé jusqu'à neutralisation de la menace. ##Informations supplémentaires réservées aux citoyens de Classe A et supérieure.
+1392|@@Tous tes ((citoyens)) sont morts depuis des centaines d'années. Si tu veux arrêter ce Rejeton de l'Ange, je suis ta seule chance.
+1393|((Partir)).
+1394|%%ANALYSE : Population de Classe A : Zéro. #Population de Classe B : Zéro. #Population de Classe C : Zéro.
+1395|ANALYSE : Niveau de menace critique. Sans confinement : La réplication du Spécimen Primaire déclenchera une Catastrophe de Niveau 0 : Destruction de la Réalité.
+1396|Le Spécimen Primaire (CODE : ANGE) tente de se répliquer : Le Sous-Spécimen qui en résulte (DÉSIGNATION : REJETON DE L'ANGE) se trouve dans la Chambre des Relais d'Énergie.
+1397|Le Sous-Spécimen (CODE : REJETON DE L'ANGE) est capable de déformer la réalité : Désigné MENACE DE CLASSE A : Usage de la force déconseillé.
+1398|CONCLUSION : Surcharger la Chambre des Relais d'Énergie pourrait entraîner la destruction du Sous-Spécimen sans conflit inutile : L'interlocuteur doit chercher les QUATRE (4) terminaux de dérogation : haute compétence technique requise. ##Fin de la communication.
+1399|@@Tu dois réinitialiser les protocoles de sécurité si tu veux reprendre le contrôle de la situation.
+1400|%%ANALYSE : Évaluation de l'interlocuteur correcte. Réinitialisation des protocoles de sécurité. Statut de l'interlocuteur (CODE : SPEAKER_467e) : NON-MENACE.
+1401|CONCLUSION : les humanoïdes mécaniques attaqueront désormais à vue toutes les MENACES, y compris celles désignées CODE : VELA_ENVOIE_DU_LOURD. ##Fin de la communication.
+1402|Réseau du BERCEAU stable. Protocoles de sécurité fonctionnels.
+1403|EN OUTRE : Confinement sécurisé pour le Spécimen Primaire (CODE : Ange).
+1404|Redis-moi comment vaincre ce soi-disant ((Rejeton de l'Ange.))
+1405|<<Vela se tient au-dessus du corps sans vie de son ancienne amie Orlaith, son épée encore dégoulinante de sang et le visage déformé par la fureur.>> ##((Vous !))
+1406|Vous devriez être ((mort)). J'ai planté mon épée dans votre cœur, j'ai vu votre corps tomber. Il aurait fallu un ((dieu)) pour vous empêcher de
+1407|<<Ses yeux se plissent.>> Oh, je comprends maintenant, Confesseur. Vous avez ((vraiment)) suivi mes traces, n'est-ce pas ?
+1408|Vous avez... ((tué)) Orlaith ?
+1409|Elle m'a attaquée ; je n'avais pas le ((choix)). Et si ce n'était pas pour ((vous))...
+1410|Qu'est-il arrivé à votre bras ? À votre ((visage)) ?
+1411|<<Elle fait jouer son bras, dont la chair noire palpite d'une énergie indicible.>> ##Un simple effet secondaire du travail ((sans précédent)) que nous menons ici.
+1412|Vela, ((parlons-en))...
+1413|Assez ((parlé)), Confesseur. Pas après tout ce que vous avez fait.
+1414|Au nom de l'Inquisition, je vais vous abattre.
+1415|Si c'est un combat que vous voulez, je vous l'offrirai ((volontiers)).
+1416|C'est ((vous)) qui avez retourné mes camarades contre moi, me forçant la main. Leur sang est sur ((votre)) conscience autant que sur la mienne.
+1417|Ils ont abandonné votre cause depuis longtemps, Vela.
+1418|<<Elle raille.>> Ils avaient juste peur d'un vrai changement. Aucun d'eux n'avait essayé de m'((assassiner)) avant votre arrivée.
+1419|Vous ne pouvez pas simplement les ((ramener)) avec votre Ange ?
+1420|<<Vela fronce les sourcils et détourne la tête.>> Ce serait... à ((eux)) d'en décider, pas à ((moi)). Et Orlaith... a clairement exprimé son refus de ma vision du Paradis.
+1421|Si seulement vous m'aviez laissé vous ((aider))...
+1422|<<Vela gronde.>> Oh oui ! Si seulement j'étais restée dans la ((Marine)) comme une gentille petite fille. Si seulement j'avais fait ce qu'on me ((disait)). Si, si, ((si !))
+1423|<<Elle pointe son épée vers vous, d'où goutte encore le sang d'Orlaith.>> ##Préparez-vous, Confesseur. Je ne laisserai ni ((vous)) ni l'Inquisition entraver ce qui va suivre - pour le bien de l'((humanité)).
+1424|En garde !
+1425|Soit.
+1426|Vous ne voulez pas plutôt dire pour le bien d'((Isabet)), votre sœur ? C'est de ça qu'il s'agit ((vraiment)).
+1427|Isabet et ma mère ont ((brûlé vives)) dans le manoir de mon père. Qu'Isabet ait été emportée si jeune, et que moi seule aie survécu, en dit long sur l'injustice de ce monde. Je ne m'((excuserai)) pas de vouloir changer cela.
+1428|Et ceux qui ont souffert pour votre vision ? Des gens comme Caer, que vous avez laissée ((mourir)) ?
+1429|<<Vela bafouille, trébuchant désormais sur ses mots.>> Caer... m'a ((trahie)). Je... j'aurais donné ma ((vie)) pour cette fille, mais elle... Elle...
+1430|@@ Et maintenant vous voilà, entourée des cadavres de votre ((nouvelle)) famille. Ça en valait la peine ? La mort d'Orlaith était-elle ((juste ?))
+1431|%% <<Vela bafouille.>> Je... ils... Ils m'ont trahie, ((moi !)) Si seulement ils m'avaient ((écoutée)), au lieu de... au lieu de... ##Je ne ((voulais)) pas la tuer. Je... voulais seulement...
+1432|&& <<Les yeux de Vela s'écarquillent de stupeur - puis se plissent en deux fentes de pure fureur en fusion.>> ##Je lui ai donné la chance de renoncer. Je lui aurais ((pardonné)). Un privilège que je ne ((vous)) accorderai ((pas)).
+1433|Laissez tomber. On va régler ça par les armes.
+1434|<<L'épée de Vela tombe de ses mains et résonne sur le sol. Des larmes coulent de ses yeux, mais elle ne laisse échapper aucun sanglot.>>
+1435|C'est... ce que je dis toujours, n'est-ce pas ? « Je ne voulais pas. » « Ils m'y ont forcée. » « Je n'avais pas le choix. » ##<<Elle lève les yeux au plafond, chassant ses larmes en clignant des paupières.>> ((Maudit)) soyez-vous, Confesseur...
+1436|Avez-vous... la moindre ((idée)) de ce que dure ((jamais)) ? Ne jamais revoir ma sœur. Ne jamais réentendre son petit rire idiot. ##Bon sang, tout ce que j'ai ((jamais)) voulu - <<Elle plisse les yeux.>>
+1437|Quand j'ai trouvé cette carte, c'était comme si un putain de ((djinn)) avait exaucé mon vœu. Vous comprenez ? Comme un message de l'univers, qui me disait : peut-être qu'elle est morte pour que je puisse sauver ((tout le monde)).
+1438|Et à chaque étape depuis, j'ai fait le même choix. Chaque principe trahi. Chaque ami mort. L'Ange pourrait tout réparer. ##Alors ma dette n'a cessé de grandir, de grandir, jusqu'à...
+1439|<<Vela se tait longtemps. Quand elle se retourne vers vous, c'est avec un sourire désespéré, la voix brisée par l'abandon désespéré de la confession.>> ##J'ai tant de sang jusqu'au cou que je ne vois même plus la surface.
+1440|<<Vela désigne l'Ange d'un geste désespéré.>> Alors vous avez gagné, Confesseur, l'Ange répondra au premier mortel qui lui parlera. Si vous me prenez pour une folle, alors ((détruisez-le)).
+1441|Mais... quoi que vous fassiez, faites-le ((vite)). Avant que je change encore d'avis.
+1442|Merci, Vela.
+1443|((Se contenter de hocher la tête et partir.))
+1444|<<Vela halète et tousse, du sang coulant de ses lèvres.>> ##On dirait... que je ne suis plus l'escrimeuse... que j'étais.
+1445|<<Elle sourit faiblement, montrant des dents nappées de rouge.>> Je suppose que c'est à ((vous)) de jouer, maintenant, Confesseur. L'Ange... attend.
+1446|Pensez seulement... à ce que j'ai dit. Vous pourriez l'((utiliser))... pour... ((sauver)) ce monde brisé...
+1447|<<Vela est reprise d'une quinte de toux, luttant pour rester debout.>>
+1448|Qu'est-ce que c'est - ((encore)) vous ?
+1449|Ce maudit ((dieu de la mort)) ! Quand j'en aurai fini avec vous, je lui couperai la ((tête)) !
+1450|<<Vela berce Orlaith dans ses bras, le corps secoué de sanglots silencieux, des larmes coulant sur ses joues.>>
+1451|<<Elle lève vers vous des yeux rougis, bien humains après tout.>> ##Alors c'est ((vous)). C'est drôle... j'aurais cru qu'une épée en plein cœur vous aurait davantage ((retardé)).
+1452|J'ai reçu l'aide d'un de vos ((amis)).
+1453|J'aurais dû me douter que vous trouveriez ((celui-là)). Une sacrée aubaine... ##<<Elle sourit faiblement.>> L'Union ne sait pas ce qu'elle rate.
+1454|Je suis plein de surprises.
+1455|Ça, on peut le dire, Confesseur.
+1456|Je... ne voulais pas la tuer, vous savez. Elle s'est jetée sur moi de toutes ses forces. Je... voulais seulement la désarmer...
+1457|<<Vela ferme les yeux, submergée par un profond épuisement.>> ##C'est ce que je dis toujours, n'est-ce pas ? « Je ne voulais pas. » « Ils m'y ont forcée. » « Je n'avais pas le choix. »
+1458|Vous aviez raison, je crois. À propos d'Isabet et moi. Je ne poursuivais ce rêve pour personne d'autre que ((moi-même)). Pour cette petite fille muette et hébétée, debout dans les cendres de sa maison.
+1459|Avez-vous la moindre ((idée)) de ce que dure ((jamais)) ? Ne jamais la revoir. Ne jamais réentendre son petit rire idiot. ((Jamais.)) ##Vraiment, je ne sais pas si ((quiconque)) parvient un jour à l'accepter.
+1460|Alors j'ai navigué, en jouant les sauveuses. En déversant ma colère sur quiconque voulait bien jouer le méchant. ##Quand j'ai trouvé cette carte... par les dieux, c'était comme si un putain de ((djinn)) avait exaucé mon vœu. Comme un message de l'univers, qui me disait : peut-être qu'elle est morte pour que tu puisses faire ((ceci)).
+1461|Parce qu'au fond, qui pourrait contester cette logique ? Quel prix pourrait peser plus lourd que sauver tout le monde, pour toujours ? ##<<Elle secoue la tête.>> Même Jack savait qu'il ne faut pas jouer à crédit.
+1462|Plus je trahissais de principes, plus je versais de sang, plus je menais d'((amis)) à la mort... plus ma dette grandissait. Et plus l'Ange semblait être la ((seule)) solution.
+1463|<<Vela croise à nouveau votre regard, les yeux embués, la voix brisée par l'abandon désespéré de la confession.>> ##Alors ce ne peut pas être ((moi)) qui fais ce choix. Plus maintenant. J'ai tant de sang jusqu'au cou que je ne vois même plus la surface.
+1464|<<Elle laisse retomber sa tête sur le corps d'Orlaith.>> Je vous en prie. Allez voir l'Ange. Il vous répondra. Si vous voulez le ((détruire)), je ne vous en empêcherai pas.
+1465|Vous êtes désormais prisonnière de l'Inquisition.
+1466|<<Vela ne dit rien et berce sa meilleure amie comme un bébé, secouée de temps à autre par des spasmes de chagrin.>>
+1467|Dévalisé
+1468|Vous vous réveillez groggy et remarquez que quelque chose cloche. Oui, aucun doute ; quelqu'un est venu ici pendant votre sommeil. ##Heureusement, la plupart de votre équipement était bien caché, mais les voleurs ont dérobé quelques pièces.
+1469|Pas seul
+1470|Un bruit sec vous réveille. Groggy, vous ouvrez les yeux ; mais vous n'êtes pas seul ici.
+1471|Vous n'avez trouvé aucune carte.
+1472|Non construit
+1473|Non meublé
+1474|En construction
+1475|Construit
+1476|Meublé
+1477|Manoir
+1478|Maison principale
+1479|Atelier
+1480|Bibliothèque
+1481|Jardin
+1482|Maison du Sépulcre
+1483|Maison
+1484|Annexe
+1485|Dernier étage
+1486|Forteresse de Vela
+1487|Quartiers
+1488|Salle d'entraînement
+1489|Maison du Royaume Mécanique
+1490|Balcon
+1491|Changer de style :
+1492|Améliorer la propriété

@@ -1,0 +1,59 @@
+2548|Esprit fort
+2549|Les restes d'une expérience d'alchimie. #Bien qu'inutile en soi, c'est un esprit de qualité raisonnable, utilisable pour des transmutations ou pour accélérer magiquement la fermentation de l'alcool.
+2550|Esprit exceptionnel
+2551|Un liquide qui brille de potentiel alchimique. #Une substance de cette qualité pourrait produire des résultats spectaculaires, si on l'employait de la bonne manière.
+2552|Œil de Paeguth
+2553|Une fleur qui ressemble curieusement à un globe oculaire. Ingrédient d'alchimie. #Nommée d'après le légendaire dieu Paeguth, cette herbe est réputée pour ses vertus curatives et sert en médecine dans toute l'Union Apostatique.
+2554|Paradoxicus
+2555|Une fleur impossible qui semble changer de forme. Ingrédient d'alchimie. #Cette herbe semble défier les principes mêmes de la réalité, et paraît souvent différente selon la façon dont on l'observe.
+2556|Graine frémissante
+2557|Une graine puissante qui vibre dans la main. Ingrédient d'alchimie. #La nature instable de cette herbe la rend idéale aussi bien pour les potions de soin que pour les poisons ; elle est donc prisée des gangs criminels de Slev.
+2558|Voile de la Mort
+2559|Un champignon légendaire au puissant potentiel alchimique. #Si un voyageur est frappé de la malédiction dans les Terres d'En-Bas, son cadavre peut devenir l'hôte de ce champignon. On dit que ses propriétés changent selon la personnalité de l'hôte défunt.
+2560|Trésor modeste
+2561|Babioles d'un temps révolu. #Pourrait rapporter une jolie somme, vendu à des esprits nostalgiques.
+2562|Trésor remarquable
+2563|Un trésor d'une valeur indéniable, apparemment façonné en forme de limace de soie. #Pourrait rapporter une somme considérable à son propriétaire.
+2564|Trésor glorieux
+2565|Une sublime antiquité qui ferait suer n'importe quel collectionneur. #Pourrait se vendre une petite fortune.
+2566|Bière
+2567|Une chope de bière mousseuse. #La bière est bon marché dans les royaumes célestes. Tirée surtout de pulpe de champignon fermentée, elle est exportée jusqu'aux confins de l'Union Apostatique.
+2568|Thé de Voyanchampi
+2569|Une tasse de thé de Voyanchampi, dont les volutes de vapeur dessinent d'étranges motifs évocateurs. #Boire ce thé, infusé de voyanchampis, augmente votre Érudition pour un temps, offrant des bribes de savoir et de soudaines révélations.
+2570|Thé mécanique
+2571|Ce thé est préparé au goût des habitants du Royaume Mécanique : infusé jusqu'à prendre exactement la couleur de la rouille, avec juste un soupçon de visions en bouteille. #Bu chaud, il délie les langues, libère l'esprit et augmente un peu le Charme.
+2572|Gnôle infâme
+2573|Un vin écœurant de très mauvaise qualité. #On pourrait croire que peu de gens boivent pareille chose, mais les ruelles tortueuses de Riova prouvent le contraire. Quand cette cité volante tangue, une douzaine d'ivrognes vident leur estomac.
+2574|Vin d'herbes
+2575|Un vin d'herbes fermentées. #Entre la soif insatiable de l'Union Apostatique et le peu de terres cultivables dans les royaumes célestes, la plupart de l'alcool est fermenté par des moyens alchimiques.
+2576|Grand vin
+2577|Un vin superbe d'une qualité inégalée. #Une telle boisson serait prisée dans les étincelants palais célestes de Riova. Elle devrait se vendre une jolie somme au marché.
+2578|Vin de champignon
+2579|Un vin fermenté à partir de spores. Très précieux. # Prisé, dit-on, des cultistes de Paeguth pour ses étranges propriétés, alors que de nombreux territoires de l'Union en ont interdit la vente.
+2580|Vin magique
+2581|Un vin imprégné de puissance magique. Assez précieux. # L'ivresse qu'il procure est notoirement imprévisible ; certains se sont, dit-on, téléportés en ayant le hoquet.
+2582|Vin fantôme
+2583|Un vin éthéré, aux allures de brume. Très précieux. # A peu d'effet sur les vivants, mais peut rendre les esprits et les morts-vivants plutôt ivres.
+2584|Potion de santé
+2585|Restaure votre santé. # Cette potion est préparée à partir de l'Œil de Paeguth et accélère les fonctions réparatrices du corps. La plupart des médecins la prescrivent ; c'est l'un de leurs rares traitements qui fait plus de bien que de mal.
+2586|Potion de mana
+2587|Revitalise le Mana. # Tirée de l'herbe Paradoxicus, cette potion stimule l'esprit et accroît la puissance magique de l'utilisateur. Elle est devenue une véritable habitude pour de nombreux universitaires.
+2588|Potion d'endurance
+2589|Restaure l'Endurance et une partie du seuil d'Endurance. # Tirée de la Graine frémissante, cette potion emplit l'utilisateur d'une énergie surnaturelle.
+2590|Potion de vérité
+2591|Dissipe les illusions et révèle la vérité des choses. # L'Union a interdit cette potion, car elle interfère avec bon nombre de ses sorts officiellement autorisés.
+2592|Poison
+2593|Un poison mortel à appliquer sur les armes. #Une fois votre équipement enduit de cette substance nocive, toutes vos attaques empoisonnent les ennemis pendant un temps limité.
+2594|Élixir de chance
+2595|Une mixture qui rend l'utilisateur un peu meilleur en tout, en augmentant ses Attributs pendant un temps limité. #Très utilisé par les gangs criminels de Slev, qui l'appellent « porte-bonheur » - bien qu'il s'agisse plutôt d'un stimulant magique.
+2596|Élixir de restauration
+2597|Restaure entièrement la Santé et le Mana. #Cet élixir légendaire est utilisé depuis longtemps par les cultes wikkans, mais il est interdit dans les apothicaireries de l'Union Apostatique en raison de ses ingrédients illégaux.
+2598|Élixir d'incantation
+2599|Augmente la puissance des sorts. #Les sorts puisent leur énergie dans les connexions neuronales de l'esprit de l'utilisateur, par un transfert de puissance mal compris. Cette boisson renforce les sorts en accélérant ce processus.
+2600|Élixir de régénération
+2601|Augmente temporairement la régénération d'endurance. #Cette potion renforce les fonctions naturelles du corps et accélère la récupération. À utiliser avec prudence, car elle accélère aussi, involontairement, le vieillissement.
+2602|Potion de protection
+2603|Augmente temporairement l'Armure. #Cette potion inonde le sang d'un sort simple capable de détourner les attaques, mais elle détourne tout autant les câlins et les poignées de main.
+2604|Boussole
+2605|Une boussole robuste pour s'orienter.#Permet à son porteur de [[voir sa position]] sur une [[carte]], s'il en possède une. #La magnétite étant rare dans les royaumes célestes, les boussoles reposent souvent sur un simple chiffre magique.
+2606|Télescope

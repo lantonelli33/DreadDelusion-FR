@@ -1,0 +1,201 @@
+10635|<<Vous voyez sa colère monter, et il ouvre la bouche pour crier. Mais quelque chose d'insondable l'abandonne au dernier moment, et il s'affaisse lentement dans sa chaise, fixant la table.>>
+10636|Pfff. Des niaiseries sentimentales. Mais... ##<<Il soupire.>> C'est peut-être approprié. Les reines de l'ancienne surface n'étaient-elles pas enterrées avec leurs biens ?
+10637|<<Oleg lève les yeux vers vous, cherchant visiblement ses mots.>> ##La façon dont ça s'est fini... n'est pas ta faute. Tu m'as donné des réponses. Je suis... ton débiteur.
+10638|Une dette comme celle-là ne peut jamais être réglée. Mais laisse-moi au moins te verser un acompte.
+10639|Cette [[clé]] nous a été aimablement offerte par un contrebandier que nous avons arrêté. Au cours d'une conversation ((polie)) et ((civilisée)), il nous a dit qu'elle ouvrait une [[capsule de fret royale]] volée, larguée de son navire alors qu'il survolait une de ces [[îles éloignées]] où personne ne va.
+10640|L'île n'est accessible que par les [[airs]], mais tu peux être sûr qu'il y a un [[trésor]] dans cette capsule. ##Ça devait être ma retraite, jusqu'à ce que la clé disparaisse mystérieusement de nos réserves. Tant pis. Ça arrive tout le temps.
+10641|Et maintenant je dois te demander une dernière faveur. Pas pour moi, mais pour ma fille. ##Emporte cette [[bougie]] au [[tableau des personnes disparues]] à la nuit tombée. Allume-la, et que ce soit la fin.
+10642|Bien. Bon, tu as la bougie. ##<<Il retourne à sa grille de mots.>>
+10643|Je trouverai mon propre genre de cérémonie. Certaines choses doivent être faites correctement, c'est tout.
+10644|<<Oleg ne dit rien. Vous le laissez assis dans son petit appartement froid, absorbé par sa grille.>>
+10645|<<L'expression d'Oleg s'aigrit.>> Quoi encore ? On ne peut pas laisser un homme faire son deuil en paix ?
+10646|Maintenant, je t'en prie, plus de questions. Que reste-t-il à dire ?
+10647|Je suis content pour elles, mais ce ne sont ((pas)) mes filles. Tu dis qu'elles ont été modifiées par magie ? Alors ce sont de nouvelles personnes.
+10648|Si elles sont les enfants de quelqu'un, ce sont ceux du Roi. Que Sa Majesté les cherche, si ça lui chante.
+10649|Tu vas me dire qu'une part d'elle est encore là-dedans ? Qu'il y a peut-être un moyen de la sauver ? ##Ce sont des histoires idiotes que les gens se racontent parce qu'ils ont peur de la vérité.
+10650|Comme un cadavre peut haleter et tressaillir des heures après la mort, les Corrompus vomissent des morceaux de la personne qu'ils ont remplacée. Ce à quoi tu as parlé n'était qu'un écho, comme un fantôme.
+10651|D'ailleurs, que ferais-je ? La faire sortir de sa cage ? Lui faire passer la quarantaine en douce ? La cacher dans mon placard ? Alors nous serions tous les deux détruits.
+10652|Ma fille n'est plus. Quelle que soit la ((chose)) qui a son corps maintenant, qu'on la brûle.
+10653|<<Il vous lance un regard venimeux.>> ##Qu'est-ce que tu veux dire ((exactement)) ? Que c'était ma faute ? C'est quoi cette question pour un père en deuil ?
+10654|<<Il frappe la table.>> [[Assez]] ! Qu'est-ce que tu sais de ma vie, bordel ? De mon pays ?
+10655|Tu crois que je peux juste frapper à la porte du Roi et demander gentiment ? Tu crois qu'ils ne peuvent pas trouver quelqu'un d'autre qui veut mon travail, ma maison ?
+10656|Je ((protège)) ce Royaume. Ce sont les étrangers comme ((toi)), qui entrent et sortent en douce – contrebandiers, mercenaires, saboteurs et espions – qui forcent le Roi à avoir la main si lourde. Si tout le monde respectait la loi, rien de tout ça ne serait arrivé.
+10657|Oleg, j'ai quelque chose à vous demander.
+10658|<<[Partir sans un mot.]>>
+10659|J'ai retrouvé votre fille. Elle s'appelait Aphra.
+10660|Pas encore. Il me reste une piste à explorer.
+10661|Elle aurait 36 ans cette année. Elle travaillait dans une ferme d'Istrik. Elle voulait rentrer à Ferropolis, mais le Roi a refusé.
+10662|Elle voulait aller à l'école technique mais on l'a envoyée à l'usine. Puis on lui a retiré ses médicaments, alors elle a été renvoyée.
+10663|Elle a demandé au Roi de changer son corps, mais il a refusé. À un moment, elle a été arrêtée pour avoir porté les mauvais vêtements.
+10664|Je suis désolé. Votre fille est morte.
+10665|Je suis désolé. Votre fille est devenue Corrompue.
+10666|<<[Lui parler du Projet Horoscope]>> En fait, c'est compliqué...
+10667|<<[Le lui rendre en silence.]>>
+10668|Je l'ai laissé à votre fille. Ça me semblait la bonne chose à faire.
+10669|Attendez une minute. Ce n'est pas fini.
+10670|<<[Rester silencieux.]>>
+10671|Vous ne voulez pas être là quand je l'allumerai ?
+10672|Laissez-moi vous demander autre chose avant de partir.
+10673|Adieu, Oleg.
+10674|Il y a des versions de votre fille qui ont survécu. Vous ne voulez pas les rencontrer ?
+10675|Corrompue ou non, Aphra a reconnu le médaillon. Elle se souvenait de vous.
+10676|Vous ne voyez pas que vous en faites partie ? Votre travail soutient le régime qui l'a fait tuer.
+10677|Très bien. J'en ai fini.
+10678|Vous ne pouvez pas continuer comme si de rien n'était !
+10679|Vous avez du pouvoir dans ce royaume. Vous pourriez ((faire)) quelque chose.
+10680|Vous avez raison, je suis désolé. Oubliez ce que j'ai dit.
+10681|Halte, voyageur – ##<<Oleg regarde autour de lui, perplexe.>> Ah, par la queue du Roi. C'est le [[mode débogage]], c'est ça ?
+10682|<<Il vous lance un regard venimeux.>> ##Alors ? Pourquoi tu m'as amené ici, espèce de racaille défaitiste ?
+10683|Peu importe. Tout le vin de champignon de Hallowshire ne suffirait pas à rendre cette expérience supportable.
+10684|((Qu'est-ce que)) tu m'as dit, petit – ?!
+10685|C'est vous qu'Oleg attend ? Il tenait ((vraiment)) à ne pas vous rater. Il m'a fait promettre de le réveiller si quelqu'un passait pendant qu'il dormait.
+10686|<<L'homme se retourne et crie vers l'étage.>> ##Hé ! Oleg ! De la visite !
+10687|Vous venez voir le citoyen Myshkin ? Il est juste en haut, dans les pièces au-dessus. ##Faites attention, cela dit – il est méchant quand il a bu. Ce qui, ces derniers temps, veut dire presque tout le temps.
+10688|Oui, c'est lui. Il a des ennuis ou quoi ? ##<<L'homme ricane.>> Ça pouvait pas tomber sur un meilleur gars.
+10689|Serait-ce « Oleg Igorovich Myshkin », par hasard ?
+10690|Merci de l'avertissement.
+10691|... la masse sur le chagrin à la puissance de la quiddité égale la racine carrée du pétrichor virgule sept sept un périodique, je retiens l'amphibraque...
+10692|... Non, non, non, hérésie, ((HÉRÉSIE !)) Trouver un autre chemin, oui, une autre réponse...
+10693|Hé. L'ami. Hé l'ami. Tu donnes un coup de main à un gars ? Je sais où trouver de ((vrais)) trésors. T'as juste à me sortir de là...
+10694|Ehhh... tu sais. Des trésors. Le genre que les mortels adorent. De l'or, des bijoux, des lingots. Des colliers de perles, des chapeaux chics. Des fruits frais et des parents aimants. Ce genre de trucs.
+10695|Tous garantis à cent pour cent ((sans)) la moindre malédiction.
+10696|Oh allez, l'ami ! Je peux te rendre riche au-delà de tes rêves les plus fous. Où tu vas, ami ? Copain ? Mon vieux pote ? Sale bâtard pourri, tu peux pas me laisser là... !
+10697|Quel genre de trésors ?
+10698|<<Cette femme approche de la soixantaine, parfaitement discrète à part son rouge à lèvres vif. Elle lève les yeux d'une pile de papiers pour vous examiner à travers des lunettes en demi-lune.>>
+10699|Je peux vous aider, mon petit ? Essayez de parler moins fort ; les mécapèdes sont excités par le bruit.
+10700|<<Vous entendez un crépitement mécanique au plafond.>> ##Un peu plus bas, s'il vous plaît, mon petit. Ils restent blottis la plupart du temps, mais si on fait trop de bruit, ils sortent en trottinant, assoiffés de sang.
+10701|Des mécapèdes, mon petit. Ils restent blottis la plupart du temps. Si je criais, ils sortiraient en trottinant, assoiffés de sang. Mais je suis sûre que vous ne m'en donneriez aucune raison, hmm ?
+10702|Maintenant, puis-je vous aider à trouver quelque chose ?
+10703|Rebonjour, mon petit. Puis-je vous aider à trouver quelque chose ?
+10704|Vous aviez besoin d'autre chose, mon petit ?
+10705|Une archive plutôt morne, j'en ai peur, tenue par la bienheureuse [[Guilde des Machinistes]]. Avant la Guerre des Dieux, c'était une chapelle dédiée à l'une de ces affreuses divinités wikkanes.
+10706|D'autres questions ?
+10707|Maintenant elle conserve les registres officiels du [[Roi Mécanique]] – dont la plupart vous endormiraient sur-le-champ.
+10708|Vous êtes la première personne depuis un moment, mon petit. J'avoue que ça devient un peu solitaire ici, mais au moins les machines me tiennent compagnie.
+10709|Peut-être qu'un jour ils me remplaceront par une machine, hein ? Espérons seulement après que j'aurai gagné ma pension.
+10710|Ça dépend, mon petit. Les documents peuvent être consultés depuis la [[salle de lecture]] à l'étage, tant que vous avez les bons papiers.
+10711|Tout ça est clair, mon petit ?
+10712|D'ordinaire, il faut un permis spécifique du Roi Mécanique pour les registres que vous voulez voir. Il arrive que Sa Majesté accorde des permis généraux, mais nous n'en voyons pas souvent.
+10713|<<Elle l'examine, puis vous regarde avec bienveillance par-dessus ses lunettes.>> ##C'est une très jolie broche, mais j'ai bien peur d'avoir besoin de quelque chose de plus spécifique. Dites-moi si vous avez besoin d'aide pour remplir une pétition.
+10714|<<Elle consulte un registre.>> Hmm, voyons... ##Vous avez de la chance, mon petit. Nous avons un numéro de la [[Dépêche Royale]] qui mentionne ce groupe. C'est un document public, donc vous n'aurez besoin d'aucun permis.
+10715|<<La bibliothécaire se redresse sur sa chaise et siffle trois notes surnaturelles. Vos oreilles se débouchent, et un vent impalpable fait bruisser les pages tout autour de vous.>>
+10716|Vous le trouverez sur l'un des lutrins de cette salle. ##Seulement, n'essayez pas d'y toucher, hm ? Sinon les mécapèdes seront ((très)) en colère.
+10717|<<Elle vous regarde par-dessus ses lunettes.>> La bibliothèque du ((quoi)) ? Ça ne ressemble pas du tout à un vrai lieu, mon petit.
+10718|Si un tel endroit existait, vous n'auriez pas le droit d'y être ; et donc, si c'était lui, vous devriez partir. Mais... ##<<Elle vous sourit gentiment.>> Il n'existe pas, et ce n'est pas lui, alors tout va bien.
+10719|C'est un jeu, mon petit ? J'avoue que je ne connais pas les règles. Trois doigts, bien sûr.
+10720|Essayez de ne pas déranger les crânes, mon petit. Ils ont toutes sortes d'idées bizarres.
+10721|<<Elle fronce les sourcils.>> Qu'est-ce que c'est ? C'est Oleg qui vous envoie ? ##Bon sang, je lui ai déjà dit que je ne savais rien d'aucun...
+10722|<<Ses yeux tombent sur le médaillon, et soudain elle ne peut plus en détourner le regard.>> ##... médaillon.
+10723|Je n'ai jamais vu ce médaillon de ma vie. Sauf que... pourquoi est-ce que j'ai l'impression... ? ##<<Elle le prend délicatement, le soupesant dans ses mains.>>
+10724|<<Elle vous repousse le médaillon.>> ##Partez, s'il vous plaît. Dites à ce fichu ivrogne que je ne veux rien avoir à faire avec lui, et que je ne vais ((pas)) –
+10725|<<Elle frappe le bureau du poing pour appuyer son propos, provoquant un chœur de crépitements mécaniques au plafond.>>
+10726|<<La bibliothécaire soupire et baisse la voix en un murmure sec.>> ##Comme je l'ai dit. Je ne retire pas ma pétition.
+10727|Notre pétition de ((divorce)). N'est-ce pas pour ça qu'Oleg vous envoie ? Nous attendons depuis plus d'un an la décision de Sa Majesté. Malheureusement, il y a du retard.
+10728|<<Elle écoute vos explications avec une inquiétude croissante.>> ##Mais... mais c'est absurde. Ça ne peut pas être vrai. Je ((sais)) que ce n'est pas...
+10729|<<Ses yeux reviennent inexorablement au médaillon.>> Miséricorde du Roi. C'est vrai, n'est-ce pas ?
+10730|<<Elle vous regarde à nouveau, apparemment au bord des larmes.>> ##Je... m'excuse pour mon, euh, éclat. Je suis un peu déconcertée. Voyez-vous, [[c'est aussi mon enfant]].
+10731|Écoutez. Je ne ((peux pas)) vous aider. C'est ((juste)) une bibliothèque ordinaire, vous voyez ? Il n'y a ((rien)) ici au sujet d'un [[enfant disparu]]. Et je ((suis)) autorisée à vous aider pour ((tout)) ce dont vous avez besoin. Vous comprenez ?
+10732|<<Elle vous lance un regard lourd de sens.>> Ne soyez pas absurde. Il y avait autrefois ici une bibliothécaire qui ne pouvait que mentir, mais elle s'est changée en dragon et s'est envolée.
+10733|Désolée de n'avoir pas pu vous aider davantage, mon petit.
+10734|<<Elle se ressaisit.>> Allez-y, mon petit. Comment puis-je vous aider ?
+10735|<<Elle réfléchit un moment.>> Tout ce qui est conservé ici est absolument vrai, voyez-vous ? Et l'a toujours été.
+10736|Tout ce que vous avez pu entendre sur la capacité du Roi à effacer des gens de la réalité est un pur non-sens. Si ça ((arrivait)), tout le monde le remarquerait certainement.
+10737|Et bien sûr, il n'en existerait aucune trace. Comment garder une trace de quelque chose qui n'a jamais existé ? ##Je ne vois pas pourquoi les Machinistes auraient jamais besoin d'une chose pareille.
+10738|Que voulez-vous dire ? Naturellement, je peux vous donner des informations de base sur cette bibliothèque, comme la façon d'accéder aux documents. Et personne n'y verra d'inconvénient si nous parlons de nos vies, ou du temps qu'il fait, ce genre de choses.
+10739|Je ne peux simplement pas parler d'un quelconque but caché de la bibliothèque, ni d'un étrange enchantement dont je serais victime – parce que, bien sûr, ni l'un ni l'autre n'existe.
+10740|Eh bien... puisque ni Oleg ni moi ne nous souvenons de l'enfant, il va de soi qu'il n'a jamais existé. Et s'il n'a jamais existé, il ne pourrait y avoir aucun [[registre]]. Certainement pas ici.
+10741|De toute façon, il n'y a aucun moyen d'accéder à la [[salle de lecture]] à l'étage sans permis royal. Aucun moyen. Vous ((imaginez)) si c'était quelque chose d'aussi simple qu'un levier caché ? ##<<Son regard file brièvement sous son bureau.>>
+10742|<<Elle bâille de façon théâtrale.>> Oh là là, je me sens bien fatiguée. Vous serez sage si je ferme les yeux un instant, n'est-ce pas ?
+10743|<<La bibliothécaire ronfle ostensiblement.>>
+10744|<<Vos doigts tâtonnent sous le rebord de son bureau jusqu'à trouver quelque chose qui cliquette.>> ##<<À l'étage, vous entendez une porte mécanique s'ouvrir avec fracas.>>
+10745|Merci, mon petit. ##C'est, euh, Geneviève, au fait. Mon nom. Geneviève Myshkin. Je ne sais pas pourquoi, mais j'ai senti que vous deviez le savoir.
+10746|Vous avez dit ((mécapèdes)) ?!
+10747|<<[Baisser la voix]>> Pardon, les quoi ?
+10748|À propos de votre enfant disparu...
+10749|Alors, puis-je consulter vos registres ?
+10750|Serait-ce la Bibliothèque du Mensonge, par hasard ?
+10751|Je vais arrêter de faire du bruit et vous laisser tranquille.
+10752|Vous avez beaucoup de visiteurs ?
+10753|De quels papiers ai-je besoin ?
+10754|<<[Montrer l'insigne de Machiniste]>> Est-ce que ceci convient ?
+10755|Avez-vous quelque chose sur les mercenaires de l'Étoile Noire ?
+10756|Très bien, je comprends.
+10757|<<[Lui montrer le médaillon d'Oleg]>> Est-ce que ça change votre réponse ?
+10758|<<[Lever trois doigts]>> Petite question : combien de doigts je lève ?
+10759|Je vois. Merci pour votre aide.
+10760|Quelque chose ne va pas ?
+10761|Alors vous le reconnaissez.
+10762|Pardon, de quelle pétition parlez-vous ?
+10763|Vous vous méprenez. Je cherche l'enfant disparu d'Oleg.
+10764|Attendez... êtes-vous en train de mentir ?
+10765|Je comprends. Vous êtes ensorcelée pour ne pas pouvoir parler de cet endroit.
+10766|Alors qu'est-ce que c'est vraiment, cet endroit ?
+10767|Y a-t-il quelque chose dont vous ((avez)) le droit de parler ?
+10768|S'il ((existait)) un registre de votre enfant, comment le trouverais-je ?
+10769|Merci, Geneviève.
+10770|Ne vous inquiétez pas, vous m'avez été très utile.
+10771|Euh... madame ? Vous êtes toujours là ?
+10772|<<[Tendre la main par-dessus son bureau vers le levier caché.]>>
+10773|<<La bibliothécaire cache vite un mouchoir sous des papiers quand vous approchez. Ses yeux sont rouges et humides.>>
+10774|Oh, bonjour mon petit. Pardonnez-moi – tout ce parchemin fait des ravages sur mes allergies.
+10775|<<La bibliothécaire sourit faiblement.>> C'était tout, mon petit ?
+10776|<<La bibliothécaire porte la main à sa bouche.>> Oh. Je... ##Je suis désolée. Je ne crois pas pouvoir l'entendre pour l'instant. Mais... merci de me l'avoir dit. Et de nous avoir donné quelques réponses.
+10777|Dites à Oleg ce que vous avez trouvé, et quand je serai prête, je lui demanderai. Je comptais de toute façon prendre de ses nouvelles...
+10778|<<Elle vous lance un regard sévère.>> Non pas que j'((envisage)) le moins du monde de retirer ma pétition, attention.
+10779|<<Elle s'essuie les yeux.>> Oh, merci de demander, mon petit. Je suis sûre que ça ira. On peut revenir à la normale après n'importe quoi, n'est-ce pas ? Tant qu'on a un moyen d'y ((arriver)).
+10780|Quand ma petite Indira est morte, nous avons fait des funérailles. Chanté des chansons, dit adieu. Puis il y a eu une pierre tombale, avec un nom dessus. J'y vais encore chaque année.
+10781|C'était comme... je ne sais pas. Comme un ((pont)). Qui reliait le monde où elle était vivante à celui où elle n'était plus. ##Mais ça ? Qu'est-ce que je suis censée ((faire)) de ça ?
+10782|Au moins, il n'y a que des machines ici pour voir mes larmes.
+10783|Oh. Euh. Bon... ##<<Elle prend une profonde inspiration.>> Allez-y. Je suis aussi prête que je peux l'être.
+10784|Istrik ? Oh... oh mon Dieu. C'est ainsi que nous appelions les [[Terres Corrompues]], avant qu'elles ne soient dévorées. Je n'ai jamais entendu parler de survivants...
+10785|Comme, euh... comme c'est curieux. Ça ressemble beaucoup à ce que dit le Roi quand on l'interroge sur les gens tombés aux mains de la Corruption...
+10786|<<Geneviève semble désespérée.>> ##J'imagine que la réponse nous crève les yeux, n'est-ce pas ? Quand quelque chose devient Corrompu, ses registres officiels sont brouillés.
+10787|Certains disent que ça affecte aussi les souvenirs que les gens en ont... ##<<Elle soupire.>> Même si, ((évidemment)), vous et moi savons que cette dernière partie est une ânerie.
+10788|Istrik n'est plus, mais il y a un [[camp de nettoyage royal]] près de l'endroit où elle se trouvait, dans les [[Terres Corrompues]]. S'il ((reste)) des indices sur le sort de cet enfant, c'est sûrement là que vous les trouverez.
+10789|Oh, que le Roi bénisse ces courageux nettoyeurs.
+10790|À l'[[extrémité est de cette île]], de l'autre côté d'un [[fossé artificiel]]. Toute la zone est interdite par ordre du Roi, et les équipes de nettoyage entrent et sortent par barge céleste...
+10791|<<Elle jette un regard alentour pour vérifier que les mécapèdes dorment toujours, puis baisse la voix.>> ##Mais entre nous, j'ai entendu dire qu'il y a là-bas une sorte de [[machine abandonnée]] qu'on pourrait escalader.
+10792|Tenez... <<Elle vous glisse un petit bout de papier.>> ##Ce sont les [[codes d'accès]] que nous utilisons à la Bibliothèque. Beaucoup de machines du Roi utilisent les mêmes. Peut-être qu'en les essayant, vous aurez de la chance ?
+10793|Personne n'en est vraiment sûr, mon petit. Je sais que ça a commencé bien avant la chute d'Istrik. Juste de petites flambées par-ci par-là – dont on ne parlait qu'à mi-voix, jamais reconnues officiellement.
+10794|Mais ensuite la ville de [[Progrès]] a été dévorée en quelques semaines, et le reste d'Istrik a suivi de peu. Après ça, ((tout le monde)) savait.
+10795|Je me souviens exactement où j'étais quand j'ai appris que Progrès était tombée. Dans ce petit appartement de Ferropolis, à laver les chaussettes d'Oleg.
+10796|Merci, mon petit. Je prierai le Roi pour vous.
+10797|Geneviève, j'ai découvert la vérité sur le sort de votre enfant.
+10798|Où devrais-je chercher votre enfant maintenant ?
+10799|Je crois avoir trouvé quelque chose sur votre enfant disparu.
+10800|Comment tenez-vous le coup, Geneviève ?
+10801|C'est tout pour l'instant. Prenez soin de vous.
+10802|Le dernier lieu connu était un endroit appelé l'oblast d'Istrik.
+10803|Je n'ai pas eu le nom de l'enfant. Il était question d'une « faute de vérification de statut ».
+10804|Comment atteindre les Terres Corrompues ?
+10805|Quelle est la nature de cette « Corruption » ?
+10806|<<Geneviève semble alarmée, mais essaie de le cacher.>> ##Ah. Je me souviens maintenant. Nous revoilà en [[mode débogage]], hein ? ##Je vous assure, je ne trouve ((absolument rien)) d'alarmant dans cette situation.
+10807|Certainement, mon petit. Puis-je vous aider à trouver autre chose ?
+10808|Très bien, mon petit. À la prochaine, hein ? ##Essayez d'être gentil avec mon autre moi, je vous prie. Elle a eu quelques années difficiles.
+10809|<<La machine vrombit de sorcellerie. Une plume y est attachée par une chaînette d'argent.>> ##BIENVENUE À LA [[BIBLIOTHÈQUE DU MENSONGE]]. VEUILLE INSCRIRE TA REQUÊTE.  ##((Attention ! Tout accès non autorisé est puni d'annihilation contrôlée.))
+10810|<<La machine cliquette en emportant le parchemin et en déroulant un nouveau.>> ##BIENVENUE À LA [[BIBLIOTHÈQUE DU MENSONGE]]. VEUILLE INSCRIRE TA REQUÊTE.
+10811|<<Roues et engrenages se mettent à tourner. Sous vos pieds, vous entendez la bibliothèque remonter des rouleaux pour les charger dans la machine.>> ##RÉFLEXION...
+10812|[[HÉLAS]], IMPOSSIBLE D'INVOQUER LE CODEX. ##[[RAPPORT DE FAUTE]] : CODEX NON AUTORISÉ POUR CETTE INSTALLATION. SEULS LES SUJETS EFFACÉS SONT RÉPERTORIÉS DANS CETTE ARCHIVE.
+10813|DIVINATION DES CODEX ASSOCIÉS... ##[[CMLIII/CCXLV]] (Geneviève Élodie Myshkin, branche I) ##[[CXXIX/DXXII]] (Igor Suleimanevich Myshkin)
+10814|[[CONTEMPLATION ACHEVÉE]]. VEUILLE REPOSER LA PLUME.
+10815|[[VRAI NOM]] : CMLIII/CCXLV ##[[NOM COMMUN]] : Geneviève Élodie Myshkin (branche I) ##[[DATE DE NAISSANCE]] : ((Ante Rex)) 17, Mois 5, Jour 5 ##[[LIEU DE NAISSANCE]] : Saint-Vide, République Apostatique de Byonne ##[[STATUT]] : Effacée
+10816|[[LXXXI/DXXLV]] (Geneviève Élodie Myshkin) – branche 0. STATUT : Vivante. ##[[CXXIX/DXIV]] (Oleg Igorovich Myshkin) – époux. STATUT : Vivant. ##[[CLXX/XXVIII]] (Galette Olegovna Myshkin) – premier enfant. STATUT : Décédée à la naissance. ##[[CCII/LXV]] (Indira Olegovna Myshkin) – deuxième enfant. STATUT : Décédée à 7 ans, variole.
+10817|<<Il y a une dernière entrée, qui n'était étrangement pas apparue lors de votre première recherche.>> ##[[CCXLII/CCLIII]] (((HÉLAS, IMPOSSIBLE DE FAIRE APPARAÎTRE LE VERS))) – troisième enfant. STATUT : ((HÉLAS, IMPOSSIBLE DE FAIRE APPARAÎTRE LE VERS))
+10818|<<Il y a une dernière entrée, qui n'était étrangement pas apparue lors de votre première recherche.>> ##[[CCXLII/CCLIII]] (((HÉLAS, IMPOSSIBLE DE FAIRE APPARAÎTRE LE VERS))) – troisième petit-enfant. STATUT : ((HÉLAS, IMPOSSIBLE DE FAIRE APPARAÎTRE LE VERS))
+10819|[[An 20]] : Branche créée par ordre de Machinus Rex, suite à la sélection de l'originale pour un service administratif sensible. Immédiatement détenue pour contrôle approfondi. ##[[An 21, Mois 2]] : Échec au premier contrôle. Révisée en conséquence.
+10820|[[An 21, Mois 3]] : Réussite au second contrôle. Révisions appliquées à l'originale. ##[[An 21, Mois 4]] : Sujet EFFACÉ par ordre de Machinus Rex.
+10821|[[VRAI NOM]] : CXXIX/DXXII ##[[NOM COMMUN]] : Igor Suleimanevich Myshkin ##[[DATE DE NAISSANCE]] : ((Ante Rex)) 59, Mois 5, Jour 5 ##[[LIEU DE NAISSANCE]] : Inconnu, Principauté de Slev ##[[STATUT]] : Effacé
+10822|[[CCXIII/XLI]] (Sibhe Chwalibog) – épouse. STATUT : Décédée à 82 ans, causes naturelles. ##[[CXXIX/DIX]] (Anton Igorovich Myshkin) – premier enfant. STATUT : Vivant. ##[[CXXIX/DXIV]] (Oleg Igorovich Myshkin) – deuxième enfant. STATUT : Vivant.
+10823|[[CLXX/XXVIII]] (Galette Olegovna Myshkin) – petit-enfant. STATUT : Décédée à la naissance. ##[[CCII/LXV]] (Indira Olegovna Myshkin) – petit-enfant. STATUT : Décédée à 7 ans, variole.
+10824|[[An 5]] : Inscrit dans les annales royales, 64 ans. ##[[An 6]] : Dispensé de service pour infirmité. ##[[An 8]] : Famille réaffectée à une résidence à Ferropolis.
+10825|[[An 15]] : Pétition à Machinus Rex pour un permis médical (teinture de fleur-silence). ACCORDÉ. ##[[An 21]] : Permis médical RÉVOQUÉ pour raisons d'approvisionnement. ##[[An 22]] : Arrêté pour marché noir. Deux mois de demi-rations. ##[[An 23]] : Averti pour propagation de défaitisme.
+10826|[[An 24, Mois 1]] : Deuxième avertissement pour diffamation blasphématoire. ##[[An 24, Mois 4]] : Deuxième arrestation pour diffamation blasphématoire. Trois mois de geôle. ##[[An 25]] : Troisième arrestation pour diffamation blasphématoire & marché noir. Sujet EFFACÉ par ordre de Machinus Rex.
+10827|[[HÉLAS]], IMPOSSIBLE D'INVOQUER LE CODEX. [[RAPPORT DE FAUTE]] : SUJET RÉINDEXÉ SOUS LE PROJET ROYAL [[MMCCCIX]] (HOROSCOPE) SUR PÉTITION DE : ((Sunil Khan, Porte-Parole du Roi)).
+10828|[[HÉLAS]], IMPOSSIBLE D'INVOQUER LE CHAPITRE. [[RAPPORT DE FAUTE]] : CHAPITRE SCELLÉ SUR PÉTITION DE : ((Sunil Khan, Porte-Parole du Roi)).
+10829|RÉFLEXION... ##<<La machine gronde et ronronne un long moment tandis qu'elle remonte le rouleau suivant des profondeurs de la Bibliothèque.>>
+10830|ANNALES DU PROJET ROYAL [[MMCCCIX]] (HOROSCOPE) ##[[DOSSIER]] : SUJET V ##[[VRAI NOM D'ORIGINE]] : CCXLII/CCLIII
+10831|[[NOM COMMUN]] : ((HÉLAS, IMPOSSIBLE DE FAIRE APPARAÎTRE LE VERS)). ##[[DATE DE NAISSANCE]] : ((Ante Rex)) 4, Mois 5, Jour 59 ##[[LIEU DE NAISSANCE]] : Inconnu, oblast de Yansk ##[[RÉSULTATS PRINCIPAUX]] :
+10832|[[BRANCHE 0]] (Originale) : ((HÉLAS, IMPOSSIBLE DE FAIRE APPARAÎTRE LE VERS.)) ##[[BRANCHE I]] : Morte par suicide. ##[[BRANCHE II]] : Morte en prison. ##[[BRANCHE III]] : Exécutée pour sédition. ##[[BRANCHE IV]] : Émigrée sans permis. ##[[BRANCHE V]] : Affectée au service royal.
+10833|[[INVOCATION DU CODEX]] : « Compendium des Fautes, 57e éd. »... ##[[CITATION]] : « La Faute [[LXVI/XIX]] survient quand des registres des annales royales sont perdus ou corrompus. Tenter une inspection manuelle ou déposer une pétition auprès des Opérations du Chaos. »
+10834|<<Cette fois, vous touchez le filon. Voici toutes les étapes et tous les malheurs du troisième enfant d'Oleg, relatés avec le détachement clinique d'un livre de comptes.>>
+10835|[[An 3]] : Inscrite dans les annales royales, 6 ans. Affectée à l'école élémentaire dans l'oblast de Yansk. ##[[An 8]] : Réaffectée avec sa famille à Ferropolis. ##[[An 9]] : Pétition à Machinus Rex pour une école technique. REFUSÉE.

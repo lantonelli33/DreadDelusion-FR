@@ -1,0 +1,225 @@
+9129|Mais... enfin, regardez ce que le Roi m'envoie. ##<<Il fait glisser entre ses mains divers vêtements magnifiques : robes fines et diaphanes, chemisiers en dentelle, foulards de soie et pantalons bouffants en coton léger. Parfaits pour l'été.>>
+9130|Vous plaisantez ? Tous les animaux ici sont réservés à l'agriculture, et sous la protection du Roi. Et les importations exigent un permis royal. De toute façon, si vous jetiez une pile de peaux sur mon comptoir, je devrais appeler la Milice.
+9131|<<Quarshie soupire.>> Nous voyons tous le problème. Sauf, apparemment, Sa Majesté.
+9132|Pourquoi y a-t-il une telle demande ?
+9133|Je pourrais peut-être aller écorcher quelques animaux à fourrure pour vous ?
+9134|Je crois que je vois votre problème.
+9135|Rien de plus pour l'instant, merci.
+9136|<<Ces deux citoyens sont penchés sur une pile de papiers.>> ##Attends, alors je dois remplir cette partie ou pas ? Est-ce que tu comptes comme « personne à charge » ? C'est quoi, bon sang, un « domicile » ?
+9137|Pourquoi faut-il demander un remboursement ? Pourquoi ils nous donnent pas juste ce à quoi on a droit ? Pff, et dire que j'ai appris à lire pour ((ça)).
+9138|<<Ces deux citoyens sont penchés sur une pile de papiers.>> ##Non non, je crois que cette partie, c'est seulement si on a été évacués. Attends, mais là ça dit qu'on devrait déjà avoir un numéro de dossier ?
+9139|<<L'homme fait la sieste en attendant son tour dans la file.>>
+9140|<<Vous retirez délicatement le ticket de sa main. D'un côté sont imprimées des armoiries en forme de roue dentée, de l'autre le numéro 115. Vous l'empochez.>>
+9141|[Voler le ticket pour vous-même.]
+9142|On vient d'arriver de l'[[Oblast des Pins-Nuages.]]##On a tenu aussi longtemps qu'on a pu, mais cet hiver a fini par avoir notre peau. Y a beaucoup de gens comme nous dans cette ville, à ce que j'ai entendu.
+9143|On vient d'arriver de l'[[Oblast des Pins-Nuages.]]##On a tenu aussi longtemps qu'on a pu. Même avec la fin de l'hiver, il fait encore trop froid pour cultiver. Y a beaucoup de gens comme nous dans cette ville, à ce que j'ai entendu.
+9144|J'espère juste que le Facteur pourra nous arranger ça.
+9145|<<Cette personne porte un bébé emmailloté, niché dans son ample manteau, et lui chante une douce berceuse dans une langue que vous ne connaissez pas.>>
+9146|T'as faim ?##Allez savoir comment, j'ai assez de provisions pour deux personnes, alors que je voyage seul.
+9147|C'est bizarre, y a des trucs dans mon sac que je me rappelle pas avoir mis...
+9148|Vous êtes là pour voir le Facteur aussi ? Vous allez attendre un bon moment, j'en ai peur.
+9149|<<Ce citoyen fait des remontrances à un garde en agitant un bout de papier rose.>> ##Vous comprenez pas, c'est ces nouveaux nombres, vous voyez ? Mon ticket dit 144, mais maintenant on nous dit que chaque dizaine vaut six...
+9150|Alors c'est vraiment 144, ou... quoi ? 36 plus 44 ? 70, c'est ça ? Oh, et compter ce fichu zéro ! Vous voyez, il faut être sorcier pour s'y retrouver. Ça fait déjà deux heures que j'attends pour voir le Facteur et je veux juste savoir –
+9151|<<Ce garde s'efforce d'empêcher la salle d'attente de sombrer dans le chaos.>> ##Citoyen, je vous l'ai dit, le Facteur Royal est très occupé. Votre ticket sera appelé dans l'ordre où il a été –
+9152|<<Il tourne brusquement la tête pour crier sur quelqu'un à l'autre bout de la salle.>> ##Hé ! Vous, là-bas ! Je vous ai dit de vous asseoir ! Je vous ai à l'œil. Bon, citoyen, comme je disais –
+9153|Si votre numéro a été appelé, vous pouvez parler au Facteur. Sinon, vous devez rester en bas. ##Maintenant, cessez de m'importuner, voulez-vous ?
+9154|<<Kaur vous toise d'un air soupçonneux.>> ##Je t'ai jamais vu par ici. Pas un résident, je parie.
+9155|<<Kaur plisse les yeux.>>##Bon. Moi, c'est [[Kaur]]. Je règle les problèmes par ici et je veille sur les gens. Si j'apprends que t'as embêté quelqu'un sans bonne raison, je te balance d'une passerelle.
+9156|&& <<Kaur plisse les yeux.>> Mon œil. Allez, fiche le camp d'ici avant que je te balance d'une passerelle. On a pas besoin d'étrangers qui fourrent leur nez partout.
+9157|%% <<Kaur vous jauge avec prudence.>> Bon. Bienvenue dans la glacière, alors. Mes condoléances. ##Moi, c'est [[Kaur]]. Je règle les problèmes par ici et je veille sur les gens. J'imagine que ça t'inclut.
+9158|Voyons : les chaudières sont en panne en ce moment. Maebh au numéro quatre a des couvertures en plus si t'en as besoin. Si tu mets la main sur quoi que ce soit à brûler, tu partages, et on fera pareil pour toi. Ici, les gens s'entraident.
+9159|Dernière chose – on veut pas de ((problèmes)) dans cet immeuble. C'est déjà assez dur sans que la colère du Roi nous tombe dessus. Si tu te mêles de quoi que ce soit de ((louche)), tu le gardes pour toi.
+9160|Ce sont des gens bien, tu comprends ? Ils méritent pas d'ennuis. T'en fais pas, et on s'entendra très bien.
+9161|Tu veux autre chose de moi ?
+9162|<<Kaur ricane.>>##Je suis juste un résident ordinaire comme les autres. Un petit truc qu'on appelle être un bon voisin – tu devrais essayer, un de ces jours.
+9163|L'enfant de Yasmeen, c'est ça ? Numéro 21, en haut de l'immeuble. Continue à monter les escaliers jusqu'à ce qu'il y en ait plus. ##Et va pas lui causer de chagrin, hein. Cette famille en a eu plus que sa part.
+9164|Je peux pas me plaindre. Mais je m'inquiète pour Yosip au numéro 28. Le froid est déjà terrible dans le bâtiment principal, alors dans les flottants... Si tu tombes sur du combustible en trop, préviens-moi.
+9165|Bizarre ? Comme quoi ? Comme des nouveaux venus qui posent des questions bizarres ?
+9166|<<Kaur s'arrête pour digérer ça. Visiblement, Kaur n'y avait jamais pensé.>> ##Hein. Maintenant que tu le dis, c'est ((vrai)) que c'est bizarre.
+9167|<<Haussement d'épaules.>> ##Sûrement juste une autre petite bourde royale. Attribuer des numéros de chambre qui ont aucun sens ? Typique.
+9168|Non, j'ai affaire à quelqu'un ici.
+9169|Non, je rends juste visite à un ami.
+9170|@@ En fait, je viens d'emménager.
+9171|Qui vous a mis aux commandes ici ? Je ne vois pas de broche de Machiniste.
+9172|Y a-t-il une Nadja dans cet immeuble ?
+9173|@@ Je suis vraiment résident. Le Roi vient de m'affecter ici.
+9174|Comment va tout le monde ici ?
+9175|Dites, vous ne remarquez pas quelque chose de bizarre dans cet immeuble ?
+9176|Les numéros de chambre vont jusqu'à 28, mais il n'y a que cinq chambres.
+9177|Laissez tomber, c'est juste une impression.
+9178|Je ferai de mon mieux.
+9179|Des conseils pour un nouveau voisin ?
+9180|Faveur du Roi à vous, Kaur.
+9181|<<Ce personnage louche lève le menton vers vous depuis l'ombre pour attirer votre attention.>> ##Bonsoir, l'ami. T'as quelque chose de sympa pour moi ?
+9182|Ça arrive aux meilleurs. Désolé, l'ami – pas de marchandise, pas de pognon. Réessaie demain, hein ? Je serai là.
+9183|<<Ce personnage louche lève le menton vers vous depuis l'ombre pour attirer votre attention.>> ##Bonsoir, l'ami. Tu cherches à te faire de l'argent facile ?
+9184|Oh, pas grand-chose. Prête-nous juste ton invocation quand le matin vient.##Paiement à la livraison, en liquide ou en marchandise. Propre et net, tu vois ?
+9185|Alors, qu'est-ce que t'en dis, l'ami ? De l'argent facile.
+9186|Simple. Tu vois, quand tu vas à la station d'invocation demain ? Demande au Roi l'objet que ((je)) te dis. Rapporte-le-moi et t'es gagnant. Pareil le lendemain si tu veux.
+9187|Pourquoi gâcher ton invocation du jour comme un abruti à supplier le Roi pour une merde que t'auras peut-être jamais ? Comme ça, c'est de l'argent dans ta poche, de la bouffe sur ta table, du charbon dans ton feu, sans histoires.
+9188|Oh, et si t'y vas à la première heure, y a un bonus. Parfois, les bons trucs partent tôt, tu vois.
+9189|Une [[diode du Vide.]] T'as compris ? [[Diode du Vide.]]##T'occupe pas de ce que ça fait. En ce qui te concerne, c'est ton gagne-pain.
+9190|Qui veut savoir ? Pour l'instant, tout ce que je vois, c'est encore un pauvre couillon qui fourre son nez dans les affaires des autres.
+9191|T'es un ((rouage)) ? Merde, merde, merde. Écoute, perds pas ton temps avec moi – je suis qu'un menu fretin, tu vois ?
+9192|[[Mac]], c'est lui que tu veux. Enfin, c'est comme ça qu'il se fait appeler. Il traîne en bas dans les Conduits, au bazar, tu vois ? Seulement la nuit.
+9193|&& Désolé, l'ami, mes clients sont confidentiels. Peut-être une fois qu'on aura travaillé ensemble un moment.
+9194|%% Ah, je savais que t'étais pas un pigeon ordinaire. Eh bien, si c'est pour les ((affaires))...
+9195|Bien sûr, votre honneur, bien sûr.
+9196|Je vaque juste à mes occupations, votre honneur...
+9197|Que vouliez-vous que je fasse, déjà ?
+9198|J'ai essayé d'obtenir votre objet, mais le Roi m'a donné autre chose.
+9199|Redites-moi où trouver votre client.
+9200|Je vous tiendrai au courant.
+9201|Peut-être. Qu'est-ce que vous voulez en échange ?
+9202|Désolé, ça ne m'intéresse pas.
+9203|Comment ça marche ?
+9204|De quels objets avez-vous besoin ?
+9205|Pour qui sont ces objets, exactement ?
+9206|<<[Montrer l'insigne de Machiniste]>> Seulement votre roi, citoyen. Ou faut-il employer la manière forte ?
+9207|@@ Je représente un acheteur qui pourrait grandement améliorer votre fortune.
+9208|Sans vouloir vous offenser. Laissons tomber.
+9209|Je ne veux plus vous voir par ici, compris ? Votre petite combine est terminée.
+9210|Très bien. Continuez.
+9211|À propos de la [[diode du Vide]]...
+9212|<<Cette personne qui tient l'étal a l'air nerveuse, et garde une main protectrice posée sur sa marchandise.>> ##Bénédiction du Roi, citoyen. On voit pas souvent de nouvelles têtes par ici. Ou on s'est déjà rencontrés ?
+9213|J'ai pas grand-chose en S-T-O-C-K en ce moment, mais si t'as des petites bouches à nourrir, je peux peut-être te mettre quelque chose de côté la prochaine fois.
+9214|Tu veux dire les Conduits ? C'est pas chic, et c'est loin d'être joli, mais il fait chaud, c'est pas cher et la Milice nous embête pas, alors je suppose que ça fait de cet endroit notre chez-nous. Ce petit coin-là, c'est ce qu'on appelle le bazar.
+9215|Y a pas de stations d'invocation ici, et c'est plus dur d'invoquer la magie du Roi. Certains voient ça comme une bénédiction, cela dit. Pour les rouages, on dirait que loin des yeux, loin du cœur.
+9216|Enfin, c'est comme c'est.
+9217|J'avais une B-O-U-T-I-Q-U-E dans la ville haute, jusqu'à ce que ma licence soit révoquée sans explication. Je suis censé avoir enfreint une loi, mais Sa Majesté a pas jugé bon de me dire laquelle.
+9218|J'ai pétitionné 17 fois pour une nouvelle licence. Chaque pétition a été rejetée, et les raisons avaient jamais aucun sens. J'ai fini par abandonner.
+9219|Personne le sait vraiment. Certaines V-E-N-T-E-S sont techniquement autorisées tant qu'on suit certaines règles, mais ils veulent pas te dire les règles, et de toute façon ça change tout le temps.
+9220|D'autres trucs sont techniquement interdits sauf cas particuliers, sauf qu'on dirait que tout est un cas particulier parce que personne est jamais puni.
+9221|Quand les Machinistes arrêtent quelqu'un, ils expliquent pas pourquoi. On doit juste deviner ce qu'il a fait de mal et essayer de pas faire pareil.
+9222|"Beaucoup de gens pensent qu'on peut échapper à l'attention du Roi en évitant certains mots. Comme A-C-H-E-T-E-R, ou P-R-I-X. Aucune idée si ça marche, mais ça peut pas faire de mal. Alors je V-E-N-D-S rien. Je « dé-possède »."
+9223|Comprends-moi bien, hein. Les Machinistes sont pas contre le commerce, ni contre l'argent. T'as vu toutes ces boutiques chics en haut, pas vrai ? Ils détestent juste tout ce qu'ils peuvent pas suivre et mesurer. C'est comme ça qu'ils gardent le contrôle.
+9224|Que pouvez-vous me dire sur cet endroit ?
+9225|Comment se fait-il que vous soyez en bas, et pas en haut ?
+9226|Ce que vous faites est illégal ou quelque chose comme ça ?
+9227|Pourquoi n'arrêtez-vous pas d'épeler des mots ?
+9228|Eh bien, bénédiction du Roi à vous.
+9229|Bénédiction du Roi à vous.
+9230|Les Conduits sont magnifiques sous la pluie, tu sais. Toute cette eau qui descend de la ville haute, en rivières et en rideaux, le long des tuyaux et des gouttières, et qui ruisselle en cascade sur tous les bouts de machines bizarres.
+9231|Peut-être que tu pourras le voir aussi, si le printemps revient un jour.
+9232|Le long hiver touche enfin à sa fin. Oh, comme j'ai hâte de revoir la pluie.
+9233|Hmm, qu'est-ce que c'est ? Mon petit, laissez-moi trouver ma loupe... pourquoi votre visage est-il si ((petit)) ?
+9234|<<Elle fouille parmi les amulettes qui pendent à son cou et en sort une grosse lentille de verre, qui a pour effet déconcertant de grossir son œil jusqu'à une taille énorme.>>
+9235|Beaucoup mieux, oui ! Voyez-vous, mon petit, je dois lire sur vos lèvres, car mes oreilles n'entendent pas vos paroles. ##<<Son unique pupille géante danse d'avant en arrière comme un poisson dans un bocal tandis qu'elle vous examine.>>
+9236|Vous cherchez une aide alchimique, n'est-ce pas ? Œil de vouivre et poil de limace, et tout ça ? Je suis [[Madame Lascaux]], et dans les brumes tourbillonnantes de votre avenir, je pressens une relation des plus fructueuses pour nous deux.
+9237|<<Madame Lascaux vous examine à travers sa loupe, son énorme pupille dansant d'avant en arrière comme un poisson dans un bocal.>>
+9238|Mon petit, hélas, mon petit ! Si seulement je pouvais mettre en bouteille un destin plus heureux pour vous. Mais peut-être y a-t-il quelque chose que je ((peux)) faire ?
+9239|Alors, mon petit, que me demanderez-vous de plus ?
+9240|Mon petit, ne soyons pas si ((vénaux)). Notre lien en est un de civilité, de bénéfice mutuel, hmm ? Bien sûr, je serais ravie de vous montrer mes dernières potions...
+9241|Un art plus ancien que tout royaume doit-il répondre aux diktats passagers des mortels ? Ah, qui peut le dire. Mais ne parlons pas de clauses et de codicilles, qui embrouillent tant mon vieil esprit.
+9242|Pensez plutôt à votre avenir, et à votre cœur. Je pressens une soif ardente de ce que je peux fournir, et une grande peur des chaînes et des entraves. Je pressens aussi une relation ((compliquée)) avec notre très cher Roi.
+9243|Funestes, oh, très funestes sont les présages pour vous, si vous essayez de jouer les saintes-nitouches !
+9244|<<Elle se met à chanter d'une voix fluette.>>##Ah ! Adieu, adieu, belles dames de Slev... adieu, adieu, ô dames de Slev...
+9245|Voyons ce que vous avez préparé.
+9246|C'est légal, ces trucs ? Je remarque que vous n'êtes pas dans la ville haute.
+9247|Adieu, madame.
+9248|Salut, mon vieux. T'as l'air d'un gars qui a l'œil pour les belles choses. Et si t'es en bas dans les Conduits, je parie que t'as pas peur de marcher du côté sauvage.
+9249|Sur mon nom, ce sont les plus belles curiosités de tout ce pays béni, pour une bouchée de pain. Demande juste pas d'où elles viennent et on s'entendra très bien.
+9250|<<L'homme vous adresse un signe de tête complice.>>##Salut, mon vieux. De retour pour goûter aux plus belles curiosités de Ferropolis ?
+9251|<<Mac vous adresse un signe de tête complice.>>##Salut, mon vieux. De retour pour goûter aux plus belles curiosités de Ferropolis ?
+9252|Bon, tu voulais quelque chose ou tu me fais perdre mon temps ?
+9253|Ah, ah, ah. Pas besoin de grossièretés, merci bien. Disons que tu parcours ma ((collection)), d'accord ?
+9254|<<Il sourit de toutes ses dents.>>##Tu peux toujours essayer.
+9255|Hé, qu'est-ce que j'ai dit à propos des questions ?
+9256|C'est tout ? Ou on peut revenir à nos affaires ?
+9257|<<Il hausse les épaules d'un air évasif.>>##Ah, tu sais. Des trucs. Des machins. Des objets. Des outils à usage spécial. Du matos un peu bizarre. Des objets dignes d'intérêt, pourrait-on dire. Ou pas. Moins on en dit, mieux c'est, hein, mon vieux ?
+9258|Ah, on a un connaisseux ! Avec ces petits diables, t'auras plus jamais besoin de serrurier. Ils les fabriquaient par centaines dans la grande usine là-haut à [[Progrès.]] Strictement pour l'export, interdits pour un usage domestique.
+9259|Maintenant que [[Progrès]], c'est de l'histoire ancienne, ils se font rares. Dépêche-toi d'en prendre un tant que tu peux, mon vieux – qui sait si on en aura jamais un autre lot ?
+9260|Tu parles de cette bande de hors-la-loi que l'Union pourchasse ? T'es cinglé. La Guilde laisserait jamais entrer une racaille pareille. Du moins, pas exprès.
+9261|Remarque, je serais pas étonné que le Roi les héberge en douce. Leur offrir un refuge sûr, quoi, pour qu'ils puissent piller les navires de l'Union et revenir se planquer ici. L'ennemi de mon ennemi, tu vois ?
+9262|<<Il vous dévisage quelques secondes en plissant les yeux.>> ##Mac. Voilà, t'es content ?
+9263|<<Mac jette un coup d'œil autour de lui, puis baisse la voix.>> ##Alors, cet abruti à la station d'invocation sait pas tenir sa langue. Mais toi et moi, on est plus malins que ça, pas vrai ?
+9264|Ma chaîne d'approvisionnement est très sensible, et si les autres... ##Écoute, je suis un homme honnête.
+9265|Ah ((putain)), j'aurais dû savoir que t'étais un rouage. Bon, écoute – je suis un patriote. Le Roi Mécanique ? Grand fan. Et pour le prouver, je vais te livrer le Saboteur sur un plateau d'argent. Non, un plateau d'or !
+9266|Tout le monde croit que le Saboteur est une seule personne, hein ? Mais je te le dis, ils sont ((deux)) – un homme et une femme.
+9267|Ils me donnent une liste d'objets à faire invoquer, et des biens de base à distribuer en paiement aux invocateurs. Où ils trouvent tout ça, je sais pas. De la contrebande, je suppose.
+9268|Le truc, c'est que c'est eux qui viennent me voir, pas l'inverse. Jamais les deux à la fois – l'homme une semaine, la femme une autre. Toujours encapuchonnés, ou avec une grosse écharpe pour qu'on voie pas leur visage dans le noir. C'est tout ce que je sais, je le jure !
+9269|&& Je vois pas du tout de quoi tu parles. Tu devrais pas lancer des accusations pareilles à la légère.
+9270|%% <<Mac vous regarde avec de grands yeux, comme s'il se rendait compte qu'il vous avait sous-estimé.>>##T'es...
+9271|Je vais te dire ce que je sais, mais tu le tiens pas de moi.
+9272|Dégage, rouage. J'ai rien d'autre à te dire.
+9273|Comme j'ai dit, ça reste entre nous. Donnant-donnant, hein ?
+9274|En fait, « Mac », je suis ici pour votre petite combine d'invocations.
+9275|Bien sûr, voyons votre « collection ».
+9276|Bien sûr, voyons ce que vous avez à vendre.
+9277|Laissez-moi d'abord vous demander quelque chose.
+9278|À propos de votre petite combine d'invocations...
+9279|À plus tard, « mon vieux ».
+9280|Quel genre de « curiosités » avez-vous ?
+9281|Ces crochets mécaniques ont l'air intéressants.
+9282|Savez-vous quelque chose sur un ancien mercenaire des Étoiles Noires ?
+9283|Au fait, comment vous appelez-vous VRAIMENT ?
+9284|<<[Montrer l'insigne de Machiniste]>> Meilleure idée : dites-moi qui sont ces « autres » et j'envisagerai de vous laisser partir.
+9285|@@ Il s'agit du [[Saboteur]], n'est-ce pas ?
+9286|Très bien. Marché conclu.
+9287|D'accord, d'accord, c'est tout.
+9288|<<On ne lève pas les yeux de son travail.>> ##Restez où vous êtes. Bougez pas. Pas un centimètre de plus !
+9289|Motifs, résonances. Tout faux. Très délicat, facilement perturbé. L'ordre dans le chaos, le chaos dans l'ordre. Pas bon, pas bon. Faut vraiment que j'explique les bases ?
+9290|Ce navire terrestre fonctionne grâce à des mathématiques chiffrées précises. Des nombres magiques, multipliés à l'infini. La moindre contradiction peut rompre l'équilibre. Tant que vous êtes à bord, vous en faites partie. Est-ce qu'une roue dentée quitte son poste pour aller se balader dans le moteur ?
+9291|<<On semble soudain comprendre quelque chose, puis on lève vivement les yeux vers vous.>> ##Non.
+9292|Prononcez uniquement des phrases au nombre de mots pair. En marchant, posez le pied sur une latte sur deux – ni plus, ni moins. Ne marchez ((pas)) sur les fissures. N'imaginez pas la couleur mauve.
+9293|Et tournez votre corps uniquement vers la gauche, jamais vers la droite. Si vous devez vraiment tourner à droite, tournez à gauche jusqu'à faire face à la direction voulue.
+9294|Des nombres pairs, nom d'un chien ! Pairs !
+9295|Très drôle. Continuez à faire l'andouille. Saturez le tampon des présages. Empoisonnez le noyau chiffré. Tout le navire terrestre se compresse instantanément dans un dé à coudre. Vous rirez moins. Faut vraiment que j'explique tout ça ?
+9296|<<On lève enfin les yeux.>>##Hé là ! Vous écoutez pas, espèce de vandale ?
+9297|Pourquoi pas ? Qu'est-ce qui ne va pas ?
+9298|J'ai bien peur de ne vraiment pas comprendre.
+9299|[Agiter le doigt]
+9300|[S'éloigner]
+9301|<<Cet ouvrier vous hurle dessus à pleins poumons.>> ##BON, AU BOULOT ! PASSE-MOI CETTE LANCE THAUMIQUE ET ENSUITE TU PASSES SOUS LE PLANCHER.
+9302|HEIN ? QU'EST-CE QUE T'AS DIT ?!?
+9303|QUOI ?!? PARLE PLUS FORT, TU VEUX ?
+9304|<<Il grimace.>>##PAR LES ENGRENAGES DU ROI, PAS BESOIN DE CRIER !
+9305|Je ne vais nulle part.
+9306|QUOI ?!
+9307|J'AI DIT : JE NE VOIS PAS DE QUOI VOUS PARLEZ !
+9308|J'AI DIT : JE NE LE FERAI PAS !
+9309|J'AI DIT : QUOI ?!
+9310|JE ! NE ! TRAVAILLE ! PAS ! ICI !
+9311|Au diable tout ça, je m'en vais.
+9312|<<Cet ouvrier tient une cigarette roulée en contemplant les terres agricoles. Sa voix est lente et creuse.>> ##C'est beau, hein ? D'ici, on remarque à peine.
+9313|<<Un profond soupir.>> Vous avez des semaines de retard, vous savez. Pas que ça change grand-chose. Il faut vingt personnes pour faire tourner ce truc correctement, alors une de plus ou de moins, quelle différence ?
+9314|Vous n'êtes pas le nouveau membre d'équipage ? Alors vous devez venir de Ferropolis. On avait demandé un vrai Machiniste, quelqu'un de qualifié pour bricoler la magie du Roi. Je suppose que je ne devrais pas être surpris qu'ils vous aient envoyé. Sans vouloir vous vexer.
+9315|Oh, bon, peu importe. Vous n'avez pas vraiment le droit d'être ici, mais ils ont réaffecté notre dernier milicien le mois dernier. Ils ont dit qu'on avait besoin de lui en ville en cas de troubles. Alors j'ai pas le courage de vous arrêter.
+9316|<<Aucune réaction.>>##Alors vous ((êtes)) bien un rouage. Ils doivent racler les fonds de tiroir. Encore une fois, sans vouloir vous vexer, votre honneur.
+9317|Eh bien, commencez quand vous voulez. Je peux difficilement vous en empêcher.
+9318|Enfin, je ne peux pas me plaindre. Je dois croire que le Roi s'en occupe. ##<<Le ton n'a franchement pas l'air convaincu.>>
+9319|Enfin, qu'importe ? Il n'y a rien à faire.
+9320|"Je suppose que c'est moi le capitaine ici, du moins depuis que l'horloge de Bogdan s'est arrêtée. Techniquement, son titre était « Chef d'équipage principal, Navire terrestre IV ». Même si je n'ai toujours pas été officiellement promu pour le remplacer."
+9321|Honnêtement, je ne suis même pas sûr que le Roi sache qu'il est mort.
+9322|<<Un sourire sans joie.>>##Navire terrestre. L'une de ces merveilles mécaniques qui font la réputation de notre royaume. Voyez ça comme un atelier ou une usine portable. Le Roi nous envoie là où on a le plus besoin de nous.
+9323|L'année dernière, on a aidé à la production alimentaire. Battage, vannage, emballage, tout ça.##Pas qu'il y ait grand-chose à faire tant que cet hiver continue.
+9324|L'année dernière, on a aidé à la production alimentaire. Battage, vannage, emballage, tout ça.##Bien sûr, l'agriculture est en pagaille depuis le Grand Hiver. La neige s'est enfin arrêtée, mais on commence à peine à semer.
+9325|Mais si vous croyez qu'on peut se détendre... ha, vous ne connaissez pas ce royaume. Non, on a toujours des objectifs à tenir, des exercices à faire, et des tâches inutiles à accomplir. Parfois, je pense que le Roi déteste juste nous voir avoir l'air de ne rien faire.
+9326|Ah, vous avez remarqué. Oui, à ce stade, on n'est même plus un équipage réduit au squelette ; juste de la poudre d'os. Ils n'ont jamais remplacé Bogdan après qu'il est tombé sur les rails et passé dessous.
+9327|Avant, je faisais des cauchemars à ce sujet, mais maintenant je ne rêve plus du tout. ##<<Un soupir lugubre.>> Problème réglé, je suppose.
+9328|Même avant, ce n'était pas assez. Comment on s'est jamais débrouillés avec seulement quatre personnes, je ne sais pas. Mais on a bien dû y arriver.
+9329|<<Le ton est inconsolablement mélancolique.>>##Oh non, ne faites pas attention à moi. Je suis heureux comme un calmar des nuages, votre honneur. Ma plus grande joie est de servir le Royaume.
+9330|Faites ce que vous voulez. Ça ne changera rien.
+9331|Pardon, en retard pour quoi ?
+9332|Vous me confondez avec quelqu'un d'autre.
+9333|En fait, j'essaie d'ALLER à Ferropolis.
+9334|Je ne suis pas de cette région.
+9335|Encore raté. Vous voulez tenter une troisième fois ?
+9336|<<[Montrer l'insigne de Machiniste]>> Assez vrai pour vous, citoyen ?
+9337|Qui êtes-vous, au fait ?
+9338|Qui avez-vous dit que vous étiez ?
+9339|Qu'est-ce que c'est que cet... endroit ? Bâtiment ? Machine ?
+9340|Reparlez-moi de cette grande machine.
+9341|Pourquoi y a-t-il si peu d'équipage à bord ?
+9342|Je détecte un net manque de moral, citoyen.
+9343|Je vais vous laisser à vos pensées.
+9344|Bienvenue, cousin.##Je suis contente de te voir en forme.
+9345|<<Elle hausse les sourcils, comme si quelque chose en vous avait attiré son attention.>>##Bienvenue, cousin. C'est un plaisir de te rencontrer.
+9346|Tu es venu acheter des [[sorts]], je présume ?##Je vois bien que tu n'es pas avec le [[Roi]], alors ça ne me dérange pas de faire affaire. ((Il)) ne peut pas nous entendre ici.
+9347|Ils croient pouvoir m'empêcher de vendre de la magie, ((moi)).##Tu imagines ? Moi entre toutes ! Je suis plus vieille que le Roi et meilleure en magie, en plus.
+9348|<<En voyant votre insigne, elle se crispe immédiatement.>>##Oh... Eh bien... qu'est-ce que tu viens faire ici, alors ?
+9349|Ah, je vois. Ce rôle de Machiniste que tu joues... c'est un déguisement, n'est-ce pas ? Je vois bien que tu n'es arrivé sur ces terres que récemment...##Bref, le Roi ne peut pas voir ce qui se passe dans cette maison, alors inutile de jouer la comédie avec moi.
+9350|<<La sage vous lance le regard le plus mauvais que vous ayez jamais reçu de votre vie.>>##Tu t'es faufilé sur cette île juste pour jouer les larbins royaux ? Répugnant.
+9351|Les esprits des autres Machinistes sont tordus jusqu'à la moelle par la magie du Roi, mais toi, tu l'as vraiment ((choisi)), de ton plein gré !
+9352|<<Vous vous demandez, un instant, comment elle connaît tous ces détails de votre passé.>>
+9353|Tu m'écoutes, espèce de porc ? Recroise-moi encore et je te tue.#Maintenant, sors de chez moi et n'y remets jamais les pieds.

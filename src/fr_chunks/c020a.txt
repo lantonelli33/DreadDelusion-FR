@@ -1,0 +1,125 @@
+4063|Euh... quelles rumeurs ?
+4064|<<Il glousse.>> Eh bien, ((certains)) disent que les Cadavres ont pas perdu leur appétit pour la chair qui pense. Que, au fond du Donjon des Cadavres, il y a un trafic illégal de [[viande consciente]], au nez et à la barbe de la Reine...
+4065|<<Il vous fait un clin d'œil.>> Mais bien sûr, c'est que des sornettes. On suit les lois de la Reine comme tout le monde.
+4066|N'empêche, j'peux pas te laisser entrer comme ça au Donjon des Cadavres. Nous autres Cadavres, on est un groupe... ((discret)), faut comprendre.
+4067|Il doit bien y avoir un moyen de vous faire changer d'avis.
+4068|<<Il vous toise de haut en bas.>> Bon, j'suppose qu'il y aurait bien ((une)) chose...
+4069|Un morceau de ta chair. Encore chaud, tout frais sur l'os. Ça prouverait ta loyauté.
+4070|Ma chair ? Vous êtes fou ?
+4071|Ben, c'est ((toi)) le respirant qui essaie d'entrer dans le repaire de mangeurs de chair notoires. Et j'demande pas grand-chose...
+4072|Euh, quelle ((partie)) de ma chair ?
+4073|Juste un morceau. Disons... <<il se lèche les lèvres.>> Un doigt ?
+4074|D'accord, très bien. Faites vite.
+4075|<<Il dégaine un très grand couteau.>> Oh, t'en fais pas, ce sera fini avant que tu t'en rendes compte. Allez, tends la main...
+4076|<<D'un geste vif, il vous tranche le doigt. Votre main brûle de douleur, mais il asperge vite le moignon d'une potion nauséabonde et enveloppe votre main dans un chiffon.>>
+4077|Ça va se vendre un bon prix, au bon acheteur. T'as prouvé ta valeur, et même plus, respirant.
+4078|Tiens, prends cette [[clé.]] Elle ouvre l'ascenseur au sommet du Donjon des Cadavres, qui t'emmènera sur l'île au-dessus. C'est là que tu trouveras la [[fille de la Duchesse]].
+4079|Euh, je ne vous ai jamais dit que je cherchais sa fille.
+4080|<<Il sourit.>> On a des yeux et des oreilles un peu partout, respirant.
+4081|Merci... je suppose.
+4082|Bien sûr, cette [[clé]] te garantit pas un passage sûr à travers le donjon. Ça, ça fait ((pas)) partie du marché. Dès que tu mets les pieds dans cette forteresse ? T'es tout seul.
+4083|Alors bonne chance, respirant.
+4084|Je ne vous donnerai pas ma chair. Au revoir.
+4085|D'accord, laissez tomber.
+4086|@@ Peut-être que ce que vous vendez m'((intéresse)).
+4087|%%<<Il vous étudie un instant.>> Tiens, tiens... un mortel à l'appétit ((déviant)) ?
+4088|Bon, écoute bien, parce que j'le dirai qu'une fois ; et si tu souffles un ((mot)) de tout ça aux larbins de la Reine, j'm'arrangerai pour que ce soit ((toi)) le prochain au menu.
+4089|Alors voilà. J'suis courtier en chair consciente. Le truc ((qui pense)).
+4090|Tu vois, la plupart des Infinis se nourrissent de la viande décérébrée de Penitent Thaw. On trouve ça plus ((éthique)) que de manger... des ((gens comme toi)). Mais bon sang, ça a un goût de bouillie - alors évidemment, y a un marché noir pour le vrai truc.
+4091|Alors, qu'est-ce que t'en dis, respirant ? Envie de goûter à tes semblables ?
+4092|Euh... en fait, j'ai changé d'avis.
+4093|C'est répugnant. Vous êtes un monstre !
+4094|<<Il glousse.>> J'm'en doutais. Mais souviens-toi, respirant - si tu dis quoi que ce soit, ce sera la ((dernière)) chose que tu diras.
+4095|&& Crois-moi, mortel - tes semblables pourraient pas ((digérer)) ma marchandise, et t'irais couiner partout auprès de tous les crétins du coin - et c'est pas bon pour les affaires. Alors dégage.
+4096|<<La main d'un Infini repose sur l'oreiller, entièrement tranchée au-dessus du poignet.>>
+4097|<<La main porte une [[chevalière]] à l'un de ses doigts fins. Aucun doute possible ; c'est la main de la fille de la Duchesse, Ellyn.>>
+4098|((Prendre la main.))
+4099|<<Quand vous touchez la main, elle sursaute soudain, comme vivante. Vous hésitez un instant, et la main frissonne devant vous.>>
+4100|<<Quand vous trouvez enfin le courage de la ramasser, elle se tortille tandis que vous la rangez avec vos affaires.>>
+4101|<<La main d'Ellyn bouge doucement à votre approche. Elle vous semble satisfaite - même si, il faut l'avouer, vous ne connaissez pas grand-chose aux mains conscientes.>>
+4102|<<Vous avez déjà pris la main.>>
+4103|Zut. Flûte. Saperlipopette. Fichtre, diantre, crotte, n-n-n-n-((nom d'un petit bonhomme)).
+4104|Toujours du mal à jurer ?
+4105|Hélas, je crains que la muse de l'obscénité ne m'ait abandonné pour de bon.
+4106|Répétez après moi : Connard. Con-nard.
+4107|Con... con... ((confiture)). Pfff, c'est tout simplement indigne.
+4108|C'est peut-être bon pour vous ? Ça vous obligera à faire preuve de créativité.
+4109|Oh, allez vous gargariser avec votre propre urine.
+4110|Avez-vous une raison de me déranger ? Comme je l'ai dit, rendre sa gloire à cette montagne de rouille m'occupe passablement.
+4111|Mais assez parlé de ça. Me dérangez-vous dans un but précis ? Ou accordez-vous vraiment si peu de valeur à votre temps que vous le gaspillez en ((fichus)) bavardages ?
+4112|<<Frost se renfrogne.>> Je n'irais pas jusque-là. Ce sera tout ?
+4113|Bien. Ce sera tout ?
+4114|Ce sera tout ?
+4115|Je voulais voir comment vous vous installiez.
+4116|Oh, comme un pou sous une aisselle. Qui, ((sapristi)), croyez-vous qui ait restauré cette forteresse au départ ?
+4117|Vu mon départ précipité des Étoiles Noires, je suppose qu'il est plaisant de finir le travail. Si seulement ces ((satanés)) crétins de l'Union cessaient d'essayer de m'« aider ».
+4118|Il se trouve que mon père a aidé à construire ces monstres pendant la Guerre des Dieux. Les parties en bois viennent de Lundel, mais les canons, la tuyauterie et presque tout le métal ont été fabriqués à Kardova. Il m'endormait en me récitant des composants et des procédures d'assemblage.
+4119|Ça explique beaucoup de choses.
+4120|Touché.
+4121|Alors cette forteresse a été fabriquée dans le Royaume Mécanique ?
+4122|Exact, même si à l'époque on l'appelait la République kardovane. Quelque part dans les entrailles de cette chose, il doit y avoir une plaque : « Mise en chantier en telle année, Progrès, Kardova. Ni dieux, ni maîtres. »
+4123|C'est drôle, comment ça a tourné.
+4124|Eh bien, je suis content que vous vous sentiez chez vous.
+4125|Je voulais vous demander quelque chose.
+4126|Cet exosquelette mécanique est nouveau. Il vous aide à marcher ?
+4127|Mon Dieu, quel sens de l'observation. En fait, l'aide à la marche n'est que l'une de ses fonctions. La première version était bien moins puissante ; mais, pour être juste, j'étais bien plus petit.
+4128|Je suppose que vous voulez toute l'histoire ? Après tout, elle est si ((inspirante.))
+4129|Vous pouvez passer.
+4130|Je vous épargnerai l'historique exhaustif de mes divers maux ; il suffit de dire que j'étais un enfant maladif. La seule chose sur laquelle mes médecins s'accordaient, c'était que je devais me soumettre entièrement à leurs « remèdes » humiliants, aussi douloureux ou inefficaces soient-ils.
+4131|Je n'étais pas d'accord, et il s'est avéré en temps voulu qu'avec un peu de ruse technologique, je pouvais me soigner mieux qu'eux. Les machines, voyez-vous, écoutent vraiment ce qu'on leur dit.
+4132|Comme les gens ((adoraient)) entendre cette histoire une fois que j'ai grandi. Les Machinistes surtout. Venez au Royaume Mécanique, où même un invalide de basse naissance peut parcourir les cieux et être couronné champion du royaume !
+4133|Certes, j'étais tenace et ingénieux. Mais dans quel but ? Oui, j'ai amélioré mes capacités ; mais au profit de qui ? J'ai certainement accompli de grandes choses. Mais pour qui ? Pour moi ? ##<<Il ricane.>> Quelle pensée douillette.
+4134|Parfois, je regrette presque de m'être donné cette peine. Au moins, je n'aurais pas été si ((utile)).
+4135|C'est tout. Bonne chance avec la forteresse.
+4136|La chance, c'est pour les amateurs, très cher.
+4137|<<Alors que vous vous détournez, une toux gênée retentit.>> En fait, un instant, s'il vous plaît ? ##Je souhaite... c'est-à-dire, il m'incombe de... oh, ((flûte)), ne tournons pas autour du pot.
+4138|Vous avez eu tout à fait raison de me sermonner au Royaume. Le mot pour ce que je faisais, c'est se ((vautrer)). Plus précisément, dans une rage puérile et l'apitoiement sur soi.##<<Il marque une pause, apparemment ne sachant que dire ensuite.>>
+4139|« Merci » est peut-être le mot que vous cherchez ?
+4140|((Sacrebleu)), que voudriez-vous que j'essaie de dire d'autre ? ((Fichez)) le camp avant que je regrette une sentimentalité aussi inutile !
+4141|Il n'y a pas de quoi. Nous avons tous nos mauvais jours.
+4142|Hrm. Oui, tout à fait. Très bien. ##Eh bien, qu'attendez-vous ? Une médaille ? ((Fichez)) le camp avant de casser quelque chose de coûteux.
+4143|Voyons si vous pouvez trouver une question que je n'ai jamais entendue.
+4144|Ah oui, la recherche de mes anciens camarades. Ou devrais-je dire mes anciennes cibles ? Quoi qu'il en soit, ces retrouvailles seront ((intéressantes))...
+4145|[[Jack Basalt]] aura déjà calculé que sa meilleure chance d'arrêter Vela est de collaborer avec l'Union. Il est recherché dans le Royaume, et il a une phobie des Infinis, ce qui veut dire qu'il est à Hallowshire - et très probablement à la [[Caboche Branlante]].
+4146|Je vois que vous avez remis le vieux [[Jack Basalt]] en service actif. Le pauvre homme m'évite en ce moment, c'est adorable. Certes, nous ne nous sommes pas quittés en très bons termes, mais à un moment, il faudra que nous ayons une petite conversation.
+4147|[[La Duchesse]] est une femme dévouée à sa famille, et elle s'ennuyait déjà à mourir - si j'ose dire - dans les royaumes célestes quand je l'ai connue. J'en déduis donc qu'elle est retournée dans sa vieille bâtisse de campagne du [[Royaume Infini]], à ne rien faire de particulier.
+4148|Hélas, j'avais oublié à quel point [[la Duchesse]] m'exaspère. Ce qu'elle appelle « magie » n'est que le jargon d'une époque plus primitive. Réciter des sorts chiffrés de mémoire, pitié ! C'est comme porter une charrette sur ses épaules après l'invention de la roue.
+4149|[[L'Emberienne]] est un drôle de personnage. Elle m'a confié un jour qu'elle essayait d'élucider un mystère ancien, sans vouloir dire lequel. La plupart des sites antérieurs à la Chute encore existants dans cet archipel se trouvent à [[Hallowshire]]. Ergo, c'est là que vous devriez chercher en premier.
+4150|Je m'entends plutôt bien avec [[Orlaith]] - ou [[l'Emberienne]], comme il ne faut pas l'appeler en face. Au début, nous nous méprisions, puis nous avons fait un bras de fer et tout est allé comme sur des roulettes. Comme j'étais trop ivre pour m'en souvenir, je choisis de croire que j'ai gagné.
+4151|En fait, pas d'autres questions.
+4152|((Zéro pointé)) pour l'originalité, j'en ai peur. Mais au moins, vous avez essayé.
+4153|Est-ce vraiment nécessaire ?
+4154|Voyons, était-ce vraiment votre meilleure tentative de question originale ? Je pense que vous pouvez mieux faire.
+4155|Vraiment ?
+4156|Comment était votre vie avant de rejoindre Vela ?
+4157|Je suis né et j'ai grandi au [[Progrès]], quand on l'appelait encore Istriksbourg. Ma mère fabriquait des munitions, mon père trimait aux Ateliers des Forteresses. C'était dangereux, mais bien mieux que le servage à Lundel. Pour la première fois de l'histoire, ma famille était plus riche que la poussière.
+4158|Vous savez, vous ne parlez vraiment pas comme un paysan.
+4159|Vous non plus, si votre langue d'enfance avait été récurée par votre maître d'école. ##La dernière fois que j'ai vu mes parents, on aurait dit que nous venions de planètes différentes.
+4160|Vous cachez très bien vos origines modestes.
+4161|<<Il sourit sans joie.>>##Horace Metcalfe était loin d'être mon premier déguisement.
+4162|Après la Guerre des Dieux, j'ai étudié à Byonne. Une bourse, financée par la nouvelle République kardovane. Mes camarades de l'Union étaient des rejetons de barons ou de riches marchands, et ils me tourmentaient affreusement. Pourtant, c'est ((moi)) qui ai été puni, simplement pour les avoir ((légèrement)) incendiés.
+4163|Il n'y a pas de justice en ce monde.
+4164|Au moins, vous leur avez laissé un souvenir de vous.
+4165|D'accord, je crois que j'en ai assez entendu.
+4166|En effet. Mes études ont fini par être interrompues par la séparation de Kardova d'avec l'Union, et je suis rentré chez moi pour commencer ma carrière d'archéologue. Croyez-le ou non, à l'époque, je ressemblais plus à Horace Metcalfe qu'au mercenaire impitoyable qui se tient devant vous.
+4167|Ce furent sans conteste les meilleures années de ma vie. J'ai suivi ma curiosité jusqu'au bord du ciel, et même jusqu'aux Terres d'En-Bas, gagnant une grande renommée et une rémunération non négligeable. Pourtant, j'avais toujours l'impression que tout pouvait m'être arraché si j'échouais ne serait-ce qu'une fois.
+4168|C'est peut-être pour ça que je me sentais tellement plus chez moi parmi les parias, les excentriques et les réprouvés de la Compagnie de l'Étoile Noire.
+4169|Parlez-moi de votre temps comme Étoile Noire.
+4170|Par où commencer ? Nous nous battions. Nous faisions la fête. Nous festoyions, nous avions faim. Nous aimions et nous méprisions. Nous nous faisions du mal, puis nous nous soignions. Nous étions une famille, avec tout le meilleur et le pire que ce mot implique.
+4171|Le Caxton Frost qui se tient devant vous est le produit de ces jours-là. Il fallait être affûté. Impitoyable. Venger chaque insulte au triple, de peur que les autres ne sentent le sang. On me dit que j'ai inspiré les histoires de Cadish Rakehill, même si je ne les ai jamais lues moi-même.
+4172|Vela voyait bien que c'était une façade, mais elle avait assez de grâce ou de finesse pour ne pas me démasquer devant l'équipage. ##Sauf quand elle était ((vraiment)) en colère. Un instant, elle pouvait vous donner l'impression de baigner dans la lumière des étoiles ; l'instant d'après, d'être le plus vil des vers.
+4173|A-t-elle jamais soupçonné que vous étiez un espion ?
+4174|Je me le suis souvent demandé. Nos expéditions ont certainement beaucoup contribué au progrès du Royaume. Parfois, j'avais l'étrange impression qu'elle connaissait mon véritable but, mais me gardait quand même.
+4175|Pourquoi elle aurait fait ça, je ne saurais le dire. Peut-être simplement notre fascination commune pour les Emberiens. ##Elle m'a dit un jour que je lui rappelais quelqu'un qui lui avait été cher, il y a longtemps. Je n'ai jamais su qui, cela dit.
+4176|Comment avez-vous réussi à garder votre personnage ?
+4177|<<Frost renifle.>> Voyons, je faisais ça depuis toujours. La seule différence, c'était la paie en plus.
+4178|En fait, je soupçonne que le Roi Mécanique a pu m'aider. À l'époque, j'ignorais que Sa Majesté pouvait altérer les esprits. Mais je me rappelle avoir été surpris de la rapidité avec laquelle j'ai endossé le rôle. Bien sûr, je ne peux rien prouver.
+4179|Laissez-moi vous demander autre chose.
+4180|Je ne comprends toujours pas pourquoi vous avez dû effacer votre mémoire.
+4181|<<Frost soupire.>> Franchement, je n'en suis pas complètement sûr moi-même. Mais considérez ce qui avait mené à ce moment...
+4182|Huit ans d'infiltration. Pouvez-vous imaginer ce que c'est ? Pour être crédible, on ne peut pas simplement faire semblant. Une part de vous doit vraiment ((devenir)) le faux moi, tandis qu'une autre observe de l'extérieur, se souvenant de la mission.
+4183|Je savais que si je trahissais le Roi Mécanique, il ne cesserait jamais de me traquer. Pourtant, je ne supportais pas de vivre dans le mensonge un jour de plus. D'où la conclusion inévitable : la meilleure couverture, c'est quelqu'un qui ne se rend même pas compte qu'il est faux.
+4184|Je n'ai pas encore décidé si j'aime être Frost de nouveau. Autrefois, il me faisait l'effet d'une armure ; maintenant, il me paraît... étriqué. Il est néanmoins indiscutablement l'homme de la situation. Et je dois avouer que c'est plus facile quand je n'ai pas à être deux personnes à la fois.
+4185|J'aimerais vous interroger sur un tout autre sujet.
+4186|J'aurais bien besoin de votre aide. Voulez-vous me suivre ?
+4187|@@Juste cette fois. Vous ne le regretterez pas.

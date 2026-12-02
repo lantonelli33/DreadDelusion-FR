@@ -1,0 +1,252 @@
+THIS_LANGUAGE|Français
+AUTOMATIC_LANGUAGE|Automatique
+VERSION_NUM|Version
+START_GAME|Commencer
+OPTIONS|Options
+SCREEN_RESOLUTION|Résolution d'écran
+RESOLUTION|Résolution
+CONTROLS|Commandes
+BRIGHTNESS|Luminosité
+LOOK_SENSITIVITY|Sensibilité de la visée
+FOV|Champ de vision
+MUSIC|Volume de la musique
+SFX|Volume des effets
+VOICEOVER|Volume des voix
+CAMERA_MOTION|Mouvements de caméra
+VSYNC|Synchro verticale
+CAPFRAMERATE|Limiter les FPS
+INVERT_Y|Inverser l'axe Y
+FULL_SCREEN|Plein écran
+WOBBLY_GFX|3D tremblante
+WOBBLY_TEXTURES|Textures tremblantes
+RETRO_RES|Résolution rétro
+QUIT|Quitter
+TITLE_SCREEN|Écran titre
+CANCEL|Annuler
+ACCEPT|Valider
+BACK|Retour
+NEXT|Suivant
+YES|Oui
+NO|Non
+RETURN|Retour
+DELETE|Supprimer
+BINDING_X|Assignation de '{0}'.
+WAITING_FOR_INPUT|En attente d'une touche...
+PRESS_X_TO_CANCEL|Appuyez sur {0} pour annuler
+RESET_ALL|Tout réinitialiser
+RESET|Réinitialiser
+MOVEMENT|Déplacement
+ACTION|Action
+SELECTION|Sélection
+MENUS|Menus
+KEYBOARD|Clavier
+CONTROLLER|Manette
+MOVE|Se déplacer
+JUMP|Sauter
+SPRINT|Courir
+DODGE|Esquiver
+CROUCH|S'accroupir
+INTERACT|Interagir
+SPELL|Sort
+ITEM|Objet
+SCOPE|Viseur
+LANGUAGE|Langue
+HOLSTER_WEAPON|Ranger l'arme
+SWITCH_WEAPON|Changer d'arme
+SWITCH_ITEM|Changer d'objet
+SWITCH_SPELL|Changer de sort
+BLOCK|Parer
+MAP|Carte
+AIRSHIP_1|Dirigeable 1
+RECENTER_CAMERA|Recentrer la caméra
+BOOST|Accélérer
+EXIT|Sortir
+AIRSHIP_2|Dirigeable 2
+ASCEND|Monter
+DESCEND|Descendre
+TILTUP|Incliner vers le haut
+TILTDOWN|Incliner vers le bas
+REVERSE|Marche arrière
+MENU|Menu
+DIFFICULTY|Mode de difficulté
+DIFFICULTY_WARNING|Ce réglage est définitif et ne pourra pas être modifié pendant la partie.
+NORMAL_MODE|Mode normal
+NORMAL_MODE_SHORT|NORMAL
+HARD_MODE|Mode difficile
+HARD_MODE_SHORT|DIFFICILE
+CHARACTER_CREATE|Création du personnage
+YOUR_PAST|Votre passé
+PAGE_LEFT|Page précédente
+PAGE_RIGHT|Page suivante
+CONFIRM_SURE|Êtes-vous sûr ?
+CONFIRM_TITLE|Revenir à l'écran titre ?
+CONFIRM_RESET|Rétablir les commandes par défaut ?
+CONFIRM_RESOLUTION|Garder cette résolution ? Retour automatique dans 5 secondes.
+CONFIRM_QUIT|Quitter le jeu ?
+CONFIRM_ERASE_ONE|Effacer l'emplacement un ?
+CONFIRM_ERASE_TWO|Effacer l'emplacement deux ?
+CONFIRM_ERASE_THREE|Effacer l'emplacement trois ?
+CONFIRM_BUY|Acheter pour
+CONFIRM_SELL|Vendre pour
+CONFIRM_BUY_MULTI|Acheter la quantité pour
+CONFIRM_SELL_MULTI|Vendre la quantité pour
+CONFIRM_UPGRADE|Améliorer en
+CONFIRM_USE_ITEM|Utiliser cet objet ?
+CONFIRM_EQUIP_ITEM|Équiper cet objet ?
+INVENTORY|Inventaire
+EQUIPMENT|Équipement
+USEABLES|Consommables
+ITEMS_SPELLS|Objets et sorts
+SPELLS|Sorts
+CHARACTER|Personnage
+EMPTY_SLOT|Emplacement vide
+CORRUPT_DATA|DONNÉES CORROMPUES
+CORRUPT_DATA_NOTE|Ces données sont corrompues et doivent être supprimées. Contactez les développeurs pour plus d'informations.
+SAVE|Sauvegarder
+SLOT|Emplacement
+ONE|Un
+TWO|Deux
+THREE|Trois
+SLOT_ONE|Emplacement un
+SLOT_TWO|Emplacement deux
+SLOT_THREE|Emplacement trois
+ATTRIBUTE|Attribut
+DELUSIONS|Délires
+MIGHT|Force
+GUILE|Ruse
+WISDOM|Sagesse
+PERSONA|Prestance
+HEALTH|Santé
+MANA|Mana
+STAMINA|Endurance
+REGEN|Régén.
+ATTACK|Attaque
+LOCKPICK|Crochetage
+LORE|Érudition
+CHARM|Charme
+DEFENCE|Défense
+AGILITY|Agilité
+SPELLCAST|Incantation
+BARTER|Marchandage
+DAMAGE|Dégâts
+ARMOUR|Armure
+DAM_1|Dégâts 1
+DAM_2|Dégâts 2
+POOR|Médiocre
+COMMON|Commun
+FINE|Raffiné
+SHROOMWEAVE|Tissechampi
+CLOCKWORK|Mécanique
+VOIDSTEEL|Acier du Vide
+GLIMMERS|Lueurs
+GLIM_NEEDED|Lueurs requises :
+CHARM_DIALOGUE|[Charme]
+CHARM_SUCCESS|[Réussite]
+CHARM_FAIL|[Échec]
+NEED|Requis
+USE|Utiliser
+SAVING|Sauvegarde...
+CREDITS|Crédits
+STAT_DELUSIONS|Croire, c'est tout. À mesure que vos délires grandissent, votre pouvoir grandit aussi. Trouvez assez de Lueurs de Délire - en explorant le monde ou en accomplissant des quêtes - et elles vous accorderont un Délire complet. Les Délires servent à augmenter l'un de vos attributs fondamentaux.
+STAT_MIGHT|Augmente votre Santé maximale. Gouverne les compétences de combat Attaque et Défense.
+STAT_GUILE|Augmente votre Endurance maximale. Gouverne les compétences Crochetage et Agilité.
+STAT_WISDOM|Augmente votre Mana maximal. Gouverne les compétences Érudition et Incantation.
+STAT_PERSONA|Augmente votre vitesse de Régénération. Gouverne les compétences Charme et Marchandage.
+STAT_HEALTH|Les dégâts que vous pouvez encaisser avant de mourir. Se restaure par le repos ou les potions.
+STAT_MANA|Nécessaire pour lancer certains sorts. Se restaure par le repos ou les potions.
+STAT_STAMINA|Modifie les dégâts de vos attaques et, à faible niveau, vos compétences. L'Endurance maximale diminue avec le temps, mais se restaure en se reposant.
+STAT_REGEN|La vitesse à laquelle votre Endurance se régénère.
+SKILL_ATTACK|Augmente les dégâts infligés avec toutes les armes physiques.
+SKILL_LOCKPICK|Augmente les chances de crocheter une serrure ou de désamorcer un piège. Nécessite des crochets, qui se brisent en cas d'échec.
+SKILL_LORE|La connaissance des vérités anciennes. Permet d'interagir avec des mécanismes dissimulés pour révéler des secrets cachés.
+SKILL_CHARM|L'art d'influencer les autres par la parole. Peut révéler des informations importantes ou dénouer des situations délicates.
+SKILL_DEFENCE|Réduit les dégâts reçus des adversaires.
+SKILL_AGILITY|Augmente la vitesse de déplacement et la hauteur des sauts.
+SKILL_SPELLCAST|Augmente la puissance des sorts et la vitesse à laquelle vous pouvez les invoquer.
+SKILL_BARTER|Permet d'obtenir de meilleurs prix. Achetez bas, vendez haut.
+DAMAGE_REDUCTION|Selon votre Armure et votre Défense, la réduction totale des dégâts est de
+SKILL_ARMOUR|Votre indice d'Armure, selon les vêtements et l'équipement que vous portez. Réduit les dégâts des attaques ennemies.
+WEAPON_DAMAGE|Les dégâts totaux de l'arme dans cet emplacement. Combinaison de votre compétence d'Attaque et des dégâts de base de l'arme.
+CHAR_PRELUDE_TITLE|Commencements
+CHAR_PRELUDE|Le monde s'est brisé il y a bien longtemps, et sa surface est maudite. ##Vous habitez les Royaumes célestes, des îles à la dérive qui abritent les derniers vestiges de la civilisation humaine. ##Ici, dans la cellule humide d'un navire de l'Inquisition, vous ressassez votre passé.
+CHAR_YOUTH_NULL|Des rêves d'enfance vous traversent l'esprit. Votre destin était-il déjà scellé, à l'époque ?
+CHAR_YOUTH_NULL_T|Jeunesse
+CHAR_CAREER_NULL|Le corps a grandi, l'esprit s'est aiguisé. Pendant un temps, vous avez excellé.
+CHAR_CAREER_NULL_T|Carrière
+CHAR_DOWNFALL_NULL|Des fissures sont apparues, votre garde a faibli. L'erreur fut grave - l'Inquisition avait flairé votre piste.
+CHAR_DOWNFALL_NULL_T|Déchéance
+CHAR_YOUTH|Des rêves d'enfance vous traversent l'esprit. Votre destin était-il déjà scellé, à l'époque ?
+CHAR_CAREER|Le corps a grandi, l'esprit s'est aiguisé. Pendant un temps, vous avez excellé.
+CHAR_DOWNFALL|Des fissures sont apparues, votre garde a faibli. L'erreur fut grave - l'Inquisition avait flairé votre piste.
+CHAR_MIGHT_T|Bagarreur
+CHAR_MIGHT|L'idée du combat vous a toujours fasciné. Vous avez commencé par fracasser des bâtons, et bientôt vous croisiez le fer. Il n'y a jamais eu le moindre doute : vous étiez un combattant jusqu'au bout des ongles.
+CHAR_GUILE_T|Gamin des rues
+CHAR_GUILE|Enfant, vous n'étiez personne ; juste un gosse mal nourri de plus encombrant la ville. Sans la bande des rues, vous seriez mort comme les autres. Ils vous ont appris à voir ce que les autres ne voyaient pas, à vous glisser là où personne ne passait. Ils vous ont appris à survivre.
+CHAR_WISDOM_T|Apprenti
+CHAR_WISDOM|Enfant prometteur d'une famille sans éclat, vous avez été vendu par vos parents à un érudit de passage. Votre jeunesse s'est passée à recopier des grimoires jusqu'à en avoir les mains en sang ; mais ce que vous lisiez, vous ne l'oubliiez jamais.
+CHAR_PERSONA_T|Noble
+CHAR_PERSONA|Enfant de haute naissance, vous dîniez avec des dignitaires étrangers avant même de savoir marcher. Vous avez appris les bonnes manières et l'étiquette, mais surtout la ténacité - car les salons scintillants de Riova peuvent être plus impitoyables que la plus sombre des ruelles.
+CHAR_MIGHT_DAM_T|Soldat
+CHAR_MIGHT_DAM|Vous avez été enrôlé dans l'armée de l'Union Apostatique. La Guerre des Dieux était peut-être finie, mais pas la traque des cultistes. Vous avez sillonné les confins de l'Union, affrontant des insurgés occultes lors d'escarmouches sanglantes - et voyant tomber amis comme ennemis.
+CHAR_MIGHT_PICK_T|Mercenaire
+CHAR_MIGHT_PICK|Vous avez rejoint une bande de mercenaires, vendant votre épée au plus offrant. Quand le travail manquait, vous pilliez des ruines ou des épaves de navires célestes pour joindre les deux bouts. Bientôt, vous maniiez le crochet aussi habilement que la lame.
+CHAR_MIGHT_LORE_T|Inquisiteur
+CHAR_MIGHT_LORE|L'Inquisition vous a repéré et formé comme agent. Pour traquer les adorateurs des dieux, on vous a enseigné leurs fausses histoires, leurs mensonges. Vous avez appris à débusquer leurs repaires et à déchiffrer leurs secrets.
+CHAR_MIGHT_CHARM_T|Assassin
+CHAR_MIGHT_CHARM|Le combat en première ligne était si... vulgaire. Vous avez affûté vos talents en secret, tout en trinquant avec des puissants dans d'élégantes salles de bal. Quand vos employeurs vous glissaient un nom, vous tuiez avec subtilité.
+CHAR_MIGHT_DEF_T|Traumatisé
+CHAR_MIGHT_DEF|Des années à tuer ont laissé leur marque. Vous dormiez d'un sommeil léger, un couteau sous l'oreiller, quand vous dormiez. Le moindre bruit vous faisait sursauter ; dans les recoins sombres, vous voyiez les hommes que vous aviez tués. Un jour, vous avez craqué et tué un homme en plein jour, sous les yeux de tous.
+CHAR_MIGHT_AGI_T|Déserteur
+CHAR_MIGHT_AGI|Vous en aviez assez du sang versé, mais ne voyiez aucune issue. Alors vous avez déserté. Vos anciens camarades vous ont pourchassé, d'île en île et de navire en navire, jusqu'à ce que vous ne puissiez plus fuir.
+CHAR_MIGHT_CAST_T|Sort fatal
+CHAR_MIGHT_CAST|Pour exceller au combat, vous avez étudié non seulement la lame, mais aussi la langue secrète du cosmos. Vous écriviez vos propres sorts - dangereux et illégaux sans formation. Mais un sort s'est retourné contre vous, tuant la mauvaise personne et scellant votre destin.
+CHAR_MIGHT_BARTER_T|Marchand d'armes
+CHAR_MIGHT_BARTER|Votre connaissance des armes vous a ouvert de nouvelles voies ; vous êtes devenu marchand d'armes, faisant commerce d'objets mortels. Mais une telle activité est aussi lucrative qu'illégale - et votre chance n'a pas duré éternellement.
+CHAR_GUILE_DAM_T|Gros bras
+CHAR_GUILE_DAM|Vous saviez vous défendre, et on le savait. Un cartel de Slev vous a recruté comme homme de main ; quand ils faisaient passer des textes interdits ou des potions illégales, vous étiez là pour que rien ne tourne mal. Et quand ça tournait mal, vous brisiez quelques crânes.
+CHAR_GUILE_PICK_T|Voleur
+CHAR_GUILE_PICK|Le vol vous venait naturellement. Vos crochets dansaient dans les serrures avec une caresse d'amant. Vous voliez des sorts aux érudits et des trésors aux navires célestes. La ville était à vous, toutes portes ouvertes.
+CHAR_GUILE_LORE_T|Courtier en savoirs
+CHAR_GUILE_LORE|Dans l'Union Apostatique, certains secrets valent plus que l'or. Vous fréquentiez des cultistes, échangiez des grimoires interdits et cherchiez des savoirs dangereux. Si quelque chose était caché, vous pouviez le trouver... moyennant finance.
+CHAR_GUILE_CHARM_T|Intermédiaire
+CHAR_GUILE_CHARM|Dans un milieu sanglant, vous gardiez les mains propres. Dans les tavernes et les marchés, vous avez tissé votre réseau, à force de mondanités et d'intrigues. Ailleurs, de sombres méfaits étaient commis et vous n'y étiez, bien sûr, jamais mêlé. Mais votre bourse n'était jamais vide non plus.
+CHAR_GUILE_DEF_T|Trahi
+CHAR_GUILE_DEF|Dans votre métier, vous restiez toujours sur vos gardes - mais parfois, cela ne suffit pas. Au bout du compte, vous avez été vendu et laissé pour mort, baignant dans votre propre sang.
+CHAR_GUILE_AGI_T|Paranoïaque
+CHAR_GUILE_AGI|Au fil des ans, votre paranoïa a grandi. Vous étiez toujours en mouvement ; vous ne dormiez jamais deux fois dans le même lit. Vous aviez raison, d'ailleurs - on vous traquait bel et bien. Et on vous a trouvé.
+CHAR_GUILE_CAST_T|Mage hors-la-loi
+CHAR_GUILE_CAST|Vous accumuliez sorts et potions ; beaucoup précieux, beaucoup utiles. Mais beaucoup trop. En cherchant fébrilement un sort d'invisibilité, vous avez ouvert par erreur un portail vers un navire de l'Inquisition - la pire destination possible.
+CHAR_GUILE_BARTER_T|Seigneur du crime
+CHAR_GUILE_BARTER|Vous aviez toujours eu le don de vous procurer des biens mal acquis ; avec le temps, c'est devenu un véritable empire souterrain. Le succès a amené la notoriété, et un raid brutal de l'Inquisition vous a jeté derrière les barreaux.
+CHAR_WISDOM_DAM_T|Aventurier
+CHAR_WISDOM_DAM|À la première occasion, vous êtes parti seul. Vous avez parcouru les Royaumes célestes, voyageant clandestinement sur des navires et dormant à la belle étoile. Vous avez beaucoup appris du monde, mais aussi à vous défendre, car la route n'est pas faite pour les cœurs sensibles.
+CHAR_WISDOM_PICK_T|Éthériste
+CHAR_WISDOM_PICK|Doué pour la mécanique, vous avez été pris comme apprenti par la Guilde des Éthéristes. Vous y avez appris la magie hermétique, pour sceller un navire afin qu'il puisse toucher le cosmos - mais aussi la simple logique des serrures et des pièges.
+CHAR_WISDOM_LORE_T|Érudit
+CHAR_WISDOM_LORE|Admis dans une prestigieuse université de Byonne, vous y avez découvert les dieux anciens, les cités mortes et la langue de l'univers. Mais surtout, vous avez appris à regarder au-delà de l'évidence ; à trouver les vérités cachées de toute chose.
+CHAR_WISDOM_CHARM_T|Conseiller
+CHAR_WISDOM_CHARM|Vos traités et vos pamphlets étaient prometteurs ; vous avez obtenu un siège dans un conseil de Riova, le cœur politique de l'Union Apostatique. Bientôt, vous lanciez vos opinions dans des débats assourdissants.
+CHAR_WISDOM_DEF_T|Pilleur de temples
+CHAR_WISDOM_DEF|Ayant appris l'existence d'un puissant artefact dans un temple ancien, vous êtes parti vous en emparer. Vous vous étiez préparé à affronter pièges et monstres ; mais pas à échapper à l'Inquisition - qui interdit le pillage de tels lieux.
+CHAR_WISDOM_AGI_T|Traqué
+CHAR_WISDOM_AGI|Au fil de vos études, vous avez découvert un mot interdit. Un mot que l'on ne murmure que dans l'obscurité ; qui ouvre des portes invisibles. Avant même de le comprendre, vous étiez traqué par une organisation de l'ombre et contraint de fuir pour sauver votre vie.
+CHAR_WISDOM_CAST_T|Mage ambitieux
+CHAR_WISDOM_CAST|Vous avez toujours été doué pour la magie, mais c'est devenu une obsession. Vous avez écrit un sort d'une logique chiffrée si complexe qu'une fois lancé, il a déchiré le voile de la réalité - faisant de vous un criminel recherché du jour au lendemain.
+CHAR_WISDOM_BARTER_T|Libraire
+CHAR_WISDOM_BARTER|Vous avez ouvert une librairie à Riova ; un temple du savoir fréquenté par les esprits les plus érudits de l'Union Apostatique. Mais quand on a appris que vous vendiez des textes interdits, l'Inquisition ne vous a fait aucune grâce.
+CHAR_PERSONA_DAM_T|Conseiller de guerre
+CHAR_PERSONA_DAM|Au grand dam de votre famille, vous avez recherché le frisson brutal du combat. Vous vous êtes engagé comme conseiller d'infanterie, affûtant votre maniement de l'épée comme votre art du débat ; car dans l'Union Apostatique, les élections se décident par les deux.
+CHAR_PERSONA_PICK_T|Voleur gentilhomme
+CHAR_PERSONA_PICK|Votre famille sauvait les apparences, mais ses coffres étaient vides. Vous avez adopté une morale douteuse, volant lors des dîners et des bals où vous étiez invité. Au début, ce n'était qu'un gobelet de temps à autre, mais vos larcins sont devenus de plus en plus audacieux.
+CHAR_PERSONA_LORE_T|Occultiste
+CHAR_PERSONA_LORE|Pendant que les autres allaient aux fêtes, vous aviez le nez plongé dans de vieux grimoires poussiéreux. Vous avez réuni une immense bibliothèque, fréquentant librairies et conférences. Mais on murmurait que vos goûts étaient douteux ; que vous recherchiez des textes interdits et des grimoires occultes...
+CHAR_PERSONA_CHARM_T|Mondain
+CHAR_PERSONA_CHARM|Vous avez dédaigné les professions respectables pour mener une vie mondaine. Vous honoriez de votre présence les fêtes de Vena, Bayonne et Lundel, où le vin et les ragots coulaient à flots. L'argent de votre famille vous achetait beaucoup, mais l'éclat de votre sourire vous en achetait davantage.
+CHAR_PERSONA_DEF_T|Fraudeur électoral
+CHAR_PERSONA_DEF|Vous vous êtes préparé pour l'une des élections les plus importantes de l'Union Apostatique. Ces événements sont sanglants et brutaux, mais au bout du compte, votre conseil de guerre a été reconnu coupable de fraude ; ce qui vous a valu une cellule.
+CHAR_PERSONA_AGI_T|Famille déchue
+CHAR_PERSONA_AGI|Appartenir à une famille noble peut offrir une vie de privilèges, mais quand une telle famille tombe en disgrâce - la chute peut être brutale. Votre famille a été traquée et exécutée pour ses crimes, et vous seul êtes parvenu à fuir.
+CHAR_PERSONA_CAST_T|Mage talentueux
+CHAR_PERSONA_CAST|La magie a toujours été une activité bien vue ; vous divertissiez et impressionniez beaucoup de monde. Mais vous avez eu affaire à la loi le jour où vous avez fait disparaître par accident les vêtements de toute une ville, laissant ses habitants nus comme des vers.
+CHAR_PERSONA_BARTER_T|Marchand
+CHAR_PERSONA_BARTER|Doué pour le commerce, vous avez monté un réseau de boutiques - et même acheté votre propre dirigeable marchand. Mais quand des artefacts de culte divin ont été découverts dans votre entrepôt, l'Inquisition vous a arrêté.

@@ -1,0 +1,182 @@
+5670|... jusqu'à ce que cette mercenaire, ((Vela Callose)), s'en empare, bien sûr. Ces dernières années, Pwyll s'est fait une sacrée réputation de contrebande et d'affaires louches, grâce à ces fichues [[Étoiles Noires]]. On aurait cru que l'Union aurait fait quelque chose plus tôt, mais plus les rouages sont gros, plus ils tournent lentement, j'imagine.
+5671|... jusqu'à ce que cette mercenaire, ((Vela Callose)), s'en empare, bien sûr. Ces dernières années, Pwyll s'est fait une sacrée réputation de contrebande et d'affaires louches, grâce à ces fichues [[Étoiles Noires]].
+5672|On aurait cru que l'Union aurait fait quelque chose plus tôt, mais plus les rouages sont gros, plus ils tournent lentement, j'imagine.
+5673|C'est quoi, un contrat wikkan ?
+5674|Hmpf, les gens sont devenus si à l'aise dans l'Union qu'ils ont oublié leur ((histoire ?)) Eh ben, ça alors.
+5675|Depuis aussi longtemps qu'on s'en souvienne, les Wikkans servent de médiateurs entre les dieux et leurs fidèles. ##<<Il se caresse le menton.>> Un peu comme des ((avocats)) du ((divin)), j'imagine.
+5676|Soi-disant, ils agissaient dans l'intérêt des mortels ((et)) des dieux - en les liant tous deux par un contrat magique qui garantissait que personne se fasse avoir. Sauf qu'ici à Pwyll, nos Wikkans nous ont ((baisés)) ; les termes étaient tous en faveur d'Aenguin.
+5677|On devait pas être les seuls, parce qu'il y a quarante ans les apostatiques ont lancé la Guerre des Dieux, et on était pas le ((seul)) endroit à tuer son propre dieu, croyez-moi.
+5678|Êtes-vous content de faire partie de l'Union Apostatique ?
+5679|Plus que beaucoup de gens. J'ai rencontré des voyageurs qui regrettent la disparition des dieux - qui prétendent que l'Union a troqué la majesté divine contre rien d'autre que de la politique et de la paperasse.
+5680|Mais ici à Pwyll ? Tous ceux qui sont assez vieux se souviennent des ((mauvais jours.)) On a tous perdu des amis et de la famille - la fichue terre était fertilisée avec leur sang.
+5681|Bien sûr, pendant longtemps, être dans l'Union voulait pas dire grand-chose. Ici dans les [[Îles Oniriques]], on est aux confins, voyez - et pendant des décennies, ces îles grouillaient de hors-la-loi, de criminels et de réfugiés wikkans.
+5682|C'est seulement dernièrement que l'Union a renforcé sa présence et construit une salle du conseil à [[Hallowshire]]. Depuis, le commerce à Pwyll est en plein essor - il s'avère que plein de gens veulent acheter nos champignons. Si seulement nos récoltes pouvaient suivre la demande...
+5683|C'est quoi, ce voyanchampi que vous cultivez ?
+5684|Eh ben, c'est un champignon qui permet de lire l'avenir, voyez ? Il vous montre des visions de ce qui ((pourrait)) arriver.
+5685|Seulement, il a pas toujours raison. Bien sûr, de temps en temps, quelqu'un voit une vision de quelque chose qui se réalise absolument, irrévocablement, et tout le monde chante les louanges de l'humble voyanchampi. Mais la plupart du temps, on fait juste un mauvais rêve.
+5686|<<Il hausse les épaules.>> Enfin, des gens partout dans les royaumes célestes veulent en acheter, alors je me plains pas - ça me remplit l'assiette, après tout.
+5687|Soit. Y avait autre chose ?
+5688|Comment pouvez-vous savoir tant de choses avec cette balance ?
+5689|C'est une [[balance morale]]. Vous verrez qu'il y a qu'un seul plateau visible ; c'est parce qu'il est relié magiquement au pivot, par un lien chiffré, à un plateau contenant l'((Étalon moral)).
+5690|C'est quoi, l'Étalon moral - une sorte de poids ?
+5691|<<Il sourit.>> Oh, non - ce serait absurde ! Comment pourrait-on savoir tant de choses sur une personne en la pesant contre un ((poids mort)) ? Non, non - soyez pas stupide !
+5692|L'Étalon moral est une ((personne)). Une personne soigneusement choisie, dont les qualités sont jugées comme le summum de la morale de l'Union Apostatique. En vous pesant contre une telle intégrité parfaite, on peut dire à quel ((degré)) votre caractère est défaillant.
+5693|Je crois que l'Étalon moral actuel réside au loin, à l'université de Byonne. Il faut bien qu'il se repose et dorme entre deux pesées, bien sûr - c'est pour ça que les maisons des poids n'ouvrent qu'à certaines heures.
+5694|Pourquoi un si petit village a-t-il besoin de peser les gens ?
+5695|Eh ben, comme on est aux ((confins)) du territoire de l'Union Apostatique, certaines gens peu recommandables ont profité de Pwyll par le passé. Des mercenaires comme ces Étoiles Noires dans le fort là-bas, qui se sont servis de nous pour faire passer en contrebande des marchandises mal acquises vers [[Hallowshire]] et au-delà.
+5696|Alors avoir un Maître des Poids certifié aide Pwyll à attirer des marchands respectables pour acheter notre [[thé de voyanchampi]]. Ça montre qu'on peut nous faire confiance pour payer nos impôts, vous voyez ?
+5697|Et on pèse pas ((que)) des gens. On peut aussi peser des champignons et du grain. Ou, eh ben, n'importe quoi, en fait.
+5698|Assez parlé de pesée.
+5699|Y avait autre chose ?
+5700|Ouais, à la prochaine.
+5701|Alors vous avez besoin d'aide pour traquer des adorateurs de dieux ?
+5702|<<Il se penche en avant et parle bas.>> ((Ouais.)) Les gens ont peur ces derniers temps, voyez. La terre meurt et les récoltes baissent. Les marchands veulent acheter notre voyanchampi plus que jamais, mais on arrive pas à suivre la demande. Alors certains flirtent avec... les ((anciennes)) voies.
+5703|Qu'est-ce qui rend les ((anciennes)) voies si terribles ?
+5704|<<Il soupire.>> Ça fait quarante ans depuis la Guerre des Dieux. Quarante ans que les apostatiques ont dit aux Wikkans et à leurs dieux d'aller se faire ((foutre)). ##Quarante ans que moi et les gars avons planté une lance du Vide dans l'œil de notre ((propre dieu)) - ce ((salaud)) de dieu cruel et violent : Aenguin.
+5705|Et en quarante ans, les gens ont oublié à quel point c'était ((terrible)) sous ce tyran divin et ses larbins wikkans. Bien sûr, on avait des récoltes abondantes et nos bourses débordaient. Mais nos fils et nos filles nous étaient enlevés, et la terre était fertilisée avec leur ((sang)).
+5706|Bon, notre vieux dieu Aenguin est ((mort)) depuis assez longtemps. Mais on dit que tant que les gens y ((croient)) encore, une part d'un dieu peut survivre. Alors on ((murmure)) que certains essaieraient de... le faire ((revenir,)) et ça nous fout une trouille bleue, à nous autres.
+5707|Écoutez, dites-moi juste ce dont vous avez besoin.
+5708|D'accord, je vais être franc. Comme vous le savez, le culte des dieux et fricoter avec les Wikkans ou leurs dieux, c'est un crime odieux - mais j'ai des raisons de croire que certains parmi nous s'y tournent, pour essayer d'arranger nos mauvaises récoltes.
+5709|Le problème dans un petit village comme ça ? On se connaît tous, et les coupables parleront pas à ((moi)). Mais ((vous)) ? Vous êtes un étranger, et un ((agent)) de l'Inquisition en plus.
+5710|J'ai besoin que vous [[vous renseigniez]], et que vous essayiez de trouver des [[sympathisants wikkans]] - pour qu'on règle ça ((discrètement)), avant que les villageois commencent à se couper la tête dans une frénésie. ##Découvrez quelque chose et je vous délivrerai un [[passeport de l'Union]] qui vous permettra d'aller à Hallowshire.
+5711|D'accord, je vais voir ce que je peux faire.
+5712|<<Il soupire de soulagement.>> Vous avez mes ((remerciements)), nouveau venu. Seulement... dès que vous découvrez quelque chose d'anormal, vous me prévenez, vous entendez ?
+5713|Je comprends l'histoire des ((dieux)), mais c'est quoi ((exactement)), un Wikkan ?
+5714|<<Il soupire.>> Écoutez... si vous entendez parler de quelque chose d'anormal, prévenez-moi, vous entendez ?
+5715|Alors, à propos de ces adorateurs de dieux...
+5716|<<Il se penche.>> Vous avez entendu quelque chose ?
+5717|Qu'est-ce qui rend les anciennes voies si terribles, exactement ?
+5718|Avez-vous une idée de qui je devrais interroger ?
+5719|<<Il se caresse le menton.>> Eh ben, vous pourriez essayer notre maire, Owynn, mais... honnêtement, elle a si souvent la tête dans les nuages que je doute qu'elle ait la moindre idée de ce qui se passe chez ses administrés.
+5720|Mais vu que toute cette affaire est liée au commerce des champignons, j'irais me renseigner à la [[Compagnie du Voyanchampi]] près du quai. Son propriétaire, [[Dwynn]], a certainement beaucoup à ((gagner)) à de meilleures récoltes...
+5721|À propos de ces Champignons Sacrés...
+5722|Ça me va.
+5723|J'ai trouvé des preuves de culte des dieux à Pwyll.
+5724|<<Il se penche.>> Ah ouais ? ((Racontez-moi)) ça, alors.
+5725|J'ai vu quelqu'un en robe rôder la nuit.
+5726|Hmm, c'est sacrément suspect - mais à elle seule, je peux rien faire de ce genre de preuve. Vous pouvez essayer de trouver où cette personne ((allait)) ? Si c'était ((vraiment)) un Wikkan, il y aurait une sorte de... ((rituel)), peut-être. Des signes que quelqu'un essaie de raviver le contrat...
+5727|Il y avait des instruments occultes dans les cavernes sous Pwyll.
+5728|<<Un instant, il se contente de regarder au-delà de vous, perdu dans ses pensées.>> ##Ça ne peut vouloir dire qu'une chose.
+5729|Si quelqu'un fait des rituels autour du cadavre d'Aenguin, c'est qu'il essaie de rouvrir le contrat de sang. ##Mais enfoui dans ces clauses, il y avait un ((prix terrible))... rien de moins qu'un [[sacrifice humain]].
+5730|Tenez, prenez [[cette clé]]. Elle ouvrira la chambre supérieure du [[Champignon Sacré à l'ouest]].
+5731|Cette [[clé]] que vous avez trouvée ? Elle ouvrira la chambre supérieure du [[Champignon Sacré à l'ouest]].
+5732|Aucun doute dans mon esprit. Quelqu'un est emmené au Champignon Sacré pour être métabolisé - selon les termes du contrat. ##Vous devez [[y aller et ((le sauver !))]]
+5733|Vous avez dit ((métabolisé)) ?
+5734|Dans le temps, il y avait des Champignons Sacrés partout à Pwyll. Chacun faisait naître toute une forêt de voyanchampis, mais seulement... seulement s'il avait récemment métabolisé un humain.
+5735|Je sais pas si les voyanchampis ((utilisent)) une partie du corps humain pour obtenir leur effet, ou si tout ça faisait juste partie de la ((moquerie)) divine d'Aenguin - mais je sais que les voyanchampis étaient plus puissants dans le temps.
+5736|Maintenant, il reste qu'un seul Champignon Sacré - au fond de la forêt de champignons à l'ouest. Tous les autres se sont ratatinés et sont morts quand on a arrêté de les nourrir de chair.
+5737|Comment entrer dans ce... champignon ?
+5738|Eh ben, il faudra traverser la forêt de champignons. Vous pouvez pas rater le champignon lui-même ; c'est sûrement le plus gros champignon que vous ayez jamais vu.
+5739|Comme les Wikkans s'en servaient par le passé, il y a des portes et des chemins qui montent autour du champignon. Les [[portes principales]] vous mèneront par le pied central ; mais il pourrait y avoir toute une horde de sales monstres qui attendent de vous mettre en pièces.
+5740|Alors vous pourriez chercher un [[chemin par l'arrière]]. Il sera sûrement bien verrouillé, mais vous aurez peut-être moins à vous battre par là.
+5741|D'accord, je ferai de mon mieux.
+5742|Je compte sur vous, vous entendez ?
+5743|J'ai visité le Champignon Sacré et découvert ce qui se passe.
+5744|J'avais raison ? Il y avait un ((sacrifice)) en cours ?
+5745|C'était Lludd. Il s'est sacrifié pour que Pwyll prospère.
+5746|<<Culwych recule en titubant, atterré.>> Oh, pas le pauvre ((Lludd)) ? J'étais là pour sa ((cérémonie de nom)), je me suis occupé de ce gamin comme s'il était... <<Les mots s'étranglent dans sa gorge.>>
+5747|Oh, ce garçon ((insensé)). Les récoltes valent pas le ((prix du sang)) d'Aenguin - je le lui ai toujours appris, non ?
+5748|<<Il soupire lourdement.>> Enfin, j'imagine que vous avez découvert le fin mot de l'histoire, et pour ça, vous avez mes remerciements.
+5749|C'était Lludd. Il a essayé de se sacrifier, mais j'ai réussi à l'en dissuader.
+5750|<<Culwych a le souffle coupé.>> Oh, ce garçon ((insensé)) ! Les récoltes valent pas le ((prix du sang)) d'Aenguin - je le lui ai toujours appris, non ?
+5751|Mais on dirait que vous l'avez ((arrêté)), nouveau venu ; et pour ça, vous avez mes remerciements les plus sincères. C'est pas grand-chose, mais comme promis...
+5752|Tenez, prenez ce [[passeport de l'Union]]. Il vous permettra de franchir le [[pont-porte au sud]], qui mène à [[Hallowshire]].
+5753|Faites attention, là-bas. Si vous trouvez les récoltes de Pwyll mauvaises, vous avez encore ((rien)) vu. Hallowshire est en pleine famine terrible, et on dirait que les habitants et notre pauvre Lludd ont eu certaines... ((idées)) en commun.
+5754|J'ai trouvé des antiquités wikkanes dans la cave de la maire Olwen.
+5755|<<Il se caresse le menton et grogne.>> ((Olwen)), vous dites ? Se pourrait-il... ?
+5756|<<Il secoue la tête.>> Mais il nous faudra plus que ça - plein de ces vieilles maisons ont des trucs qui traînent dedans à faire rougir un Wikkan. Je veux pas tirer de conclusions hâtives ; il nous faudra ((plus.))
+5757|Vous savez, les gens d'ici sont pas idiots. Je parie que les affaires louches se passent [[à la faveur de la nuit]]. Pourquoi vous essayez pas de [[vous reposer]] jusqu'à la tombée de la nuit ? Je sais que Dwynn [[loue une chambre]] aux gens de passage.
+5758|<<La femme est assise, les yeux fermés, l'air souffrant. Divers médaillons et colliers pendent à son cou, laissant penser qu'elle occupe une position importante ici à Pwyll.>>
+5759|<<Elle marmonne à voix basse :>> Les flammes, oh les ((flammes)) ! Il faut éteindre les ((flammes))...
+5760|Euh, tout va bien ?
+5761|((Ne rien dire)).
+5762|<<Elle continue de marmonner toute seule, secouant la tête de droite à gauche, jusqu'à se réveiller en sursaut.>>
+5763|Ahh ! <<Elle vous regarde avec une intensité frénétique.>> ##Qu'est-ce que vous faites ? Il faut ((sortir)) d'ici ! Le nautilob va vous ((brûler vif)) !
+5764|Vous ne le ((voyez)) pas ? Le monstre qui s'élève au-dessus des flammes ? Oh, l'((horreur...)) Il faut...
+5765|Rien n'est en feu, madame.
+5766|Idiot, même ((vous)) êtes en flammes ! Oh, comme la peau fond sur vos os ! Il faut...
+5767|Pas le ((nautilob)) ! Et ensuite, quoi - le ((phlanganip)) ?
+5768|Vous ((plaisantez)), mais le nautilob géant n'est pas une ((blague)) ! Qu'est-ce qui a causé toute cette dévastation, d'après vous ? Il faut...
+5769|<<Elle s'arrête au milieu de sa phrase et cligne lentement des yeux. Au bout d'un moment, elle dit :>> ##... Rien n'est en feu, n'est-ce pas ?
+5770|Vous plaisantez ? Je suis carbonisé.
+5771|Oh, comme c'est ((gênant)) ! Je suis vraiment désolée, vous m'avez surprise en pleine divination. ##Je m'appelle [[Olwen]], maire de cet humble village de Pwyll. Enchantée.
+5772|Vous avez dit ((divination)) ? Allons-nous mourir ?
+5773|<<Elle rit nerveusement.>> Oh, par les royaumes célestes, pas du tout ! Il n'y a qu'une ((possibilité)) distincte que nous soyons brûlés vifs.
+5774|Les drogues hallucinogènes font-elles partie de vos fonctions de maire, ou... ?
+5775|<<Elle cligne des yeux.>> Eh bien... ((évidemment)) ! Les drogues hallucinogènes sont notre principale exportation ici à Pwyll. Ce serait négligent de ma part de ne pas en consommer !
+5776|Enchanté.
+5777|<<Elle fait une brève révérence.>> Merci de votre compréhension. J'étais plutôt anxieuse quant à l'avenir, comme vous l'avez sans doute remarqué...
+5778|Voyez-vous, je me trouve face à un sacré ((dilemme)). Ce n'est vraiment ((rien)) d'inquiétant, alors je vous en prie, ne faites pas d'histoires ! J'ai la situation ((tout à fait)) en main.
+5779|Je me livrais simplement à une méditation au voyanchampi pour deviner quelle sorte de menace ce [[monstre géant]] pourrait représenter. Et, euh, il s'avère que ce n'est vraiment pas un gros problème. <<Elle déglutit.>>
+5780|Attendez, c'est quoi cette histoire de ((monstre géant)) ?
+5781|Oh, ce n'est donc pas de notoriété publique ? <<Elle semble sincèrement soulagée.>>##Je pensais que tout le village en parlerait déjà...
+5782|Ces divinations sont-elles ((fiables)) ?
+5783|Oh, à Pwyll, nous sommes fiers que nos divinations au voyanchampi soient ((toujours)) fiables. Sauf, euh, quand elles ne le sont pas. ##Parfois, la drogue peut exacerber les espoirs et les peurs du consommateur, rendant la vision plus... ((fantasque)) que prophétique.
+5784|Eh bien, vous semblez avoir la situation bien en main.
+5785|Attendez ! ##<<Elle hurle le mot, puis rit nerveusement.>> Je veux dire, quand je dis que ce n'est pas un ((gros)) problème, j'ai peut-être, ah, un peu enjolivé la situation...
+5786|Voyez-vous, une petite bande de mercenaires a formulé certaines, euh, exigences. Non, je ne parle pas des Étoiles Noires de Vela - ceux-là sont bien moins, euh, ((accomplis)) - ce qui rend d'autant plus déroutant qu'ils aient mis la main sur un [[nautilob géant]].
+5787|C'est quoi, un nautilob, exactement ?
+5788|<<Elle agite la main d'un geste dédaigneux.>> Juste un mollusque des royaumes célestes qu'on trouve dans les parages - facilement reconnaissable à sa coquille. Mais je n'avais absolument aucune idée qu'ils pouvaient devenir si ((gros)) !
+5789|Alors quoi - vous voulez ((mon)) aide ?
+5790|Oh ((non)) ! Je n'ai jamais rien dit de tel - en tant que maire, j'ai tout complètement en main. ##<<Elle plisse les yeux.>> Bien sûr, cela dit...
+5791|Ces mercenaires scélérats me menacent avec leur énorme nautilob. Ils prétendent qu'ils mettront le village à sac si je ne me plie pas à leurs exigences absurdes. Je ne veux ((vraiment)) pas semer la panique au village, alors je ne sais plus quoi faire.
+5792|Mais si ((quelqu'un)) pouvait se faufiler dans leur forteresse au [[sud-est]], et déterminer si ce [[nautilob]] a une [[faiblesse]] que nous pourrions exploiter... eh bien, disons que cette personne serait fermement dans mes bonnes grâces.
+5793|Je vais voir ce que je peux faire.
+5794|<<Elle vous adresse un sourire malicieux.>> Très bien. ##Bon, y avait-il autre chose ?
+5795|Et si ces mercenaires venaient à ((disparaître)) ?
+5796|Oh ! Eh bien, ce serait une sacrée tragédie. L'idée que davantage de sang soit versé sur le sol pwyllien est une pensée ((horrible)).
+5797|<<Elle plisse les yeux.>> Mais bien sûr, ça ((résoudrait)) plutôt le problème, non ? Et avec si peu de fonds pour engager des gardes, il serait ((terriblement)) difficile d'attraper l'auteur d'un tel crime...
+5798|<<Elle sourit soudain.>> Oh, mais ne faites pas attention à moi ! Je ne fais que penser à voix haute. Bon, y avait-il autre chose ?
+5799|Je ne veux rien avoir à faire avec ça.
+5800|<<Elle fait un clin d'œil.>> Oh, ((évidemment)) que non. - Je n'y songerais pas une seconde ! ##Bon, y avait-il autre chose ?
+5801|Ah, vous revoilà. <<Elle soupire.>> Je suppose que j'ai quelques instants pour parler.
+5802|Les mercenaires disent que vous ne les avez jamais payés.
+5803|Eh bien, je ne leur ai jamais payé la somme complète, non. Mais c'est parce qu'ils ont fait un gâchis ((épouvantable)) de toute l'affaire !
+5804|Je les avais engagés pour débarrasser la forêt alentour de quelques nautilobs. Ils ont réussi à en tuer à peine ((trois)), puis ont dû battre en retraite parce qu'un de leurs hommes a trébuché et s'est empalé sur sa propre lance. Enfin, quel genre d'idiots ((sont-ils)) ?
+5805|Vous n'aurez plus à vous soucier de ce nautilob géant.
+5806|Oh, vraiment ? Mais c'est une nouvelle ((splendide)) ! Je vous en prie, racontez-moi les détails...
+5807|Eh bien, j'ai tué leur chef. Je doute qu'ils vous causent encore des ennuis.
+5808|Ah. Oh. Oh là là.
+5809|Je veux dire, c'est bien que le problème soit réglé. Très bien, même. Mais juste pour que ce soit parfaitement clair - je ne vous ai jamais ((demandé)) de tuer qui que ce soit, n'est-ce pas ?
+5810|En fait, vous avez fortement laissé entendre que je pouvais.
+5811|Ahah. Hah. Eh bien, c'est ((votre interprétation)), très cher. Restons-en là, voulez-vous ?
+5812|Eh bien, vous n'avez pas dit que je ne ((pouvais)) pas.
+5813|Voilà une interprétation intéressante de ma demande. N'en parlons plus, voulez-vous ?
+5814|Oh, et autre chose - ce nautilob géant ? C'était une illusion.
+5815|<<Un sourire de démente se dessine sur ses lèvres.>> Oh ! C'est tout simplement merveilleux. Nous avons massacré une bande de mercenaires et il s'avère qu'ils étaient ((innocents)).
+5816|Je vais vous dire - je vais vous donner cette [[récompense]]. Une récompense vraiment bien méritée pour un travail parfaitement accompli. Et ((en échange)) de cette récompense, oui, nous n'en reparlerons ((jamais)), n'est-ce pas ?
+5817|<<Une expression d'un sérieux mortel envahit son visage.>> À. ((Personne)).
+5818|<<Elle affiche un sourire jovial.>> Bon, c'est réglé, alors, oui ?
+5819|Le nautilob n'était qu'une illusion, rien de plus.
+5820|Oh ! Oh là là ! ((Vraiment ?))
+5821|... Je n'arrive pas à croire que je n'y aie pas pensé ! Alors le village est sauvé ? Nous n'allons pas brûler vifs ? Hourra !
+5822|Bref, je vous en prie, prenez cette [[récompense]] avec mes remerciements les plus sincères. Vous avez rendu un fier service à Pwyll aujourd'hui.
+5823|À propos de ce nautilob géant...
+5824|Ah, oui... je suppose qu'il est toujours ((là ?))
+5825|Je cherche des mercenaires de l'Étoile Noire.
+5826|Oh, ((pitié.)) Si j'entends encore un mot sur ces fichues ((Étoiles Noires...)) <<Elle secoue la tête.>>
+5827|Nous avons toujours eu notre lot de mécréants attirés par Pwyll - il s'avère que les ((poètes et les horticulteurs)) ne sont pas les seuls à être attirés par la solitude de la campagne...
+5828|Mais quand cette misérable ((Vela Callose)) s'est installée avec sa clique, vous ne ((croiriez)) pas le genre de scélérats que nous avions à parader dans nos idylliques rues pavées. ##<<Elle soupire.>> Et maintenant, en plus de tout le reste, nous avons l'((Inquisition)) qui fait une descente sur l'île !
+5829|Alors désolée, mais si vous traitez avec ces voyous, je ne peux vraiment pas vous aider. Vous aurez peut-être plus de chance avec quelqu'un d'autre en ville.
+5830|Êtes-vous au courant d'un ((culte wikkan)) en cours ?
+5831|Le culte des dieux ? À ((Pwyll)) ? Sûrement pas. La plupart des villageois assez vieux pour s'en souvenir se ((réjouissaient)) ouvertement de la mort de leur ancien dieu Aenguin, pour toutes les horreurs qu'il a commises.
+5832|J'ai rencontré votre fils, Lludd.
+5833|Oh ! Oui, mon ((chéri)). Il traînait encore sur le chemin ? Je n'arrive jamais à faire en sorte que ce garçon poursuive ses ((études)), j'ai beau essayer...
+5834|<<Elle soupire.>> Mais je ne devrais pas être trop dure avec lui. Il n'y a pas d'autres enfants de son âge à Pwyll, et mes fonctions de maire m'occupent ((tellement))... ##((Oh, ça me rappelle - c'est presque l'heure de mes psalmodies revigorantes...))
+5835|À propos de votre fils...
+5836|Oh, alors c'est ((vous)) l'étranger vigilant qui a sauvé mon fils ? Je ne ((saurais)) assez vous remercier - je ne sais pas ce que j'aurais fait, s'il avait...
+5837|<<Elle renifle, les larmes aux yeux.>> Je sais que je peux être ((distraite)) parfois, mais c'est seulement parce que je veux que Pwyll soit un ((foyer)) parfait pour Lludd. Je suppose que je suis allée trop loin, vu ce qu'il a essayé de ((faire))...
+5838|Je vous en prie, je veux que vous ayez la chose la plus précieuse que je possède...
+5839|... ces [[herbes médicinales]], de mon jardin. Il n'y a vraiment rien de plus précieux que les ((bienfaits de la nature)).
+5840|Oh, alors vous avez appris sa... disparition ? <<Elle renifle, les larmes aux yeux.>>
+5841|Je ne m'attendais vraiment pas à ce qu'il ((fasse)) une chose pareille. Tout ce que j'ai fait ici à Pwyll, c'était pour ((lui)). Le perdre ainsi, c'est tellement...
+5842|<<Elle essuie ses larmes.>> Je suis désolée, mais j'ai besoin d'un moment... seule...
+5843|J'avais des questions sur ce village.
+5844|<<Elle soupire.>> En tant que maire de Pwyll, je suis bien sûr ((extrêmement)) occupée, mais... <<Elle marmonne pour elle-même.>> ... ((je suppose que je peux reporter ma danse méditative à plus tard.))
+5845|Quelle est l'histoire de cet endroit ?
+5846|Eh bien, avant la [[Guerre des Dieux]], Pwyll vénérait une divinité nommée Aenguin. Je dois avouer que tout cela s'est passé plutôt avant mon temps - mais j'ai entendu dire qu'il était particulièrement ((cruel)) - c'est sans doute pourquoi les villageois ont commis un déicide en empalant ce bougre avec une lance du Vide.
+5847|Après la guerre, la forteresse voisine est tombée en ruine et s'est révélée le repaire idéal pour brigands et mercenaires. Pwyll s'est retrouvé mêlé à tout un tas d'affaires ((illicites)), jusqu'à ce que l'ancien maire soit emprisonné pour extorsion...
+5848|Voyez-vous, il avait chapardé un artefact wikkan et s'était vu pousser six membres, juste au moment où l'Inquisition sévissait vraiment contre l'((extorsion)).
+5849|Et c'est là que ((je)) suis passée par hasard. Les villageois de Pwyll avaient décidé qu'un nouveau maire serait désigné par un concours d'horticulture. J'ai cultivé un petit jardin d'hortensias hymnaires capables de chanter sur trois octaves, et ((voilà)).
+5850|Oh, Pwyll a une histoire longue et passionnante. Saviez-vous que dans toute l'Union Apostatique, c'est ((de loin)) nous qui avons remporté le plus de concours agricoles pour la ((qualité)) de nos produits ? Ou que, bien que petites, nos fermes de voyanchampi peuvent rivaliser en rendement avec les vergers de Byonne ?
+5851|<<Elle agite la main.>> Oh, et il y a aussi le drame du [[terrible dieu]] de Pwyll qui a été tué par ses propres fidèles - mais tout cela s'est passé plutôt avant mon temps, alors il faudrait demander au [[Maître des Poids Culwych]], j'en ai peur.

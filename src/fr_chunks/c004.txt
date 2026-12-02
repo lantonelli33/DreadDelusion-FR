@@ -1,0 +1,180 @@
+780|Voyez-vous, on avait planqué un tas de combinaisons de protection dans le cotre. D'épais vêtements de cuir scellés de coutures et de chiffre, pour repousser le miasme qui imprègne l'air d'ici.
+781|Mais... elles ont toutes brûlé dans l'accident. La seule qu'on a pu sauver... <<Il tapote son masque.>> ...c'est ((celle-ci)).
+782|Alors ce vertige ? Ce mal de crâne ? Cette brûlure dans vos poumons ? J'ai bien peur que ce soit le miasme. La [[malédiction]]. Je suis... désolé.
+783|<<Il hausse les épaules.>> Ça dépend du temps d'exposition. Si on règle ça vite, vous aurez peut-être une chance.
+784|<<Un petit rire étouffé.>> Qui trouve garde, ((Confesseur)). J'vais pas sacrifier ma vie pour la vôtre.
+785|<<Il vous tape sur l'épaule.>> Voilà l'esprit, hein ? Vous auriez fait une sacrée Étoile Noire, à l'époque.
+786|<<Il regarde autour de lui.>> Bref, vous pourriez récupérer une sorte de [[protection]] par ici, avec un peu de chance. Y a eu des tas d'expéditions téméraires dans les Terres d'En-Bas, et les archéologues - disons qu'ils ((reviennent)) pas souvent.
+787|Les autres s'en sortiront. Frost et l'Emberienne ont des respirateurs intégrés à leurs combinaisons, et la Duchesse... bah, elle respire plus depuis des siècles, de toute façon.
+788|Les tempêtes d'en bas étaient brutales. Quand on est dans les nuages, on voit que dalle ; y a juste des éclairs et un tonnerre assourdissant. J'ai essayé de la diriger du mieux que j'ai pu, mais... ça allait toujours être un coup de poker.
+789|À vrai dire, on est là uniquement grâce à la Duchesse. Sans ses protections de chiffre, je doute qu'on serait encore entiers.
+790|On est un peu loin du but. Orlaith - ((l'Emberienne)), j'veux dire - pense qu'elle peut apercevoir le [[Berceau]] à travers le miasme, mais c'est encore loin. Faudra traverser ce désert d'acier rouillé. Pas une mince affaire.
+791|Frost pense que le mieux, c'est d'essayer d'atteindre ce [[dépôt de voitures]] plus loin sur la route. Avec de la chance, on pourrait récupérer une [[autovoiture]] emberienne. J'ai aucune idée de ce que c'est, mais Frost pense que ça peut nous faire traverser le désert sans casse.
+792|C'est pas gagné, mais bon - aucun de nous a de meilleure idée.
+793|Alors, comme vous êtes le ((chef)) de cette petite virée, on s'est dit que vous voudriez partir en éclaireur, hein, Confesseur ? ##Vous en faites pas - on sera juste derrière vous. <<Il vous fait un clin d'œil.>>
+794|Parfait. Avec cet état d'esprit, on sera rentrés pour le souper.
+795|Souvenez-vous : trouvez juste un passage entre les machines là-dessous, et on se retrouve tous dans ce [[petit canyon]] droit devant.
+796|Bah, vous allez peut-être vous fondre parmi toutes les saletés d'ici, hein ? Vous avez qu'à... <<Il fait un geste ondulant de la main.>> ...vous faufiler, pas vrai ?
+797|<<Il fronce les sourcils.>> Écoutez, ((Confesseur)). J'essaie d'être poli, et de vous montrer un peu de respect. Mais mettons une chose au clair.
+798|Votre belle ((Grande Confesseuse)) est pas là pour vous soutenir. Y a pas d'agents de l'Inquisition. Pas de gardes de l'Union. Y a juste vous et une bande d'((anciennes)) Étoiles Noires.
+799|Alors si vous commencez à jouer les gradés et à nous donner des ordres - comment vous croyez que ça va ((tourner)), hein ?
+800|Sans blague.
+801|Voilà pourquoi je me sens si mal.
+802|Alors, je vais mourir ?
+803|Donnez-moi ((votre)) masque. ((Tout de suite)).
+804|Ça ira.
+805|Comment on s'est écrasés ?
+806|Vous disiez qu'on s'était écrasés comment ?
+807|Alors, quel est le plan ?
+808|Rappelez-moi quel est notre plan, maintenant ?
+809|D'accord. J'y vais.
+810|Bon, je suppose que j'y vais.
+811|Mais c'est ((moi)) qui suis maudit.
+812|Je ((vous)) ordonne d'y aller à ma place.
+813|Alors, nous y voilà. Les sinistres Terres d'En-Bas, sous les nuages.
+814|Même il y a quatre siècles, quand je pouvais encore respirer l'air frais, cet endroit avait quelque chose de mystique. Depuis Verdant, nous voyions scintiller les lumières des cités emberiennes, lointaines et magnifiques, tout en bas.
+815|J'en ai même rencontré un, une fois. Un délégué emberien avait été envoyé pour rencontrer mon père. Il est arrivé dans un engin de pur métal ; je n'avais jamais rien vu de tel...
+816|Mais je dois admettre qu'être ici après toutes ces années est... décevant. Je pensais que même dans la mort, leurs cités garderaient une certaine majesté, comme ma propre demeure. Mais c'est un endroit morne et laid, jonché de rouille et d'ossements.
+817|Ne nous attardons pas plus que nécessaire.
+818|<<Elle balaie la question d'un geste de la main.>> Oh, j'ai déjà fait tout ce que je pouvais. ##Pendant que vous étiez inconscient, j'ai scellé vos organes avec du chiffre. Cela devrait vous faire gagner du temps.
+819|<<Après un moment de silence, elle soupire.>> Écoutez, Confesseur. Pardonnez-moi si je semble désinvolte. C'est juste que... pour nous autres Infinis, le sort des mortels peut paraître ((pittoresque)).
+820|Certes, vous allez éprouver une douleur ((atroce)) à mesure que le miasme fera effet. Votre corps s'atrophiera, dévoré par les champignons, se raidissant peu à peu jusqu'à ce que vous preniez racine sur place. Vous y resterez, des siècles ou plus, vaguement conscient de votre supplice.
+821|Je sais que pour ((vous)), cela semble sans doute une épreuve pénible. Mais pour quelqu'un comme moi, qui a déjà connu un demi-millénaire d'angoisse...
+822|Eh bien, cela paraît plutôt intéressant, en fait. La variété est le sel de la non-vie, n'est-ce pas ?
+823|Néanmoins, je ne vous souhaite pas ce sort. Nous devrions nous hâter.
+824|Les Emberiens étaient passés maîtres dans l'art de fusionner l'éthéré et le physique ; le chiffre et la machine. Oubliez les babioles que vous avez pu voir au Royaume Mécanique - ce ne sont que des imitations de ce que les Emberiens savaient créer à leur apogée.
+825|On dit qu'ils ont même fabriqué des machines capables de marcher et de parler, dotées d'esprits fonctionnels de pure logique chiffrée. ##En tant que personne ayant étudié l'art du chiffre plus longtemps que n'importe quel mortel, je peux vous le dire franchement : ce n'est pas une mince prouesse.
+826|On dit que leurs créations ont survécu aux Emberiens eux-mêmes, et rôdent encore ici. Si c'était le ((seul)) danger qui nous guettait, j'aurais raison de m'inquiéter ; mais ce n'est pas tout.
+827|La Déchirure du Monde fut une cascade syntaxique qui a défait l'essence même de tout ce qu'elle touchait. Beaucoup de gens ont été tués, mais certains ont connu un sort pire encore ; tordus en spectres malveillants.
+828|Quoi que nous ayons à faire ici, faisons-le ((vite)).
+829|Ah, c'est ma [[tente de ravitaillement transpositionnelle]]. Elle est tissée d'un sort de chiffre complexe qui déforme le temps et l'espace, si bien qu'elle est bien plus grande à l'intérieur qu'il n'y paraît.
+830|N'hésitez pas à vous en servir pour [[fabriquer]] ou faire le plein de [[provisions]]. Il y a aussi un portail qui ramène à ma demeure du Royaume Infini, mais à ce stade, je pense qu'il serait imprudent de battre en retraite ; nous devrions continuer.
+831|D'accord. Je me mets en route.
+832|Je suis maudit. Pouvez-vous m'aider ?
+833|Savez-vous quels dangers nous attendent ?
+834|C'est quoi, cette tente ?
+835|Vous savez, toute ma vie, j'ai fait ces... rêves récurrents.
+836|Toute ma vie, j'ai rêvé des tours scintillantes des Emberiens. Et que nous ont-ils laissé ? Rien qu'une toile drapée sur un échafaudage fragile.
+837|Une métropole de lumière. Des tours d'acier et de chiffre scintillants. D'immenses navires glissant dans les airs comme s'ils ne pesaient rien du tout.
+838|<<Elle soupire.>> Je crois qu'une part de moi... a toujours cherché cet endroit. Juste pour le ((voir)) de mes propres yeux. ##Et maintenant que j'y suis enfin - ce désert, c'est vraiment tout ce qui reste ?
+839|Je pensais que les Emberiens, malgré tout leur orgueil et leur arrogance, avaient bâti quelque chose qui ((durerait)). Mais peut-être que leur œuvre n'était qu'un ((rêve)), après tout. Rien qu'une toile drapée sur un échafaudage fragile.
+840|Loin là-bas, au-delà du brouillard et des éclairs, il y a un orbe de métal géant. ((C'est)) le [[Berceau]], la pièce de technologie, ou de magie, ou des ((deux)), la plus avancée qui ait jamais existé.
+841|((C'est)) là qu'est Vela ; aucun doute là-dessus. Elle prépare ça depuis des ((années)). Et si on veut l'empêcher de l'activer, on a intérêt à faire vite - Vela a déjà une bonne longueur d'avance.
+842|<<Elle hoche la tête.>> Je suis désolée pour ça, Confesseur. J'ai vu des gens revenir d'expéditions - même simplement d'îles basses - frappés par la malédiction.
+843|Je n'ai sûrement pas besoin de vous dire à quel point ça peut être grave. Mais la Duchesse a déjà fait opérer sa magie sur vous, et si on en finit vite, vous devriez vous rétablir.
+844|<<Elle ajuste son épée.>> Très bien, montrez la voie.
+845|Si vous le dites. J'attendrai ici.
+846|<<Elle hoche la tête.>>
+847|Quelque chose vous tracasse ?
+848|Allez-y, Confesseur. Je m'assurerai que les autres passent sans encombre.
+849|<<Elle grimace.>> J'ai encaissé un coup de trop, Confesseur. Partez devant, le temps que je reprenne mon souffle.
+850|Vous savez où est Vela ?
+851|J'ai été maudit par le miasme.
+852|Unissons nos forces et combattons ensemble.
+853|Séparons-nous.
+854|Allons-y.
+855|<<Frost scrute à la longue-vue l'édifice de métal et de verre brisé au sommet de la falaise voisine.>> ##Magnifique. La structure est presque intacte. Imaginez ce que c'était à son apogée !
+856|<<Frost abaisse sa longue-vue pour vous dévisager froidement.>> ##Vous traînez encore, très cher ? Souvenez-vous, chaque minute passée ici sans masque vous rapproche de la mort...
+857|<<Il abaisse la longue-vue et vous examine, l'air remarquablement imperturbable après l'accident.>> ##Vous avez survécu, alors ? Bravo. Je savais que vous en étiez capable.
+858|Selon tous les critères objectifs, notre situation est désespérée... et pourtant, je ne peux m'empêcher de ressentir une certaine impatience. Percer les secrets de cet endroit a été l'œuvre de ma vie, et nous voici à la poursuite du plus grand secret de tous.
+859|Quelle ironie que ce soit à cause de mes propres erreurs, plutôt que de celles d'une civilisation confortablement morte depuis longtemps... ##<<Il marmonne pour lui-même.>> Concentre-toi, Horace. Ou Caxton ? Peu importe.
+860|Hélas, notre atterrissage mouvementé m'a laissé sans le matériel nécessaire pour improviser un nouveau [[masque filtrant]]. Mais nous ne sommes pas loin de l'endroit où l'Expédition Munro s'est écrasée en 35. ((Une partie)) de leur équipement ((pourrait)) être encore intacte.
+861|Votre seule chance de survie est de [[limiter votre exposition]]. Chaque minute, chaque ((battement de cœur)) passé ici sans masque vous rapproche d'un sort pire que la mort.
+862|Si vous échouez, je peux au moins vous offrir le même remède que j'ai donné à ma vieille collègue Magda. ##<<Il fouille dans une poche et ouvre la paume pour révéler une petite boule d'une substance cireuse.>>
+863|Venin de typhos à taches pourpres. Extrêmement mortel, et tout à fait indolore. ##Elle me l'avait fait promettre, voyez-vous.
+864|Alors vous feriez bien de vous dépêcher. Tic-tac, très cher, tic-tac...
+865|Comme disait Willem l'((Amoureux)) des Limaces à la jeune servante, ce ne fut qu'une fois. En 33, j'ai été choisi pour diriger la première et unique expédition de surface du Royaume Mécanique. À l'époque, je considérais cela comme un grand honneur.
+866|Ce n'est que par un miracle d'ingénierie improvisée que nous nous en sommes mieux tirés que le vieux Stultus en 26. Seule la moitié d'entre nous est morte, au lieu de tous.
+867|Enfin, haut les cœurs, hein ? À l'époque, nous n'avions pas la [[Duchesse]] avec nous.
+868|Exact. Dans les temps anciens, tout ce continent était sillonné par un réseau de transport avancé, permettant aux Emberiens de parcourir des centaines de lieues par jour dans un confort parfait.
+869|Ces « [[autovoitures]] », comme les ont baptisées les érudits contemporains, étaient propulsées à grande vitesse le long de voies spéciales par un moyen inconnu. Si vous êtes déjà entré dans une [[exploitation minière]] moderne, vous avez peut-être vu des rails de wagonnets inspirés de leur modèle.
+870|Notre priorité doit donc être d'aller... <<Il désigne le sommet de la falaise.>> ##((Là-haut)). S'il reste un tel véhicule en état de marche, je pense pouvoir le réquisitionner.
+871|Je suis maudit. Vous pourriez bricoler une sorte d'appareil de protection ?
+872|Vous êtes sûr de ne rien pouvoir faire contre ma malédiction ?
+873|...Je vais m'en passer pour l'instant, merci.
+874|Je vous prendrai peut-être au mot, le moment venu.
+875|Vous êtes donc déjà venu dans les Terres d'En-Bas ?
+876|Basalt dit que vous avez un plan pour sortir d'ici.
+877|<<Frost tripote un appareil portatif qui ressemble au rejeton d'un tympanon et d'une horloge de voyage.>> ##Silence, je vous prie. Cette opération exige de la concentration...
+878|<<Un profond grondement mécanique résonne dans le mur tandis que la porte commence à s'ouvrir en grinçant.>> ##Ah-((ha)).
+879|Manifestement, les Emberiens n'ont pas mis à jour leurs sorts de scellement depuis ma dernière visite. Plutôt négligent de leur part, hm ?
+880|Au fait, je crois que nous sommes près du [[lieu du crash]] dont je vous ai parlé. Si vous souhaitez survivre à cette petite virée, je vous suggère de fouiller les environs à la recherche d'un [[masque filtrant]].
+881|Au fait, je crois que nous sommes près de l'endroit où l'Expédition Munro s'est écrasée en 35. Si vous souhaitez survivre à cette petite virée, je vous suggère de [[fouiller l'épave]] pour trouver un [[masque filtrant]] en état de marche.
+882|Je crois vraiment que nous sommes près du [[lieu du crash]] dont je vous ai parlé. Si vous souhaitez survivre à cette petite virée, je vous suggère de fouiller les environs à la recherche d'un [[masque filtrant]].
+883|Vous avez trouvé un [[masque filtrant]] ? Très bien. J'ose dire que le capitaine Munro et son équipage n'en ont plus l'usage, que les étoiles reposent leurs âmes.
+884|D'abord, le moteur de flottaison de notre vaisseau est tombé en panne à l'arrivée. Ensuite, nos fusées de détresse se sont révélées défectueuses, si bien que nous avons manqué le rendez-vous de secours.
+885|Notre thaumomètre se détraquait au-delà de 7,3 millihex. Et nos bonbonnes respiratoires défectueuses sont entrées en surpression, ce qui nous a fait halluciner.
+886|Ce fut mon premier soupçon que les fameuses prouesses industrielles du Royaume Mécanique étaient peut-être sur le déclin. ##Franchement, sans ma regrettée collègue Magda, je ne serais pas là aujourd'hui.
+887|À la fin, tout le monde a reçu des médailles, vivants et morts, et le Roi a sans doute jugé nos découvertes bien plus précieuses que ce qu'elles nous avaient coûté.
+888|Je vous en prie. Je reste ici quelques instants, pour m'assurer que personne n'est laissé en arrière.
+889|Que s'est-il passé lors de votre dernière expédition, au fait ?
+890|Continuons.
+891|Vous voyez ce [[dépôt de voitures]] là-haut ? Vous savez, ce truc qui ressemble à ((aucun dépôt que vous ayez jamais vu)) ?
+892|Eh bien, c'est là qu'on essaie d'aller. Frost pense que s'il reste une [[autovoiture]] emberienne intacte, il pourra peut-être la retaper.
+893|<<Elle respire lourdement ; l'air empeste la graisse de machine.>> ##Ces choses... savent vraiment se battre.
+894|Elles ne sont pas comme les petites que j'ai vues dans les Royaumes célestes. Celles-ci parent et ripostent à mes coups - elles apprennent mes mouvements et réagissent en conséquence. C'est comme si elles ((réfléchissaient)) vraiment.
+895|Si les Emberiens ont construit ces choses avec seulement du métal et de la magie, qu'est-ce qu'ils ont pu... créer ((d'autre)) ?
+896|<<Elle remue, soudain mal à l'aise dans son armure, et n'en dit pas plus.>>
+897|<<La Duchesse se tient la tête.>> ##Ah... Confesseur. Je n'avais pas... senti votre présence, au milieu de tout ce ((bruit)).
+898|Je ne ((souffre)) pas. Je suis juste... submergée d'informations psychiques.
+899|Je voulais dire... du bruit ((psychique)). Il y en a ((tellement)) qu'il est difficile de... s'en couper.
+900|<<Elle désigne ce qui se trouve devant.>> Vous voyez tous ces champignons ? Ils ne sont pas comme ceux qui poussent... dans les Royaumes célestes. Ce sont les corps ((maudits)) de ces... <<Elle grimace.>> ...((pitoyables)) âmes qui ont survécu à la Déchirure du Monde.
+901|Leurs formes fongiques se sont fondues... en un superorganisme. Leurs esprits ne font qu'un, unis dans l'angoisse et la misère. J'entends leurs cris silencieux, leurs souvenirs brisés.
+902|Mais une voix se détache de la cacophonie. Un ouvrier avec une [[clé spéciale]]. Je la vois glisser... dans la serrure d'une [[autovoiture]].
+903|Il vivait... dans [[cette maison]], là-bas. Je pense que vous feriez bien d'y faire un tour.
+904|Euh, ça va ?
+905|Je croyais que les Infinis étaient habitués à la douleur.
+906|Je n'entends rien.
+907|Une sacrée vue d'ici, hein, Confesseur ? Comme si un de ces peintres paysagistes byonniens avait avalé un ragoût de champignons ((pas frais)) et peint son délire de fièvre. <<Il glousse.>>
+908|On a de la chance. Vous voyez cette [[ville]] au loin ? C'est là que ces [[autovoitures]] devraient nous emmener. De là, ça devrait être une petite balade jusqu'au Berceau.
+909|Frost fait des merveilles, mais on dirait qu'il nous faudra quand même une [[clé]] pour faire démarrer une des voitures. ##Alors vous feriez bien d'en chercher une.
+910|Bien sûr, ça va être comme chercher une aiguille dans un tas de merde. Alors peut-être que la Duchesse peut vous aider à en repérer une par divination ? ##La dernière fois que je l'ai vue, elle se dirigeait vers la [[forêt de champignons]] en contrebas.
+911|<<Frost lâche un torrent de jurons bizarres en luttant avec le mécanisme.>> ##Dix mille... ((mâcheurs)) de caramel... cloqués... ((saperlipopettes))... ##((FICHTRE DE FICHTRE !))
+912|<<Il donne un coup de botte ferrée dans le tram. Il résonne comme un gong.>> ##Que je sois ((croassé)) à l'envers avec une ((fichue)) hache de guerre !
+913|<<Frost a l'air inhabituellement gêné.>> ##Veuillez accepter mes plus profondes excuses pour ce retard. C'est de loin la machine la plus avancée que j'aie jamais rencontrée, et je ne suis pas habitué à un tel degré... d'((obstination)).
+914|J'ai réussi à rétablir la force motrice, mais ces [[mesures de sécurité]] sont d'une élégance stupéfiante. Je ne peux que supposer que les Emberiens accordaient une grande valeur stratégique au réseau d'autovoitures.
+915|Tout semble tourner autour d'une sorte de [[clé]]. N'ayez crainte ; je suis convaincu de pouvoir la contourner.
+916|Quoi ? Certainement pas. Ce serait de la ((triche)).
+917|Un problème ?
+918|Vous avez l'air d'avoir besoin d'aide.
+919|Je vais vous laisser tranquille.
+920|Je vais voir si je peux vous trouver cette clé.
+921|Quand j'errais dans la forêt en contrebas, je sentais les souvenirs d'un millier d'Emberiens. Je voyais cet endroit comme une immense cité, avec des tours et des palais hors de portée de tout maçon infini.
+922|Mais voir cette même cité s'étendre devant moi, si ((totalement)) détruite ? Il y a de quoi faire méditer même moi - qui ai vécu bien des vies de mortels - sur le caractère éphémère de nos frêles exploits humains.
+923|Je le vois, qui se profile à l'horizon - le [[Berceau]]. Elle est si ((proche)).
+924|Pas le temps de traîner, Confesseur. Dépêchons-nous de monter dans cette [[autovoiture]].
+925|Eh bien, qu'est-ce que vous attendez ? Mettez cette [[clé]] dans le panneau de commande et faisons-la démarrer.
+926|Eh ben ça alors ; j'ai jamais vu un vaisseau se mouvoir avec une telle grâce. Malgré les tempêtes, elle glisse comme un cotre par le plus beau des jours, et plus vite que n'importe quoi.
+927|Eh bien, allez-y, [[utilisez la clé]], Confesseur. L'impatience me tue.
+928|C'est une chose de voir ça de loin, mais traverser ces ruines a quelque chose de franchement macabre. Je croyais que Verdant était dévastée, mais c'est bien pire.
+929|Allez-y, faites avancer ce truc.
+930|C'est la chose la plus étrange. Je n'ai jamais vu un tel appareil de ma vie, mais voyager dessus me semble... étrangement familier.
+931|Vous êtes un rabat-joie, vous le savez ? J'((aurais)) réussi à la faire marcher sans la clé. Il me fallait juste une heure de plus. Deux, peut-être. Sept tout au plus.
+932|<<Frost ne peut s'empêcher de sourire, ses yeux sautant frénétiquement d'un spectacle à l'autre.>> ##Incroyable. Tout simplement ((stupéfiant)). Imaginez comme ces engins ont dû ((changer)) la ((nature)) même de la distance. Des populations entières, migrant comme des oiseaux !
+933|Ben ((ça alors)). J'en ai vu, des endroits, dans ma vie - des ziggourats flottantes d'Al-Asfara aux dômes scintillants des chambres du conseil de Riova. Mais cette ville... même en ((ruines)), c'est un spectacle.
+934|<<Il s'essuie le front.>> Prenons un moment pour souffler. Cette ville a l'air de grouiller de gardes mécaniques, alors faut garder les idées claires.
+935|Quand vous serez prêt, on ira jusqu'à la [[plus haute tour]], là-bas. À son sommet, la Duchesse a repéré une sorte d'[[autovoiture]] orientée vers le Berceau. Ça va pas être une escalade facile, mais j'ai pas de meilleure idée.
+936|Enfin, ça pourrait être pire. ##<<Il désigne les taudis sous la ville.>> Au moins, on a pas besoin de descendre ((là-dedans)).
+937|J'ai dressé une autre instance de ma [[tente de ravitaillement transpositionnelle]]. Grâce à quelques astuces de chiffre, elle peut exister en deux endroits à la fois, vous pouvez donc l'utiliser pour retourner sur le lieu du crash du cotre si vous le souhaitez.
+938|Cela dit, je pense que nous ne devrions pas nous attarder plus que nécessaire. Traversons cette affreuse ville aussi vite que possible.
+939|<<Elle s'agite dans son armure, visiblement nerveuse.>> ##On y est ((presque)), Confesseur. Pour le meilleur ou pour le pire, on tombera bientôt sur Vela.
+940|Mais ne relâchez pas votre attention. Cette ville est un dédale de passerelles, de tunnels et de maçonnerie croulante - ça risque de nous prendre un moment pour trouver un chemin.
+941|On dirait qu'il y a quelque chose de gros devant. Restons prudents.
+942|<<Frost regarde tout autour de lui avec un émerveillement innocent.>>
+943|Mais ((regardez-moi)) ça. On pourrait loger toute la population de ma ville natale dans une poignée de ces tours seulement. Comment diable ((nourrissaient-ils)) autant de monde ?
+944|<<Il claque des doigts et se retourne vers vous, une hypothèse folle dans le regard.>> ##Mais bien sûr. Les ((autovoitures)). Déplacer marchandises et main-d'œuvre là où il le faut à la vitesse de l'éclair.
+945|Tout s'emboîte, vous voyez ? Ils pouvaient vivre à la campagne et travailler en ville, ou l'inverse. Consacrer des bâtiments entiers, des ((villes)) entières, à un seul usage, totalement spécialisé et optimisé. Le Royaume Mécanique, parfait !
+946|Hmph. Faut qu'on atteigne le [[sommet de cette tour]], mais on dirait qu'y a pas d'escalier, et l'ascenseur là-dehors... <<Il désigne la sortie.>> ...ne fait que ((descendre)).
+947|On dirait qu'on va faire un tour dans ces [[taudis]], finalement. Bien ma fichue veine.
+948|On dirait une sorte de théâtre ; comme c'est ((intrigant)). Au Royaume Infini, nous sommes envahis de dramaturges et de poètes qui compensent leur manque de talent par une abondance de ((temps)) ; il est étrangement réconfortant de trouver ici un parallèle culturel.
+949|Je me demande. Malgré leurs grandes réalisations et leurs innombrables luxes, les poèmes emberiens déplorent-ils encore les plus viles folies humaines ? Leurs tragédies débordent-elles encore de pathos et de regrets ?
+950|Dire que cette salle a jadis réuni des centaines de mes ancêtres dans la gaieté. Je suppose que c'est ce qui se rapproche le plus d'une sorte de ((foyer)) pour moi.
+951|Et pourtant, parmi ces sièges vides et rouillés - je ne me suis jamais sentie aussi seule.
+952|<<Frost siffle, puis écoute l'écho.>> ##Acoustique parfaite. Qu'est-ce que cette ((créature)) ? Un fantôme captif ? Non ; trop propre. ((Mécanique)). Un acteur artificiel pour une scène technologique. Comment s'y ((prenaient-ils)) ?
+953|((Sapristi)), pensez aux possibilités. Des pièces jouées une fois, puis reproduites ailleurs. Comme une vision en bouteille, sans le solipsisme. Entendre les voix, voir les passions de grands acteurs morts depuis longtemps. Le temps n'est plus un obstacle, la distance plus une barrière !
+954|Était-ce un lieu de simple divertissement, ou de culte aussi ? L'art remplaçait-il le sacrement pour unir les masses ? Que ((représentait)) cet endroit pour le public ? Se mettaient-ils sur leur trente-et-un, ou venaient-ils comme ils étaient ?
+955|((Diantre)), si seulement je pouvais passer un mois dans chacun de ces bâtiments !
+956|Voici les taudis déplorables des classes inférieures emberiennes. Beaucoup pensent que tous les Emberiens vivaient comme des rois, mais ils ont bâti leurs immenses cités avec le sang et la sueur des pauvres.
+957|Avec une telle maîtrise technologique, les Emberiens auraient pu bâtir un paradis pour chaque habitant de leur empire. Mais je crois qu'ils ((appréciaient)) l'inégalité. Après tout, pour que l'un soit considéré comme riche, un autre doit être démuni.
+958|C'est pour ça que je n'ai jamais vraiment pu croire à l'ambition de Vela. Traitez-moi de cynique, mais... le paradis, c'est bon pour les gazettes. En vérité, on pataugera toujours dans la boue.
+959|Enfant, je contemplais depuis Verdant, au-delà des nuages, l'océan de lumière scintillante qu'était l'empire emberien.

@@ -1,0 +1,226 @@
+6042|<<Vous vous rendez compte que le>> [[Registre]] <<a disparu de vos poches. Comme c'est étrange...>>
+6043|Hmpf, je ne me souviens pas d'avoir admis de visiteurs ! Je suis l'estimé capitaine du groupe de mercenaires des Oignons Pourris, John Birdbark - et je ne me souviens ((pas)) de vous avoir convoqué dans ma chambre.
+6044|Hmpf, c'est encore ((vous)).
+6045|J'ai donné le registre de la maire à votre garde.
+6046|Ah, alors c'était ((vous)) ? Splendide, splendide ! Il fera un excellent combustible pour ma cheminée.
+6047|Attendez, vous n'allez rien en ((faire)) ?
+6048|Eh bien, j'ai raconté à la compagnie une histoire idiote comme quoi on pourrait obtenir une ((indemnisation)), ou je ne sais quoi. Mais en vérité, je voulais juste causer à cette fichue maire un ((désagrément)) considérable. Oh, j'aimerais voir sa tête - comme elle doit être ((légèrement agacée)) !
+6049|Euh... pas de problème.
+6050|Bon, allez-vous... partir ?
+6051|Je voulais vous parler de ce monstre géant.
+6052|Hmm, ah oui ! Une chose assez ((effroyable)), hein ? Je suis sûr qu'elle donne une nuit blanche ou deux à cette misérable maire. <<Il glousse.>>
+6053|@@Alors comment avez-vous mis la main sur une telle bête, hein ? Vous pouvez me le dire.
+6054|%%Eh bien... Hmm... d'accord, vous avez l'air digne de confiance.
+6055|Voilà le plus ((astucieux)) - ce n'est pas du tout un monstre ! Ce n'est qu'un ballon géant sur lequel on a jeté un sort d'illusion. ((Ingénieux)), non ?
+6056|Oh, je n'ai absolument aucune intention de mettre le village à sac. À vrai dire, je ne suis pas sûr que mes hommes pourraient mettre à sac une ((crèche)). Mais peut-être qu'on leur fera assez peur pour qu'ils nous donnent un peu d'argent, hein ?
+6057|&&Hmpf ! Eh bien... une dame ne révèle jamais ses secrets. <<Il fait un clin d'œil.>>
+6058|Oh, faites ((vite)), je vous prie...
+6059|C'est quoi, ce nom, Oignons Pourris, d'ailleurs ?
+6060|Eh bien, un nom ((affreux)), évidemment. Il s'est avéré que l'ancien nom était une insulte assez grossière à Slev - alors on a dû en trouver un nouveau assez vite, dans une taverne. J'avais proposé le nom ((Galion Doré)) - qui, je trouvais, avait plutôt bien été accueilli.
+6061|Mais il s'est avéré que les hommes avaient complètement mal entendu dans le brouhaha du pub. Le lendemain, tout le monde me félicitait pour l'excellent nom qu'était « Oignons Pourris ». Et une fois qu'une idée est entrée dans la tête de ces bouffons, c'est ((très)) difficile de l'en faire sortir.
+6062|Désolé, je vais m'en aller...
+6063|Oui, ce serait ((aimable !))
+6064|Voir ce nautilob géant là-haut... ? Ça me rend fier de m'appeler un ((Oignon Puant.))
+6065|... quoi ? Non, je suis sûr que c'est Oignons ((Puants)). Je crois que je connais le nom de ma ((propre)) compagnie !
+6066|Les gens parlent toujours de ces ((Étoiles Noires)) et de leur ((Vela Callose.)) Mais un jour... un jour, ils parleront des ((Oignons Pourris !)) Et de notre... ((notre))...
+6067|((Oh, les dieux. C'est quoi le nom de notre chef, déjà ?))
+6068|Ces vieilles forteresses de la Guerre des Dieux sont vraiment bizarres, avec tout en métal et tout. Si vous voulez mon avis, les caisses et les bateaux, ça devrait être en ((bois.))
+6069|Par les dieux, j'ai mal aux pieds à force de patrouiller toute la journée. Qui irait nous voler, de toute façon ? On est fauchés !
+6070|Vous avez peut-être charmé les autres, mais moi, je vous ai à l'œil.
+6071|<<L'ouvrier agricole est assis sans rien faire, à regarder les champignons.>>
+6072|Grosse journée ?
+6073|<<Vous faites sursauter l'ouvrier.>> Hmm ? Oh, Emyr tirait pas au flanc, oh non ! C'est juste... y a pas grand-chose à faire par ici ces temps-ci, à cause de la mauvaise récolte de champignons.
+6074|Chaque année, les récoltes sont de plus en plus maigres. Dwynn dit que ça ira, mais je crois pas que même ((lui)) y croie.
+6075|La dernière fois que j'ai pris du voyanchampi, j'ai vu une vision de Pwyll, aride et nu, les maisons toutes en ruine. Honnêtement, à moins qu'on ((fasse)) quelque chose, ce village a pas beaucoup d'avenir, je pense...
+6076|Avez-vous entendu parler d'adorateurs de dieux par ici ?
+6077|<<Il a soudain l'air nerveux.>> Emyr sait rien, vous entendez ? Si je me fais prendre à parler de ce genre de trucs, Culwych va me peser sur sa balance qui fait peur...
+6078|<<Il se remet à fixer les champignons.>>
+6079|Alors vous avez empêché Lludd de se sacrifier, hein ? Faut avouer qu'une partie de moi est soulagée.
+6080|Alors il l'a vraiment ((fait)), hein ? Lludd, qui se sacrifie pour le bien de Pwyll. Faut avouer que je suis content que le village soit sauvé et tout, mais ça me fait pas du bien de savoir que Lludd est parti. Pas du bien du tout.
+6081|Je suppose que je devrais avouer... c'était moi, dans les robes wikkanes, qui conduisais le rituel wikkan. C'était tout des trucs qu'on avait trouvés dans la cave de la maire - des vieux trucs d'avant la guerre, et tout ça.
+6082|Je voulais sauver le village et tout, mais j'ai bien dit à Lludd, tu veux ((vraiment)) faire ça, tu vois ? J'ai jamais voulu que quelqu'un ((meure)) pour ça.
+6083|Juste... parlez pas de moi au vieux Culwych, d'accord ? Je savais pas vraiment dans quoi je m'embarquais. Je veux pas pourrir dans une cellule de prison...
+6084|<<Dans l'obscurité et sous une capuche aussi épaisse, vous ne distinguez pas le visage de la personne.>> ##((Éloignez-vous)) de moi, vous entendez ? Vous devriez pas ((être)) ici. Approchez encore et je vous jure que vous le regretterez...
+6085|Hmpf, qu'est-ce que c'est - ((encore)) une visite ? Je croyais avoir ((dit)) à Dwynn d'arrêter de donner une clé à n'importe quel respirant.
+6086|<<Elle pousse un soupir rauque.>> Écoute, je suis sûre que tu connais la chanson, mais... parle à ((qui que ce soit)) de notre petite entreprise de contrebande et tu prendras une lame dans le bide. <<Ses lèvres déchirées forment une parodie de sourire.>> ##Compris ?
+6087|<<Elle frappe dans ses mains.>> Bon, maintenant que les ((politesses)) sont faites, ce sera quoi ? Tu cherches à écouler des marchandises - ou tu veux un [[passeport de l'Union ?]]
+6088|Encore toi, hein ? Bon, ce sera quoi ?
+6089|<<Elle hoche la tête.>> Et ((évidemment)), c'est pas moi qui te l'ai donné, d'accord ?
+6090|Vous avez l'air un peu... mal en point.
+6091|Quoi, t'as jamais vu d'[[Infini]] ? ##<<Elle tousse.>> Je parie que non, d'ailleurs.
+6092|Bon, je m'appelle Ghutrid, et j'ai six cent et quelques années. Pardonne-moi si je me souviens pas du chiffre ((exact)) - les cent dernières ont été un peu ((pénibles.))
+6093|Bref, je suis pas une fichue émissaire du [[Royaume Infini]]. On voit ses arbres pourris et ses flèches de mausolées depuis Pwyll - alors si tu veux ((vraiment)) connaître les ((délices)) de la vie éternelle dans un tombeau poussiéreux, tu peux aller y faire un tour un de ces jours.
+6094|Vos passeports de l'Union - ils marchent ?
+6095|Eh ben, s'ils ((marchaient)) pas, je risque pas de te le dire, hein ? ##Disons ça : si le type au pont-porte devine que c'est un faux, je viendrai te faire une petite visite amicale dans ta cellule de l'Inquisition. Satisfait ?
+6096|Alors si t'en veux un, jette juste un œil à [[mon stock.]]
+6097|C'est quoi, ce portail au fond ?
+6098|<<Elle sourit.>> Ah, un vieil héritage familial, disons. Nous autres Infinis, on aime bien nos miroirs-portails, même s'ils te mènent souvent au trou du cul d'un mausolée. ##Je me suis dit que j'allais faire ((bon usage)) d'une paire, et j'ai monté ce petit partenariat avec Dwynn.
+6099|Celui-là mène droit à la [[Bourse Perdue]], à [[Hallow]]. Disons que les gens là-bas partagent une aversion commune pour les impôts de l'Union. <<Elle glousse.>>
+6100|Seulement, ils gardent la pièce barrée de l'autre côté sauf quand on a une livraison, alors va pas fouiner.
+6101|Bon. Et pas un mot à qui que ce soit, t'entends ?
+6102|Halte-là ! <<L'homme brandit une épée particulièrement rouillée dans votre direction.>>##Vous faites pas... ((tic-tac)), au moins ? Pas de membres métalliques ? D'articulations qui fuient ?
+6103|Pourquoi est-ce que je ferais... ((tic-tac)) ?
+6104|Parce que vous pourriez être une ((machine)), cachée dans la ((peau)) d'une personne ! ##<<Il cherche son souffle et cligne des yeux en vous regardant.>>
+6105|Bon, me regardez pas comme si j'étais ((cinglé !)) C'est un soupçon parfaitement raisonnable !
+6106|Oui ! Je suis en fait une ((horloge.))
+6107|<<L'homme a le souffle coupé.>> Ah ! Je le savais ! Ces engins diaboliques deviennent de plus en plus extravagants !
+6108|<<L'homme s'approche et vous tâte plusieurs fois du doigt.>> Hmm.
+6109|Lâchez-moi, vieil homme !
+6110|Vous êtes chez ((moi)) ! Je fais ce que je veux, bon sang. ##<<Il vous lance un regard noir un instant.>>
+6111|((Le laisser continuer.))
+6112|<<Il vous tâte encore quelques fois.>> Hmmmm.
+6113|Bah ! Bon, j'avoue, vous avez pas l'((air)) d'une machine à tuer sans cervelle de ce satané [[Royaume Mécanique]]. C'est juste que depuis les [[attaques]], je suis plutôt nerveux.
+6114|Les [[Îles Oniriques]] abritent un certain [[Royaume Mécanique]], plein [[est]] de ce hameau de Pwyll.
+6115|C'est quoi, cette histoire de ((Royaume Mécanique ?))
+6116|Hmpf, vous êtes nouveau ici, hein ? Les [[Îles Oniriques]] abritent un certain [[Royaume Mécanique]], plein [[est]] de ce hameau de Pwyll.
+6117|Pendant un temps, c'étaient des voisins assez corrects - à part ces usines pénibles qui crachent de la fumée et les explosions occasionnelles qui secouent toute l'île comme pas possible.
+6118|Mais les gens disent que leur roi-machine est devenu fou, et maintenant certains de leurs gadgets et bidules débordent de la frontière et font des ravages dans mes cultures.
+6119|Vous avez dit que vous étiez attaqué ?
+6120|<<Il soupire.>> Ouais. Par des monstruosités mécaniques. ##<<Il fronce les sourcils en vous regardant.>> Et ((riez)) pas ! Je suis sérieux !
+6121|Elles viennent de l'est ; là où la neige tombe. C'est drôle - il ((neigeait)) jamais ici, avant.
+6122|Au début, c'étaient que des petits trucs. Mais dernièrement, un [[énorme salaud en métal]] s'est mis à ((s'occuper)) de mes champignons avec ses armes. Si j'essaie de le chasser, il attaque !
+6123|Je crois que je m'en suis déjà occupé.
+6124|<<Il écarquille les yeux.>> Vraiment ? Et moi qui pensais que quiconque serait assez ((fou)) pour essayer finirait taillé en petits morceaux ! <<Il glousse.>>
+6125|Je pourrais essayer de l'arrêter pour vous.
+6126|Vraiment ? Oh, je vous en serais drôlement reconnaissant. Si vous y arrivez, il y aura quelques [[pièces]] pour vous.
+6127|La machine semble rôder sur la [[montagne enneigée à l'est]]. La façon la plus simple de s'en occuper, ce serait de la [[réduire en miettes]], mais... son [[armure]] dévie tous les coups qui sont pas [[assez puissants.]]
+6128|Alors il y a peut-être un moyen de l'arrêter ? Il y a quelques [[caisses]] suspectes qui sont tombées dans la [[forêt par ici]].
+6129|Eh bien, bonne chance avec ça, vieil homme.
+6130|<<Il ricane.>> Ouais, et j'en aurai besoin.
+6131|Pouvez-vous me parler de cette machine qui vous embête ?
+6132|Je dois y aller.
+6133|Je me suis occupé de la machine qui vous embêtait.
+6134|<<Il écarquille les yeux.>> Vraiment ? Et moi qui pensais que vous finiriez taillé en petits morceaux ! <<Il glousse.>>
+6135|Alors dites-moi, comment vous avez fait ?
+6136|Je l'ai frappée jusqu'à ce qu'elle arrête de bouger.
+6137|<<Il hoche la tête avec approbation.>> Comme disait mon père, si tu peux régler n'importe quel problème par la violence, tu t'en sortiras bien dans ce monde.
+6138|<<Il s'éclaircit la gorge.>> Bien sûr, mon père est mort dans une bagarre de pub, paix à son âme. Mais ((dans ce cas)), j'imagine qu'il avait raison.
+6139|Bref, c'est pas grand-chose, mais j'ai quelques [[pièces]] de côté ici. Acceptez-les, je vous prie, avec mes remerciements les plus sincères.
+6140|J'ai réussi à la désactiver à distance.
+6141|<<Il se tapote le front.>> Ah, un petit malin, hein ?
+6142|Bon, c'est pas grand-chose, mais j'ai quelques [[pièces]] de côté ici. Acceptez-les, je vous prie, avec mes remerciements les plus sincères.
+6143|J'ai changé ses protocoles ; elle devrait s'occuper de votre ferme paisiblement, maintenant.
+6144|<<Il semble décontenancé.>> Vous avez changé ses... ((quoi)) ? Vous voulez dire qu'elle est toute ((gentille)), d'un coup ?
+6145|<<Il se caresse le menton.>> Hmm. Si ça ((marche)), et que cette machine se révèle ne serait-ce qu'à moitié aussi utile qu'on le dit... eh ben, je serai le cultivateur de champignons le plus ((riche)) de Pwyll...
+6146|<<Il affiche un sourire radieux.>> Peut-être même de ((Hallowshire...))
+6147|Merci, étranger - vraiment. ##J'ai ici un vieil [[héritage familial]] qui devrait valoir quelques sous auprès des marchands de Hallow - je vous en prie, prenez-le. Vous l'avez bien ((mérité)).
+6148|Hmpf. Désolé si je suis un peu distrait, voyageur ; ce satané [[automate]] du [[Royaume Mécanique]] ravage toujours mes cultures.
+6149|Ah, mais c'est mon passant préféré. Faut que je vous dise, c'est bien plus paisible par ici depuis que vous vous êtes occupé de cette satanée machine.
+6150|Ah, mais c'est mon passant préféré ! ##Faut que je vous dise, depuis que vous avez bricolé ce robot et l'avez rendu tout gentil, mes récoltes sont ((abondantes.))
+6151|<<Il ricane.>> Vous vous moquez de moi ?
+6152|<<L'appareil crépite de la pulsation caractéristique de la magie chiffrée. Son crâne oculaire enregistre votre présence et une plume mécanique griffonne les lignes suivantes :>>
+6153|[[RÉJOUIS-TOI]], SERF OPPRIMÉ DES PUISSANCES DÉFAITISTES ! TU TE TIENS DÉSORMAIS EN UN FIEF DE MACHINUS REX.
+6154|[[PROCLAMATION]] : CE VASSAL HONORABLE RÉGIT LES PROTOCOLES DE SES AUTO-SERFS ASSERVIS. ##EXAMEN DU RECENSEMENT...
+6155|NOMBRE D'AUTO-SERFS INACTIFS : [[253]]. ##NOMBRE D'AUTO-SERFS ACTIFS =: [[1]]. ##PROTOCOLE DE LABEUR ACTUEL : [[AGRICULTURE MILITANTE]].
+6156|AS-TU UNE REQUÊTE ?
+6157|Et si je te réduisais en miettes ? Est-ce que ça arrêterait les robots ?
+6158|RÉFLEXION... ##[[JUGEMENT]] : LA CESSATION DES DEVOIRS N'EST PERMISE QUE SUR ORDRE DE MACHINUS REX OU DE SES DÉPUTÉS DÉSIGNÉS. PAR CONSÉQUENT, [[ÉDIT]] : TA PÉTITION EST REJETÉE.
+6159|Je veux arrêter la machine à ton service.
+6160|[[AXIOME]] : L'AGRESSION D'UN VASSAL ROYAL EST UNE TRAHISON, & PEUT ÊTRE JUGÉE COMME UN ACTE DE GUERRE. PAR CONSÉQUENT, [[ÉDIT]] : TU NE PORTERAS POINT LA MAIN SUR CE VASSAL.
+6161|((Donner un bon coup à la chose)).
+6162|<<Vous frappez la machine. Il ne faut pas beaucoup de force pour qu'elle crachote et s'arrête. Au bout de quelques instants, vous êtes satisfait : la chose ne fonctionne plus.>>
+6163|Je veux changer les, euh, protocoles de labeur.
+6164|RÉFLEXION... ##[[JUGEMENT]] : LA MODIFICATION DES PROTOCOLES N'EST PERMISE QUE SUR ORDRE DE MACHINUS REX OU DE SES DÉPUTÉS DÉSIGNÉS, OU À LA DISCRÉTION ORDONNÉE DE CE VASSAL. PAR CONSÉQUENT, [[REQUÊTE]] : QUEL EST TON ARGUMENT ?
+6165|@@Ton serf sème le chaos et risque d'être détruit, à moins que tu ne lui dises de se calmer.
+6166|&&EXAMEN DU CANON(Disputation)... ÉVALUATION DE LA VALIDITÉ... ##[[JUGEMENT]] : TON ARGUMENT EST INDIGNE. PAR CONSÉQUENT, [[ÉDIT]] : CE VASSAL POURSUIVRA SES DEVOIRS.
+6167|%%EXAMEN DU CANON(Disputation)... ÉVALUATION DE LA VALIDITÉ... ##[[JUGEMENT]] : TON ARGUMENT EST DIGNE.
+6168|PAR CONSÉQUENT, [[ÉDIT]] : LE PROTOCOLE DE LABEUR DES AUTO-SERFS EST PAR LA PRÉSENTE RÉVISÉ. PROTOCOLE DE LABEUR ACTUEL : [[AGRICULTURE BIENVEILLANTE]].
+6169|GLOIRE À SA MAJESTÉ MACHINUS REX, LE ROI MÉCANIQUE !
+6170|Laisse tomber, je m'en vais.
+6171|<<La machine semble hors d'usage.>>
+6172|NOMBRE D'AUTO-SERFS INACTIFS : [[253]]. ##NOMBRE D'AUTO-SERFS ACTIFS : [[1]]. ##PROTOCOLE DE LABEUR ACTUEL : [[AGRICULTURE BIENVEILLANTE]].
+6173|NOMBRE D'AUTO-SERFS INACTIFS : [[254]]. ##NOMBRE D'AUTO-SERFS ACTIFS : [[0]]. ##PROTOCOLE DE LABEUR ACTUEL : (((HÉLAS, IMPOSSIBLE DE COMPOSER UN VERS))).
+6174|<<La machine attend que vous disiez quelque chose.>>
+6175|<<La machine poursuit ses tâches agricoles, indifférente à votre présence.>>
+6176|<<La femme qui s'approche de vous est à moitié pourrie. Un œil est d'un blanc laiteux, l'autre manque. Le blanc nacré de sa mâchoire est visible à travers une peau en lambeaux.>>
+6177|Attention, respirant. Celle-là était grosse. T'es blessé ?
+6178|C'était quoi, ça ?
+6179|Une petite secousse, c'est tout. Elles sont de plus en plus fréquentes, dernièrement.
+6180|Je vais bien.
+6181|Content de l'entendre.
+6182|Juste un peu secoué, c'est tout.
+6183|Hahaha ! Elle est bonne, respirant.
+6184|Fais quand même attention où tu mets les pieds - ce séisme a dû sacrément énerver les wyrms des catacombes.
+6185|Les wyrms des catacombes ?
+6186|De sales bestioles. Elles creusent, elles volent, elles mangent les gens. Tiens-toi loin d'elles, c'est mon conseil.
+6187|Vous avez l'air... un peu mal en point.
+6188|Qu'est-ce qui ne va pas avec votre visage ?
+6189|Je suis sûre que t'as entendu des histoires sur les Infinis, respirant. L'immortalité a un prix.
+6190|Savez-vous ce qui cause ces secousses ?
+6191|Les gens disent que c'est l'Emmuré, qui est emprisonné sous le Château de côtes. Ils disent qu'il est en train de se réveiller. Mais les gens disent beaucoup de choses, et tu deviendrais fou si tu prenais tout au sérieux.
+6192|Bref, t'es clairement nouveau ici, et j'ai du temps à tuer. Y a quelque chose que tu veux savoir ?
+6193|Re-bonjour, respirant.
+6194|Qui est l'Emmuré ?
+6195|Aucune idée. Il secoue l'île depuis des siècles, mais dernièrement, ça arrive de plus en plus souvent. J'ai entendu dire que s'il continue, toute l'île pourrait voler en éclats.
+6196|Qu'est-ce que le Château de côtes ?
+6197|Le palais où réside notre Reine. Si tu continues vers l'ouest, tu peux pas le rater.
+6198|Parlez-moi de la Reine.
+6199|Son titre complet, c'est la Reine d'Argent. Elle vit plutôt recluse. Elle règne sur les Infinis depuis trois siècles, et depuis deux siècles, elle s'est jamais montrée en public.
+6200|Qui êtes-vous, déjà ?
+6201|Je m'appelle Chiasma. J'attends juste ici d'être admise dans un des Mausolées.
+6202|Je te l'ai déjà dit, respirant - je suis Chiasma. J'attends juste ici d'être admise dans un des Mausolées.
+6203|Que sont les Mausolées ?
+6204|Tu vois ces grands tombeaux imposants au loin ? La plupart des Infinis vivent dans ces Mausolées, de nos jours. Ils attendent que le Passeur vienne les emmener.
+6205|Pourquoi n'êtes-vous pas dans un Mausolée ?
+6206|Ils sont surpeuplés et les meilleurs tombeaux vont au plus offrant. Alors les pauvres fauchés comme moi doivent attendre qu'une place se libère. En général, après une attaque de wyrm.
+6207|À plus tard, Chiasma.
+6208|Bonne chance, respirant. Fais attention où tu mets les pieds.
+6209|Avez-vous déjà vu un corbeau qui parle dans le royaume ?
+6210|Je peux pas dire que oui. On dirait une sorte de magie. À ta place, j'irais parler à Pénitente Thaw - elle sait tout ce qu'il y a à savoir sur ce genre de trucs.
+6211|Qui est Pénitente Thaw ?
+6212|Une mage qui vit dans le sanctuaire qui surplombe la ferme à chair. Tu peux le voir là-haut sur cette crête, au nord. C'est la plus jeune des Infinis. Seulement deux siècles - presque une gamine.
+6213|Êtes-vous fidèle au Roi Encapuchonné ?
+6214|Ouah, quelle question... Non, je suis pas fidèle à un monarque mort depuis trois siècles. Évidemment.
+6215|Bien sûr, respirant. Tu veux demander autre chose ?
+6216|Autre chose que tu veux savoir sur cet endroit ?
+6217|Pouvez-vous me parler de cet endroit ?
+6218|Eh ben, t'entres sur les terres des Infinis. Notre île de tombeaux dérive à travers les royaumes célestes depuis avant la Déchirure du Monde ; avant même ces fichus Emberiens... ((que le passeur garde leurs âmes)), héhé.
+6219|Tu trouveras la ville du Sépulcre droit devant. Mais fais attention où tu mets les pieds, respirant - y a eu tout un tas de secousses, dernièrement.
+6220|Qu'y a-t-il au Sépulcre ?
+6221|Honnêtement ? Pas grand-chose. La plupart d'entre nous, les Infinis, vivent dans les mausolées. Mais tu peux louer une chambre au Cercueil Pourri, et il y a des endroits pour commercer.
+6222|Au-dessus du Sépulcre se dresse le Château de côtes, où réside la Reine. Et juste après la ville, il y a la ferme à chair.
+6223|Attendez, vous avez dit ferme à chair ?
+6224|C'est ça, respirant. Nous autres Infinis, on doit se nourrir de chair vivante, sinon on devient tout embrumés. Il y a des années, on menait les Croisades des Cadavres, on prenait les vivants de force - mais Pénitente Thaw a eu une bien meilleure idée.
+6225|La ferme à chair, c'est un tas d'énormes cuves où pousse de la viande décérébrée. Bien plus humain que de manger de l'humain cru. C'est un peu lassant quand ton déjeuner te supplie sans arrêt d'avoir pitié.
+6226|<<L'Infini se tient de travers, nettoyant lentement une chope avec un chiffon pourri. Il crache sur le chiffon - apparemment dans un souci de propreté - mais un morceau de sa lèvre se détache dans l'effort.>>
+6227|Hmpf, aussi vrai que je vis et que je pourris - un vrai respirant, nom des dieux. On en voit plus beaucoup passer au Sépulcre, de nos jours.
+6228|Bienvenue au Cercueil Pourri. On a un lit à louer - le seul vrai matelas de tous les tombeaux des Infinis. On a aussi de l'alcool fantôme.
+6229|Tiens, le respirant est de retour. Elle a quel goût, cette air ?
+6230|Je vais louer un lit.
+6231|Génial ! On m'a dit qu'il est vraiment confortable. Mais vu que t'es le premier à y dormir depuis un bon paquet d'années, le matelas est peut-être un peu pourri. Balaie juste les asticots et c'est bon. ##Bref, ce sera deux pièces.
+6232|Euh, voilà.
+6233|Merci, respirant. Suis juste l'escalier ; c'est tout en haut.
+6234|Désolé, respirant, on dirait que t'as pas assez.
+6235|Ah, t'as déjà payé, respirant.
+6236|Euh, j'ai changé d'avis.
+6237|Pfff. Vous les respirants, vous êtes toujours si délicats.
+6238|J'imagine que j'ai le temps. On a pas été débordés depuis un bon siècle.
+6239|Y a pas beaucoup de travail en dehors des mausolées, respirant. Mais tu pourrais essayer d'aller voir le Sénéchal de la Reine au Château de côtes. Il aurait peut-être l'usage de quelqu'un avec un système nerveux qui marche ?
+6240|Sinon, il y a la ferme à chair, sur la crête au nord d'ici. Autant que je sache, il y a que Pénitente Thaw et son subalterne, alors ils auraient peut-être besoin d'un coup de main.
+6241|C'est quoi, cette histoire d'alcool fantôme ?
+6242|Eh ben, nous autres Infinis, on a une... constitution différente de vous les respirants. Il faut une boisson différente pour qu'on sente vraiment l'effet.
+6243|Le vin fantôme peut se brasser comme une potion, mais les meilleurs crus sont ectoplasmiques. Quand un fantôme naît d'un traumatisme, parfois des objets proches - ou même des ((boissons)) - passent aussi dans le royaume des esprits. C'est ça, le bon truc.
+6244|Ou, pour un Infini à court d'argent, il y a toujours le bon vieil arsenic. Je le recommanderais pas aux gens comme toi, cela dit...
+6245|Quelle est l'histoire de cette ville ?
+6246|Eh ben, cette ville s'appelle le Sépulcre. <<Il penche la tête.>> Tu veux la version longue, ou la courte ?
+6247|La longue.
+6248|Il y a longtemps - et je veux dire il y a des ((siècles)), à l'époque des rois et des châteaux - c'était un royaume paisible appelé Verdant. La plupart des gens vivaient encore en bas, à la surface du monde, avant qu'elle explose - alors on était des pionniers, en quelque sorte.
+6249|Nos grands bâtiments en bois s'élevaient au-dessus des pins, nos monarques étaient justes et l'air était doux. ##Puis notre Roi Encapuchonné a fait tomber la malédiction sur Verdant. Les vivants ont combattu les morts ; les cadavres se sont empilés, et l'air était plus si doux.
+6250|Rongés par la douleur et éternellement froids, nous autres Infinis avons pas l'usage des choses confortables... alors ces beaux bâtiments en bois ont pourri, remplacés par de la pierre dure. Cette ville n'était plus Verdant, alors on s'est mis à l'appeler le Sépulcre. Le nom est resté.
+6251|La courte.
+6252|De nos jours, le Sépulcre est guère plus qu'un avant-poste, pour le commerce et tout ça. La plupart d'entre nous, les Infinis, vivent dans ces grands mausolées là-bas. Et cette grande tour qui nous surplombe ? C'est le Château de côtes, où vit la Reine - mais elle en est pas sortie depuis des années.
+6253|Euh, ((longue)) comment, exactement ?
+6254|<<Il laisse échapper un rire rauque, qui projette un lambeau de chair.>> ##T'inquiète, respirant. Je sais que nous autres Infinis, on peut ((théoriquement)) parler pour l'éternité, mais je vais pas te tuer d'ennui.
+6255|Alors, ce sera quoi ?
+6256|Vous savez quoi, laissez tomber.
+6257|Pas de problème, respirant. Alors, tu veux savoir autre chose ?
+6258|Autre chose que tu veux savoir ?
+6259|D'accord. Tu veux autre chose ?
+6260|Comment va la vie au Sépulcre ?
+6261|Hmpf. Comment va la ((mort)), tu veux dire ?
+6262|Eh ben, le château de la Reine a explosé. C'est un sacré truc.
+6263|Les gens disent que l'Emmuré s'est réveillé. D'autres disent que le Passeur apporte la vraie mort. Tout ce que je sais, c'est que l'île s'effrite, et ça me plaît pas du tout.
+6264|Eh ben, ces horribles secousses se sont arrêtées. Les gens disent que l'Emmuré a été terrassé en combat mortel, sauvant le royaume - ou des sornettes du genre.
+6265|Qu'est-ce que vous avez à boire ?
+6266|Ça devrait pas te surprendre qu'on ait plein de [[Vin fantôme]]. ##Dernièrement, mes clients réclament du bon vieil alcool de mortels, cela dit. Si tu tombes sur du [[Vin fin]] de Riova, je t'en donnerai un bon prix.
+6267|Je cherche la Duchesse, vous la connaissez ?

@@ -1,0 +1,120 @@
+3872|<<Sa voix transperce votre rêve.>> ##Alors, vous avez toujours été du genre ((violent)), hein, mortel ?
+3873|<<Puis vous vous retrouvez dans votre maison familiale ; la chaude lumière de votre étoile neuronique filtre à travers de hautes fenêtres et fait scintiller les bibelots. Vous êtes assis à jouer, sous le sourire de votre nourrice.>>
+3874|<<Oui, vous vous en souvenez - le réconfort du foyer, avant de connaître les horreurs du monde...>>
+3875|<<Sa voix transperce votre rêve.>> ##Ah, mortel - vous êtes né noble ? Je ne connais que trop bien cette cage dorée.
+3876|<<Puis vous vous retrouvez recroquevillé dans la crasse d'une ruelle, petit et effrayé. Un homme se penche sur vous, l'épée levée. Vous n'avez qu'un instant pour saisir l'éclat de verre brisé et le lui planter dans le ventre...>>
+3877|<<Oui, vous vous en souvenez - vous aviez six ans à peine. Un gamin des rues sans valeur parmi tant d'autres dans la ville tentaculaire. Ce que vous avez fait pour survivre...>>
+3878|<<Sa voix transperce votre rêve.>> ##Vous avez eu une vie difficile, mortel. Je suis... désolée.
+3879|<<Puis vous vous retrouvez penché sur un énorme livre à la lueur d'une bougie, priant pour que votre maître ne vous surprenne pas avec ce volume interdit. Vous passez la main sur l'encre et prononcez quelques mots. Votre gorge crépite d'énergie magique, et vous êtes soudain très effrayé...>>
+3880|<<Oui, vous vous en souvenez - vous aviez six ans à peine. Un enfant érudit, faisant ses premiers pas hésitants dans les arcanes.>>
+3881|<<Sa voix transperce votre rêve.>> ##Une jeunesse studieuse, mortel ? Nous sommes des âmes sœurs, vous et moi.
+3882|Mais ce n'est pas suffisant. Il m'en faut ((plus)).
+3883|<<Une nouvelle vague de nausée. La réalité tourbillonne autour de vous, jusqu'à ce que vous vous réveilliez dans une cellule de prison de l'Inquisition ; l'odeur de la rouille et de la merde vous emplit les narines.>>
+3884|Alors c'est ça, hein ? Vous êtes avec ces salauds de l'Inquisition. Mais vous n'êtes pas un joueur ; juste un pion dans leurs manigances, soumis au chantage de l'oubli. Comme c'est ((pitoyable.))
+3885|<<Une fois encore, vous voilà plongé dans les souvenirs. Vous voyez le navire de Vela s'éloigner de vous ; et avec lui, votre seul espoir de salut.>>
+3886|Ah, alors c'est ((Vela)) que vous poursuivez. J'ai navigué avec elle pendant dix ans - je me disais même Étoile Noire. Mais je suppose que vous le saviez ?
+3887|((Tousser.)) Basalt... m'envoie.
+3888|Ah, cette vieille limace des cieux est donc toujours parmi nous ? J'avoue, j'ai toujours cru que la boisson le tuerait. ##Mais apprendre qu'il travaille avec l'((Inquisition)), après tout ce que nous avons traversé... ?
+3889|((Tousser.)) Je m'en... doutais.
+3890|((Tousser.)) Je n'en savais... rien.
+3891|Eh bien, cela ne fait qu'aggraver mes soupçons. ##Alors dites-moi, est-ce que vous ((tuez)) pour vos maîtres ? Prenez-vous la vie des autres pour préserver la vôtre ?
+3892|Je tuerai quiconque... se mettra en travers de mon chemin.
+3893|Oh, ((évidemment.)) Je suis sûre que vous êtes extrêmement coriace, et que je devrais trembler de peur, et tout le reste. Mais voyons la vérité, voulez-vous ?
+3894|Je ne tire mon épée... qu'en légitime défense.
+3895|Oh, que c'est noble ! Que c'est vaillant ! Je suis ((humiliée)) par votre esprit chevaleresque, et cætera. Mais voyons la vérité, voulez-vous ?
+3896|J'évite les conflits... autant que possible.
+3897|Alors vous êtes soit pacifiste, soit lâche - soit menteur. Voyons la vérité, voulez-vous ?
+3898|<<Votre esprit vacille encore. Vous voyez les hommes et les monstres qui se sont dressés sur votre chemin ; et comment vous vous êtes faufilé, l'épée au fourreau, à chaque fois.>>
+3899|Hm, alors vous disiez la vérité, mortel ? Vous n'avez ((vraiment)) pris aucune vie. Je dois avouer que je suis impressionnée.
+3900|Hah, alors vous avez menti ! Vous n'êtes pas du tout un tueur. En fait, vous n'avez pas pris une ((seule)) vie. Je dois avouer qu'arriver jusqu'ici comme ça ? Je suis impressionnée.
+3901|<<Votre esprit vacille encore. Vous voyez les hommes et les monstres qui se sont dressés sur votre chemin ; et comment vous vous êtes faufilé, autant que possible. ##Les rares fois où vous avez été forcé, vous vous rappelez la sensation de votre lame s'enfonçant dans la chair ; et ces ultimes cris d'agonie...>>
+3902|Hm, alors vous êtes du genre honnête, mortel. Vous avez pris peu de vies ; vous semblez ne tirer votre lame qu'en cas de stricte nécessité. Je dois avouer que je vous respecte pour ça.
+3903|Aha, alors vous n'êtes pas aussi sanguinaire que vous le prétendez ! Ce n'est qu'une ((comédie.)) Vous avez pris très peu de vies. ##Je dois avouer que je vous respecte pour ça.
+3904|<<Votre esprit vacille encore. Vous voyez les hommes et les monstres qui se sont dressés sur votre chemin ; et comment vous avez croisé le fer, esquivé leurs coups ; enfoncé votre acier dans leur chair. Vous avez goûté le sang plus souvent que vous ne voulez vous en souvenir, les mains à jamais souillées.>>
+3905|Vous avez menti, mortel. Vous êtes un ((tueur)) jusqu'au bout des ongles. Le sang que vous avez versé imprègne ces îles, encore maintenant.
+3906|Vous êtes honnête, au moins. Vous êtes un ((tueur)) jusqu'au bout des ongles. Le sang que vous avez versé imprègne ces îles, encore maintenant.
+3907|<<Votre esprit vacille encore. Vous voyez les hommes et les monstres qui se sont dressés sur votre chemin ; et comment vous avez croisé le fer, esquivé leurs coups ; enfoncé votre acier dans leur chair. Vous vous rappelez le chaos, l'excitation ; la ((soif de sang.)) La vérité, c'est que vous ((aimez)) ça.>>
+3908|<<Elle semble décontenancée.>> Mortel, vous -- vous êtes un ((monstre.)) Le sang que vous avez versé ? Personne ne pourrait jamais expier une telle violence gratuite... ##Mais je suppose que je n'ai pas le droit de vous juger. Ma conscience est... ((loin)) d'être tranquille.
+3909|Hmm, mais qu'est-ce que c'est ? <<Une douleur cuisante ; et vous voyez la Ferme à chair hurler à l'agonie. Vous voyez Rhydder, son regard cruel ; et vous vous rappelez le marché que vous avez conclu...>>
+3910|Ah, alors vous ((êtes)) de mèche avec les Cadavres ! Vos actes, par dépit ou par folie, ont jeté une ombre noire sur cette île... ##... et pourtant, je ne vois rien qui montre que vous me vouliez du mal, à ((moi)).
+3911|Eh bien, après avoir raclé votre crâne - il semble que rien n'indique que vous en vouliez à ma tête.
+3912|Et d'après ce que j'ai vu, rien n'indique que vous en vouliez à ma tête.
+3913|<<Elle soupire.>> ##Je vous épargnerai le supplice d'autres sondages mentaux, mortel. Un de plus et votre cerveau pourrait éclater - et je n'ai pas envie de nettoyer ((ça)).
+3914|Ah, mais où sont mes manières ? Nous avons tout appris sur ((vous)), mais je ne me suis pas présentée. ##((Elle feint une révérence pompeuse.)) La [[Duchesse]], pour vous servir.
+3915|Enfin, ((en réalité)) je suis Philomena Caveridge, Duchesse de Vestalshire - mais c'est un peu long à dire, hein ?
+3916|Si vous étiez arrivé il y a environ six siècles, je vous aurais accueilli dans une maisonnée animée - pleine de musique et de gaieté. Mes domestiques vous auraient offert des rafraîchissements, je vous aurais présenté mes cinq adorables enfants...
+3917|<<Elle glousse avec lassitude.>> Ah, comment six cents ans peuvent-ils passer si ((vite ?)) ##Maintenant, je dérive dans ce tombeau froid pendant que mon domaine tombe en ruine...
+3918|On dirait que votre ancienne vie vous manque.
+3919|Il n'y a pas un Infini à qui elle ne manque pas. Mais pour la plupart d'entre nous, il est difficile de penser à notre vie mortelle sans ouvrir la porte à nos... ((démons)).
+3920|Une telle richesse héritée est abjecte.
+3921|J'aurais tendance à être d'accord avec vous, mortel. Dans ma jeunesse, je détestais mon droit de naissance ; en tant qu'aînée, on attendait de moi que je me marie et produise des héritiers ; alors que je ne voulais que poursuivre mes études.
+3922|Mais si les privilèges de ces années justifiaient une sorte de ((dette)), je l'ai payée mille fois.
+3923|Voyez-vous, je suis devenue Duchesse le jour où mon père est mort, lors de [[la Grande Dévoration.]] Savez-vous ce que c'était ?
+3924|Alors vous savez que c'est la tache la plus sombre de l'histoire de mon peuple. Les Infinis sont nés avec une faim insatiable. Pendant des décennies, nous nous sommes ((repus)) de ceux que nous appelions autrefois les nôtres.
+3925|Il y a six cent trente-cinq ans, les Infinis sont nés de l'orgueil et de la folie de notre roi. Son misérable sort a transformé la moitié du royaume en cette forme maudite. Nous sommes nés à nouveau - frénétiques et ((affamés)).
+3926|Alors le royaume de Verdant - car c'est ainsi qu'on l'appelait alors - s'est ((dévoré)) lui-même. ## Amis et familles, qui dînaient joyeusement ensemble le matin, se ((mangeaient)) les uns les autres le soir.
+3927|Et ma famille n'a pas fait exception. ##J'avais trente-cinq ans quand c'est arrivé. J'avais un mari. Cinq beaux enfants...
+3928|Vous savez ce qu'il y a de plus cruel ? Une part de nous ((savait)) ce qui se passait. Tandis que je déchirais la chair de mon mari, je hurlais non de colère - mais de chagrin. Tandis que ma fille se gorgeait des entrailles de son frère, je voyais les larmes ruisseler sur son visage...
+3929|Et quand j'ai pris mon fils nourrisson, qui n'avait pas trois mois - je voulais le serrer dans mes bras. L'((embrasser)). Je n'ai jamais voulu... ##<<Sa voix se brise, et elle se tait un instant.>>
+3930|Gardez vos larmes, mortel. Il y a des choses que vous ne comprendrez ((jamais)).
+3931|Vous êtes un monstre.
+3932|Je ne le nierai pas.
+3933|((Ne rien dire.))
+3934|Être Infini, c'est vivre avec une culpabilité terrible. Il en va de même pour ((nous tous)). Mais si la plupart trouvent du réconfort dans les rituels et les traditions d'antan, moi je les trouve ((étouffants))...
+3935|<<Elle glousse.>> Ah, me revoilà à remuer le passé. Je crois que c'est pour ça qu'on a cessé de m'inviter à tous ces bals de mausolée.
+3936|Alors dites-moi, mortel - cette... ((traque)) de Vela. Qu'espérez-vous accomplir ?
+3937|Vous ne pouvez pas simplement lire dans mon esprit ?
+3938|Eh bien, bien sûr que je ((pourrais)), mais c'est terriblement impoli. Et maintenant que je sais que vous n'en voulez pas à ma tête, vous pouvez mentir autant que vous voulez ; cela ne me dérange pas.
+3939|Je dois l'empêcher de détruire le monde.
+3940|Hmm. Le monde est en jeu, et vous voudriez le sauver ? ##Admirable, mais bien sûr - ce n'est pas ainsi qu'((elle)) voit les choses.
+3941|Je veux l'aider à sauver le monde.
+3942|Ah, alors vous vous êtes laissé séduire par son zèle révolutionnaire, c'est ça ?
+3943|Elle meurt, je gagne ma liberté. Simple.
+3944|Ah, l'instinct de survie - pas de motivation plus sincère. Mais tout de même, le moment venu, vous aurez peut-être un... choix à faire.
+3945|Je me demande - comprenez-vous ce qui est ((vraiment)) en jeu ?
+3946|Il existe un langage caché de l'univers, mortel. Une toile de signes et de signifiants qui établissent les règles mêmes de notre existence. ##Et Vela ? Elle veut le changer. Elle veut changer la ((réalité)) elle-même, pour créer un nouveau monde.
+3947|Comment cela fonctionnerait-il ?
+3948|Je n'ai jamais été doué pour la sémiotique du chiffre. On peut en venir au fait ?
+3949|Quand nous lançons un sort chiffré, nous parlons dans le langage caché de l'univers.
+3950|Mais les ((règles ?)) La grammaire, la syntaxe, les signes eux-mêmes ? Nous tous, de l'humble scribe au puissant mage du chiffre, devons respecter ces contraintes. Et quand nous ne le faisons pas ? Il y a souvent des conséquences... ((terribles)).
+3951|Comme les Infinis.
+3952|<<Elle hoche la tête.>> Exactement. Le sort lancé par notre roi, il y a toutes ces années, était ambitieux en effet. Les erreurs étaient sans doute minimes - mais appliquées à tout un ((royaume ?)) Ce fut catastrophique.
+3953|Comme le Royaume Mécanique.
+3954|<<Elle hoche la tête.>> J'ai vu de mes propres yeux ce que fait leur monarque. Réécrire les esprits, la matière - des ((pans)) entiers de la réalité. Cela finira mal pour eux.
+3955|Comme la Déchirure du Monde.
+3956|<<Elle hoche la tête.>> Je ne sais pas avec ((certitude)) ce qui s'est passé à l'époque, mais j'en ai été témoin de mes propres yeux. Je l'ai ((senti)) dans mon esprit. C'était le sort le plus puissant dont j'aie été témoin, et il a été pris dans une cascade syntaxique. Une boucle infinie...
+3957|Mais si le plan de Vela fonctionne, elle rendrait l'impossible... ((possible.)) D'un claquement de doigts, elle pourrait élever un empire. Rendre n'importe qui ((vraiment)) immortel... ou même ressusciter quelqu'un.
+3958|Ça a l'air incroyable.
+3959|Ça a l'air dangereux.
+3960|En effet. J'ai souvent pesé ce dilemme dans mon esprit. Serait-ce pour le meilleur, ou pour le pire ?
+3961|Très bien. Le cœur du problème, le voici...
+3962|Mon peuple vit dans le tourment ; nos corps en décomposition et nos esprits hantés sont des prisons dont on ne s'échappe pas. ##Mais... le plan de Vela pourrait-il être notre salut ? Ou soumettrait-il le ((monde)) entier à un tourment semblable ?
+3963|Je ne me suis pas encore décidée. Mais pour être honnête, j'aimerais être là... quand la décision sera prise.
+3964|Alors aidez-moi à trouver Vela.
+3965|On dirait que nos intérêts convergent.
+3966|Hélas, je suis quelque peu ((occupée)) pour le moment. Je crois avoir mentionné une... crise familiale ? ##On m'a enlevé [[ma fille]].
+3967|<<Elle ferme les yeux.>> Elle s'appelle Ellyn. De tous mes enfants, elle seule reste. ##Je la vois encore, à neuf ans, me tenant la main dans l'herbe luxuriante de Verdant. Tout le village connaissait ce sourire radieux.
+3968|Elle a toujours neuf ans - et la sensation de sa main dans la mienne est tout ce qui me retient à cette misérable existence. ##Et maintenant ces ((maudits)) [[Cadavres]] me l'ont prise.
+3969|Vous ne pouvez pas la sauver vous-même ?
+3970|Oh, j'essaie, mais les Cadavres me haïssent de façon obsessionnelle. Je dois avancer lentement et prudemment. ##<<Elle réfléchit un instant.>>
+3971|Mais ((vous ?)) Étranger à toute cette situation, vous pourriez bien avoir un certain avantage...
+3972|Je pourrais essayer de sauver votre fille.
+3973|Vous le feriez, mortel ? Si vous la sauviez, je serais vraiment votre obligée.
+3974|Les Cadavres forment un groupe secret, mais j'ai appris que l'un d'eux fréquente le [[Cercueil Pourri]] au [[Sépulcre.]] Il porte une [[armure complète]] et détient une [[clé]] qui donne accès aux niveaux supérieurs du Donjon des Cadavres.
+3975|Il ne me parlera sûrement pas, ni à mes laquais. Mais ((vous ?)) Vous êtes un étranger. Plus encore, vous êtes un ((mortel.)) Et les Cadavres s'intéressent ((beaucoup)) aux mortels...
+3976|D'accord, je vais essayer de la retrouver.
+3977|Merci, mortel.
+3978|Attendez... pourquoi s'intéressent-ils aux mortels ?
+3979|Oh, ai-je... oublié de le mentionner ?
+3980|Alors que la plupart des Infinis se nourrissent des Fermes à chair décérébrée de Penitent Thaw, les Cadavres croient toujours avoir le droit de se repaître de chair consciente... comme la ((vôtre.)) ##Mais ne vous inquiétez pas. Je suis sûre que tout ira bien.
+3981|Ma fille porte une [[chevalière]] au doigt. Retrouvez-la, et je vous aiderai à traquer Vela. Vous avez ma parole.
+3982|Salutations, mortel. Comment allez-vous ?
+3983|Comment trouver votre fille, déjà ?
+3984|Où se trouve exactement le Donjon des Cadavres ?
+3985|Le donjon est la structure la plus [[au nord]] du Royaume Infini. Continuez vers le nord, après le [[Sépulcre]], vous ne pouvez pas le rater.
+3986|L'avant du [[Donjon des Cadavres]] est lourdement gardé, mais les fortifications sont vieilles et usées - vous pourrez peut-être vous faufiler à travers les murs, quelque part...
+3987|Mais n'oubliez pas - certaines parties du donjon nécessitent une [[clé]] que je ne possède pas. Il vous faudra en obtenir une auprès du [[Cadavre]] du [[Cercueil Pourri]] pour tout explorer.
+3988|À propos de votre fille...
+3989|L'avez-vous trouvée, mortel ?
+3990|Je dois avouer que j'ai suivi vos progrès avec intérêt. <<D'un mouvement du poignet, elle crée un petit miroir chatoyant. Il semble vous montrer en train d'entrer dans le Donjon des Cadavres.>>
+3991|Mais mes sorts d'espionnage n'ont pas pu pénétrer l'île au-dessus du donjon, alors j'attendais votre retour en retenant mon souffle...

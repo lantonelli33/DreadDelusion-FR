@@ -1,0 +1,206 @@
+9799|<<Il soupire profondément.>> Vous êtes vraiment très étrange, vous le savez ?
+9800|Sacrebleu ! Hors d'ici, espèce de... de... ((tête de nougat)) ! Brute ! Gredin ! Fieffé ((malotru)) à pattes d'eph bleu tonnerre !
+9801|Je vous en prie, assez ! Je vous l'ai déjà dit, je ne suis ((pas)) un mercenaire de l'Étoile Noire. ##Flûte, j'ai déjà eu affaire à des clients obsédés, mais là c'est le pompon...
+9802|Eh bien... oui, en effet. Il fait partie de cette vieille [[boîte à musique]] là-bas. Je ne suis pas doué avec les mécanismes, alors je n'ai jamais réussi à comprendre ce qui clochait. Mais comment l'avez-vous trouvé ? La boîte n'a pas joué depuis des ((années))...
+9803|<<Peut-être devriez-vous revenir une fois que vous aurez rassemblé plus d'informations...>>
+9804|<<Vous sentez quelque chose chez cet homme ; un passé sombre que même lui a oublié.>>##<<Peut-être devriez-vous revenir une fois que vous aurez rassemblé plus d'informations...>>
+9805|Très aimable. Je n'ai pas saisi votre nom, monsieur... ?
+9806|Pardon, qui êtes-vous exactement ?
+9807|Parlez-moi un peu de vous.
+9808|Je cherche un homme appelé Caxton Frost.
+9809|Je cherche un mercenaire de l'[[Étoile Noire]].
+9810|Vidal le marchand de visions m'envoie. Je suis un ((immense)) admirateur.
+9811|Si je puis me permettre, d'où vous viennent vos idées ?
+9812|Est-il vrai que toutes ces histoires de cape et d'épée sont tirées de la vie réelle ?
+9813|Je ferais mieux de reprendre la route. Adieu.
+9814|La dernière fois, n'y avait-il pas quelque chose que vous vouliez me dire ?
+9815|Comment en savez-vous autant sur tout ça ?
+9816|Vous êtes étonnamment bien informé sur les Étoiles Noires.
+9817|@@ Monsieur Metcalfe, je jure par le Roi de n'en parler à personne.
+9818|J'ai moi-même rencontré [[Jack Basalt]]. Pourquoi ne pas comparer nos notes ?
+9819|Mais vos visions sont ((si)) réalistes. Même [[Vidal]] le dit. Ça ne peut pas venir uniquement des livres ?
+9820|Bien sûr, bien sûr. Oubliez ma question.
+9821|Vela.
+9822|C'est Vela. Vous décrivez Vela Callose.
+9823|Je crois que je comprends ce qui se passe.
+9824|Je crois que vous le savez, monsieur Metcalfe. Ou devrais-je dire... ((Caxton Frost)) ?
+9825|Monsieur Metcalfe, avez-vous une phalène tatouée sur la fesse gauche ?
+9826|Vous êtes un ancien mercenaire de l'Étoile Noire, n'est-ce pas ?
+9827|Arrêtez, Frost. Jack Basalt m'a déjà parlé de votre tatouage.
+9828|Vous m'avez eu au début, mais vos rêves vous ont trahi.
+9829|Seul quelqu'un qui a rencontré Vela pourrait la décrire de façon si vivante.
+9830|Arrêtez la comédie. Nous savons tous les deux que vous n'êtes pas un simple naïf maladroit.
+9831|Et si ce n'était pas que de la fantaisie ? Et si ces visions avaient vraiment eu lieu ?
+9832|Ces visions doivent venir d'une Étoile Noire. Ne sont-elles pas les vôtres ?
+9833|Si vous ne parlez pas, le monde pourrait être détruit.
+9834|Si vous ne parlez pas, je serai écartelé.
+9835|Si vous ne parlez pas, je vous ((ferai)) parler.
+9836|Je vois maintenant. Le Roi Mécanique a effacé votre mémoire.
+9837|Merde. Peut-être que je me trompe vraiment.
+9838|Horace, écoutez-moi. Toute votre identité est une fiction. Vous étiez une Étoile Noire, mais quelqu'un a effacé votre mémoire. Maintenant, j'ai besoin de votre aide pour sauver le monde.
+9839|Frost, si vous m'entendez là-dedans, vous DEVEZ vous libérer !
+9840|J'ai trouvé ce cylindre de laiton dans une ruine. Le reconnaissez-vous ?
+9841|[Le laisser tranquille.]
+9842|Certains de vos faits sont inexacts.
+9843|... vous croyez vraiment être Horace Metcalfe, n'est-ce pas ?
+9844|<<Frost vous fusille du regard.>>##Comme je l'ai dit, vous me trouverez à la [[Lumière Aveuglante]] une fois mes affaires réglées. ##Quel fichu gâchis ! J'espère que vous êtes content de vous.
+9845|<<Metcalfe fixe le néant, les yeux mi-clos. Sa respiration est lente et douce, comme s'il dormait.>>
+9846|<<Il ne répond pas.>>
+9847|<<Vif comme l'éclair, il se réveille en sursaut et vous saisit le poignet avec une force surprenante.>>
+9848|((Non !))
+9849|<<Des yeux affolés parcourent la pièce avant de se poser sur vous. Sa respiration est rapide et saccadée, comme s'il venait de survivre à un combat.>> ##Vous... vous... ((satané)) idiot ! Vous avez grillé ma ((couverture)) !
+9850|C'est ((moi)) qui ai fait ça, espèce de nigaud. C'est ((moi)) qui ai effacé mes souvenirs. C'est la seule chose qui m'a caché du Roi Mécanique pendant toutes ces années. La seule chose qui protégeait Sammol.
+9851|Et maintenant vous avez tout gâché, espèce de... de... ((sacré artichaut)) ! ##Hmm. C'est intéressant. On dirait que je ne peux toujours pas jurer.
+9852|Quoi, comme si c'était difficile ? Vous savez peut-être que le Roi modifie l'esprit des gens. Avec un vieux livre de magie mémorielle chapardé chez la Duchesse, je n'ai guère eu de mal à rétro-concevoir la technologie.
+9853|J'ai fait jouer une faveur au sein de la Guilde des Machinistes pour créer de faux registres, et ((voilà)) : Horace Metcalfe était né. Sauf que maintenant vous l'avez tué, espèce de ((fichu)) crétin de concours.
+9854|<<Il vous dévisage en plissant les yeux.>> Vous ne comprenez vraiment pas, hein ? J'((aimais)) être Horace. Personne n'a jamais tiré sur Horace. Personne n'a essayé de le jeter d'un navire du ciel. Personne n'a jamais mis un ((fichu)) typhos sous son lit pour l'avoir battu aux cartes !
+9855|Savez-vous comme c'est agréable, après des années à être craint, d'être simplement ((apprécié)) ?
+9856|À l'époque de l'Étoile Noire, j'étais connu pour avoir un langage assez ordurier. Pure compensation, bien sûr. Quoi qu'il en soit, rendre Horace plus bégueule m'a semblé un ajout utile à mon déguisement.
+9857|De l'aide ? Vous débarquez ici, vous mettez le feu à ma vie, et vous voulez mon ((aide)) ? Vous pouvez aller... aller... aller vous faire ((pendre)) ! J'aurai les mains ((sacrément)) pleines à fuir le Royaume et, ah oui, à ((ne plus jamais revoir aucun de ceux que j'aime)).
+9858|<<Les sourcils de Frost se froncent tandis qu'il écoute vos explications.>> ##... alors ça a commencé. Le grand œuvre de Vela. Est-elle déjà partie pour les Terres d'En-Bas ?
+9859|<<Ses yeux s'écarquillent brièvement.>> Le Berceau ? Vous en êtes sûr ? Je croyais que ce n'était qu'un mythe...
+9860|<<Il secoue la tête.>>##Ce n'est pas mon problème. Si vous m'avez trouvé, ce n'est qu'une question de temps avant que le Roi me trouve aussi. Je dois régler mes affaires et partir immédiatement.
+9861|<<Il gronde.>>##Parce que je n'ai jamais ((été)) une Étoile Noire ! ##J'étais un ((espion)).
+9862|Jeune homme, j'ai eu le malheur de devenir un héros du Royaume Mécanique.##Mon talent pour les anciennes machines emberiennes était prisé, et je me laissais facilement éblouir par des louanges conditionnelles.
+9863|Il faut comprendre que l'avenir était si radieux ici, autrefois. Les gens vivaient bien, et nous semblions vraiment à l'aube d'un monde meilleur. Je voulais y croire plus que quiconque.##Alors, quand le Roi m'a offert une chance de ((vraiment)) servir mon pays, j'ai accepté.
+9864|Je me suis fait passer pour un émigré mécontent, offrant mes services à Vela Callose. Ensemble, nous avons passé les huit années suivantes à percer les secrets des Emberiens – que je transmettais tous en secret à mon souverain.
+9865|Ayant fait un peu de théâtre à l'école, j'avoue que je trouvais le subterfuge excitant. Cependant, on ne porte pas un masque si longtemps sans qu'il change votre visage.
+9866|À mesure que les nouvelles du Royaume s'assombrissaient, j'ai fini par faire davantage confiance à Vela qu'au Roi.##Elle promettait que ((nous)) pourrions être ceux qui bâtiraient l'[[Élysée]], grâce à des pouvoirs d'avant la Déchirure du Monde. Et jusqu'à cette ((satanée)) [[mutinerie]], je l'ai crue.
+9867|Le mécontentement couvait depuis longtemps à cause de nos relations tendues avec l'Union. Et n'importe qui voyait que Vela devenait plus téméraire et paranoïaque de semaine en semaine. Son plan de nous entraîner tous dans les [[Terres d'En-Bas]] n'a été que la goutte d'eau.
+9868|La mutinerie était menée par l'amie d'enfance de Vela. Je crois qu'elle l'a ressentie comme un rejet non seulement de ses plans mais d'elle-même – de ((tout)) ce qu'elles avaient partagé. Priez pour que, le jour où vous ressentirez cela, vous n'ayez pas sous vos ordres un obusier kilocalibre de classe Eschaton.
+9869|Je me suis battu pour Vela ce jour-là, mais ma foi était brisée. J'avais vécu assez de purges et de coups d'État dans les premières années du Roi pour reconnaître un tyran. Pourtant, ma mission tenait toujours – du moins le croyais-je. En fin de compte, mes ordres suivants seraient les derniers.
+9870|Le Roi voulait que je vole la carte au trésor de Vela. Que je trahisse les seules personnes auprès de qui je m'étais jamais vraiment senti chez moi, et que je livre un pouvoir inouï à un despote de plus en plus impitoyable. Mais quelle était mon alternative ? Trahir ma patrie, et remettre ce pouvoir à une hors-la-loi de plus en plus cruelle et instable ?
+9871|C'était un choix impossible, alors j'ai fait ce que tout lâche aurait fait... ##<<Il hausse les épaules.>> Je me suis enfui.
+9872|Ma seule erreur a été de cacher mes anciens souvenirs au lieu de les détruire. Une faiblesse sentimentale que je ne répéterai pas.
+9873|Parce que c'était chez moi. J'ai grandi à Progrès, au milieu des machines censées nous libérer tous. Combien de membres de ma famille ont fui, je ne peux que le supposer. Une tombe appropriée pour un patriote raté, vous ne trouvez pas ?
+9874|Quelque chose de plus précieux que l'or, à l'en croire. Un artefact ancien capable de mettre le monde sens dessus dessous. J'étais sceptique, mais visiblement le Roi était prêt à sacrifier toute ma mission pour s'en emparer.
+9875|Quoi qu'il en soit, rien n'a changé. Je n'ai toujours pas le courage d'aider Vela ni de l'arrêter. ##Vous avez détruit ma vie pour rien, et maintenant je vais vous dire adieu.
+9876|<<Ses yeux se plissent.>>##Que pourriez-vous bien dire qui me ferait changer d'avis ?
+9877|<<Ses yeux se plissent.>>##Je vous ((demande)) pardon ? Comment osez-vous –
+9878|Bien sûr que je sais ! Mes souvenirs d'Horace sont flous, mais il n'était pas ((fichtrement)) stupide.
+9879|Bien sûr que non ! Mes souvenirs d'Horace sont flous, mais il n'était pas ((fichtrement)) stupide.
+9880|Eh bien, je... ##<<Il cligne des yeux.>> Attendez, quoi ?
+9881|Dites donc, je ne pense guère que ce soit –
+9882|((Bon sang)), vous croyez que je ne le sais pas, ((nom d'un chien)) ? C'est ((pour ça)) que je voulais être Horace !
+9883|Est-ce si ((fichtrement)) mal ? Que ((diantre)) sont-ils censés faire d'autre ? Qu'étais-((je)) censé faire ?
+9884|<<Un long silence s'installe tandis que vous vous dévisagez.>>
+9885|... voulez-vous peut-être un moment pour reprendre votre souffle ?
+9886|<<Frost pousse un long et profond soupir.>> ##Vous avez raison, bien sûr. Je me ((suis)) caché. Caché de la peur que mon monde meilleur n'advienne jamais.
+9887|Peu importe qui commande, ça tourne toujours mal ; et pourtant je ne parviens pas à abandonner tout espoir. Pour Horace, au moins, les choses étaient simples.
+9888|Qui dit que je ferais mieux ? Moi, qui ai voué corps et âme à des dirigeants incapables de m'aimer en retour ? Qui me suis réfugié dans une enfance artificielle plutôt que d'affronter mes devoirs d'homme ?
+9889|Et pourtant... il y a du vrai dans ce que vous dites. La porte est déjà ouverte, et ne peut être refermée. Tôt ou tard, ((quelqu'un)) s'emparera du pouvoir que cherche Vela. Si ce n'est elle, ce sera le Roi – ou pire. Mieux vaut que je joue un rôle que de leur laisser la scène.
+9890|Alors où ((vous)) nous entraîneriez-vous ? Pour quoi vous battez-((vous)) ? L'Inquisition ? Le statu quo ? Vous déplorez le prix des objectifs des autres, mais combien de gens avez-vous blessés pour en arriver là ? Et combien d'autres faudra-t-il pour arrêter Vela ?
+9891|Et pourtant... il y a du vrai dans ce que vous dites. Pendant des années j'ai fait semblant de ne pas sentir la fumée, et tout ce que j'ai accompli, c'est laisser l'incendie devenir incontrôlable. Mieux vaut arrêter le spectacle que de laisser la scène brûler.
+9892|Peut-être... qu'il y a du vrai dans ce que vous dites. Il a toujours été si facile de s'en remettre aux rêves des autres. De faire confiance à l'imprésario, et de jouer le rôle qu'on m'avait donné. Maintenant la scène brûle et la moitié du public est morte.
+9893|Tout ce que je voulais, c'était une vie tranquille avec Sam. Eh bien, je n'ai pas besoin de connaître toutes les réponses pour savoir que ça vaut encore la peine de se battre. Je peux au moins m'assurer que le trésor de Vela ne fasse pas sauter le monde, et trouver le reste en chemin.
+9894|Cependant, ça ne suffit pas. Je veux une grâce complète de l'Inquisition. Je veux la citoyenneté de l'Union pour moi, Sammol et sa famille. Je veux 5 000 pièces en lingots d'argent, et 5 000 autres en billets à ordre entièrement cessibles et irrévocables de la Guilde des Usuriers de Riova.
+9895|Bien. Vu les enjeux, et mes compétences, je trouve que c'est plutôt une affaire.
+9896|Vous n'êtes donc qu'un pion ? Alors dites à vos maîtres que s'((ils)) ne le promettent pas, ils se réveilleront le matin de leur assaut final pour découvrir que je suis parti et que toutes leurs machines sont mortes.
+9897|Vela a toujours prévu de se terrer à la [[Lumière Aveuglante]] si les choses tournaient mal. Puisqu'elle s'est maintenant évaporée, je suppose que vous avez déjà pris la forteresse. Je m'y rendrai.
+9898|Mais d'abord...##<<Frost ferme les yeux, prenant une profonde inspiration.>> ##D'abord je dois dire au revoir à Sam. J'avais... plutôt espéré que nous nous marierions. Peut-être même demander à adopter...
+9899|Bah, je suppose que ça devra attendre.
+9900|<<Frost vous lance un regard noir.>>##Vous croyez que j'((ai envie)) de me souvenir de tout ce fatras ?
+9901|Monsieur Metcalfe ? Vous allez bien ?
+9902|[Agiter la main devant son visage.]
+9903|[Le pousser du doigt.]
+9904|Caxton Frost, je présume.
+9905|Comment ça, « votre couverture » ?
+9906|Vous voulez dire que je vous ai sauvé du lavage de cerveau du Roi.
+9907|Comment avez-vous effacé vos propres souvenirs ?
+9908|N'êtes-vous pas content d'être à nouveau vous-même ?
+9909|Sérieusement, vous vous êtes lavé le cerveau pour ne plus jurer ?
+9910|Écoutez, laissez tomber tout ça. J'ai besoin de votre aide.
+9911|Vela Callose essaie de détruire le monde.
+9912|Vela Callose essaie de sauver le monde.
+9913|Si je ne trouve pas Vela Callose, l'Inquisition me tuera.
+9914|Oui, mais nous ne pouvons pas l'atteindre sans vous.
+9915|Oui, vers quelque chose appelé le Berceau.
+9916|Alors vous ((êtes)) intéressé ?
+9917|Vous avez suivi Vela pendant des années. Comment pouvez-vous simplement partir ?
+9918|Vous avez aidé Vela à bâtir son armée. Comment ne serait-elle pas votre problème ?
+9919|Qu'est-ce qui a causé la mutinerie ?
+9920|Comment Vela a-t-elle réagi ?
+9921|Alors qu'avez-vous fait, au bout du compte ?
+9922|Pourquoi avez-vous choisi ces ruines en particulier ?
+9923|Vers quoi menait la carte au trésor de Vela ?
+9924|On n'a pas le temps pour ça. Ce qui est fait est fait.
+9925|S'il vous plaît, attendez une seconde. Écoutez-moi.
+9926|Vous allez la fermer une putain de seconde ?
+9927|Savez-vous seulement ce qui se passe dans votre bien-aimé Royaume ?
+9928|Êtes-vous COMPLÈTEMENT ignorant de tout ce qui se passe hors de votre petite vie douillette ?
+9929|Alors vous savez que le Roi fait disparaître les gens et efface tout souvenir d'eux ?
+9930|Alors vous savez que les souvenirs de tout le monde disparaissent sans que personne sache pourquoi ?
+9931|Alors vous savez que le Roi est totalement, complètement et irrémédiablement timbré ?
+9932|Alors vous savez que l'été a été aboli et que personne ne trouve rien à manger ?
+9933|Non, bien sûr que non ! Parce que vous êtes resté assis là à sucer votre pouce en concoctant des fantaisies pour distraire tout le monde de la chute de leur royaume !
+9934|Je n'ai pas fini ! Et alors, si j'ai gâché votre petit jeu de faire-semblant ? On ne peut pas tous choisir de nier la réalité ! Vous êtes l'une des seules personnes au monde capables de tenir tête à Vela, et vous cacher n'y changera rien !
+9935|Vous viviez dans un rêve, Frost. Le monde réel est ((foutu)).
+9936|Le monde a besoin que vous soyez Frost maintenant. S'il vous plaît.
+9937|Je vois. Vous vous enterreriez dans de petits conforts pendant que le monde se déchire à nouveau.
+9938|Vous racontiez des histoires pour distraire les gens pendant que leurs voisins mouraient.
+9939|Oui, en fait.
+9940|Oubliez Vela, et oubliez le Roi. Avec ce qu'il y a là-dessous, vous pourriez bâtir ce monde vous-même.
+9941|Vous avez vu où finissent toujours ces grandes idées. Empêchons Vela d'entraîner tout le monde avec elle.
+9942|On ne bâtit pas ce monde par la magie ou la force. On le fait en aidant les gens qu'on aime.
+9943|Marché conclu.
+9944|Euh, je ferai ce que je peux.
+9945|Fuir votre passé ne le fera pas disparaître !
+9946|Hélas, je crains que la muse de la grossièreté ne m'ait abandonné pour de bon...
+9947|Exact, bien qu'à l'époque on l'appelait la République de Kardova. Quelque part dans les entrailles de cette chose, il y aura une plaque : « Construit en telle année, Progrès, Kardova. Ni dieux ni maîtres. »
+9948|Je vous épargnerai l'histoire exhaustive de mes diverses maladies. Qu'il suffise de dire que j'étais un enfant chétif.##La seule chose sur laquelle mes médecins s'accordaient, c'est que je devais me soumettre entièrement à leurs « remèdes » humiliants, aussi douloureux ou inefficaces fussent-ils.
+9949|Comme les gens ((adoraient)) m'entendre raconter cette histoire une fois adulte. Les Machinistes surtout. Venez au Royaume Mécanique, où même un invalide de basse naissance peut parcourir les cieux et être couronné champion du royaume !
+9950|Certes, j'étais tenace et ingénieux. Mais dans quel but ?##Oui, j'ai amélioré mes capacités ; mais au profit de qui ?
+9951|J'ai accompli de grandes choses. Mais pour qui ? Pour moi-même ? <<Il ricane.>> Quelle pensée douillette.
+9952|[[Jack Basalt]] aura déjà calculé que sa meilleure chance d'arrêter Vela est de collaborer avec l'Union. Il est recherché dans le Royaume, et il a une phobie des Infinis, ce qui veut dire qu'il est à Hallowshire – et très probablement au [[Caboche Branlante]].
+9953|Je m'entends plutôt bien avec [[Orlaith]] – ou [[l'Emberienne]], comme il ne faut pas l'appeler en face. Au début nous nous détestions, puis nous avons fait un bras de fer et tout est rentré dans l'ordre. Comme j'étais trop ivre pour m'en souvenir, je choisis de croire que j'ai gagné.
+9954|Je suis né et j'ai grandi à [[Progrès]], à l'époque où on l'appelait encore [[Istriksburg]].##Ma mère fabriquait des munitions, et mon père trimait aux Forges de la Forteresse. C'était dangereux, mais bien mieux que le servage à Lundel. Pour la première fois de l'histoire, ma famille était plus riche que la poussière.
+9955|En effet. Finalement mes études ont été interrompues par la séparation de Kardova d'avec l'Union, et je suis rentré au pays pour commencer ma carrière d'archéologue. Nos nouveaux dirigeants Machinistes étaient avides de savoir emberien, et on m'a vite confié ma propre équipe de fouilles.
+9956|Le Caxton Frost qui se tient devant vous est le produit de cette époque. Je devais être vif. Impitoyable. Venger chaque insulte au triple, de peur que d'autres ne flairent le sang.
+9957|Vela voyait bien que c'était une façade, mais elle était assez gracieuse ou rusée pour ne pas me démasquer devant l'équipage. Sauf quand elle était ((vraiment)) en colère. Une minute elle pouvait vous faire sentir baigné de lumière d'étoiles. La suivante, comme le plus vil des vers.
+9958|Pourquoi elle le faisait, je ne saurais le dire. Peut-être simplement notre fascination commune pour les Emberiens. Elle m'a dit un jour que je lui rappelais quelqu'un qui lui avait été cher, il y a longtemps. Je n'ai jamais su qui, cela dit.
+9959|je voulais voir comment vous vous installez.
+9960|Cette attelle mécanique à la jambe est nouvelle. Elle vous aide à marcher ?
+9961|Je ne comprends toujours pas bien pourquoi vous avez dû effacer votre mémoire.
+9962|<<C'est une boîte à musique d'une facture rare et complexe. Son couvercle représente des scènes pastorales de simples mortels travaillant et se reposant ensemble, finement incrustées de chitine irisée et de nacre de perle-nuage.>>
+9963|<<Cependant, il ne semble pas y avoir de musique dedans...>>
+9964|<<Quand vous remontez le mécanisme, il joue un air envoûtant, à la fois familier et éthéré, comme une berceuse venue du commencement même du temps.>>
+9965|<<Vous remontez laborieusement le mécanisme, puis le relâchez. Tandis que le cylindre tourne, ses aiguilles pincent les dents d'un peigne d'acier, et une tendre musique scintillante commence à jouer...>>
+9966|<<C'est un air envoûtant, à la fois familier et éthéré, comme une berceuse venue du commencement même du temps. Vous sentez un frisson vous parcourir la moelle épinière, et les poils de vos bras se hérissent.>>
+9967|<<Derrière vous, une tasse de porcelaine se brise sur le sol.>>
+9968|[Insérer le tambour de laiton que vous avez trouvé à Progrès]
+9969|<<Une lumière fantomatique ondoie dans chaque bouteille méticuleusement étiquetée. De toute évidence, c'est la réserve privée de visions de quelqu'un.>> ##<<Cependant, sans parler davantage à son propriétaire, vous ne >>[[savez pas trop quoi chercher]]<<...>>
+9970|<<Une lumière fantomatique ondoie dans chaque bouteille, leur contenu tourbillonnant comme de la brume. De toute évidence, c'est la réserve privée de visions d'Horace Metcalfe.>>
+9971|<<Son système d'étiquetage est méticuleux, et vous trouvez rapidement une bouteille marquée « NE PAS DISTRIBUER » qui mentionne la « Femme Cendrée ».>>##[[Vous prenez la bouteille.]]
+9972|<<La réserve privée de visions en bouteille d'Horace.>>##[[Vous avez déjà pris une vision en bouteille dans la réserve. Ouvrez votre inventaire et sélectionnez la bouteille pour l'utiliser.]]
+9973|<<Une réserve privée de visions en bouteille. Vous n'avez plus rien à faire ici.>>
+9974|<<Vous sombrez dans un sommeil agité.>>
+9975|<<Vous escaladez le squelette d'une machine titanesque. Au-dessus de vous, la Femme Cendrée s'arrête sur une clavicule rouillée pour vous lancer un sourire effronté.>> ##Allez, traîne-savate. T'as oublié de huiler tes jambes ?
+9976|<<C'est vrai. Vous êtes Horace Metcalfe maintenant, plus celui que vous étiez avant.##Vous regardez Vela saisir [[une sorte de code]], et la boîte crânienne du titan s'ouvre pour que vous puissiez vous en extirper. Puis elle prend votre main, la serre d'un geste rassurant, et vous vous élevez tous deux du sol.>>
+9977|<<Vous survolez les Terres Corrompues, léger comme une feuille au vent. Au loin se trouve une cité morte, ses os calcinés exposés au ciel désolé, qui grandit à mesure que vous descendez en spirale vers ses portes.>>
+9978|[[REQUÊTE]] : DES DERNIÈRES PAROLES ? ##<<... demande le Roi Mécanique, sa voix comme un cyclone de mouches à viande et de verre brisé. Vous sentez votre cœur s'accélérer. Vous vous souvenez, n'est-ce pas ?>>
+9979|<<La bouche du Roi s'ouvre en frémissant, ses dents dégoulinant de sang, et vous entrez tous deux dans les ténèbres.>> ##<<Quand vos yeux s'habituent, vous vous retrouvez dans la salle de classe de votre enfance.>>
+9980|<<La pièce est à moitié ensevelie sous de la cendre tassée, le tableau noir un palimpseste de calculs et de slogans effacés. Vela, coiffée d'une toque de maître d'école, vous lance une pelle.>> ##Alors, petit ? Tu ne vas pas nous montrer ce que tu sais faire ?
+9981|<<Vous creusez pendant des heures, jusqu'à heurter quelque chose de friable et craquant. En dégageant les débris, vous réalisez que vous vous tenez sur un miroir géant, fissuré en étoile là où votre lame a frappé.>>
+9982|<<Vous avez l'air si différent de vos souvenirs. Beau, dur et impérieux, parfaitement droit, les jambes enserrées dans une sorte d'armure mécanique. Vous sentez votre cœur cogner comme un bélier contre votre cage thoracique.>>
+9983|<<Votre reflet vous adresse un sourire cruel et moqueur.>> ##Qu'y a-t-il, mon chou ? Tu as oublié ta réplique ?
+9984|<<Vous vous réveillez à bout de souffle, trempé de sueur, les pensées en tumulte.>> ##<<Les>> [[Terres Corrompues]]... La [[cité morte]]. C'est là que vous devez aller.>>
+9985|La dure lumière de la création brûle dans la chair faillible.
+9986|Hélas, nous qui voulions poser les fondations de la bonté n'avons pu nous-mêmes être bons.
+9987|Je dois obéir aux exhortations insondables de mon âme.
+9988|<<Au milieu de la décrépitude, vous apercevez un clavier à six touches rondes.>>
+9989|<<Un souvenir de la main de Vela remonte de votre subconscient comme les bulles d'une âme qui se noie. Vous tapez les chiffres 0-5-0-4-5-1.>>
+9990|<<Vous sentez un déclic mécanique dans votre crâne, et un savoir étranger tombe dans votre esprit comme un poisson vivant dans vos sous-vêtements. Vous tapez les chiffres 0-5-0-4-5-1.>>
+9991|<<Quelque part sous vos pieds, un moteur s'éveille en vrombissant, et la passerelle métallique se met à vibrer...>>
+9992|<<La machine vous émet un bip désagréable.>>
+9993|<<Le clavier semble s'être éteint. Peu importe ; vous n'en avez plus l'usage.>>
+9994|<<Vous tapez méthodiquement les chiffres, en plissant parfois les yeux devant la minuscule écriture de Geneviève. La plupart échouent, jusqu'à ce que vous essayiez le dernier code : 0-5-0-4-5-1.>>
+9995|<<[Entrer le code vu dans la vision de Metcalfe.]>>
+9996|<<[Essayer de vous représenter Aphra.]>>
+9997|<<[Entrer un code au hasard.]>>
+9998|<<[Laisser tranquille.]>>
+9999|<<[Essayer les codes d'accès donnés par la bibliothécaire.]>>
+10000|<<Sammol vous lance un regard soupçonneux.>> ##Horace essaie de le cacher, mais je vois bien qu'il est secoué. Qu'est-ce que vous lui avez dit ? Pourquoi vous nous harcelez comme ça ?
+10001|<<Cet homme dégage une force sèche, celle qui vient d'années de dur labeur en plein air.>> ##Vous êtes venu voir Horace ? Eh bien, notre maison est la vôtre, aussi humble soit-elle.
+10002|Maintenant, vous allez nous laisser en paix ?
+10003|Vous avez besoin d'autre chose ?
+10004|Je suis Sammol ; c'est ma maison. Techniquement, en tout cas. L'autre, c'est Horace Metcalfe, mon... ##<<Il fronce les sourcils et vous adresse un sourire ironique.>> Locataire ? Colocataire ? Ami.

@@ -1,0 +1,203 @@
+4275|Capitaine du port de Pwyll pour la Guilde des Marchands Ailés, enchantée de faire votre connaissance. <<Elle cligne des yeux d'un air endormi.>> Euh, de nouveau.
+4276|Que fait la Guilde ici, à Pwyll ?
+4277|<<Elle inspire brusquement, comme si la question était une énigme particulièrement déroutante.>> Eh bien ; nous supervisons le transfert des marchandises, imposons des taxes, cherchons la contrebande - ce genre de choses.
+4278|Pwyll est un endroit plutôt... ((calme)), alors on n'a pas beaucoup de trafic. Une fois par semaine, un navire marchand - en général une cogue ou un sloop - arrive de Hallow avec des exportations du cœur de l'Union. Peut-être, ((peut-être)) qu'une fois de temps en temps, on reçoit un boutre d'Al-Asfara.
+4279|Et une fois qu'on a déchargé leurs marchandises, qu'est-ce qu'ils veulent ? Du voyanchampi. Toujours du putain de voyanchampi ! Je le jure, si je dois hisser encore une seule caisse de ce truc...
+4280|Je veux acheter un navire, et j'ai une autorisation écrite ici même.
+4281|<<Elle vous arrache le document et l'examine d'un œil soupçonneux.>> Qu'est-ce que... ##Eh bien, on dirait que vous avez ((vraiment)) l'autorisation d'acheter un navire. ##Mais nous n'avons qu'une petite cogue, et elle vous coûtera quand même dans les [[200 pièces]].
+4282|D'accord, je la prends.
+4283|Hmpf - on dirait que vous n'avez pas assez d'argent.
+4284|Très bien, alors... d'abord, prenez ce [[titre de propriété]] de votre dirigeable. C'est la preuve légale que vous en êtes propriétaire, alors ne le perdez pas !
+4285|Ensuite, je vais faire amener la cogue à ce port. Vous devriez la voir [[amarrée à la jetée]] dehors quand nous aurons fini.
+4286|Bon, si vous avez cette autorisation, je suppose que vous connaissez bien les subtilités de la navigation et les arcanes du droit commercial de l'Union, sinon les polymathes ne vous l'auraient jamais accordée. ##Mais au cas où... avez-vous des questions ?
+4287|D'accord, eh bien revenez si vous voulez faire l'achat.
+4288|Je veux acheter des améliorations pour mon dirigeable.
+4289|Bien sûr. Laissez-moi juste prendre le registre...
+4290|Comment puis-je avoir mon ((propre)) dirigeable ?
+4291|<<Elle sourit d'un air narquois.>> Quoi, vous croyez qu'on les ((distribue)) aux voyageurs naïfs ? ##Il faut beaucoup d'argent pour acheter un navire, vous savez. La plupart des marchands de l'Union n'ont que des ((parts)) des navires qu'ils utilisent.
+4292|En plus, même si vous aviez une bourse bien pleine sous ces... <<Elle désigne vaguement vos vêtements,>> ((beaux habits)) que vous portez, il faut aujourd'hui une autorisation écrite de l'Autorité portuaire de Riova. ##Et ((croyez-moi)), vous n'en trouverez pas une qui traîne ici, au fin fond de la cambrousse.
+4293|Je voudrais poser des questions sur la navigation et l'entretien de mon navire.
+4294|Que voulez-vous savoir ?
+4295|Pouvez-vous m'expliquer les bases de la navigation ?
+4296|Votre navire peut jeter l'ancre à n'importe quel [[Quai à dirigeables]], comme celui-ci, qu'on trouve dans toutes les villes importantes. ##Chaque quai dispose aussi d'une [[Station d'amélioration de dirigeable]], où vous pouvez modifier votre navire.
+4297|Vous pouvez aussi [[jeter l'ancre]] presque n'importe où dans le monde. Arrêtez simplement votre navire et, si vous êtes assez courageux ou assez inconscient, vous pouvez [[descendre par la chaîne]] pour rejoindre le sol. Quand vous êtes prêt à partir, il suffit de [[remonter]].
+4298|Et souvenez-vous que si vous perdez la trace de votre dirigeable, vous pouvez le [[rappeler]] à n'importe quelle [[Station d'amélioration de dirigeable]].
+4299|Comment améliorer mon navire ?
+4300|Chaque quai a une [[Station d'amélioration de dirigeable]] où vous pouvez équiper votre navire de différents composants. ##De nouveaux composants peuvent être [[achetés auprès d'un capitaine de port]] comme moi.
+4301|Il y a trois types de composants : [[Coque]], [[Voiles]] et [[Cabine]]. Vous verrez qu'en plus de changer l'apparence de votre dirigeable, ils modifient aussi son comportement dans les airs.
+4302|Souvenez-vous aussi que chaque capitaine de port vend des améliorations différentes. Passez toujours au [[Quai à dirigeables]] local pour voir s'ils ont quelque chose qui vous intéresse.
+4303|Excellent. Y avait-il autre chose ?
+4304|<<L'homme vous adresse un sourire radieux, d'une hospitalité bien rodée.>> Salutations, ami. Au nom de la Guilde des Marchands Ailés, je vous souhaite humblement la bienvenue au [[Quai à dirigeables]] de Hallow.
+4305|Je suis le capitaine du port. <<Il ouvre un livre relié de cuir, révélant des pages d'une écriture élégante.>> ##Alors dites-moi, vous importez ? Vous exportez ? Avez-vous quelque chose à déclarer à la douane, ou... ?
+4306|<<Il vous toise de haut en bas, puis déglutit.>> Vous ((êtes)) membre de la Guilde, n'est-ce pas ?
+4307|Attendez, quelle Guilde déjà ?
+4308|Euh, bien sûr. J'ai juste laissé mon dirigeable... à la maison.
+4309|... Non.
+4310|<<Il referme soigneusement le livre en poussant un soupir exaspéré.>> ((Bien.)) Je suppose que je peux consacrer un peu de temps à éclairer la curiosité d'un non-membre de la Guilde. Mais soyez bref, je vous prie, car ces jetées ne vont pas se gérer toutes seules...
+4311|<<Le capitaine du port se tamponne le front avec un mouchoir à l'air coûteux.>>. Ah, encore vous. Vous excuserez mon exaspération - notre estimé maître de guilde Vernon Berwig a été... <<Il s'éclaircit la gorge.>> ((Incapable)) d'assumer ses fonctions, ces derniers temps. C'est le chaos, ici.
+4312|<<Le capitaine du port soupire, puis affiche un sourire faussement joyeux.>> ##Ah, encore vous. Que puis-je faire pour vous ?
+4313|Que fait la Guilde ici, à Hallow ?
+4314|Oh, je vous assure que nous sommes fort occupés. En tant que principal port des Îles Oniriques, Hallow reçoit des cargaisons régulières du cœur de l'Union Apostatique. ##Nos importations les plus courantes sont les vins de Byonne, les olives et les épices de Vena, les textiles de Lundel et le fer brut des mines de Slev.
+4315|Nos exportations comprennent le thé de voyanchampi de Pwyll, qui permet de deviner des événements à venir ; la dernière poésie des cités-tombeaux des Infinis, et - quand nous parvenons à mettre la main dessus - les puissantes visions en bouteille du Royaume Mécanique, qui procurent les rêves les plus fantastiques.
+4316|<<Il examine le document sans cacher sa surprise.>> Ma foi - je crois qu'il est bel et bien ((authentique)). ##Eh bien, dans ce cas - j'ai une petite cogue pour [[200 pièces]], si cela vous convient ?
+4317|Eh bien, je peux vous assurer qu'ils sont... <<Il s'éclaircit la gorge>>, ((plutôt)) coûteux. ##Nous ne pouvons pas non plus vendre de navires à quiconque ne possède pas d'autorisation écrite de Riova, pour des raisons de sécurité de l'Union, et cætera. J'en suis ((tout à fait)) navré.
+4318|Bienvenue à la Guilde des Marchands Ailés, respirant. Qu'est-ce que tu cherches ?
+4319|Que fait la Guilde ici, au Sépulcre ?
+4320|<<Il glousse.>> Surpris de voir un établissement de la Guilde ici, chez nous autres pourris ? J'peux pas t'en vouloir. Mais depuis que les relations se sont améliorées avec l'Union, on a pas mal de trafic.
+4321|Au début, la guilde insistait pour que cet endroit ait un capitaine de port en chair et en os. Seulement, ils arrêtaient pas de démissionner ! Un problème avec la cuisine, à ce que j'ai compris...
+4322|Alors ils ont cédé et ont admis ((votre serviteur))... <<Il fait mine de s'incliner>>, dans la Guilde. Et ils ont sacrément bien fait ! J'suis capitaine depuis l'époque du Roi Encapuchonné, et en six siècles j'ai piloté plus de navires que tout le reste de la Guilde réuni !
+4323|<<Il regarde le bout de papier et hoche la tête.>> Ouaip, ça a l'air réglo. Bon alors, respirant - tu veux devenir capitaine de ton propre navire, ou quoi ? J'peux te vendre une cogue pour [[200 pièces.]]
+4324|<<Il claque ce qui reste de sa langue>>. Malheureusement, respirant, t'en auras pas sans autorisation écrite de Riova. Et crois-moi - ils les distribuent pas facilement.
+4325|Bienvenue au [[Quai à dirigeables]] de Ferropolis. En tant que capitaine de port certifiée de la Guilde des Marchands Ailés, je ferai ce que je peux pour vous aider.
+4326|Que fait la Guilde ici, à Ferropolis ?
+4327|<<Elle soupire.>> Ces derniers mois, pas grand-chose. Le Roi a interdit la libre circulation vers le Royaume Mécanique, alors seule une poignée de capitaines sont autorisés à transporter des marchandises.
+4328|Bienvenue à la Guilde des Marchands Ailés. En tant que capitaine du port, comment puis-je vous aider ?
+4329|Ah, eh bien si tous les papiers sont en règle, je peux vous vendre une petite cogue pour [[200 pièces.]] Qu'en dites-vous ?
+4330|Malheureusement, seuls les porteurs d'une autorisation écrite de Riova peuvent acheter un navire. J'en suis vraiment désolée.
+4331|Un invité ? Bienvenue, bienvenue. ##<<L'homme dilate ses narines en vous toisant de haut en bas.>>
+4332|Je vous offrirais bien un siège, mais... ces chaises sont terriblement coûteuses. Je présume que vous venez pour l'offre d'emploi ?
+4333|Je viens pour le travail.
+4334|Oui, oui - je m'en doutais. Votre tenue est certainement adaptée au... labeur physique de la tâche. ##<<Il se tamponne le front avec un mouchoir, comme si la simple pensée de votre tenue l'accablait.>>
+4335|Quel travail ?
+4336|Vous voulez dire que... vous êtes simplement venu échanger des politesses ?##<<Il déglutit, visiblement dégoûté par cette idée.>>
+4337|Moi ? Eh bien, je suis sûr que vous avez déjà beaucoup entendu parler de moi. Je suis Vernon Berwig, de la Guilde des Marchands Ailés. Parcourez les boutiques de Hallow : il n'y a pas une potion ni une herbe qui n'ait honoré mes navires en chemin.
+4338|En fait, je vais m'en aller.
+4339|Le travail consiste à retrouver mon navire marchand - le [[Golden Typhos]] - et à récupérer sa ((cargaison)).##C'est un navire magnifique, fait du plus solide chêne de Lundel ; je ne peux donc imaginer qu'il ait fait naufrage.
+4340|Son capitaine n'est autre que [[Walter Cecil]], qui a cartographié bon nombre des îles les plus lointaines de l'Union Apostatique et qui est connu pour sa droiture.##Une mutinerie est donc exclue.
+4341|Un cap avait été tracé vers les ruines paeguthiennes, au sud de Hallow.##Le Typhos aurait dû rentrer il y a une semaine. Je commence à m'inquiéter.
+4342|Le navire et l'équipage importent peu ; seule la [[cargaison]] compte. Rapportez-la-moi et je vous récompenserai généreusement.
+4343|Parlez-moi du capitaine du navire.
+4344|J'ai engagé [[Walter Cecil]] pour une petite fortune. Ses exploits sont bien documentés.##On dit qu'en explorant des royaumes lointains, son navire a vaincu un dieu du ciel... même si, entre nous, c'était plus probablement un très gros poisson.
+4345|Quoi qu'il en soit, c'est l'un des capitaines les plus fiables de l'Union. Ses états de service sont impeccables.
+4346|Que transporte-t-il comme cargaison ?
+4347|J'ai peur de... tout simplement ne pas pouvoir le dire. Vous comprendrez que - dans les rouages du système juridique de l'Union Apostatique - certaines marchandises sont... ((injustement surveillées.))
+4348|Qu'il suffise de dire que cette cargaison n'a rien de dangereux ni de malsain. Mais n'en parlons plus.
+4349|Je vous préviendrai si je trouve votre navire. Au revoir.
+4350|Oh, qu'est-ce que c'est - un camarade pour chanter nos chansons de marins ? Vous là, un petit verre ?
+4351|Volontiers.
+4352|Voilà l'esprit. Buvez tout votre soûl.##<<Il vous tend une bouteille vide et poussiéreuse.>>
+4353|C'est le Typhos, n'est-ce pas ? Vous êtes perdus.
+4354|Perdus ? Que non, nous venons à peine de lever l'ancre. Nous serons de retour à Hallow d'ici un jour ou deux.
+4355|Mais vous auriez dû rentrer il y a une semaine.
+4356|Une semaine ? Vous avez perdu la boule. Nous n'étions même pas partis il y a une semaine. J'étais encore à terre avec ma fille.
+4357|Vous ne voyez donc pas ? Vous êtes tous morts.
+4358|Morts ? Ha ! Vous êtes un sacré farceur.
+4359|Dites, vous là. Allez chercher du rhum dans les ponts inférieurs. Ordre du capitaine !
+4360|Vous êtes le capitaine du Golden Typhos ?
+4361|Vous ne connaissez pas votre propre capitaine ? Walter Cecil, qui a cartographié les confins et terrassé un dieu mineur ? Bah ! Au cachot !
+4362|Je viens de la part de votre employeur. La cargaison est en retard.
+4363|En retard ? Nous sommes dans les temps ! La cargaison est rangée dans la cale, saine et sauve. Berwig aura son artefact.
+4364|Avez-vous vraiment tué un dieu ?
+4365|Vous faites partie des sceptiques, hein ?##D'accord, ça ressemblait peut-être à un gros poisson, mais vous n'avez pas regardé ces yeux. C'étaient des yeux puissants, mon ami - ((des yeux puissants))...
+4366|Je crois que vous avez assez bu de rhum. Adieu.
+4367|Ah, vous êtes revenu. Comme c'est... agréable.
+4368|Ah, j'ai entendu parler de vous. Vous êtes monté à bord de mon navire, le [[Golden Typhos]], n'est-ce pas ?##Il y avait à bord une ((cargaison précieuse)) que je dois récupérer.
+4369|Dites-moi, avez-vous retrouvé la cargaison du [[Golden Typhos]] ?
+4370|Vous ne l'avez pas... trouvée, n'est-ce pas... ?
+4371|J'ai la [[cargaison]] ici même.
+4372|Excellent, excellent. Oh, comme elle brille de beauté ! N'est-ce pas tout simplement la chose la plus splendide, la plus radieuse sur laquelle vous ayez jamais posé les yeux ? Oui, cela valait bien l'attente.
+4373|L'équipage de votre navire est mort.
+4374|Je me moque de ces détails insignifiants. Le voyage a été un succès. Vous avez mes plus sincères remerciements.
+4375|Et mon paiement ?
+4376|Hmmm... Quoi ? Le paiement ? Oui, oui - laissez-moi un peu de temps pour rassembler mes fonds. Revenez bientôt et vous serez payé intégralement.
+4377|Pouvez-vous me reparler du travail ?
+4378|Je cherche toujours. Adieu.
+4379|<<Les pages du grimoire crépitent d'énergie magique. Une plume se lève - entièrement d'elle-même - avant de griffonner sur la page :>> ##Veuillez écrire votre destination.
+4380|Royaume Mécanique
+4381|Royaume Infini
+4382|Canonnière de Vela
+4383|Île aux Champignons
+4384|((S'éloigner du livre.))
+4385|J'aimerais voir votre marchandise.
+4386|Je veux créer quelque chose par l'alchimie.
+4387|Ce sera tout, merci.
+4388|Montrez-moi ce que vous avez à vendre.
+4389|Je veux améliorer mon équipement.
+4390|J'aimerais louer une chambre.
+4391|Je la prends.
+4392|Vous connaissez du travail dans le coin ?
+4393|Merci, c'est tout ce que je voulais savoir.
+4394|J'avais une autre question...
+4395|C'est tout ce que je voulais demander.
+4396|Je prends un crochet.
+4397|Je prends cinq crochets.
+4398|Ça ira, merci.
+4399|C'est quoi, ce crâne ?
+4400|Que pouvez-vous me dire sur Hallow ?
+4401|Je vous en prie, parcourez notre sélection de potions. Oh, et si vous avez besoin d'une préparation spéciale, je peux vous aider pour l'alchimie.
+4402|Nous avons des armes et de l'équipement à vendre. Si vous avez apporté du minerai, je peux aussi modifier votre équipement.
+4403|Bienvenue à la Caboche Branlante. Si vous avez besoin de repos, nous avons des lits et de la bière à volonté.
+4404|Euh... vous avez déjà loué la chambre.
+4405|La suite du crâne est libre. Elle est à vous pour deux pièces.
+4406|Merci. C'est juste en haut de l'escalier - cherchez le mur d'os. Vous ne pouvez pas la rater.
+4407|Désolé, l'ami. On dirait que vous n'avez pas assez.
+4408|Pas de problème. Je peux vous aider pour autre chose ?
+4409|Causer, c'est gratuit, l'ami.
+4410|Hmm. Eh bien, j'ai entendu dire que Vernon Berwig cherchait des aventuriers. Je ne sais pas ce qu'il veut, mais c'est l'homme le plus riche de la ville, alors j'imagine que ça vaut le coup de tenter. Allez à la Guilde des Marchands Ailés, sur la grand-rue, si ça vous intéresse.
+4411|Eh bien, la plupart d'entre nous sont de simples fermiers. Les gens vivent ici depuis la déchirure du monde, à joindre les deux bouts. Après la Guerre des Dieux, on a rejoint l'Union Apostatique, mais elle nous a surtout laissés tranquilles... jusqu'à récemment.
+4412|L'Union a jugé bon de mettre plus... directement la main dans nos affaires, voyez. Ils prétendent que nos récoltes poussent grâce à une magie divine illégale. Que les cultes organisés pullulent. Mais à force de vouloir écraser tout ça, ils ont déclenché une sacrée famine, nom des dieux.
+4413|La plupart d'entre nous pensent qu'on s'en sortirait mieux sans cette fichue Union, à vrai dire.
+4414|Oh, vous l'avez remarqué ? Héhé. Un sacré gaillard, hein ?
+4415|C'est une relique de la Guerre des Dieux. Un des anciens dieux, qui s'est pris une lance en acier du Vide en plein dans l'œil. Sa caboche a branlé, puis il s'est écrasé sur ce pub.
+4416|Et vous savez le plus drôle ? Le pub s'appelait déjà la Caboche Branlante. À cause de... euh... l'état de la plupart des clients.
+4417|J'aimerais acheter à boire.
+4418|Bien sûr. On a reçu récemment une grosse livraison de [[Vin fin]] de Riova, alors je peux vous faire un bon prix sur une bouteille. ##Mais si c'est du [[Vin chiffré]] que vous cherchez, on en manque depuis que le [[Royaume Mécanique]] a fermé ses frontières.
+4419|Salutations, l'ami. Je fais commerce de... clés alternatives, si vous voyez ce que je veux dire. Deux pièces d'or chacune.
+4420|Marché honnête. Et souvenez-vous - vous n'êtes jamais venu ici.
+4421|On dirait que vous n'avez pas l'argent, l'ami.
+4422|Ces derniers mois, la famine s'est vraiment aggravée. Les gens commencent à avoir peur.
+4423|Salut, paysan. Que l'Union Apostatique brille de toute sa splendeur.
+4424|Que pouvez-vous me dire sur l'Union ?
+4425|Pouvez-vous m'indiquer le chemin en ville ?
+4426|Euh, je vais m'en aller.
+4427|L'Union est le dernier bastion de la raison dans ce monde brisé. Nous nous engageons à éradiquer les restes du culte des dieux et des sectes. Seule la magie créée par l'homme est autorisée dans l'Union.
+4428|Si vous voyez quoi que ce soit de suspect - un sanctuaire illégal, ou un texte interdit - signalez-le immédiatement. Cette ville grouille de sectes.
+4429|Bien sûr. Dans la partie basse de la ville, il y a une taverne avec un crâne géant. C'est la Caboche Branlante ; vous pouvez vous y reposer.
+4430|Plus loin en ville, il y a la grand-rue, avec quelques boutiques bien achalandées. Plusieurs ruelles descendent vers les quais, ou vous pouvez continuer tout droit jusqu'à la tour de l'horloge.
+4431|Juste après la tour de l'horloge, il y a le bâtiment du Conseil de l'Union. C'est là que vit le Polymathe local. Vous pouvez toujours passer si vous cherchez du travail.
+4432|Bienvenue à la Caboche Branlante, l'ami. Vous avez l'air du genre aventurier ; alors écoutez le conseil d'un vieux fou. Si vous explorez la campagne, revenez et [[reposez-vous souvent]].
+4433|Euh, question bête - mais pourquoi devrais-je me reposer souvent ?
+4434|Ça n'en a peut-être pas l'air sur le moment, mais presque tout ce que vous faites [[accumule de la fatigue]]. Votre seuil d'endurance baissera et vous vous retrouverez affaibli. ##Vous ne serez pas seulement moins bon à l'épée ; vous serez même maladroit pour [[crocheter une serrure]] et dans d'autres compétences.
+4435|Mais trouver un [[endroit sûr pour vous reposer]] effacera complètement votre fatigue. Alors pensez toujours à faire halte dans une auberge.
+4436|Merci du conseil.
+4437|Gardez un œil sur l'étoile neuronique, l'ami. Elle a un cycle de pulsation de douze heures, et la plupart des boutiques ferment quand il fait nuit.
+4438|Si vous êtes habitué aux jours et aux nuits plus longs de certains pays du continent de l'Union, ça peut vous sembler étrange.
+4439|Que pouvez-vous me dire sur les étoiles neuroniques ?
+4440|Eh bien, je ne sais pas d'où vous venez, mais beaucoup de gens vivent toute leur vie dans le cycle d'une seule étoile neuronique - en croyant que tous les jours et toutes les nuits sont pareils.
+4441|Mais le monde est enveloppé d'une couverture d'étoiles neuroniques interconnectées, et chacune est différente. Elles se déplacent toutes selon des mouvements réguliers, cela dit - et « pulsent » plus fort à certains moments.
+4442|L'étoile de Hallowshire fait le tour de toutes les îles alentour toutes les douze heures. Elle pulse le plus fort à midi, et rétrécit en s'assombrissant la nuit. ##Les gens d'ici dorment plus souvent, et moins longtemps, que dans un endroit au cycle plus long.
+4443|Bien sûr, il y a des endroits si loin d'une étoile neuronique qu'ils sont piégés dans une nuit perpétuelle - et d'autres où un seul jour peut durer des centaines d'heures.
+4444|Que se passe-t-il la nuit, par ici ?
+4445|Eh bien, la nuit, les [[boutiques ferment]] en ville, et la plupart des habitants dorment. ##Vous verrez peut-être qu'en campagne, il y a aussi [[d'autres choses]] qui n'arrivent qu'à certaines heures.
+4446|Ah, la vue d'ici est superbe, n'est-ce pas ? ##Si seulement j'avais une [[longue-vue]], je parie que je pourrais même voir les créatures dans la forêt...
+4447|Il y en a sûrement une à vendre en ville. Mais avec la famine, tout mon argent part dans le pain.
+4448|Ah, la vue d'ici est superbe, n'est-ce pas ? Il ne vous faudrait qu'une [[boussole]] et une [[carte]], et vous vivriez toute une aventure, je parie.
+4449|Savez-vous où je pourrais trouver une boussole ?
+4450|Savez-vous où je pourrais trouver une longue-vue ?
+4451|Je sais qu'il y avait un type [[ici à Hallowshire]] qui était obsédé par les longues-vues. Apparemment, il a rempli sa maison de pièges, l'a fermée à double tour et est parti à l'aventure - pour ne jamais revenir.
+4452|Savez-vous où je pourrais trouver une carte ?
+4453|Justement, oui. ##J'ai entendu dire que l'[[Académie Érudite]] visite les Îles Oniriques, et qu'ils ont plusieurs cartographes. Je guetterais l'une de leurs [[tentes rouges]] pendant vos voyages.
+4454|J'ai entendu dire qu'il n'y en a plus à Hallow. Trop d'aventuriers et de marchands de passage, je suppose.##Si vous avez besoin d'une [[boussole]], vous aurez plus de chance dans un endroit rural comme le [[village de Pwyll]]...
+4455|C'était un endroit si tranquille, avant. Depuis que l'Union Apostatique a renforcé sa présence ici, des gardes patrouillent dans les rues jour et nuit.
+4456|Les navires marchands s'arrêtent de moins en moins à Hallow depuis la famine. On a moins de marchandises à vendre et le grain coûte plus cher de jour en jour.
+4457|Bienvenue au [[Breuvage Bouillonnant]] ! Nous vendons un large éventail d'objets utiles ; des potions de soin aux ingrédients d'alchimie. ## Il y a aussi un [[poste d'alchimie]] dans le coin ; si vous avez des aptitudes alchimiques, il est gratuit, et je peux vous aider dans le processus.
+4458|Que pouvez-vous me dire sur l'alchimie ?
+4459|L'alchimie est l'art de transmuter deux ingrédients de base en quelque chose d'entièrement nouveau. Il vous suffit d'un [[poste d'alchimie]] pour commencer.
+4460|Si c'est la première fois que vous combinez de nouveaux ingrédients, vous n'aurez aucune idée du résultat. Le mieux est d'expérimenter pour découvrir de nouvelles combinaisons.
+4461|Certaines combinaisons sont vouées à l'échec et produiront une sorte d'esprit alchimique - mais ceux-ci peuvent quand même servir dans d'autres expériences.
+4462|La campagne grouille de gobelins et de créatures peu recommandables - seul un fou s'y aventure sans une lame affûtée. Ici, à [[La Lame Honnête]], nous en avons beaucoup à vendre, et vous pouvez utiliser notre [[établi]] pour modifier votre équipement.
+4463|Utilisez l'[[établi]] dans le coin pour améliorer vos armes et votre équipement. ##Il vous faudra du [[minerai de métal]] pour améliorer l'équipement de combat, et du [[fil]] pour améliorer les vêtements.
+4464|Il y a plein de mines dans la campagne. Depuis que la famine a frappé, beaucoup ont été abandonnées. Vous pourriez y trouver des restes de minerai.
+4465|Ah, bienvenue aux [[Vêtements Glorieux]] ! Je vois que vous êtes un client au goût exemplaire ; j'ai une sélection de belles tenues parmi lesquelles choisir. ##Si cela vous intéresse, je peux aussi vous expliquer les détails de la [[couture]].
+4466|Comment améliorer mes vêtements ?
+4467|D'abord, il vous faudra trouver un [[établi]]. Il y en a un dans l'armurerie toute proche - [[La Lame Honnête]]. ##On peut s'en servir pour modifier à la fois l'équipement en métal et les vêtements.
+4468|La plupart de nos articles sont faits avec le [[fil]] de la [[limace de soie]] originaire de cette région. C'est une créature des plus merveilleuses ; elle produit une soie d'une solidité et d'une durabilité inégalées.
+4469|Il y a une image de limace de soie sur le mur juste à côté de vous. S'il vous arrive d'en voir une dans la campagne, essayez de récolter sa soie. ##C'est une opération assez salissante, cela dit. Prévoyez des chiffons pour l'excès de mucus...
+4470|<<L'adepte vous regarde, la lassitude dans les yeux.>>##Alors quelqu'un m'a enfin trouvé. Ce n'était qu'une question de temps, je suppose. Je me cachais juste sous le nez de l'Union.
+4471|Je vous en supplie - ne le dites pas aux gardes. Ce n'est pas seulement moi qu'ils jetteront au cachot. Le drapier sera ruiné, et... il a été si gentil. ##J'ai quelques affaires par ici. Servez-vous de ce que vous trouverez.
+4472|Ah, bienvenue à l'[[Emporium des Curiosités]]. Nous avons des sorts et de l'équipement pour l'aventurier en herbe, et vous êtes libre de parcourir les livres qui traînent par ici.
+4473|Parlez-moi de votre boutique.
+4474|Après avoir obtenu mon diplôme à l'université de Byonne, j'ai longtemps voyagé à travers les royaumes célestes. Une bonne partie de ce que je vends vient de mes voyages, et les sorts chiffrés ont été écrits de ma propre main.
+4475|Je paie aussi de bons deniers aux marchands pour importer les derniers traités et écrits de Riova - et j'invite les habitants à parcourir ma sélection. Une sorte d'humble bibliothèque, je suppose.
+4476|<<La femme vous toise de haut en bas.>> ##Vous avez l'air de quelqu'un qui sait se débrouiller. Un petit conseil, si vous voulez bien l'entendre...
+4477|Pendant que la campagne meurt de faim, les marchands d'ici sont aussi riches que jamais. Ils ne vous laisseront pas fouiner chez eux en journée, mais la nuit... eh bien, c'est une autre histoire.

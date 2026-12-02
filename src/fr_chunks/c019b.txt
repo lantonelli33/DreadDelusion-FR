@@ -1,0 +1,71 @@
+3992|Je suis désolé, Duchesse. Ce ne sont pas de bonnes nouvelles.
+3993|<<Elle devient soudain d'une immobilité de mort.>> Elle n'était... pas là ?
+3994|J'ai sa main. Rien de plus.
+3995|<<Vous présentez la main à la Duchesse. Un sourire radieux illumine son visage.>>
+3996|Ah, mon Ellyn, tu m'es enfin rendue ! ##<<La Duchesse presse tendrement la main contre son visage. La main d'Ellyn semble répondre, se détendant et caressant la joue de sa mère.>>
+3997|Euh, vous vous y ((attendiez)) ?
+3998|Pardon, mortel, ai-je oublié de le mentionner ? Tout ce qui reste de ma fille, c'est sa main.
+3999|Où est le reste de votre fille ?
+4000|Le reste d'elle a été perdu il y a bien des siècles. Où ? Je ne saurais le dire - mais ce n'est pas un sort rare pour mes semblables.
+4001|Il est très difficile de vraiment ((tuer)) un Infini. Mais cela ne veut pas dire que nos corps ne peuvent pas être brisés. Tranchés. ((Séparés.)) Beaucoup des miens ne reposent pas en paix, mais en pièces - éparpillés à travers le royaume comme des feuilles mortes.
+4002|J'ai perdu Ellyn à ce sort abominable il y a quelque trois cents ans. <<Elle touche doucement la main.>> ##J'ai accepté depuis longtemps que je ne reverrai jamais son visage.
+4003|Mais elle n'est pas ((morte.)) Elle est consciente, et elle ((reconnaît)) le toucher de sa mère. Alors que puis-je faire de plus, sinon être là pour elle ?
+4004|C'est... touchant.
+4005|C'est... horrible.
+4006|<<Elle soupire.>> Ce n'est évidemment pas un sort que j'aurais choisi pour ma fille. Je me demande souvent s'il ne serait pas plus doux pour elle d'être... ((vraiment)) en paix.
+4007|Je suppose que c'est pour ça que j'ai suivi Vela si longtemps. Pour le meilleur ou pour le pire, elle promettait le ((changement)).
+4008|Avec Vela, vous pourriez offrir aux Infinis une vraie mort.
+4009|<<Elle caresse la main de sa fille.>> Vous avez peut-être raison. Peut-être que mes semblables se sont attardés trop longtemps dans la misère.
+4010|<<Elle ferme les yeux.>> Ce n'est pas une vie. Nous ne sommes que des fantômes accrochés à des rêves qui s'estompent. Je ne veux pas cela pour ma fille.
+4011|Avec Vela, vous pourriez rendre les Infinis véritablement immortels.
+4012|<<Elle caresse la main de sa fille.>> Vous avez peut-être raison. Je devrais me battre pour une vie ((meilleure)) pour ma fille, pour qu'elle sente de nouveau le vent sur son visage...
+4013|Vela joue avec des pouvoirs qu'elle ne maîtrise pas ; nous devons apprendre à accepter notre sort.
+4014|<<Elle caresse la main de sa fille.>> Vous avez peut-être raison. Cette malédiction est notre fardeau. Risquer une catastrophe totale pour un espoir insensé ? Ce ne serait pas juste.
+4015|<<Elle se tait un instant.>> Merci, mortel, de m'avoir rendu ma fille. J'espère que toute cette épreuve n'a pas été trop... pénible.
+4016|Non, pas du tout.
+4017|Cette tour était plutôt haute. Il y avait ((beaucoup)) de rampes.
+4018|<<Elle sourit.>> Vous êtes trop modeste, mortel. Ne croyez pas que je n'ai pas remarqué ce doigt qui vous manque.
+4019|Eh bien, j'ai ((bien)) perdu un doigt.
+4020|<<Elle sourit.>> Je l'ai remarqué, mortel.
+4021|Mais rien qu'un peu de chiffre ne puisse réparer. Tenez, tendez la main...
+4022|<<La Duchesse prononce quelques consonnes rudes, et sa voix semble aspirer la chaleur de l'air. Un instant, votre main semble brûler d'une chaleur insupportable.>>
+4023|<<Mais quand vous la regardez, votre doigt manquant a été remplacé par un doigt spectral. Il luit et chatoie de couleurs surnaturelles, mais il est ferme au toucher.>>
+4024|Et voilà, mortel. Vous trouverez peut-être même que c'est une ((amélioration)). Peu de gens égalent mon talent pour les fac-similés chiffrés.
+4025|Et maintenant, je vais honorer ma part du marché. ##Quand j'ai fouillé votre esprit, j'ai vu que vous avez pris la [[Lumière Aveuglante]], c'est bien ça ? Je vais m'y rendre, pour que nous préparions la suite.
+4026|Adieu pour l'instant, mortel.
+4027|Ah, comme c'est bon d'être de nouveau dans les royaumes célestes ! On s'ennuie affreusement à passer l'éternité dans de vieux tombeaux poussiéreux.
+4028|Je viens presque de finir de transférer ma collection de grimoires essentiels. Pas un mauvais endroit pour eux, hein ?
+4029|Je dois avouer que c'est excitant de voir tous ces mortels s'affairer. Il y a une ((urgence)) dans la vie mortelle que mes semblables ont perdue. Je réalise maintenant que, depuis que j'ai renoncé à cette vie... elle m'a manqué.
+4030|Allez-y, mortel.
+4031|<<Elle hoche la tête.>> Je crois comprendre que vous cherchez toujours mes anciens camarades ?
+4032|Eh bien, vous devriez commencer par [[Jack Basalt.]] Vous trouverez sans doute cette vieille limace des cieux dans la taverne la plus proche - c'est-à-dire, si je comprends bien, la [[Caboche Branlante]] à [[Hallow.]]
+4033|Bon, si vous cherchez Vela, il vous faudra retrouver Orlaith - ou, comme l'appellent la plupart des gens, [[l'Emberienne.]] Si quelqu'un sait où est Vela, c'est bien elle. ##Aux dernières nouvelles, elle cherchait des ruines emberiennes à [[Hallowshire]].
+4034|Si vous voulez remettre cet endroit en état de marche, le mieux est de trouver [[Caxton Frost]], l'un des meilleurs ingénieurs que j'aie jamais connus. J'imagine qu'il est retourné au [[Royaume Mécanique.]]
+4035|Il y en a beaucoup. Que voulez-vous savoir ?
+4036|Reparlez-moi de la Grande Dévoration.
+4037|Eh bien, j'ai passé l'essentiel de ma pitoyable existence à essayer d'échapper à mes devoirs de duchesse. Essayez d'imaginer, si vous le pouvez, ((six cents ans)) d'étiquette et de cérémonies ennuyeuses. Il y a de quoi rendre fou n'importe qui...
+4038|Alors j'ai quitté mon siège, mon royaume ; mes devoirs. J'ai erré à travers les royaumes célestes, dérivant dans des lieux qui dépassaient mon imagination, jusqu'à tomber en compagnie d'une jeune mortelle ambitieuse nommée ((Vela.))
+4039|<<Un mince sourire se dessine sur ses lèvres.>> ## Vous savez, quand je les ai rejoints - je pensais que ce serait un amusement futile de regarder une bande aussi incongrue de mortels se faire tuer...
+4040|Mais oh, ce fut bien plus que ça. Être en compagnie des Étoiles Noires, c'était être dans le flot d'un ((changement)) constant. Je ne pourrissais plus dans un tombeau par respect de la tradition - chaque jour, nous faisions des vagues à travers le monde.
+4041|<<Elle soupire.>> Et je me suis même laissé emporter par sa rhétorique. Croire qu'il pourrait y avoir... de l'((espoir)), pour moi et les miens...
+4042|Mais comme toutes les entreprises mortelles, cela ne pouvait pas durer. La flamme de Vela a commencé à vaciller ; son optimisme a laissé place à la peur et au désespoir. Finalement, Orlaith a mené la mutinerie qui a déchiré les Étoiles Noires...
+4043|Beaucoup d'entre nous se sont dispersés, après ça. Personnellement, je n'avais aucune envie de traîner autour de la carcasse d'une chose autrefois grandiose, alors je suis rentrée chez moi - vers un tas d'os plus familier.
+4044|Qu'est-ce qui a poussé tant d'Étoiles Noires à partir ?
+4045|Eh bien, tout a commencé avec ce [[contrat de Tueur de Dieux.]] C'était au sommet de la notoriété des Étoiles Noires, quand tous les royaumes célestes semblaient murmurer nos noms à voix basse. Un noble de Riova nous a contactés : il voulait que nous assassinions un [[dieu]] majeur...
+4046|Vela était enthousiaste. Un tel exploit cimenterait notre réputation - mais tout le monde n'était pas content.##La [[Wikkane]] - une Étoile Noire chevronnée, et une ((très)) proche amie de Vela - y voyait une trahison envers les siens.
+4047|Vela soutenait que, pour être une Étoile Noire, il fallait laisser derrière soi ses anciennes allégeances. Le [[nouveau monde]] que nous taillions n'avait pas de place pour ces vieilles idéologies amères. Mais pour la Wikkane, tuer ce dieu ? C'était trop. Trop loin. C'était franchir une ((limite.))
+4048|Alors le moment venu - quand nous avions acculé cette divinité, et que Vela s'apprêtait à porter le coup fatal - la Wikkane s'est dressée sur son chemin.##Dans sa colère, Vela l'a jetée à bas. J'ai vu la Wikkane tomber du navire, sous les nuages...
+4049|Et quelque chose a changé, à cet instant. Vela a été rongée par une culpabilité terrible. Elle a commencé à accepter des contrats plus dangereux, plus ((douteux)). Et c'est là que ses rêves sont devenus plus radicaux, et qu'elle a jeté son dévolu sur cet artefact emberien...
+4050|Cette fois, c'est Orlaith - ou plutôt l'Emberienne - qui s'en est offusquée. Elle a mené beaucoup d'entre nous à se mutiner contre Vela. ##Si vous voulez en savoir plus, demandez-((lui)).
+4051|Y avait-il autre chose, mortel ?
+4052|Comment va votre fille ?
+4053|<<Elle sourit.>> Très bien, merci. L'air est plus pur ici ; elle apprécie la brise sur sa peau...
+4054|Adieu, mortel.
+4055|<<Elle caresse la main d'Ellyn.>> Cela dit, si le plan de Vela aboutit... je n'ai toujours pas décidé de quel côté je me rangerai.
+4056|Vous m'avez donné matière à réflexion, mortel... ##Mais pour l'instant, vous devriez prendre congé. Je vous retrouverai à la [[Lumière Aveuglante.]]
+4057|<<L'Infini se tapit dans le coin, surveillant les autres clients.>>
+4058|Dégage, respirant. Ce que je vends t'intéresse pas.
+4059|Je cherche à entrer au Donjon des Cadavres. On m'a dit de vous parler.
+4060|<<Il étouffe un rire.>> Un ((mortel)) qui demande à entrer au [[Donjon des Cadavres]], de son plein gré ? Eh bien, j'aurai tout vu.
+4061|T'as entendu les ((rumeurs)), respirant ? Sur ce qui se passe là-dedans ? Sur ce qui arrive aux... gens comme ((toi)) ?
+4062|Bien sûr.

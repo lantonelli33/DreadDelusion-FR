@@ -1,0 +1,101 @@
+3771|Il n'y avait aucun indice sur qui j'étais, ni depuis combien de temps j'étais là ; à part une plaque de métal où était écrit « Orlaith ». Alors c'est comme ça qu'ils m'ont appelée.
+3772|Je me suis réveillée la tête pleine de savoir : parler le vieil emberien, ((me battre)), utiliser des machines anciennes et inutiles... ##Mais je n'avais aucun ((souvenir)) à moi. Juste des rêves fanés de cités étincelantes.
+3773|Le père de Vela était furieux contre elle, bien sûr - de s'être faufilée seule dans des ruines. Il l'a jetée au cachot avec moi. <<Elle sourit.>> Pas que Vela s'en soucie. Elle était tellement excitée. Sa propre amie ((emberienne)), rien qu'à elle...
+3774|Vous disiez que Vela était comme une sœur pour vous.
+3775|Après m'avoir trouvée, Vela a fini par convaincre son père de... m'((adopter)). Bien sûr, il me faisait loger avec les domestiques - mais c'était mieux que d'être refilée à l'Académie Érudite comme une ((curiosité)).
+3776|Et il m'a donné une éducation, comme à sa fille. Quand on n'étudiait pas, on jouait partout dans le manoir. Il était ((immense)) - mais à l'époque, je croyais que ((tout le monde)) dans les royaumes célestes vivait comme des rois.
+3777|Le père de Vela était amiral dans la marine de l'Union Apostatique, voyez-vous. Et quand nous avons été prêtes, il a préparé Vela au commandement. Nous avons servi sur le même navire de la marine, sous le capitaine Basalt - même si ((mon)) hamac se balançait avec ceux des matelots. ##<<Elle soupire.>> C'est là que j'ai vu les royaumes célestes tels qu'ils étaient vraiment.
+3778|Et puis... il y a eu le ((massacre de Dyshaan)). Ce jour-là... Isabet est morte.
+3779|Quelque chose s'est brisé en Vela, ce jour-là. Elle ne pouvait plus faire confiance à l'Union - ni à son père. Alors elle a décidé de ((partir)). On s'est cachées à bord, en déserteuses - mais au dernier moment, le capitaine Basalt en personne nous a surprises.
+3780|J'ai cru qu'on était fichues - qu'on allait pourrir dans un cachot. ##Mais Basalt ? Je crois qu'il était aussi bouleversé que nous. Il a pris la barre sans un mot, et on est tous partis ensemble. Je suppose que les Étoiles Noires sont nées ce jour-là.
+3781|Parlez-moi de votre temps comme mercenaire de l'Étoile Noire.
+3782|Vous savez, il y a quelques années - si vous nous aviez surpris dans une taverne, le ventre plein de grog, on vous aurait chanté des chansons qui vous auraient fait rire. Et pleurer. Et régurgiter votre dîner.
+3783|Mais... je n'ai plus le cœur à les chanter maintenant.
+3784|J'ai navigué avec Vela pendant des années. Moi, Vela et Basalt - au début, il n'y avait que ((nous)), mais à la fin je n'arrivais plus à compter combien nous étions.
+3785|Vela a toujours su s'y prendre avec les gens, vous voyez ? Elle avait ce reflet dans les yeux. Elle vous adressait ce mince sourire et vous regardait droit dans les yeux. Comme si elle vous ((connaissait)) vraiment. Et elle vous disait exactement - ((exactement)) ce que vous aviez besoin d'entendre.
+3786|<<Elle sourit pour elle-même.>> Elle avait convaincu toute la compagnie qu'on allait changer les royaumes célestes. Faire une ((différence)) - ou au moins, devenir riches à crever en essayant.
+3787|Mais parfois je me demande si elle y croyait elle-même. La plupart ne le voyaient pas, mais moi je sentais qu'elle souffrait. Quand on a entendu parler du Berceau, elle s'y est accrochée comme... comme si ça pouvait réparer ce qui était ((brisé)) en elle.
+3788|J'espère seulement avoir bien fait en essayant de l'arrêter. Parce que les dieux savent que je... je pense encore aux gens qu'on a perdus dans cette mutinerie.
+3789|D'accord, c'est tout ce que je voulais savoir.
+3790|D'accord.
+3791|C'est une sacrée armure que vous avez là.
+3792|Hah, ce vieux truc ? ##<<Elle lève un bras. Tandis que les plaques s'entrechoquent et glissent, vous remarquez des mécanismes complexes qui bougent en dessous.>>
+3793|Ouais, on n'en fait plus des comme ça. Les Emberiens gravaient leur métal de chiffre, trop fin pour être vu à l'œil nu ; mais ça le rend plus solide qu'il n'a le droit de l'être.
+3794|Au début, on pillait des ruines emberiennes - souvent juste Vela et moi. Beaucoup avaient déjà été vidées par des pillards, du moins c'est ce qu'on aurait ((cru)), mais... je ((savais)), d'une manière ou d'une autre, qu'il restait des choses cachées. Un levier là, un interrupteur ici, quelques pressions sur un clavier...
+3795|Les gens se demandaient souvent comment on avait fait de si gros butins. Ils disaient qu'on avait de la chance, ou qu'on utilisait des charmes wikkans interdits, ou je ne sais quoi. ##<<Elle hausse les épaules.>> Faut croire qu'être née dans un tube a ((quelques)) avantages.
+3796|En fait, laissez tomber.
+3797|Pas de problème.
+3798|<<L'Infini nettoie une poignée de dents avec un chiffon sale.>> ##((Comment ch'va)), rechpirant ?
+3799|Euh, pardon ?
+3800|Que faites-vous avec ces dents ?
+3801|<<L'homme ramasse les dents une à une et les enfonce dans ses gencives avec un bruit de succion.>> ##Ah, désolé, respirant - j'nettoyais mes dents.
+3802|<<Il vous sourit. Malgré ses efforts, ses dents n'ont pas l'air très propres.>>
+3803|C'est pas souvent qu'on voit un d'vos semblables fouiner au [[Donjon des Cadavres.]] Qu'est-ce que j'peux faire pour vous ?
+3804|Mais c'est la forteresse des [[Cadavres]], respirant ! ##Voyez-vous, il y a des années - quand les [[Croisades Cadavériques]] battaient leur plein - on se servait de cette forteresse pour lancer nos assauts contre les vivants.
+3805|Nos chevaliers ramenaient des chariots de mortels - grouillant et se tortillant ensemble dans leurs propres immondices. À l'époque, on faisait des banquets de chair tous les soirs - nos coupes débordant de sang chaud !
+3806|<<Il vous sourit, apparemment inconscient que cela puisse vous mettre mal à l'aise.>>
+3807|Mais... vous ne mangez ((plus)) de mortels... n'est-ce pas ?
+3808|Oh, ((évidemment)) que non, respirant. Par décret de la Reine, on ne mange que la viande décérébrée des [[Fermes à chair]] de Penitent Thaw.
+3809|Bon - si vous entendez un Infini se vanter d'avoir mangé du ((truc qui pense)) - il l'a pas eu de ((nous)), vous entendez ? Non m'sieur - on n'a rien à voir avec ces magouilles du marché noir...
+3810|D'où vient cette viande du marché noir ?
+3811|Le truc qui pense ? Bon, pas que ((moi)) j'en sache quoi que ce soit, respirant - mais si je devais ((deviner au pif)) - j'dirais qu'on peut trouver de la chair vivante dans toutes sortes d'endroits, de nos jours.
+3812|Un Infini ((malin)) passerait des marchés avec toutes sortes de mortels peu scrupuleux. Il échangerait des cadavres avec des contrebandiers et des voyous - ou avec des croque-morts qui ont un... ((surplus)) de clients.
+3813|Bien sûr, vu que la Reine a interdit tout commerce de chair - Fermes à chair mises à part - j'en saurais rien du tout. ((Naturellement.))
+3814|Pas de problème, respirant.
+3815|Pouvez-vous abaisser le pont-levis pour moi ?
+3816|Le pont-levis est déjà baissé, respirant.
+3817|<<Il remue, soudain nerveux.>> Ah, et pourquoi donc vous voudriez aller ((là-dedans)), respirant ? Y a rien pour les mortels derrière ce pont-levis, j'vous assure !
+3818|@@Vous croyez que, parce que je suis mortel, je ne peux pas partager vos... centres d'intérêt ?
+3819|%% <<L'Infini vous toise de haut en bas.>> Hmph, ça alors. Un mortel aux goûts... ((déviants)). J'aurai tout vu...
+3820|Très bien - on n'a aucune raison de refuser votre argent. J'vais leur dire d'abaisser le pont.
+3821|&& Désolé, respirant, j'peux vraiment pas laisser entrer des mortels comme vous dans le Donjon. Ça irait contre toutes sortes de traditions.
+3822|D'accord, je vous crois sur parole.
+3823|C'est malin, respirant.
+3824|Je vous laisse à vos... affaires.
+3825|<<La brute infinie vous regarde en clignant des yeux.>> ##Halte-là. J'ai pas le droit de laisser descendre qui que ce soit au [[traitement de la viande.]] Et j'ai pas le droit de dire à qui que ce soit que ça s'appelle le [[traitement de la viande]].
+3826|Euh... vous faites vraiment du bon travail.
+3827|<<L'Infini sourit, sans vergogne.>>
+3828|J'aimerais passer cette porte, s'il vous plaît.
+3829|<<La brute secoue la tête.>> Nan-nan. Seule la [[viande]] a le droit de descendre.
+3830|@@Mais c'est ((moi)), la viande. Regardez-moi ! Bien charnu...
+3831|%% J'ai jamais vu de la viande aussi ((sympathique)). Mais bon, d'accord, vous pouvez descendre.
+3832|&& <<La brute plisse les yeux.>> Si t'es de la ((viande)), pourquoi tu parles et tu souris ? Nan-nan, ça me paraît pas normal.
+3833|Je descends, que ça vous plaise ou non.
+3834|<<La brute dégaine son épée.>>
+3835|Je vous laisse à votre travail.
+3836|Vous pouvez descendre, alors.
+3837|<<L'Infini balaie le sol avec son râteau, même s'il semble seulement déplacer la terre.>>
+3838|<<À votre approche, il sursaute.>> Ah, respirant, je vous avais pas vu. C'est pas souvent que je vois des gens comme vous par ici.
+3839|Qui je suis ? Eh bien, c'est une bonne question. Je me la pose moi-même, ces derniers temps. J'ai l'impression d'avoir oublié mon nom il y a quelques décennies...
+3840|C'était Yhem ? Ou Gluppus, peut-être ? Ah, tout se mélange...
+3841|Bref, je suis le jardinier de la [[Duchesse]]. Du moins, je ((crois)) l'être. Ça fait bien un siècle que j'ai pas vu la petite, et je commence à me demander si j'ai pas tout inventé...
+3842|Il y a longtemps, avant qu'on se fasse appeler les Infinis, ces îles s'appelaient [[Verdant.]] Nos maisons étaient faites d'un bois magnifique - pas ces énormes tombeaux de pierre qu'on voit aujourd'hui.
+3843|Cette partie de l'île est le seul endroit où on peut encore voir un reste de ce qu'étaient les choses. Tout le reste a pourri.
+3844|C'est aussi là que vit la [[Duchesse]], mais elle ne quitte jamais son manoir.
+3845|Puis-je rendre visite à la Duchesse ?
+3846|Vous pouvez toujours ((essayer.)) Son [[manoir familial]] est là-bas, mais ce n'est plus guère qu'une ruine maintenant - et elle a caché l'entrée avec un sort. Il faudra trouver comment traverser, d'une manière ou d'une autre...
+3847|Elle a aussi enchanté tout un tas de [[squelettes]] pour patrouiller les lieux, alors faites attention. Ils ne peuvent pas vraiment ((penser)) - ce n'est qu'un sort qui les tient ensemble - alors ils n'hésiteront pas à vous frapper.
+3848|Merci. Je vais y aller.
+3849|<<Suspendue dans la pénombre, la femme infinie est absorbée par un rituel. Elle siffle des mots violents et inconnus tandis que ses mains tracent dans l'air des étincelles de lumière, illuminant les livres et la poussière autour d'elle.>>
+3850|Euh, bonjour ?
+3851|((S'incliner poliment.))
+3852|((Prendre congé.))
+3853|<<La femme semble ignorer votre présence, son visage indéchiffrable derrière son masque. Elle continue de marmonner des formules ésotériques en sculptant des glyphes de lumière.>>
+3854|Que faites-vous ?
+3855|Vous êtes, euh... manifestement occupée, mais...
+3856|<<Elle hurle, sa voix bouillonnant d'une vague d'énergie magique qui fait tomber les livres par terre avec fracas.>>
+3857|Savez-vous à quel point il est ((difficile)) de tisser une syntaxe chiffrée parallèle pendant qu'un ((idiot)) vous parle à l'oreille ?
+3858|<<Elle grogne de frustration.>> ##Je suis désolée. Je suis en pleine... [[crise familiale]], et vous m'avez surprise en train de conjuguer une paire de superlatifs. Parfois, je ((déteste)) la sémiotique du chiffre.
+3859|Enfin, je suppose que si vous avez contourné mes mesures de sécurité, vous devez être venu pour une ((raison.)) <<Elle vous étudie un instant.>> ##Vous n'êtes pas un assassin des Cadavres, n'est-ce pas ? Envoyé par cet infernal Rhydder pour essayer de me couper la tête, ou quelque chose du genre ?
+3860|Non, je ne suis pas un assassin.
+3861|<<Elle vous étudie un instant.>> Eh bien, c'est exactement ce que dirait un assassin. Je dois en être ((sûre...))
+3862|<Mentir> Oui, je suis un assassin.
+3863|<<Elle vous étudie un instant.>> Un Cadavre ((mortel)) ? J'ai vu des choses plus étranges... ##Mais je dois en être sûre.
+3864|Euh... c'est quoi, un Cadavre ?
+3865|<<Elle vous étudie un instant.>> Eh bien, votre ignorance ((semble)) convaincante... ##Mais je dois en être sûre.
+3866|Je vais juste fouiller un peu dans votre esprit. Vous ressentirez peut-être quelques... ((picotements)) dans le cerveau, mais ne vous inquiétez pas - cela entraîne rarement des dégâts ((permanents)).
+3867|Attendez, n'osez pas--
+3868|Vous avez dit ((perma))--
+3869|<<Une douleur vous transperce le crâne, suivie d'une foule de sensations désagréables. Vos sens s'emmêlent ; vous entendez des odeurs, goûtez des images, respirez des sons. Tout se déforme, et vous avez la nausée.>>
+3870|<<Puis vous vous retrouvez sous la lumière crue de votre étoile natale. Votre main serre une branche ensanglantée. Un enfant se recroqueville devant vous, pleurant dans la boue.>>
+3871|<<Oui, vous vous en souvenez - c'était le premier vrai combat que vous ayez gagné, à six ans à peine...>>

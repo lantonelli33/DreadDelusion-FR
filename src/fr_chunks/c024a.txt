@@ -1,0 +1,224 @@
+4919|Maintenant fichez le camp - profitez de votre nouvel ((achat)). Je resterai même entretenir le terrain, tant que vous tenez compte de mon avertissement.
+4920|<<Le vieil homme est assis à tailler un morceau de bois.>> Hmpf. Je vois que notre ((propriétaire)) est de retour, hein ?
+4921|<<Le vieil homme est assis à tailler un morceau de bois.>> ##Salutations.
+4922|<<Il vous fixe, le visage déformé par la rage.>> ((Vous !)) Vous l'avez libérée, hein ? Vous avez brisé le sceau que mon père avait posé pour piéger ce ((monstre !))
+4923|Toute ma vie, je l'ai gardée ici, pour protéger les royaumes célestes de cet immonde parasite. Vous avez une idée du mal que vous avez déchaîné ?
+4924|Eh ben, je resterai pas ici un instant de plus. C'est plus sûr, grâce à vous. La prochaine fois que vous viendrez, je serai parti. On se reverra ((pas)).
+4925|<<Il vous fixe un instant.>> ##Vous l'avez tuée, hein ?
+4926|Je l'ai gardée toute ma vie. C'était peut-être un monstre, mais j'avais prêté serment - de l'emprisonner, mais jamais de la tuer. C'est la voie d'un kresnik.
+4927|<<Il soupire.>> Mais croyez pas que j'y ai jamais pensé. C'est peut-être pour le mieux. Maintenant, on est ((tous)) libérés de ce parasite, j'suppose.
+4928|Il y a un monstre dans la cave !
+4929|À propos du vierme dans la cave...
+4930|<<Il inspire profondément.>> Ouais. Ça sert plus à rien de le cacher.
+4931|Ezra Thornwood possède ce manoir depuis deux cents ans. Elle, et elle seule. C'est un ((vierme)).
+4932|Ça veut dire qu'elle a un parasite en elle, depuis tout ce temps. Il en a fait un ((monstre)) qui se nourrit des rêves des gens pendant leur sommeil.
+4933|Et moi ? Je suis un kresnik, comme mon père avant moi. Je l'ai gardée prisonnière ici, pour le bien de tous.
+4934|Du moins, c'est ce que je faisais - avant que vous l'envoyiez reposer en paix.
+4935|C'est quoi, un... ((kresnik ?))
+4936|On est une ancienne tribu de chasseurs de viermes. Nos origines remontent à Slev, mais beaucoup d'entre nous parcourent les royaumes célestes pour traquer leur proie.
+4937|La plupart s'entraînent toute leur vie pour ce seul combat ; vaincre un vierme, pour pouvoir l'emprisonner et le garder.
+4938|Pourquoi ne pas simplement la tuer ?
+4939|Nous autres kresniks, on jure de pas tuer les viermes qu'on traque. Ce sont quand même des êtres pensants, au bout du compte.
+4940|Alors on offre notre propre chair pour les garder en vie. Quand un vierme se nourrit, on entrevoit son esprit, son savoir. Certains kresniks deviennent même... ((proches)) de leur vierme.
+4941|<<Il hausse les épaules.>> C'est la tradition. Je m'attends pas à ce que vous compreniez.
+4942|Et si je la libérais ?
+4943|<<Il vous lance un regard noir.>> Ce serait une mauvaise idée. Une ((très)) mauvaise idée.
+4944|Un vierme, surtout un vieux comme Ezra, c'est une créature dangereuse. Vous voulez pas lâcher ça sur le monde.
+4945|Alors quoi, je vis avec un monstre, maintenant ?
+4946|Hmpf, j'ai essayé de vous prévenir, non ?
+4947|D'accord, je comprends.
+4948|N'en parlez à personne, vous entendez ?
+4949|Je voulais vous parler de certaines choses... ((étranges)) dans ce manoir.
+4950|<<Il se renfrogne>>. Je vous avais dit de vous méfier, non ?
+4951|Je fais des rêves étranges ; mon sommeil est agité.
+4952|<<Un instant, il se fige, le regard perdu au-delà de vous, pris dans une prise de conscience.>> ##... Des rêves, hein ?
+4953|Et je suis qui, moi, un devin wikkan ? Je me fiche de vos rêves.
+4954|J'ai trouvé des notes sur le domaine. Elles parlent de choses sombres.
+4955|Ouais, sûrement celles de mon père. Il était obsédé par l'occulte ; il voulait protéger les gens des choses maléfiques de la nuit.
+4956|Faites-y pas attention. J'aurais dû les brûler, il y a longtemps.
+4957|Il y a une statue dans la cave.
+4958|Je vous avais pas dit de pas y aller ? Ezra Thornwood collectionnait des choses sombres. Des choses ((maléfiques)). Laissez ça tranquille, pour l'amour des dieux.
+4959|<<Il grimace, sans rien dire.>>
+4960|Je veux améliorer le manoir.
+4961|Hmpf. À votre place, je laisserais tout comme ça... ##Mais j'avoue, le voir tout beau, comme avant ? Ce serait peut-être quelque chose.
+4962|L'Union a installé un [[Poste de propriété]] tout près. Il vous permettra de commander des améliorations pour le manoir, moyennant finance.
+4963|Seulement... laissez pas les ouvriers approcher de la cave, vous entendez ? Y a des endroits qu'il faut pas toucher.
+4964|Je suis le [[gardien]] de ce domaine. J'entretiens le terrain pour la famille Thornwood, seulement... j'suppose que je l'entretiens pour vous aussi, maintenant.
+4965|<<Le bureau du greffier est enseveli sous les encriers et les parchemins. Ses bras s'agitent frénétiquement ; il attrape des papiers et griffonne avec sa plume. De temps en temps, il marmonne un juron, jette un document par terre et le piétine.>>
+4966|<<Il vous remarque.>> Non, non non non ! Jamais ! Absolument pas !
+4967|Si. Absolument, indubitablement, catégoriquement ((si.))
+4968|Non, vous dis-je ! Les étoiles neuroniques s'éteindront toutes en poussière avant que je fasse quoi que ce soit de ce genre.
+4969|Si. Mille fois si, vous entendez ?
+4970|Malédiction sur votre maison ! Qu'il lui pousse des jambes et qu'elle s'enfuie. Disparaissez !
+4971|Attendez - de quoi on parle ?
+4972|Je connais votre genre. Vous avez un certain air. Un air qui dit que vous êtes un ((cauchemar juridique)).
+4973|Peut-être que votre maison a dérivé dans une autre principauté ? Votre nom contient des lettres qui n'existent pas ? Ou votre sosie revendique la propriété de votre bétail ? Quoi que ce soit, je ((m'en fiche)).
+4974|Alors à moins que vous ne veniez acheter ce vieux manoir délabré pour une somme scandaleuse, je vous prie de ((dégager)).
+4975|Je veux acheter ce manoir.
+4976|<<Les yeux du greffier s'écarquillent et sa plume se brise, éclaboussant d'encre son bureau.>>
+4977|((Hum)). Oui, je crois que j'étais en train de dire que nous avons un ((luxueux)) nouveau manoir à vendre, à un prix tout à fait raisonnable.
+4978|Il est à vous, pour à peine 200 pièces. Une ((affaire)), vraiment.
+4979|Parlez-moi du manoir.
+4980|C'est un beau manoir avec une île entière pour domaine. Une propriété historique ; postérieure à la Déchirure du Monde, environ 200 ans. ##L'île est accessible par un ascenseur en bois à l'extrémité sud de Hallowshire.
+4981|Il a, euh, besoin de quelques... ((petits ajustements.)) Mais avec un peu d'argent, vous pourriez faire tout rénover en un rien de temps. ## Oh, et il y avait un autre détail insignifiant...
+4982|Le terrain a récemment été récupéré par l'Union Apostatique, après qu'on l'a trouvé inoccupé - mais une partie de la populace locale a protesté. Des sornettes comme quoi la propriétaire serait encore... ((vivante)).
+4983|Absurde, bien sûr. N'y prêtez pas attention.
+4984|@@C'est un prix scandaleux. Je vous en donne la moitié.
+4985|%% <<Il déglutit nerveusement.>> Oui, je suppose qu'il a besoin de... quelques réparations. D'accord, alors. Moitié prix. ##<<Il vous arrache la bourse des mains.>>
+4986|&&Tout à fait absurde ! C'est un manoir historique, plus vieux que les champignons de ces îles. Plein tarif, et pas un sou de moins.
+4987|D'accord, je le prends. Voici l'argent.
+4988|<<Il soupire.>> On dirait que vous n'avez pas assez. Revenez quand vous aurez une proposition ((sérieuse)).
+4989|Splendide, splendide ! Laissez-moi juste vous prendre ça... ma foi, cette bourse a du poids, hein ?
+4990|Je vois. Je vous en prie, ne me faites pas perdre mon temps avec des questions oiseuses.
+4991|Je vais m'en aller.
+4992|<<Le greffier est toujours occupé avec sa montagne de paperasse.>> ##Hm, encore vous ? Je vous en prie, faites vite.
+4993|J'ai des questions sur le manoir que j'ai acheté.
+4994|Ah oui, cette vieille -- euh, je veux dire cette merveilleuse demeure. Que vouliez-vous savoir ?
+4995|Parlez-moi du manoir.
+4996|Vous m'avez vendu une propriété appartenant à un monstre ancien !
+4997|<<L'homme vous fixe une seconde, puis éclate de rire.>> ##Ma foi, j'ai entendu des histoires à dormir debout dans ma vie, mais rien de tel.
+4998|J'ai bien peur que l'affaire soit conclue, quelles que soient les sornettes que vous inventez.
+4999|Comment entretenir ma propriété, déjà ?
+5000|Maintenant que vous êtes en possession d'une propriété si... ((estimable)), vous voudrez peut-être envisager certaines rénovations.
+5001|Sur le domaine, vous trouverez un [[Poste de propriété]]. Vous pouvez l'utiliser pour [[améliorer]] et [[décorer]] une propriété.
+5002|Il y a aussi un [[gardien]] qui vit sur le domaine. Nous ne le payons pas ; en fait, nous lui avons demandé de partir à maintes reprises. Peut-être aurez-vous plus de chance.
+5003|Comment améliorer une propriété ?
+5004|Utilisez un [[Poste de propriété]] pour voir les améliorations disponibles. Chaque amélioration a un coût ; en [[pièces]] et en [[ressources]].
+5005|La première étape d'une amélioration est en général de la [[construire]]. Vous voudrez peut-être construire une annexe [[Bibliothèque]], par exemple - mais vous devez payer le coût de construction et attendre qu'elle soit terminée.
+5006|La deuxième étape d'une amélioration est de la [[meubler]]. Cela fournira des meubles, des trophées et - dans certains cas - de l'équipement spécial.
+5007|Toutes les améliorations partageront le même [[style décoratif]] que le reste de la propriété.
+5008|Comment décorer une propriété ?
+5009|Vous pouvez [[décorer]] votre propriété dans différents styles. Ces styles doivent être débloqués en les achetant ; les [[décorations de l'Union Apostatique]], par exemple, s'achètent auprès du [[tailleur]] en ville.
+5010|Un seul [[style décoratif]] peut être appliqué à votre propriété, et il ne s'applique qu'aux parties de la propriété qui ont été [[meublées]]. On ne peut pas décorer s'il n'y a pas de meubles !
+5011|Certains [[objets spéciaux]] peuvent changer, avec les meubles. Essayez différents styles pour voir ce que je veux dire.
+5012|Comment exposer des trophées et des œuvres d'art ?
+5013|Une fois qu'une partie de votre propriété a été [[meublée]], divers [[supports à trophées]] apparaîtront. Interagissez avec eux pour changer le type de trophée exposé.
+5014|Mais les trophées doivent être [[débloqués]] avant de pouvoir être exposés.
+5015|Quant à la manière de les découvrir ? Je ne saurais le dire. ##J'ai connu un type qui avait gagné un concours de boisson, et après ça, sa maison était remplie de tableaux criards de chopes de bière.
+5016|Merci, je crois que j'ai compris.
+5017|Oui, oui. Y avait-il autre chose ?
+5018|<<La créature vous fixe avec une intensité glaçante. Ses mots sifflent entre des dents acérées, mais elle parle lentement - méthodiquement.>>
+5019|Salutations, intrus. Je vous observe depuis un certain temps ; à piétiner mon domaine, profaner ma demeure, ériger vos babioles dérisoires.
+5020|Et je vous ai observé pendant votre sommeil. J'ai savouré votre chair ; bu votre sang ; goûté vos rêves.
+5021|Je pensais que vous fuiriez de terreur, mais vous vous attardez toujours là où vous n'avez pas votre place. Alors je vous le demande, intrus - pourquoi me tourmentez-vous ainsi ?
+5022|((Je)) vous tourmente, ((moi ?)) Il y a un monstre dans ma cave !
+5023|<<La créature pousse un soupir guttural.>> Un monstre, en effet. Cela fait bien des siècles que je ne peux plus soutenir mon propre regard dans un miroir.
+5024|Mais monstre ou pas, ce n'est ((pas)) votre cave.
+5025|Je ne suis pas un intrus, j'ai acheté cette maison en bonne et due forme.
+5026|Oh ? Et quel voleur a négocié cette affaire ?
+5027|Prépare-toi à mourir, parasite.
+5028|Seriez-vous si prompt à massacrer une autre âme vivante, qui respire ? Écoutez un instant, intrus, avant de tirer votre lame.
+5029|Ce domaine est ma prison ; mais c'est aussi ma demeure. J'ai vu ces poutres se dresser il y a quelque deux cents ans et j'y habite depuis.
+5030|Vous avez peut-être acheté un bout de papier pour une somme considérable. Peut-être porte-t-il la signature de quelque noble précieux ? Peu m'importe. Ces terres sont les miennes.
+5031|<<Elle inspire profondément.>> ((Mais.)) Il y a des choses plus précieuses encore qu'une demeure. Comme sa ((liberté)).
+5032|Je suis enchaînée ici, intrus ; captive de mon propre domaine, par une puissante magie chiffrée. Si vous m'aidiez à gagner ma liberté, je reconnaîtrais vos droits sur ce manoir. ##Qu'en dites-vous ?
+5033|Vous m'avez attaqué pendant mon sommeil ! Pourquoi devrais-je vous faire confiance ?
+5034|J'admets que nous sommes peut-être partis du mauvais pied. Mais souvenez-vous, intrus, que c'est vous qui avez jeté la première pierre. Il est naturel d'agir avec précipitation quand on est menacé.
+5035|Admettons que je vous aide ((vraiment)). Me laisserez-vous tranquille ?
+5036|Hélas, il est peu d'endroits où une créature comme moi peut vivre en sécurité. Si vous m'accordez la liberté, je vous laisserais gouverner le manoir, et resterais moi-même dans ces souterrains.
+5037|Mais oh, quelles merveilles la liberté m'apporterait ! Mes voyages m'enrichiraient beaucoup, et je vous accorderais de grands bienfaits après m'être repue de votre chair.
+5038|Attendez - vous boiriez encore mon sang ?
+5039|Vous êtes vraiment un monstre !
+5040|Oh, le baiser d'un vierme n'a rien d'aussi grossier que de simplement ((sucer le sang)). C'est une tendre union de deux âmes.
+5041|Ma langue-ver se lie à votre système nerveux, et pendant un beau moment, nos esprits ne font qu'un. Les rêves que vous avez vus ? Ce sont les miens. Un cadeau, en échange de ma subsistance.
+5042|Avec ma liberté, en échange d'une part de votre [[Santé]] - vous seriez [[revigoré]] en vous réveillant ici. Vos sens aiguisés ; vos réflexes affûtés.
+5043|Très bien, je vais vous aider.
+5044|Excellent. Voici ce que vous devez faire.
+5045|Dans la forêt de l'[[ouest de Hallowshire]], il y a une maison délabrée, assez semblable à la mienne. Je la fréquentais autrefois ; [[cette clé]] l'ouvrira.
+5046|Un vierme y vivait, autrefois ; j'ignore s'il y est encore. Mais je sais ceci : il était captif comme moi, et s'est débarrassé de son oppresseur. Rapportez-moi son [[grimoire]] et je pourrais faire de même.
+5047|D'accord, mais j'ai d'abord quelques questions.
+5048|Je vous en prie.
+5049|Merci, et bonne chance.
+5050|Et si je refuse ?
+5051|Alors je suppose que nous réglerions cette affaire comme des bêtes, à coups de dents et de griffes. Mais prenez garde, intrus ; ma morsure est plus dangereuse quand vous êtes éveillé.
+5052|Pas de marché, monstre. Prépare-toi à mourir.
+5053|Soit. Savourez ces instants, intrus, car ce sont vos derniers.
+5054|Vous êtes revenu.
+5055|C'est bon de vous revoir, mon ami.
+5056|Redites-moi comment je peux vous libérer.
+5057|Où puis-je trouver ce grimoire, déjà ?
+5058|J'ai apporté le grimoire.
+5059|Je craignais qu'il ne soit perdu. C'est un cadeau exquis, mortel.
+5060|<<Le vierme feuillette le livre jusqu'à une certaine page et l'arrache. Elle prononce une rafale de chiffre et l'air se refroidit. Un son résonne dans votre esprit, comme mille verres qui se brisent.>>
+5061|Oh, je le sens déjà - un grand poids s'est envolé ! ##J'ai ma liberté, et vous avez mes plus sincères remerciements.
+5062|Je volerai de nouveau à travers les royaumes célestes, pour m'emplir de merveilles et de beauté. Le baiser d'un vierme libre est une chose merveilleuse, mortel ; vous partagerez mon euphorie en vous réveillant dans votre lit.
+5063|Euh... merci.
+5064|Tout le plaisir est pour moi.
+5065|Qu'est-ce que ça fait, d'être libre ?
+5066|Quel genre de créature êtes-vous ?
+5067|Je suis un vierme - nommé d'après le parasite qui vit en moi. Il a faim de plus que de chair. Les pensées humaines, les sentiments, les émotions - voilà sa subsistance. Alors ceux de mon espèce rôdent dans la nuit, se nourrissant de rêves.
+5068|Je crois que je suis un vierme, moi aussi.
+5069|<<Le vierme renifle l'air d'un air interrogateur.>> Ah, oui ; je le sens maintenant. Très faiblement ; vous avez dû être infecté récemment...
+5070|Un conseil. Si vous trouvez un moyen de vous en débarrasser, faites-le vite. Au fil des ans, il fusionnera avec votre chair, jusqu'à ce que le mortel et le monstre ne fassent plus qu'un.
+5071|Regardez-moi, jeune vierme - regardez votre misérable destin. Vous ne voulez pas de cela. ##Vieillissez, soyez heureux, et mourez avec fierté.
+5072|Parlez-moi de ce parasite.
+5073|Le parasite vierme est un long asticot serpentiforme. Il croupit dans des endroits sordides et tombe sur sa proie - s'introduisant rapidement de force dans sa bouche.
+5074|Il glisse dans sa gorge et se loge dans ses entrailles. Ses toxines embrument l'esprit, voilant l'horreur latente d'une fausse euphorie.
+5075|Le parasite ne peut survivre avec de la nourriture normale ; il force son hôte à la recracher. À la place, au cœur de la nuit, ils ont soif de la chaleur de la peau humaine. Quand le parasite se nourrit, il sort de la bouche de l'hôte et utilise ses propres dents.
+5076|Pendant le premier siècle environ, l'hôte semble ne pas vieillir. Mais avec le temps, le parasite fusionne avec son hôte, jusqu'à ce que les deux ne fassent plus qu'un, et qu'ils ressemblent... à moi.
+5077|Quel genre de vie avez-vous mené ?
+5078|J'ai vécu quatre cents ans ; mais je n'ai pas toujours été le vierme difforme que vous voyez. Il y a longtemps, j'étais une petite fille humaine, pas si différente des autres.
+5079|Parlez-moi de votre « jeunesse ».
+5080|Petite, je m'appelais... Ezra Thornwood. Je n'ai pas prononcé ce nom depuis longtemps.
+5081|Mes parents et moi étions des réfugiés de la Déchirure du Monde, si vous pouvez croire une chose pareille. Nous avons eu la chance d'être à bord d'un navire céleste emberien qui s'est écrasé sur ces îles. J'avais cinq ans.
+5082|Peu de gens s'en souviennent aujourd'hui, mais Hallow a commencé comme un camp de ces survivants. Quand j'étais petite, mes parents m'ont donné une harpe et appris les vieux chants emberiens. De belles histoires des grandes cités que ni moi, ni personne, ne reverrions jamais.
+5083|C'est dans les bois qu'il... est entré dans ma gorge. Le parasite. J'ai suffoqué, j'ai eu des haut-le-cœur - mais en vain. Mes parents refusaient de consulter les Wikkans du coin, car les Emberiens étaient un peuple fier et laïque. Cette nuit-là, ils m'ont trouvée en train de me nourrir de ma mère, le parasite à moitié sorti de ma bouche.
+5084|Je me suis enfuie, et je n'ai jamais revu mes parents.
+5085|Parlez-moi de votre vie de vierme.
+5086|J'ai longtemps parcouru les royaumes célestes, d'île en île. Quand je suis revenue à Hallow, la ville de mon enfance, j'avais plus d'un siècle, même si je ne paraissais pas un jour de plus que vingt ans.
+5087|Tous ceux que je connaissais étaient morts. Je me souviens être restée des jours assise sur les tombes de mes parents, prisonnière d'un chagrin silencieux.
+5088|J'ai trouvé ma vieille harpe en vente - une antiquité. Je l'ai achetée et j'ai joué à la taverne, mais tout le monde avait oublié les vieux chants. Les gens suivaient la voie wikkane ; les cités emberiennes s'étaient effacées dans la légende.
+5089|Je doute que vous puissiez comprendre ce que c'est d'être étranger dans sa propre maison. ##Mais je me suis installée ici, à Hallowshire. J'ai fait fortune. J'ai construit ce manoir.
+5090|Avec le temps, le parasite a fusionné avec mon corps. Je n'étais plus humaine ; un vierme ancien. ##C'était plus difficile à cacher, et finalement, ce maudit kresnik m'a trouvée ici.
+5091|Merci pour votre histoire.
+5092|Il n'y a pas de quoi. À vrai dire, j'ai aimé la raconter à quelqu'un. Merci pour cela.
+5093|Comment vous êtes-vous retrouvée prisonnière ici ?
+5094|Vous avez peut-être rencontré le... ((gardien)) qui rôde sur mon domaine. Ne vous y trompez pas ; cet homme est un [[kresnik]], un chasseur de mon espèce.
+5095|Ils prétendent chasser les parasites, mais il y a là une ironie. Car ils ne tuent pas leur proie, ils la piègent ; l'enferment dans sa demeure et vivent à sa place.
+5096|C'est plus qu'un simple vol. Le baiser d'un vierme est convoité par certains. Il vient à moi, assez souvent - m'offrant sa chair pour que cette farce continue.
+5097|Cela fait cinquante ans maintenant. D'abord son père, qui a transmis la charge au fils - ils chassent en meute, voyez-vous. Ce sceau chiffré infernal m'empêche de lui faire du mal, et plus je m'en éloigne, plus je m'affaiblis. Si je quittais cette île, je mourrais à coup sûr.
+5098|Ce sceau chiffré infernal m'empêchait de lui faire du mal, et plus je m'en éloignais, plus je m'affaiblissais. Mais grâce à votre aide - après trente ans d'enfermement - je suis enfin libre.
+5099|<<Vous vous réveillez à bout de souffle et trempé de sueur, les pensées en ébullition. Vous savez où vous devez aller.>>
+5100|<<Vous le savez grâce à la vision ; grâce à ce vol au-dessus des [[Terres Corrompues]] avec Vela. Au-delà des [[excavatrices abandonnées]], tout au bout de la [[pointe sud-est]] ; jusqu'à la [[cité perdue du Progrès]]. ((C'est)) là que se trouvent les souvenirs d'Horace.>>
+5101|<<L'homme, vêtu d'élégants atours, ronchonne au-dessus d'une carte usée.>> ##... Ce truc est plus inutile qu'un ((cadavre de dieu boursouflé...))
+5102|<<Soudain, il vous remarque.>> Ah ! Vous, là ! Pourriez-vous par hasard aider un ((humble)) marchand dans le besoin, hein ?
+5103|J'ai une livraison conséquente de thé de voyanchampi, à destination du Royaume Mécanique. ##Et avant que vous le disiez, je sais, je sais - la frontière est [[hermétiquement fermée.]] Mais voyez-vous, j'ai été en contact avec le seul type dans le coin qui ait un [[permis d'importation]] pour ce fichu royaume d'engrenages, ou que sais-je.
+5104|C'était quoi, son nom - M... Mika ? Makka ? Ah, ça m'échappe. ##Mais le fait est que je n'arrive fichtrement pas à le ((trouver)), hein ? Cette vieille carte est complètement fausse !
+5105|Alors si vous voyez le bonhomme, vous me prévenez ? Il y aura quelques pièces pour vous.
+5106|Mikhail ? Oui, il est plein sud d'ici - le long de la falaise.
+5107|Ah, mon sauveur ! Elle m'a bien servi, cette carte, hein ? On devrait ((vous)) demander de dessiner ces satanés trucs.
+5108|Comme promis, voici quelques [[pièces]] pour votre peine - bien méritées, je dois dire.
+5109|Bon, puisque mon assistant m'a laissé en plan, je suppose que je vais devoir déplacer cette cargaison moi-même. <<Il marque une pause.>> ## ... Ah, ((nom des dieux...))
+5110|Bien sûr, je vous préviendrai si je le vois.
+5111|<<Il hoche la tête.>> Vous êtes bien aimable. En attendant, je retourne déchiffrer cette ((maudite)) carte...
+5112|Attendez - vous pensez qu'il peut faire entrer des ((gens)) dans le Royaume ?
+5113|<<Le marchand fronce les sourcils.>> Eh bien, j'ose dire qu'il n'y a pas d'((autre)) moyen d'entrer dans ce maudit endroit - si vous étiez désespéré, ça vaudrait le coup de tenter.
+5114|Mais pourquoi ((qui que ce soit)) voudrait y aller, ça me dépasse. À ce qu'on dit, la politique du Roi a plongé le royaume dans le chaos. On dit qu'une miche de pain vaut plus qu'un navire céleste ! Pourquoi croyez-vous que j'essaie de refourguer ce thé ?
+5115|Hum. Bref, prévenez-moi si vous le voyez, d'accord ?
+5116|Je ne suis pas un homme de main.
+5117|<<Il vous toise de haut en bas.>> Hmpf. Non, je ((suppose)) que non. ##Eh bien, bonne journée à vous.
+5118|Ah, nous nous revoyons. Je suppose que vous n'avez pas aperçu ce type avec un [[permis d'importation pour le Royaume Mécanique]] ?
+5119|Non, pas encore.
+5120|<<Il hoche la tête.>> Je vois, je vois. Bon, retour à la carte, je suppose. Elle est peut-être à l'envers...
+5121|Salutations, voyageur. Désolé, mais si vous êtes un citoyen mécanique qui cherche refuge dans l'Union Apostatique, il vous faudra un [[passeport de l'Union Apostatique]] pour franchir ce pont-porte.
+5122|Voyez, plein de gens essaient de fuir le chaos du Roi Mécanique, et ce pont-porte a été désigné pour aider les gens de l'Union - et ((seulement)) les gens de l'Union - à traverser. Les nobles de Hallowshire estiment que l'endroit a assez de problèmes sans un afflux de réfugiés.
+5123|Vous venez de dehors ? C'est dangereux, là-dehors !
+5124|Il y a... des choses, dehors, je les ai vues par ma fenêtre. Elles étaient comme... comme...
+5125|<<La femme est prise d'une série de toux crachotantes et rauques.>>##Argh... je resterais à distance, si j'étais vous. Je suis...##<<Le reste de ses mots est inintelligible, de nouveau perdu dans une quinte de toux.>>
+5126|L'air est si pur, dehors ! Si propre !##Vous... c'est vous qui veniez de dehors... c'est vous qui avez fait ça ?
+5127|Alors merci ! Mille mercis !##Tenez, prenez ceci.
+5128|Mais, si ça ne vous dérange pas que je demande... comment avez-vous fait ?
+5129|<<Son visage rayonnant se trouble tandis que vous racontez votre histoire.>>##Je... je ne peux pas dire que je ne suis pas reconnaissante, mais excusez-moi si... enfin... Laissez-nous, je vous en prie ! Vous... vous en avez assez fait !
+5130|Laissez-nous, je vous en prie ! Vous... vous en avez assez fait !
+5131|<<Elle vous regarde, les yeux brillants.>>##Merci infiniment. Pour tout.
+5132|Content d'avoir pu rendre service.
+5133|<<Ne pas répondre>>
+5134|<<Lui raconter ce que vous avez fait.>>
+5135|<<Omettre les parties sombres>>
+5136|Hm, qu'est-ce que c'est ? ((Encore)) un aventurier en herbe sur ce rocher à la dérive ? Ma foi, ça devient encombré, ici.
+5137|Alors, crachez le morceau - vous cherchez ((vous aussi)) le [[trésor]] qui se trouve derrière cette porte de pierre ?
+5138|Euh, je suppose que oui.
+5139|Eh bien, ça ne va pas du tout ! Nous ne pouvons pas ((tous les deux)) revendiquer ce qui se trouve derrière cette porte - imaginez l'embarras d'avouer à la Guilde des Spéléologues de Riova qu'on a reçu de l'((aide !))
+5140|Euh, je ne vois pas du tout ce que vous voulez dire.
+5141|<<Il plisse les yeux.>> Hmm. On fait les modestes, hein ? Bon, supposons que vous disiez la vérité.
+5142|Je vais vous dire. Si vous m'aidez à ouvrir cette porte - et que vous vous écartez quand je revendiquerai ce qui attend à l'intérieur - je vous récompenserai ((généreusement)).

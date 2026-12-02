@@ -1,0 +1,140 @@
+3224|Cet endroit ? Mon foyer, mon emporium, ma monture.
+3225|Ou parliez-vous du champ de massacre là-haut ?##Le [[Rocher d'Aristide]], comme on l'appelait.
+3226|Entre autres choses... ces temps-ci, je croise rarement du monde. Mais je garde ici quelques curiosités et babioles.##Vous trouverez peut-être chez moi des [[objets d'un intérêt considérable]]...
+3227|Je ne suis pas ici pour affaires, je... disons que je rends hommage ? Mais je suis toujours ravi de faire un peu de commerce à côté. Vous trouverez peut-être chez moi des [[objets intéressants]]...
+3228|Aux morts du dehors, bien sûr. Aux soldats tombés, et aux... autres morts.
+3229|L'Inquisition voudrait peut-être qu'on oublie ce qui s'est passé ici, mais nous n'avons pas tous oublié, pas encore.##Et les morts non plus.
+3230|Vous voilà de retour. Ces temps-ci, je croise rarement du monde.##Je garde ici quelques curiosités et babioles. Vous trouverez peut-être chez moi des [[objets d'un intérêt considérable]]...
+3231|Le laisser à ses occupations
+3232|@@Quel est cet endroit ?
+3233|Un emporium ? C'est donc une boutique ?
+3234|Bien sûr, voyons ce que vous avez. <<[COMMERCE]>>
+3235|Que faites-vous ici ? Il ne semble pas y avoir beaucoup de clients.
+3236|Rendre hommage ? À qui ?
+3237|Je vois. Eh bien, on commerce ? [COMMERCE]
+3238|Je vois. Je vais y aller, alors.
+3239|Une autre fois, peut-être.
+3240|Allons, ne soyez pas timide. <<Il tire sur sa pipe, répandant une odeur singulière.>> ## C'est ma propre invention, si ça vous intéresse. Dix-sept fois plus efficace qu'une pipe ordinaire. Une seule blague me durait des mois en campagne !
+3241|Ah, encore vous ? <<Le vieux vétéran tire sur sa pipe mécanique, à demi caché par des volutes de fumée baroques.>>
+3242|<<L'homme dans le coin arbore les moustaches les plus spectaculaires que vous ayez jamais vues, de quoi faire pleurer de jalousie un morse : en dessous dépasse un appareil indescriptible qui pourrait être un lointain descendant de pipe. Il se tient raide, digne, même assis seul devant plusieurs verres vides.>>
+3243|Allons, ne soyez pas timide. <<Il tire sur sa pipe, répandant une odeur singulière.>> ## C'est ma propre invention, si ça vous intéresse. Elle recycle le jus de tabac et le revaporise dans le circuit pour une nouvelle consommation. Dix-sept fois plus efficace qu'une pipe ordinaire.
+3244|<<Il laisse échapper un petit rire sifflant.>> Imaginez les économies ! Une seule blague me durait des mois en campagne.
+3245|À vous aussi.
+3246|Peuh ! Certainement pas. Vous croyez qu'un simple soldat aurait pu concevoir ça ? <<Il agite sa pipe mécanique.>>
+3247|J'étais ingénieur de combat. Lieutenant-Artificier Drangorg, 17e Gardes de Graisse. Je construisais et entretenais des engins de guerre comme vous n'en imagineriez pas.
+3248|Pendant la Guerre des Dieux, évidemment ! Pas besoin d'un engin de guerre de quatre étages pour chasser les braconniers qui prennent trop de lapins, si ? Non, on construisait des machines pour porter le combat jusqu'aux dieux eux-mêmes. Et on a gagné.
+3249|Le genre de choses qui vous tuent un dieu raide mort, voilà quoi. Des machines de guerre comme des montagnes en marche. Des prodiges d'artisanat et de science comme on n'en voit plus aujourd'hui.
+3250|On a combattu à la Bataille des Portes, et au Jour de Repos Noir ; la retraite de Krasnagrad, le siège d'Aunpur... <<Il voit vos yeux devenir vitreux.>> ##Ce ne sont que des noms pour vous, hein ? Et encore.
+3251|Bon, et la ((Bataille du Rocher d'Aristide ?)) Vous avez ((forcément)) entendu parler de celle-là.
+3252|Peuh ! Vous pouvez bien ((voir)) ce fichu endroit d'ici ! C'est cette île au nord, après Pwyll, avec un [[engin de guerre]] en miettes - vous ne ((pouvez)) pas le rater.
+3253|Bien sûr que si !##Vous pouvez bien ((voir)) l'[[engin de guerre]] en miettes si vous regardez au nord, après Pwyll.
+3254|La guerre était presque finie quand on s'est battus là-bas, mais c'est celle qui m'est restée. Celle où j'ai laissé derrière moi... enfin...##<<Il soupire.>> Vous voulez entendre les radotages d'un vieux soldat ou pas ?
+3255|Ouais, d'accord. Bon, vous voulez causer d'autre chose ?
+3256|Hm, bon, la guerre était presque finie quand on est arrivés au Rocher d'Aristide. Un endroit de rien du tout, vraiment, mais quelques-uns de ces croyants s'y étaient enfuis avec un dieu. ((Sur)) un dieu, en fait.
+3257|Et vous n'avez jamais vu un dieu acculé, hein ? <<Il fronce les sourcils.>>##Non. Tant mieux pour vous.
+3258|Mais on avait notre engin, celui que Cornelius et moi on pilotait pratiquement depuis le début de toute l'affaire.
+3259|<<Il marque une pause.>> Attendez, je n'ai pas parlé de Cornelius ? C'était mon... ah. Mon officier supérieur. Le meilleur qui ait jamais existé. ##Il avait un vrai lien avec la machine. Lui et moi, on avait poussé ce truc à travers bataille après bataille, jusqu'à le connaître presque mieux qu'on ne se connaissait l'un l'autre.
+3260|Bref, euh... <<Le vieil ingénieur s'interrompt, perdu dans ses pensées, et ses joues rougissent un peu sous ses moustaches pendantes.>>
+3261|Excusez-moi. J'ai perdu le fil un instant, je... Bah. ##Pas besoin de vous raconter toute l'histoire. C'est de l'histoire ancienne, et c'est mieux ainsi. Je suis revenu ; la plupart d'entre nous, non, Cornelius et la machine de guerre compris.
+3262|J'imagine qu'il est toujours là-bas, quelque part ; ce qu'il en ((reste)). Aucun de nous n'y est retourné, voyez-vous. Même si quelqu'un ((voulait)) retourner sur ce rocher maudit, il faudrait un [[dirigeable puissant]].
+3263|<<Il soupire.>> Franchement, qu'y a-t-il d'autre à dire ?
+3264|<<Un silence gêné s'installe, et vous avez le sentiment que c'est peut-être le plus long discours que Drangorg ait tenu depuis des années, et tout ce qu'il dira ce soir.>>
+3265|<<Drangorg reste un instant silencieux, tend timidement la main, puis la retire, pas encore prêt à toucher l'objet.>>##C'est... ? Vous avez... ?
+3266|<<Il tousse, provoquant un embrasement particulièrement spectaculaire de sa pipe, et tente de se reprendre.>> Eh bien, je n'aurais jamais cru revoir ça. Vous avez été bien bon envers un vieux Garde de Graisse.##<<Il tend de nouveau la main, et cette fois touche doucement le pendentif.>>
+3267|Tenez. Prenez ça. Ne l'ouvrez pas ici, pas là où n'importe quel Inquisiteur pourrait le voir ! C'est du minerai du Vide. Je n'ai jamais rien construit avec, jamais rien tué avec non plus, et maintenant je ne le ferai jamais, mais c'est ce qui a eu raison de tous les dieux, ça et notre sang et nos tripes.
+3268|Un petit bout que j'ai gardé pour moi à la fin de la guerre, je me demande bien pourquoi. Pour m'en souvenir, peut-être, mais maintenant j'ai... ceci.##<<Drangorg serre fort le pendentif en vous glissant un paquet. C'est sans doute le bon moment pour laisser le vieil homme à ses pensées.>>
+3269|Ouais. J'étais ingénieur de combat. Lieutenant-Artificier Drangorg, 17e Gardes de Graisse. Je construisais et entretenais des engins de guerre comme vous n'en imagineriez pas. ##On construisait des machines pour porter le combat jusqu'aux dieux eux-mêmes. Et on a gagné.
+3270|<<Il fronce les sourcils.>> Bah, inutile de vous dire que c'était ((dur.)) À l'époque, l'effort de guerre nous prenait tout ce qu'on ((avait.)) Le jour on travaillait, et la nuit - bercés dans les rouages et les engrenages de nos machines - l'artillerie hurlante des Wikkans nous empêchait de dormir.
+3271|Mais le 17e ? On était les ((meilleurs)). La plupart d'entre nous étaient kardovans - avant le ((Royaume Mécanique)), ou je ne sais quoi qu'il est devenu.
+3272|<<Il soupire.>> La plupart de ces gars, je ne les ai jamais revus. J'ai entendu dire que c'est plutôt rude là-bas, avec ce Roi Mécanique.
+3273|Hm, bon, la Guerre des Dieux était presque finie quand on est arrivés au Rocher d'Aristide. Un endroit de rien du tout, vraiment, mais quelques-uns de ces croyants s'y étaient enfuis avec un dieu. ((Sur)) un dieu, en fait.
+3274|Qu'y a-t-il à dire ? Je suis revenu ; la plupart d'entre nous, non - [[Cornelius]] et la machine de guerre compris.
+3275|Les dieux étaient... eh bien, on a fini par découvrir qu'ils n'étaient pas omnipotents, mais ils en étaient sacrément proches. Vous comprenez ce que ça veut dire ? Au mieux, on était des ((jouets)) à leurs yeux. Au mieux.
+3276|Dites ce que vous voulez de votre polymathe local – maudissez son nom, crachez-lui au visage. Au moins, s'il ne vous plaît pas, vous pouvez vous en débarrasser de la manière habituelle. Les yeux dans les yeux, l'épée contre l'épée, lors d'une élection honnête. Ou par d'autres moyens, s'il le faut.
+3277|Remarquez, j'ai fini par affronter pas mal de dieux les yeux dans les yeux et l'épée contre l'épée moi aussi, alors voilà.
+3278|Ah, l'Inquisition. Toujours sur votre dos, à essayer de lire dans votre crâne. Vous n'êtes pas le seul à les trouver un peu... envahissants.##Mais voyez les choses de leur point de vue. Les dieux ne vont pas simplement abandonner et accepter leur sort. Ils ne peuvent passer aucun marché avec nous. Pour eux, c'est ((existentiel)). Alors ils n'arrêteront jamais d'essayer de reprendre le pouvoir. Jamais.
+3279|Ça veut dire que chaque dieu, tant qu'il vit - si on peut appeler ce qu'ils ont une « vie » - est un danger mortel pour l'Union. Surtout que n'importe lequel peut devenir un monstre s'il embobine assez d'idiots pour l'adorer.##Quand on est enfermé dans une cage avec un chien enragé, on ne peut pas toujours avoir la main douce.
+3280|Ah, bah. Hallowshire est un cas particulier. C'est toujours le bazar aux confins, vous savez ? Et certains, à vrai dire, aiment le bazar. Mais certains des autres royaumes... vous les verrez peut-être un jour.
+3281|Prenez-moi, je suis de [[Byonne]]. Le raisin qui gonfle avant la vendange, les cloches qui sonnent dans les villes, les marchés, les érudits, les chansons.##C'est pour ça qu'on s'est battus. Et on a gagné.
+3282|<<Il vous adresse un bref signe de tête.>>
+3283|<<Drangorg hoche doucement la tête et tire sur sa pipe.>>
+3284|Bon. Autre chose ?
+3285|Euh... intéressant. Bonne journée.
+3286|En campagne ? Vous... étiez soldat ?
+3287|Quel genre de choses, alors ?
+3288|Pendant la Guerre des Dieux, vous voulez dire ?
+3289|Je ne crois pas, non.
+3290|<<[Mentir]>> Bien sûr !
+3291|Une autre fois, peut-être.
+3292|Je vous en prie, continuez.
+3293|J'ai quelque chose pour vous. <<Donner le pendentif.>>
+3294|Vous n'avez jamais fini de me parler du Rocher d'Aristide.
+3295|Vous avez combattu pendant la Guerre des Dieux, disiez-vous ?
+3296|Comment c'était, chez les Gardes de Graisse ?
+3297|Racontez-moi encore la Bataille du Rocher d'Aristide.
+3298|Comment étaient-ils, les dieux ?
+3299|C'est tout ce que je voulais savoir sur la guerre.
+3300|L'Inquisition semble très présente ici. Que fait-elle dans le coin ?
+3301|La vie ici semble plutôt dure.
+3302|Au revoir, Lieutenant-Artificier.
+3303|... Vous entendez ça ?! Ce n'est pas un tir de canon ! C'est l'avenir !...
+3304|... les dents. Les dents de ce truc ! Les dents...
+3305|... Que les dieux me pardonnent. Dieux, concentre-toi. Concentre-toi. Un dieu peut-il te pardonner si tu l'as tué ? Peux-tu pardonner à un dieu s'il te tue ? Un dieu peut-il te tuer si tu lui pardonnes ? Peux-tu pardonner à un dieu si tu le tues ? Peux-tu tuer un dieu si tu lui pardonnes ? Non ! Dieux, non. Arrête de penser aux dieux. Dieux. Peux-tu...
+3306|... En avant ! Pour l'Apostasie ! Mort aux idoles fausses et vraies ! Mort à la mort elle-même ! En avant...
+3307|... Oh, t'as peur, hein ? Peur d'un godelet à peine né ? On va lui faire regretter d'être venu au monde ! Allez, mon gars, ça ressemble à un dieu, ça ? J'ai chié des dieux plus impressionnants que ça...
+3308|... Qu'avons-nous construit ? Qu'avons-nous fait ? Plus grand que les dieux eux-mêmes.##Je me demande si on finira par se prosterner devant lui avant la fin de cette guerre...
+3309|... je veux rentrer chez moi je veux rentrer chez moi je veux rentrer chez moi je veux rentrer chez moi je veux rentrer chez moi je veux rentrer chez moi je veux rentrer chez moi je veux rentrer chez moi je veux rentrer chez moi je veux rentrer chez moi je veux rentrer chez moi je veux rentrer chez moi...
+3310|... Et quelle plus belle mort pour un homme, que d'affronter un sort redoutable, pour les cendres de ses pères, et les corps de ses dieux ?...
+3311|... sa taille. L'abomination ! Ceux qui prétendent abattre les idoles, pour construire ça ?!...
+3312|... la ferme. La récolte. Le rose des lamelles de champignons quand l'hiver commence à se lever. Le bruit de la pierre à aiguiser sur la faux. Le soleil sur la cime des arbres...
+3313|... Ce n'est pas réel. Il va mourir comme meurent tous les autres, et on va mourir avec lui, comme tous les autres, et tout ça n'aura été qu'un mensonge et je n'aurai jamais connu la liberté...
+3314|... mon bouclier, la Puissance mon épée, et si je tombe, que les dieux m'envoient ma récompense. Que la Force soit mon bouclier, la Puissance mon épée, et si je tombe, que les dieux m'envoient ma récompense. Que la Force soit mon bouclier, la Puissance mon épée, et si je tombe, que les dieux m'envoient ma récompense. Que la Force soit mon bouclier, la Puissance mon épée, et si je tombe, que les dieux m'envoient ma récompense. Que la Force soit mon bouclier, la Puissance mon épée, et si je...
+3315|<<Un homme buriné est assis près de la fenêtre, peinant à chaque souffle sifflant.>>##<<Les tatouages d'une bande de hors-la-loi oubliée ornent son cou et ses mains, estompés par l'âge.>>
+3316|<<Il vous regarde avec crainte, puis souffle :>>##Je dirai rien mais... s'ils viennent vous chercher, je vous cacherai pas.
+3317|Je vais pas crever dans ce putain de cachot ! Pour personne ! Je suis un putain d'être humain !##<<Il crache par terre, un mucus épais et jaunâtre.>>
+3318|À ton avis ? Crétin !
+3319|C'est malsain, hein ? Toute cette histoire.
+3320|Encore vous ? <<Il respire avec un sifflement.>>##Faites comme chez vous.
+3321|J'aurais jamais dû accepter ce boulot, il y a toutes ces années.##<<Il est pris d'une violente quinte de toux.>>
+3322|J'aurais jamais dû accepter ce boulot.
+3323|Elle est comme moi, vous savez ?##Les champignons poussent, et son corps peut pas lutter contre.
+3324|Ça vous tue à petit feu. Croyez-moi.
+3325|Ces [[salauds]] ont amené les champignons ici il y a longtemps.##Ils ont infecté le Mollusque parce que ça les arrangeait.
+3326|En l'espace d'une génération, le mycélium s'est répandu pendant que le Cercle déclinait. Et maintenant, ils ne contrôlent plus rien du tout. Tout ce qui est hors de leur château tombe en ruine.
+3327|Le Mollusque, il est vraiment comme moi, pourtant. Un de ces jours, elle va disparaître pour toujours. Et vous savez quoi ? Les rêves fanatiques bâtis sur son dos mourront avec elle !
+3328|<<Sa passion le dépasse, et une nouvelle quinte de toux s'ensuit. Quand il se remet, il semble avoir perdu le fil.>>
+3329|Ça fait longtemps, maintenant. On m'a dit que c'était du travail manuel, mais du genre à vous faire pendre par l'Inquisition. On m'a pas dit où ni pour qui, et j'avais jamais entendu parler du [[Cercle du Mollusque.]].##En principe, j'avais juste à monter dans un dirigeable, faire le boulot, pas poser de questions, prendre l'argent, rentrer chez moi et fermer ma putain de gueule pour toujours.
+3330|De l'argent facile, je me suis dit. Pas de vol, pas d'enlèvement, pas de meurtre. Pour un hors-la-loi comme moi, c'est à peu près ce qui se fait de plus normal comme boulot. Et la paie était bonne, en plus.##<<Il tousse, se tenant le ventre de douleur.>>
+3331|Bref, pour faire court, j'ai merdé. Rien n'est gratuit ici. Je me suis endetté et j'ai pas pu partir.##J'étais à deux doigts de rembourser, mais mon corps a commencé à se dégrader, et j'ai gagné de moins en moins.
+3332|Maintenant je suis tellement dans le trou que je ferais aussi bien de m'y faire enterrer.##Pas que j'aie encore longtemps à vivre, de toute façon.
+3333|<<Il plisse les yeux en vous regardant.>>##De la mine, on pourrait dire ?
+3334|Le Mollusque produit du [[minerai de Tissechampi]] au fond de son ventre. C'est pour ça que le Cercle est là.##Mon boulot, c'était de déplacer des trucs lourds pour que ça puisse se faire.
+3335|Des fois, j'aidais à découper de la chair là où elle était pas voulue, ou à greffer un bout pris ailleurs. Tout était si gros qu'il fallait une équipe de trois ou quatre pour faire quoi que ce soit.##<<Sa voix s'enroue à force de parler si vite, et il laisse échapper une toux profonde.>>
+3336|J'en ai rêvé, mais... ils contrôlent chaque dirigeable, vérifient chaque détail... et si le Cercle me chopait, je serais...##<<Il tousse violemment. Vous vous demandez s'il va vomir.>>
+3337|Oh, vous... partez déjà ?
+3338|D'accord.
+3339|Pourquoi pas !?
+3340|Si ((qui)) vient me chercher ?
+3341|Que savez-vous du Mollusque ?
+3342|C'était quoi, ce boulot ?
+3343|Quel genre de travail faisiez-vous ?
+3344|Avez-vous déjà essayé de vous échapper ?
+3345|Je vois...
+3346|Au revoir
+3347|Je cherche quelqu'un.
+3348|Avez-vous entendu parler de l'Emberienne ?
+3349|Que savez-vous de Vela Callose ?
+3350|Merci pour votre aide.
+3351|Ah, la [[Lumière Aveuglante.]] Je me rappelle quand on a pris cet endroit à ses ((gardiens)) de l'Union. ##<<Il ricane.>> À l'époque où on croyait pouvoir s'en tirer avec ((n'importe quoi.))
+3352|Il y avait autre chose ?
+3353|<<L'homme tambourine des doigts sur la table, les yeux furetant partout. Il ne vous regarde pas en parlant.>>
+3354|Du vent. J'attends quelqu'un.
+3355|Cette personne, c'est moi. Je suis de l'Inquisition.
+3356|Vous êtes l'intendant de Vela ? Je vous cherchais.
+3357|<<Ses yeux se braquent sur vous.>> Hmm. Alors c'est ((vous)), l'agent ? J'avoue, je m'attendais à quelqu'un d'un peu plus... <<Il crache.>> ((inquisitorial.))
+3358|Les apparences sont trompeuses.
+3359|<<Il plisse les yeux.>> Mon œil. Je vois les marques des fers sur vos poignets. Vous êtes un ((Confesseur)), hein ? Guère plus qu'un prisonnier.
+3360|Je suis un Confesseur. Plus ((prisonnier)) qu'agent.
+3361|<<Il rit, sans vous quitter des yeux.>> ##Ah, vous êtes de la ((Division des Confesseurs.)) Voilà qui explique tout.
+3362|Je pourrais en dire autant de vous, vieillard.
+3363|<<Un mince sourire lui échappe.>> C'est vrai, ces vieux os me font mal. Mais au moins je suis un ((homme libre,)) hein ? Je vois les marques des fers sur vos poignets - vous n'êtes pas un agent. Vous êtes un ((Confesseur)).

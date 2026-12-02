@@ -1,0 +1,120 @@
+3651|<<Ses poings sont serrés, tremblants.>> Mais si j'ai entravé ses plans ce jour-là, je n'ai pas pu l'arrêter. ##<<Sa bouche se tord en un sourire sinistre.>> Je n'ai jamais pu.
+3652|Que cherche Vela ?
+3653|Une chose appelée le [[Berceau]], enfouie au plus profond des Terres d'En-Bas. Ce que c'est ((vraiment)), on l'ignore - mais si Vela a raison, on pourrait s'en servir pour modifier le ((langage)) même du cosmos. Ça veut dire qu'elle pourrait mettre fin à la pauvreté, à la souffrance, et même à la ((mort)) elle-même...
+3654|... mais il est plus probable qu'elle mette fin au ((monde.)) Les Emberiens étaient connus pour jouer avec des forces qu'ils ne maîtrisaient pas. Elle est vraiment folle de poursuivre leurs rêves maudits.
+3655|Vous devez finir ce que vous avez commencé.
+3656|<<Elle rit.>> Je n'ai pas pu la vaincre avec un galion de mercenaires aguerris. Qu'est-ce qui vous fait croire que j'essaierais encore maintenant ? Avec rien d'autre que ((vous ?))
+3657|Si elle compte pour vous, vous devez la retrouver.
+3658|Vraiment ? Et qu'en savez-vous ? J'ai navigué avec Vela pendant des années, alors que je vous connais depuis quelques instants ; que pourriez-vous bien savoir de notre camaraderie ?
+3659|Vous fuyez, c'est tout.
+3660|<<Elle se tait un instant.>> Y a-t-il de la honte à fuir, quand on n'a rien d'autre à faire que panser ses plaies ?
+3661|Non, ce chapitre de ma vie est clos. Je ne poursuivrai plus le rêve de cette femme, ni pour l'aider ni pour l'entraver. J'ai mon propre pèlerinage à accomplir ; mes ((propres)) réponses à trouver.
+3662|Si vous êtes venu chercher de l'aide pour trouver Vela, ma réponse est toujours non. J'ai mon propre pèlerinage à accomplir ; mes ((propres)) réponses à trouver.
+3663|Je peux peut-être vous aider.
+3664|Hah ! Et qu'est-ce qui vous fait croire que j'aurais besoin de votre aide ? Je me débrouille très bien toute seule.
+3665|Répondrez-vous au moins à mes questions ?
+3666|Je les écouterai. Je ne promets pas d'y répondre.
+3667|Que cherchez-vous ?
+3668|<<Elle glousse pour elle-même.>> Depuis longtemps, je fais les rêves les plus étranges. De cités impossibles qu'aucun maçon ne pourrait bâtir, scintillant de mille petites étoiles...
+3669|Je veux savoir si mes rêves sont ((réels.))
+3670|Je ne comprends pas.
+3671|<<Elle ricane.>> Vous ne comprendriez pas.
+3672|Et où trouveriez-vous votre réponse ?
+3673|Il y a une autre ruine emberienne ici, dans les Îles Oniriques - encore plus grande que celle-ci. Mais sans la bonne clé, elle reste scellée.
+3674|@@Et... où trouverait-on une telle clé ?
+3675|%%Ce genre de clé est rare - j'ai payé la mienne une bonne somme dans cette boutique à la [[flèche de cristal,]] à Hallow.
+3676|Mais si vous pensez suivre mes traces, réfléchissez-y à deux fois. Cette vieille ruine emberienne près de [[Rustford]] est sûrement pleine de périls. Vous ne feriez que vous faire tuer.
+3677|&&Je ne me laisserai pas avoir. Si vous comptez suivre mes traces, vous ne ferez que vous faire tuer.
+3678|Laissez tomber, j'avais d'autres questions...
+3679|<<Elle grogne.>> Soit.
+3680|Est-il vrai que vous êtes une vraie Emberienne ?
+3681|<<Elle affiche un sourire cynique.>> ##Si vous me demandez si je suis une immortelle de quatre cents ans qui trimballe son épée à travers les royaumes célestes, je vais devoir vous décevoir.
+3682|Mais il y a une part de vérité dans ces rumeurs. Je m'y connais en vieilles ruines emberiennes ; certaines me font même l'effet d'un ((foyer)).
+3683|Et oui, c'est ((bien)) une authentique armure emberienne, pneumatique intacte. Cette armure a arrêté un boulet de canon en pleine face au siège de Molavia... même si j'ai ((bien)) chié du sang pendant une semaine.
+3684|J'ai rencontré Basalt. Il m'aide à trouver Vela.
+3685|Le vieux loup de mer tient toujours le coup, hein ? Je le croyais à moitié noyé dans le grog de champignon.
+3686|À vrai dire, j'ai toujours respecté cet homme. Il était avec nous depuis le début, et je ne crois pas que les Étoiles Noires seraient allées bien loin sans lui.
+3687|D'accord, c'est tout.
+3688|D'accord, je vous laisse... pour l'instant.
+3689|<<Elle ricane.>> Quelque chose me dit que vous n'abandonnerez pas facilement - mais je ne resterai pas ici longtemps.
+3690|Et pour votre propre bien, ne prenez pas la peine de me suivre. L'endroit où je vais n'est pas pour les âmes sensibles, et si vous tentez de me retrouver, j'aurais juste une mort stupide de plus sur la conscience.
+3691|D'ailleurs, sans une de ((celles-ci...)) <<Elle brandit une antique clé emberienne>> ... vous n'irez pas bien loin.
+3692|Alors fichez le camp et laissez-moi en paix.
+3693|<<L'Emberienne respire bruyamment, appuyée sur son épée.>>
+3694|Je voyais bien que vous étiez du genre tenace. Mais je dois avouer que je ne pensais pas que vous arriveriez jusqu'ici.
+3695|Enfin, vous avez de la chance que je sois arrivée la première. Ces synthétiques vous auraient démembré. <<Elle sourit.>>
+3696|Je suis venu vous aider.
+3697|<<Elle glousse.>> Je n'ai pas besoin de votre aide, et je sais que c'est la mienne qui vous intéresse. Alors la réponse est toujours ((non.))
+3698|Je n'abandonnerai pas tant que vous ne m'aiderez pas.
+3699|Hah ! Alors votre ténacité causera votre perte.
+3700|Quelle surprise ! C'est une ((pure)) coïncidence.
+3701|Oh, j'en suis ((sûre.)) Cet endroit est scellé depuis des centaines d'années, et soudain deux porteurs de clé l'ouvrent ((en même temps ?))
+3702|Maintenant, ne vous mettez pas en travers de mon chemin. Derrière cette porte se trouvent les réponses que je cherche - je dois juste reprendre mon souffle...
+3703|<<L'Emberienne est agenouillée, tête baissée, ployant sous le poids de son armure. Son corps est secoué de spasmes. Au bout d'un moment, vous comprenez qu'elle sanglote en silence.>>
+3704|<<En vous entendant approcher, elle se tait.>>
+3705|<<Elle regarde autour d'elle, les cercueils de verre et les corps qu'ils renferment.>> ##Bonne question. J'ai... cherché la réponse... toute ma vie.
+3706|C'est... un cadavre ?
+3707|<<Elle soupire.>> Oui. S'ils ont un jour été ((vivants)), respirant le même air que nous, je ne saurais le dire.
+3708|Euh, ça va ?
+3709|<<Vous surprenez un léger sourire.>> Pas vraiment.
+3710|Vous savez... elle m'a ((trouvée)) dans l'un de ces endroits. Dans l'un de ces... cercueils.
+3711|C'était Vela. Elle avait huit ans.##Quand elle m'a tirée de cette machine, crachant des fluides anciens, je ne devais pas être beaucoup plus âgée.
+3712|Rien pour expliquer qui j'étais. Comment j'étais arrivée là. Juste une inscription sur la cuve, qui disait « Orlaith » ; alors c'est comme ça qu'ils m'ont appelée.
+3713|Et c'est ainsi que je suis née dans ce monde. J'ai eu de la chance - le père de Vela m'a recueillie et m'a instruite comme sa fille. Mais je n'ai jamais trouvé personne pour expliquer mon étrange naissance. Je n'ai jamais trouvé personne... comme ((moi.))
+3714|Je pensais que cet endroit serait peut-être différent des autres - qu'il ((expliquerait)) quelque chose. Mais ce n'est qu'une impasse de plus.
+3715|Vous êtes née de l'une de... ((ces)) choses ?
+3716|Alors vous ((êtes)) vraiment une Emberienne.
+3717|Qui peut le dire ? ##Peut-être qu'avant la Déchirure du Monde, j'ai été élevée par une famille aimante qui pensait que je serais en sécurité ici. Ou peut-être que je ne suis qu'une enfant des machines et de la magie ?
+3718|Vous ne vous souveniez de rien... d'((avant)) ?
+3719|Je ((rêve)) de lieux disparus depuis longtemps, mais je n'ai aucun souvenir d'une... famille. J'en ai peut-être eu une, autrefois ? Ou peut-être ai-je été... ((fabriquée)), et non pas née.
+3720|Je ne le saurai jamais avec certitude ; je le comprends maintenant. Mais si aucun de ces tombeaux rouillés ne m'a donné de réponses, chacun a nourri ma ((colère)).
+3721|Les Emberiens ont passé leur aiguille à travers le monde, modifiant sa tapisserie selon leurs caprices. Et pour quoi ? Plus j'en apprends, plus je vois leur avidité, leur égoïsme - leur soif de ((pouvoir)).
+3722|Et au bout du compte, ça les a détruits. Ça a détruit ((notre monde.)) Les érudits peuvent débattre pendant des siècles sur de maigres indices, mais qui ne sent pas la vérité au fond de ses tripes ? Il y a quatre cents ans, les Emberiens ont causé la [[Déchirure du Monde]] par leur ambition irresponsable.
+3723|((Voilà)) leur héritage, et je sens le poids de leurs péchés.
+3724|Mais comment ((vous)) pourriez changer ça ?
+3725|Que peut-on faire contre les âges passés, sinon tenter de chasser leurs fantômes persistants ?
+3726|Car l'âge emberien nous hante encore. L'Union Apostatique, l'Inquisition, le Royaume Mécanique... tous cherchent à exploiter ce mal ancien. ##Nous ne pouvons pas répéter ces erreurs. Je croyais que Vela l'avait ((compris))...
+3727|Donc, Vela a trahi vos convictions.
+3728|Donc, vous vous êtes retournée contre vos propres compagnons d'équipage.
+3729|Les Emberiens ont disparu depuis longtemps ; leur culpabilité n'est pas à vous de la porter.
+3730|Vous avez raison. Ce ne devrait pas être ((ma)) culpabilité à moi seule ; elle devrait nous peser à ((tous)). Car nous voyons, clairement comme à la lumière des étoiles, l'injustice qui a été infligée au monde. Quand des histoires aussi putrides se répètent, n'avons-nous pas le ((devoir)) d'agir ?
+3731|Tout cela, je l'ai dit à Vela, encore et encore.
+3732|C'est donc pour ((ça)) que vous vous êtes retournée contre Vela.
+3733|Vous avez raison.
+3734|<<Elle soupire.>> Au début, je pensais que Vela allait simplement m'((écouter)). Nous avions souvent pillé des reliques emberiennes inoffensives, en laissant ce qui semblait instable ou dangereux. Pourquoi en irait-il autrement cette fois ?
+3735|Mais la carte que nous avons trouvée, et l'artefact qu'elle promettait - ils ont ravivé quelque chose en elle. Une passion, une ((ambition)) impossible à étouffer. Elle était déterminée à changer le monde, même si cela devait le ((condamner)).
+3736|<<Elle ouvre les mains et les fixe.>> Alors quelle option me restait-il, sinon mon épée ? J'ai versé le sang de mes amis. De ma ((famille.))
+3737|Et pourtant, j'ai échoué.
+3738|Vous n'avez pas échoué, pas encore. Ensemble, nous finirons ce que vous avez commencé.
+3739|<<Elle soupire. Un instant, elle reste immobile.>>
+3740|<<Puis elle vous regarde, une flamme dans les yeux.>> Vous avez raison.
+3741|Je me suis trop longtemps accrochée au passé. J'avais l'impression de ((devoir)) quelque chose à Vela. Mais ça nous dépasse toutes les deux. Ça dépasse ((tout)) le reste...
+3742|S'il faut que je tue ma sœur pour sauver le monde, soit.
+3743|Promettez-moi juste une chose : ##Si, contre toute attente, nous parvenons à nous frayer un chemin jusqu'à Vela - laissez-la-((moi)), d'accord ?
+3744|Peut-être pouvons-nous arrêter Vela sans verser plus de sang.
+3745|Quoi, vous voulez aller voir la pire égorgeuse des royaumes célestes et lui ((demander gentiment ?))
+3746|<<Elle glousse.>> Ça me plaît.
+3747|J'ai survécu à des plans plus insensés - et de toute façon, j'en ai assez de fouiller des tombeaux rouillés.
+3748|Peut-être... peut-être que si nous ((pouvons)) vraiment l'arrêter, tout ça n'aura pas été vain.
+3749|Vela essaie de ((sauver)) le monde. Aidons-la, ensemble.
+3750|<<Elle vous regarde avec détermination, les poings serrés.>> ##Non. Je ne l'aiderai ((pas))...
+3751|<<Elle inspire.>> ... mais j'en ai fini de fuir.
+3752|On dirait que nous sommes dans une impasse. Je suis la seule autre personne des royaumes célestes à avoir vu la carte qu'elle suit. Je ((sais)) où elle est allée, mais je ne peux pas y aller seule. Pas sans le bon navire, et un pilote...
+3753|Alors peut-être pouvons-nous nous entraider, pour l'instant. Je me joindrai à votre petite expédition jusqu'à ce que nous la trouvions. Mais après ? Eh bien, on verra...
+3754|C'est entendu, alors.
+3755|<<Elle hoche la tête.>> Je vais vous aider. ##Je suis la seule autre personne des royaumes célestes à avoir vu la carte que suit Vela, alors je sais où la trouver. Mais il nous faudra d'autres alliés.
+3756|Oh, et... ## ... merci.
+3757|J'ai entendu dire que vous avez pris l'ancienne forteresse de Vela, la [[Lumière Aveuglante]]. Je vais m'y rendre.
+3758|Ah, la [[Lumière Aveuglante.]] Vous savez, je pensais ne jamais revoir cet endroit.
+3759|Comment vous installez-vous ?
+3760|Ça me donne la chair de poule de voir des agents de l'Inquisition s'agiter partout. Je n'arrête pas de me dire qu'ils vont m'attraper et me jeter en cellule...
+3761|Mais si s'allier à ces gens est le seul moyen d'atteindre Vela, je suppose qu'il va falloir m'y habituer.
+3762|Avec plaisir.
+3763|À propos de notre mission...
+3764|J'ai entendu dire que vous rassemblez d'anciennes Étoiles Noires, c'est ça ? Eh bien, je vous aiderai du mieux que je peux.
+3765|D'abord, vous feriez mieux de trouver l'ancien intendant de Vela, Jack Basalt. S'il est en ville, il sera sûrement à la [[Caboche Branlante]]. Il a toujours eu un faible pour les boissons fortes, après tout.
+3766|Si vous cherchez la Duchesse, elle est sans doute retournée dans son manoir familial du [[Royaume Infini.]] Je ne saurais pas dire où il se trouve, cela dit.
+3767|Quant à Caxton Frost - il m'a toujours paru un peu bizarre. Mais je suppose que c'était sans doute réciproque. Peut-être est-il retourné au [[Royaume Mécanique ?]]
+3768|<<Elle ne dit rien.>>
+3769|Alors on vous a vraiment trouvée dans une cuve emberienne ?
+3770|C'est ce que j'ai dit, non ? ##Vela m'a trouvée dans une cuve de liquide, dans une ruine emberienne, quand nous étions enfants.

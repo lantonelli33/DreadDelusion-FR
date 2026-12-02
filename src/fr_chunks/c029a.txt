@@ -1,0 +1,189 @@
+5852|Voyez-vous, je suis devenue maire de cet endroit un peu par ((accident.)) Je passais par là au moment où les villageois élisaient un nouveau maire - car le précédent avait été soudainement - sinon ((de façon inattendue)) - emprisonné pour extorsion.
+5853|Le concours de maire était un concours d'horticulture. J'ai cultivé un petit jardin d'hortensias hymnaires capables de chanter sur trois octaves, et ((voilà)).
+5854|Attendez, vous n'êtes donc pas ((originaire)) de Pwyll ?
+5855|Oh, pas le moins du monde. Je viens d'une famille vraiment très importante de Lundel, et je ne faisais que voyager dans les Îles Oniriques pour échapper aux cycles stellaires affreusement ((mornes)) de là-bas.
+5856|Je ne peux pas dire qu'il soit habituel qu'un village comme Pwyll élise une étrangère, mais je crois qu'ils s'y sont plutôt bien faits. Ce n'est qu'occasionnellement qu'on me jette un nautilob par la fenêtre ou qu'on cloue un sort laxatif sur ma porte.
+5857|Vous semblez très éprise de ce thé hallucinogène.
+5858|<<Elle plisse le nez.>> Le voyanchampi de Pwyll n'est pas simplement ((hallucinogène)) ; il plonge la conscience dans le courant temporel. Autrement dit, il permet de ((voir l'avenir)).
+5859|Si c'est vrai, pourquoi tout le monde n'en boit pas ?
+5860|Eh bien, notre sol est aride et nos récoltes sont maigres, alors nous ne pouvons pas suivre la demande ! Il y a aussi la question de, ((hum)), son efficacité variable...
+5861|Ça a l'air puissant.
+5862|Oh, c'est ((extrêmement)) puissant ! Les visions sont d'une telle intensité qu'on peut être pardonné de croire qu'elles se produisent ((vraiment)). Cela dit... il est important d'interpréter ces visions avec un grain de prudence.
+5863|Voyez-vous, ((tout)) ce que prédisent les voyanchampis ne se réalise pas. Le cosmos est une toile de possibilités infinies, et l'avenir n'est pas gravé dans la pierre. Les espoirs et les peurs du consommateur peuvent aussi ((teinter)) la vision dans, euh, de ((rares)) cas.
+5864|Ils sont aussi connus pour causer... <<Elle s'éclaircit la gorge, puis marmonne rapidement :>> ... ((évanouissements, nausées, folie des grandeurs, anxiété extrême, sourcils anormalement broussailleux, membres doués de conscience propre, et mort)).
+5865|Mais raison de plus pour utiliser le voyanchampi de façon ((responsable)), n'est-ce pas ? Et c'est ((vraiment)) très bon pour la digestion.
+5866|Saviez-vous qu'il y avait une bande de mercenaires dans ce vieux fort ?
+5867|Eh bien, je ne serais pas une très bonne maire si je ne le ((savais)) pas, n'est-ce pas ? Selon la loi de l'Union, les mercenaires sont des organisations parfaitement légales. Le problème, c'est qu'en temps de paix, ils ont tendance à pencher vers des activités plus... ((illicites)).
+5868|Étant si loin de la capitale, Riova, Pwyll a attiré toutes sortes de voyous au fil des ans. Ils n'ont jamais causé ((trop)) de problèmes ; du moins jusqu'à l'arrivée des mercenaires de l'[[Étoile Noire]] de Vela. Vu leur comportement récent, vous n'auriez jamais deviné qu'ils furent autrefois les épées à louer les plus respectées de l'Union !
+5869|Vous avez sûrement remarqué tout ce raffut qui vient de la vieille forteresse de la Guerre des Dieux ? L'Union Apostatique en a enfin eu assez, voyez-vous. Il était temps qu'on donne une leçon à cette ((Vela)), mais toutes ces explosions perturbent vraiment ma routine matinale.
+5870|Pensez-vous que des Étoiles Noires pourraient se cacher à Pwyll ?
+5871|Eh bien, nous sommes assez habitués à voir quelques Étoiles Noires débarquer au village pour boire un verre ou dix. Mais au-delà, je n'en ai vraiment pas la moindre idée.
+5872|Je sais que [[Nudd]] a fait quelques boulots pour eux. On le trouve en général à la [[boutique du village]] - pourquoi n'essayez-vous pas de l'importuner - euh, de lui ((demander)) ?
+5873|<<Elle soupire.>> Y avait-il autre chose ?
+5874|Au revoir. Vous trouverez la sortie tout seul, n'est-ce pas ?
+5875|J'ai trouvé des antiquités wikkanes dans votre cave. Du genre ((illégal)).
+5876|<<Elle fronce les sourcils.>> Premièrement, qu'est-ce que vous foutiez dans ma cave ? Je vous ai laissé entrer chez moi en tant qu'((invité)), pas pour que vous fouilliez dans mes affaires !
+5877|Et quant à ces ((antiquités)), elles ont simplement été laissées ici par l'ancien maire. Je n'ai absolument ((rien)) à voir avec elles !
+5878|Maintenant, si vous voulez bien m'excuser, je crois que vous devriez disparaître.
+5879|Ah ! Bienvenue, bienvenue ; prenez un tabouret. Si vous cherchez du voyanchampi, vous êtes au bon endroit. ##<<Il s'accoude au comptoir et tend vers vous un œil exorbité.>> Vous savez ce que ((fait)) le voyanchampi, nouveau venu ?
+5880|Alors vous avez entendu dire qu'il montre l'((avenir)). Mais voyez, ça ((rebute)) certains, parce qu'ils ont peur de ce qu'ils pourraient voir. Je suis là pour vous dire que c'est pas ((comme)) ça.
+5881|Eh ben, où vous aviez la caboche ? Le voyanchampi vous montre votre ((avenir)), dans toute sa splendeur !
+5882|Y a pas un sort chiffré dans la Grande Bibliothèque de Byonne qui fasse ce que fait le voyanchampi. Il vous plonge dans le ((fleuve)) du ((temps)), pour que vous voyiez les méandres et les courants qui foncent vers vous.
+5883|Vous savez comment j'ai fait grandir cette affaire ? Pas avec de la ((chance)), mon ami - oh ((non)). Je me suis servi de l'humble voyanchampi pour ((déjouer)) mes rivaux, et maintenant ma compagnie l'expédie aux quatre coins de l'Union Apostatique.
+5884|Alors, qu'est-ce que vous en dites - vous achetez ?
+5885|Attendez - ces visions se réalisent-elles toujours ?
+5886|<<Il se tortille un peu.>> Eh ben, je peux pas dire qu'elles aient ((toujours)) raison. L'avenir peut être ((changé)), voyez ? Et je serai pas tenu responsable des bêtises ou des échecs dans lesquels vous vous embarquerez après en avoir pris.
+5887|D'accord, vous m'avez convaincu - qu'est-ce que vous vendez ?
+5888|En fait, je voulais vous poser quelques questions...
+5889|<<Il fronce les sourcils, déçu.>> Hmpf, d'accord. Qu'est-ce que vous voulez savoir ?
+5890|Toujours content de revoir un client. Qu'est-ce que je peux faire pour vous ? On a du [[thé de voyanchampi]] qui infuse, et j'ai une [[chambre à louer]] en haut.
+5891|Avez-vous entendu les rumeurs sur des ((adorateurs de dieux)) à Pwyll ?
+5892|<<Il fronce les sourcils.>> Écoutez, c'est une accusation sacrément grave à lancer à tort et à travers. Où ((exactement)) voulez-vous en venir, ((nouveau venu)) ?
+5893|De tous les habitants de Pwyll, c'est ((vous)) qui avez le plus à gagner à une meilleure récolte, non ?
+5894|Vous ((osez)) m'accuser d'une chose pareille dans ma ((propre)) boutique ? Écoute-moi bien, avorton ; j'ai eu de la famille qui s'est sacrifiée à ce connard de dieu, juste pour qu'on puisse être là aujourd'hui.
+5895|Je me souviens, j'étais qu'un gamin, et j'ai vu mon oncle - qui m'a élevé comme son ((propre)) fils - entrer dans le Champignon Sacré, pour jamais revenir. Si je connaissais ((qui que ce soit)) qui fricote avec les Wikkans, je... ((je...))
+5896|Je n'accuse personne ; je pose juste une question innocente...
+5897|Vous avez ((intérêt)) à accuser personne. Parce que je suis assez vieux pour avoir perdu de la famille à cause de ce salaud de dieu, comme plein d'autres gens d'ici. Rien que l'idée de le faire revenir me glace les os.
+5898|<<Il soupire lourdement.>> C'est vrai que les affaires ont ((souffert)) dernièrement. La terre est plus ce qu'elle était quand j'étais gamin, et chaque année la récolte est plus maigre...
+5899|Mais je préférerais tout laisser tomber, et mendier dans les rues de Hallowshire, plutôt que de soumettre Pwyll à ce dieu tyran une nouvelle fois.
+5900|<<Il baisse la voix jusqu'à un murmure.>> S'il y a ((vraiment)) des gens par ici qui prient Aenguin - et je dis pas qu'il y en ((a)) - ils le feraient [[à la faveur de la nuit]], je parie.
+5901|Pas plus tard qu'hier soir, j'ai vu quelqu'un [[rôder dans le noir]] pendant que je remballais. Alors, si quelqu'un [[se reposait jusqu'à la tombée de la nuit]], il pourrait peut-être mieux voir...
+5902|Mais c'est tout ce que je dirai là-dessus. Alors me redemandez pas, vous entendez ?
+5903|Saviez-vous qu'il y a des mercenaires avec un ((monstre)) à l'extérieur du village ?
+5904|<<Il grommelle quelques jurons.>> J'en ai entendu parler par un de nos marchands réguliers. Il a dit quelque chose à propos d'une bête qui flotte au-dessus du vieux fort...
+5905|C'est encore ces gars des Oignons Pourris, hein ? Toujours à essayer un plan farfelu - tout en faisant fuir mes partenaires commerciaux !
+5906|J'aimerais profiter de vos services.
+5907|Voilà ce que j'aime entendre. J'ai une théière de [[thé de voyanchampi]] qui infuse, et on a aussi quelques bricoles si vous cherchez des provisions. ##J'ai aussi une [[chambre à louer]] en haut, pour deux pièces, si vous avez besoin de repos.
+5908|Voyons ce que vous avez à vendre.
+5909|D'accord, voilà ce qu'on a...
+5910|Je veux louer la chambre.
+5911|Merci bien. C'est juste en haut de l'escalier. ##J'essaierai de pas faire trop de raffut le matin, quand on remballe la marchandise.
+5912|Ouais, elle est à vous pour deux pièces.
+5913|On dirait que vous avez pas l'argent. Revenez quand vous en aurez rassemblé un peu.
+5914|Vous avez changé d'avis, hein ? Bon, il y aura autre chose ?
+5915|J'ai quelques questions pour vous.
+5916|Eh ben, si vous voulez savoir quelque chose sur les voyanchampis, je suis la personne à qui demander. Je les cultive et je les vends depuis que je suis haut comme ((ça)).
+5917|Comment va le commerce du voyanchampi ?
+5918|Oh, la demande a jamais été aussi forte. Cette boutique, je la tiens juste par respect pour le village ; mais en vrai, je gagne mon argent en vendant des champignons en gros aux marchands. Et il y a un vrai engouement pour ce truc.
+5919|De nos jours, colporteurs, poètes et polymathes en boivent de Lundel à Vena. Dans les salons de thé de Byonne, messieurs et dames voient leur avenir se dérouler devant eux...
+5920|Mais je mentirais si je disais que ((tout)) va bien. La récolte a baissé dernièrement, et chaque année on en cultive moins. ##<<Il parle bas, soudain maussade.>> Si mon oncle était là, il saurait quoi faire...
+5921|Vous savez, c'est la chose la plus étrange. Les champs de voyanchampi se sont soudain mis à pousser comme jamais ! Je crois que la chance de Pwyll est peut-être en train de tourner...
+5922|J'ai entendu dire que Pwyll avait une certaine réputation pour la ((contrebande))...
+5923|<<Il vous lance un regard furieux.>> Plein de gens en parlent. Plein de gens savent pas de quoi ils ((parlent)).
+5924|Bien sûr, plein de mercenaires se sont installés dans le coin. Et ouais, on commerce avec eux. Mais ici à Pwyll, on paie nos impôts comme ((n'importe qui)) dans l'Union. C'est pour ça que le vieux Culwych est allé à Riova apprendre à être Maître des Poids, et tout.
+5925|<<Ses yeux se plissent.>> Et si vous avez fouiné et vu des choses qui vous plaisent pas, je vous conseille de ((la boucler)). Je paie pas Nudd, là-bas, juste pour sa belle gueule, vous savez ? Il ((protège)) mes intérêts commerciaux. Vous m'entendez ?
+5926|Y a-t-il un endroit où je peux acheter un passeport de l'Union Apostatique ?
+5927|Seuls les fonctionnaires de l'Union et les commerçants certifiés peuvent les délivrer. Vous voudrez parler à notre [[Maître des Poids local, Culwych]], à la maison des poids - mais il les donne pas à n'importe qui.
+5928|Vous avez l'air d'un marchand plein de ressources. J'ai de l'((argent)), et je suis prêt à payer...
+5929|<<Il plisse les yeux.>> Attention, maintenant. Vous suggérez un marché ((illégal)). Ce genre de discours pourrait nous envoyer ((tous les deux)) pourrir dans une cellule de l'Inquisition...
+5930|@@Ne vous inquiétez pas, vous pouvez me faire confiance.
+5931|%%<<Il reste silencieux un moment, à vous fixer dans les yeux.>> ##... D'accord. Mais si vous en soufflez un mot à qui que ce soit, Nudd, là-bas, ajoutera de nouvelles ((rotules)) à sa collection.
+5932|Allez au moulin ; il y a une porte verrouillée qui mène à la cave. [[Cette clé]] vous permettra d'entrer, et vous trouverez mon [[associée]] en bas. Elle s'occupera de vous...
+5933|Maintenant, disparaissez de ma vue. On a ((jamais)) eu cette conversation, vous entendez ?
+5934|&&((Fiente de calmar)). Je fais pas confiance à n'importe qui qui passe ma porte.
+5935|D'accord, laissez tomber.
+5936|<<Il hoche la tête.>> Autre chose ?
+5937|<<Il hoche la tête.>> Revenez quand vous voulez.
+5938|<<L'homme sirote son thé et vous étudie attentivement.>> Un nouveau visage, hein ? Si vous avez affaire ici, parlez à Dwynn au comptoir. C'est le propriétaire de cette affaire ; moi, on m'emploie seulement pour m'assurer que les choses se passent ((en douceur)).
+5939|Vous ne semblez pas comme les autres villageois.
+5940|<<Il laisse paraître un mince sourire.>> Ma foi, vous êtes ((perspicace)), hein ?
+5941|Et comment vous assurez-vous que les choses se passent en douceur, exactement ?
+5942|Eh bien, les détails sont d'une telle nature que je ne me sentirais pas à l'aise d'en discuter... <<il boit une gorgée,>> autour d'un ((thé)).
+5943|Je suis mercenaire, voyez-vous. J'ai combattu avec les Serpents de Byonne, la Garde Noire de Lundel ; et même les ((Étoiles Noires)), un temps.
+5944|Et maintenant... <<il sirote son thé,>> je protège les intérêts commerciaux de ce brave monsieur, rien de plus. Alors je vous en prie, ne faites pas attention à moi.
+5945|<<Il sirote tranquillement son thé.>> Il y avait autre chose ?
+5946|Connaissez-vous des... ((adorateurs de dieux)) ici ?
+5947|Ah, alors le vieux Culwych vous fait traquer les apprentis Wikkans, hein ? <<Il sourit d'un air narquois.>>
+5948|Je n'aime vraiment pas me mêler de ce genre d'affaires. Ce à quoi les gens adhèrent - légal ou non - ne me regarde pas. Je ne suis pas un homme de loi, après tout.
+5949|<<Il fait tourner son thé dans sa tasse un instant.>> Bien sûr, il va sans dire que si je ((cherchais)) des gens impliqués dans des actes ((illicites)), je surveillerais sans doute ce qui se passe [[après la tombée de la nuit]]. ##Mais ce serait enfoncer une porte ouverte.
+5950|Des mercenaires menacent Pwyll avec un nautilob géant.
+5951|<<Il laisse échapper un petit rire.>> Vous voulez dire cette bande d'idiots dans les ruines ? Ne me faites pas ((rire)).
+5952|Premièrement, ils méritent à peine de s'appeler mercenaires. La maire les a engagés pour débarrasser la forêt de ses monstres - une tâche insignifiante - et le spectacle qu'ils ont donné tenait plus de la troupe comique que des épées à louer professionnelles.
+5953|Et deuxièmement, [[les nautilobs géants n'existent pas]]. Du moins, j'ai beaucoup navigué dans ma vie, et je n'en ai jamais entendu parler d'un plus gros qu'une limace de soie. Alors l'idée que ces bouffons aient réussi à en ((capturer)) un est absurde.
+5954|Je suppose que la maire vous a demandé de vous pencher sur l'affaire, hmm ? Eh bien, à votre place, je me servirais de [[ma jugeote]] avant de tirer l'épée. Je sens qu'il y a de la supercherie là-dessous.
+5955|C'est du thé de voyanchampi que vous buvez ?
+5956|<<Il reste silencieux un instant, et se contente de boire une gorgée.>> ##En effet.
+5957|Dites-moi, le vieux Dwynn là-bas vous a fait son discours sur la façon dont il a ((déjoué)) ses rivaux en buvant ce truc ?
+5959|<<Il sourit d'un air narquois.>> C'est bien ce que je pensais.
+5960|<<Il sourit d'un air narquois.>> Eh bien, désolé de vous ((gâcher)) l'histoire.
+5961|Le plus drôle, c'est qu'il n'y touche pas. C'est plutôt une... technique de vente, dirons-nous. Chaque fois qu'il ((boit)) du thé de voyanchampi, il a tendance à devenir très émotif et... <<Il sourit.>> ... à vider ses intestins prématurément.
+5962|Voyez-vous, le voyanchampi est peut-être une drogue populaire - mais pour la plupart des gens, ce n'est ((que)) ça. Un tour de passe-passe ou un petit plaisir rapide. La vérité, c'est que la plupart ne peuvent pas ((voir l'avenir)) en le buvant. Le champignon a un effet psychédélique si puissant que les prémonitions se perdent dans le fantasme.
+5963|Mais les prémonitions ((sont)) bien là. Il faut juste une faible dose et un certain... œil exercé. C'est pourquoi, si vous deviez - ((disons)), porter la main à votre lame maintenant - j'aurais mon ((couteau sous votre gorge)) avant que vous vous en rendiez compte.
+5964|<<Il sourit chaleureusement.>> Bon, y avait-il autre chose ?
+5965|Parlez-moi de votre temps comme mercenaire.
+5966|<<Nudd renverse la tête en arrière et tapote sa tasse du bout des doigts.>> Eh bien, dans ma jeunesse, j'ai fait la tournée de diverses compagnies de mercenaires au cœur de l'Union Apostatique ; il y aurait une ou deux histoires à raconter. ##J'ai fini avec les Étoiles Noires ici à Pwyll ; un nom dont vous avez ((sûrement)) entendu parler.
+5967|Mais dernièrement, je travaille à mon compte dans ces [[Îles Oniriques]] ; j'ai accepté toutes sortes de boulots avant de m'installer avec Dwynn, ici. De tous les royaumes où je suis allé, ces îles abritent certaines des choses les plus étranges.
+5968|Je cherche d'anciens mercenaires de l'Étoile Noire.
+5969|Eh bien, comme je vous l'ai dit, je naviguais avec eux - jusqu'à la [[mutinerie]] où beaucoup d'entre nous se sont offusqués de l'ambition démesurée de Vela.
+5970|<<Il plisse les yeux.>> Oh, ((vraiment ?)) ##Eh bien, vos motifs ont intérêt à être sacrément ((bienveillants)), parce que ce n'est un secret pour personne que je suis moi-même un ancien de l'Étoile Noire.
+5971|Bien sûr, je n'ai pas navigué avec eux depuis des ((années.)) Je suis parti après la [[mutinerie]], quand il est devenu clair que les ambitions de Vela - autrefois si ((enivrantes)) - allaient sans doute tous nous faire ((tuer)).
+5972|<<Il s'éclaircit la gorge.>> Bon, crachez le ((morceau)). ((Qui)) cherchez-vous exactement ?
+5973|Je traque Vela Callose.
+5974|<<Il rit de bon cœur.>> Ah, elle est ((bonne)), celle-là. Vous allez juste marcher jusqu'à la patronne en personne et réclamer la prime de l'Union, c'est ça ?
+5975|Comprenez-moi bien. Je n'ai jamais vraiment ((connu)) cette femme - j'étais trop bas gradé pour trinquer avec elle. Mais j'ai été témoin de certains de ses actes, et, eh bien...
+5976|... disons simplement qu'il ne faut ((jamais)) croiser le fer avec ((Vela Callose)).
+5977|Quant à l'endroit où elle est allée, je n'en ai pas la moindre idée - et je ne vous le dirais pas si je le ((savais)). ##Cette femme a mis en branle des plans que je ne pourrais même pas commencer à comprendre, et je ne veux pas être complice d'une tentative de ((contrecarrer)) ses efforts, pour le bien de ma propre peau.
+5978|J'ai rendez-vous avec Jack Basalt.
+5979|Je veux en savoir plus sur Jack Basalt.
+5980|Ah, ce bon vieux Jack ? <<Il sourit d'un air narquois.>> Dans l'Union, on l'appelle encore la ((honte de la Marine)), depuis qu'il a abandonné son grade et son poste pour rejoindre la ((joyeuse)) bande de Vela.
+5981|Au combat, cet homme était un ((démon)) - quand sa voix tonnait sur le pont d'un navire céleste, l'épée levée, on avait intérêt à l'((écouter))...
+5982|Mais sous le pont, il trouvait toujours le temps de boire un verre avec ceux qu'il commandait. Il apprenait leurs noms, leurs soucis - ce n'est pas ((tous)) les capitaines mercenaires qui font ça.
+5983|Bien sûr, je ne sais pas si c'était grâce à un bon cœur, ou à son faible pour l'((alcool fort)). Laissez-moi deviner... vous avez rendez-vous dans un pub, c'est ça ? ##<<Il sourit.>>
+5984|Je cherche l'Emberienne.
+5985|J'aimerais entendre parler de l'Emberienne.
+5986|Ah, j'ai servi sous ses ordres sur le [[Gobelin Noir]]. Je crois que son vrai nom était [[Orlaith]], mais on l'appelait juste ((capitaine.))
+5987|Elle portait toujours cette ancienne [[Armure emberienne]], et était fascinée par tout ce qui y ressemblait. On faisait souvent escale dans une vieille ruine rouillée pour qu'elle puisse jeter un œil. ##Certains des gars s'étaient même mis en tête qu'elle ((était)) vraiment une Emberienne, encore vivante après des centaines d'années.
+5988|J'ai entendu dire qu'elle était quelque part à [[Hallowshire]], à fouiller encore la campagne à la recherche de reliques rongées par la rouille. Elle a toujours été du genre mystérieux, alors je doute qu'elle loge dans une auberge - mais vous voudrez sans doute demander aux habitants de [[Hallow]] s'ils l'ont vue.
+5989|Je dois trouver la Duchesse.
+5990|Que savez-vous de la Duchesse ?
+5991|Ah, cette [[Infinie]] ? J'ai eu peu affaire à elle, à vrai dire. Elle était de sang royal ancien ((et)) sorcière du chiffre - ce qui la rendait ((doublement)) prétentieuse à mes yeux.
+5992|J'ai entendu dire qu'elle avait une sorte de [[demeure ancestrale]] dans le [[Royaume Infini.]] Je ne suis allé sur ces îles qu'une fois ou deux, alors il faudra vous renseigner dans la ville du [[Sépulcre]] si vous voulez en savoir plus.
+5993|Connaissez-vous Caxton Frost ?
+5994|Oh, ce type excentrique ? Beau et ((clairement)) un génie ? Il faisait partie du cercle rapproché de Vela, alors je ne lui ai parlé qu'une fois - et cette nuit-là est un peu ((floue)).
+5995|On était à la Caboche Branlante et il a radoté pendant des heures sur ses théories de l'ingénierie emberienne. À la fin de la nuit, il me chantait des chansons de sa Kardova natale - c'est-à-dire, l'ancien nom du [[Royaume Mécanique]].
+5996|Je n'ai plus entendu parler de lui depuis la mutinerie. S'il n'est pas mort dans la bataille, peut-être est-il retourné au [[Royaume Mécanique]] - mais cet endroit est verrouillé, ces derniers temps.
+5997|J'ai fait un boulot de contrebande de visions en bouteille là-bas, il y a quelques cycles stellaires. J'ai pris un type nommé [[Mikhail]] pour me faire passer, mais c'était un boulot foutrement dangereux - je ne le recommanderais pas sans une bonne raison.
+5998|Assez parlé des Étoiles Noires.
+5999|<<Il tient son thé contre sa poitrine et ne dit rien.>>
+6000|<<Il sourit poliment, mais ne dit rien.>>
+6001|Bien. Et que ce soit clair - vous n'avez rien entendu de tout ça de ma ((bouche)), compris ?
+6002|Halte-là ! Ceci est le quartier général de l'estimée compagnie de mercenaires des [[Oignons Pourris]]. Nul ne passe sans l'autorisation de notre capitaine, [[John Birdbark]].
+6003|C'est quoi, ce nom, les ((Oignons Pourris ?))
+6004|C'est un ((très beau nom)), sachez-le ! Birdbark est un érudit et un mage de guerre estimé, en plus d'être notre capitaine. D'après ((son)) raisonnement, c'est un nom conçu pour semer la ((terreur)) chez nos ennemis.
+6005|Et comment ((ça)) marche ?
+6006|Eh ben... c'est de la sémi... euh, sémiotique... ((sémiotique)), voyez ? Genre les mots et leur sens et tout ça ?
+6007|Oui, mais pourquoi les oignons sèmeraient-ils la terreur dans le cœur de vos ennemis ?
+6008|<<Le garde penche la tête et se gratte la mâchoire.>> Ben, les gens ((aiment)) pas les oignons, voyez ? Ça fait pleurer. Et les pourris, c'est encore ((pire)).
+6009|Laissez tomber, j'abandonne.
+6010|<<Le garde hoche la tête, visiblement satisfait.>>
+6011|D'accord. Oui. ((Bien sûr)).
+6012|C'est un nom stupide.
+6013|<<Le garde a l'air visiblement blessé.>> B-b-ben vous êtes pas ((obligé)) de trouver ça malin. On vous embrochera quand même.
+6014|C'est quoi, ce monstre géant ?
+6015|Oh, c'est un [[nautilob géant]]. Plutôt ((effrayant)), hein ? <<Il se penche et glousse, mais vous ne saisissez pas vraiment la blague.>>
+6016|Voyez, la [[maire de Pwyll]] nous a engagés pour un boulot, mais elle refuse de payer. Alors on va mettre le village à sac à moins qu'elle crache le pognon.
+6017|J'ai trouvé le registre que vous vouliez.
+6018|Vraiment ? Donnez-le-moi ! ##<<Il feuillette les pages du registre.>> Ouais, ça a l'air d'être ça. Oh là là, le capitaine va être drôlement content !
+6019|Bon, j'imagine que vous pouvez passer, alors. Je vais prévenir les gars que vous êtes réglo.
+6020|Je veux entrer dans votre quartier général.
+6021|Eh ben, vous pouvez pas. <<Il se gratte la mâchoire.>> À moins que... vous nous rameniez le [[registre de la maire]].
+6022|C'est quoi, cette histoire de registre ?
+6023|Eh ben, la maire de Pwyll nous a engagés pour débarrasser la forêt de champignons de quelques monstres. Bon, on a rencontré quelques ((difficultés)), mais un boulot c'est un boulot. Et elle paie pas !
+6024|Alors le capitaine pense que si on vole son [[registre]], on aura une preuve et on pourra la porter devant la Cour d'Asperges de Riova.
+6025|La Cour d'((Asperges)) ?
+6026|Ouais. C'est un genre de légume.
+6027|Je crois que vous voulez dire la ((Cour d'assises)).
+6028|<<Il vous lance un regard furieux.>> Je sais ce que je veux dire, ((l'ami)). La Cour d'Asperges de Riova.
+6029|<<Il hoche la tête d'un air victorieux.>>
+6030|Et comment puis-je obtenir ce registre ?
+6031|Eh ben, je me faufilerais chez elle [[la nuit]] pendant que la maire dort, évidemment. Ensuite, ramenez-le-moi, et vous serez officiellement un ami des Oignons Pourris.
+6032|@@Je suis juste un grand fan des Oignons Pourris. J'((adorerais)) voir où vous travaillez.
+6033|%%<<Il a l'air flatté.>> Vous avez entendu parler de nous ? Vraiment ? ##<<Il réfléchit un instant.>> Bon, vous êtes tout seul, alors je suppose qu'un petit coup d'œil peut pas faire de mal...
+6034|D'accord, vous pouvez entrer.
+6035|&&Ha ! Je me ferai pas avoir avec ((celle-là)). ##... euh, pas ((encore)), en tout cas.
+6036|Eh bien, je vais peut-être entrer quand même.
+6037|A-a-attendez ! Si vous entrez comme ça, j'aurai pas d'autre ((choix)) que de... euh... vous abattre ! Alors essayez pas de faire quelque chose de stupide, d'accord ?
+6038|D'accord, j'ai compris.
+6039|Re-bonjour, l'ami. Vous pouvez entrer, faites comme chez vous.
+6040|Nom des dieux. Un abruti a laissé échapper que notre monstre géant était en fait juste un ((ballon enchanté)), alors on dirait qu'on va encore manger du cuir de botte ce soir.
+6041|Bon, le capitaine se soucie pas trop de la sécurité en ce moment, vu qu'il passe surtout son temps à pleurer dans ses appartements, alors j'imagine que vous pouvez entrer.

@@ -1,0 +1,201 @@
+7606|Dans leur panique, les habitants se sont tournés vers la prière illégale. Le cultisme est partout. La situation est si grave qu'une division de l'inquisition a été dépêchée. Leurs devins disent que nous avons affaire à... <<elle inspire.>> Une entité divine de classe B.
+7607|L'enquête se concentre sur les terres agricoles autour de Hallow, mais l'inquisition impose la Loi Apostatique d'une main lourde. De nombreux sympathisants des dieux ont déjà fini au gibet, ce qui attise la colère. Je me tourne donc vers la population pour obtenir du soutien. Même le plus humble des sujets pourrait aider à extirper ce problème.
+7608|Je n'ai qu'une question : où est ce dieu ?
+7609|Toute aide sera - bien entendu - récompensée en espèces sonnantes.
+7610|Où devrais-je chercher ?
+7611|L'inquisition ratisse la campagne, fouillant les fermes à la recherche de sympathisants des dieux et de cercles cachés. Je me renseignerais là-bas, et chercherais tout ce que l'inquisition aurait manqué.
+7612|Mais il y a aussi le Château de Hallow, où réside une famille noble. Les vieilles dynasties sont encore traitées avec respect dans l'Union, alors l'inquisition s'est abstenue pour l'instant. Mais les nobles ont des liens anciens avec les dieux, alors je le regarderais avec méfiance.
+7613|Parlez-moi de cette famine.
+7614|La famine est le moindre des problèmes. Elle sera sans doute réglée en quelques mois. Nous attendons des importations de nourriture de Lundel, et j'ai la plus grande confiance qu'elles ne seront pas de nouveau retardées.
+7615|Mais les paysans, dans leur impatience, se sont tournés vers l'occulte. Quelle sottise ! Ils cherchent à défaire tout le bien que l'Union a accompli.
+7616|Je vais voir ce que je peux faire. Adieu.
+7617|J'ai découvert le dieu Paeguth.
+7618|<<Sa plume dérape sur le papier. Elle lève les yeux, lentement.>> ##Vous affirmez avoir réussi là où tout un échelon d'agents de l'inquisition a échoué ? ##J'exige une preuve.
+7619|<<Remettre l'Aspect de Paeguth.>>
+7620|<<La chose s'affale sur le bureau de la Polymathe, où elle se tord, gargouille et rote une odeur étrange. La Polymathe tente de garder son sang-froid, mais elle est visiblement troublée.>>
+7621|Cette... ((chose)) correspond en effet à la description d'un aspect divin. Peut-être avez-vous vraiment localisé une entité divine de classe B...
+7622|Très bien. Nos devins utiliseront cet aspect pour localiser précisément le dieu, et une équipe d'intervention de l'inquisition ne fera qu'une bouchée de l'entité.
+7623|Vous avez bien travaillé. L'inquisition aurait sans doute fini par trouver la chose, mais je ne peux nier votre aide en la matière.
+7624|Prenez ceci ; une modeste somme pour vos efforts, plus un passeport de l'Union Apostatique.
+7625|Maintenant, si vous voulez bien m'excuser, ce nouveau développement exige de nombreux documents officiels. Vous pouvez disposer.
+7626|Comment est la situation à Hallowshire ?
+7627|Grâce à vous, l'inquisition ne fera qu'une bouchée de cette entité divine de classe B. Naturellement, les cultes qui pourrissent dans cette région devraient se disperser.
+7628|Hallowshire est toujours en proie à la famine, bien sûr... mais avec notre emprise sur la région, les troubles devraient rester minimes.
+7629|Nos gardes signalent une nette baisse de l'activité cultiste. Je ne peux que supposer que l'inquisition a réussi à faire fuir ces salauds. ##<<Elle ricane.>> Enfin, soit ça, soit ils sont tous devenus invisibles.
+7630|De plus, les récoltes augmentent. On dirait que la famine touche à sa fin. Une heureuse aubaine pour nous.
+7631|<<L'agent de l'inquisition regarde un corps se balancer au gibet avec une sinistre fascination.>>
+7632|Les cultistes infestent ces collines comme de la vermine. Chaque fois qu'on soulève une pierre, il en détale une douzaine. N'importe qui pourrait être un dévot en secret.
+7633|Alors faites attention, étranger. On vous a à l'œil, vous aussi.
+7634|Parlez-moi de ces cultistes.
+7635|Ils vénèrent un truc nommé Paeguth. Un sale vieux dieu de la fertilité. Nos scribes l'ont fait remonter au Moyen Âge, ce qui le rendrait ancien - si ce n'est pas un imposteur.
+7636|Quoi que ce soit, nos devins captent des énergies de classe B autour des fermes et du château, alors c'est du gros. Certains habitants du coin portent des mutations qui correspondent à des malédictions de fertilité, alors on est proches. Il y a quelque chose ici.
+7637|Que pensez-vous qu'il y ait ici ?
+7638|Je ne sais pas trop. On a trouvé une cache d'idoles de fertilité, et un prêtre wikkan se cachait dans une chambre secrète. Mais il y a quelque chose qui nous échappe. Quelque chose de gros.
+7639|On a interrogé quelques habitants. Tout le monde finit par craquer - mais quand ceux-là ont lâché un truc à propos d'un clocher, une malédiction de silence s'est déclenchée. Leur bouche s'est remplie d'asticots. Des milliers, qui débordaient de leurs lèvres, jusqu'à ce que leur gorge se déchire.
+7640|Le plus drôle, c'est qu'il n'y a pas de clocher dans le coin. Il va falloir élargir les recherches...
+7641|Vos méthodes sont écœurantes.
+7642|Hmpf. Encore un réformateur, hein ? Qui pense qu'il faudrait tolérer les fidèles, réduire les peines ?
+7643|Vous n'avez pas vu ce que j'ai vu. Des villes qui avaient conclu de terribles marchés. Des hordes de créatures qui n'étaient plus humaines - des rues ruisselantes de sang. La seule solution, c'était de tout purger.
+7644|Tous les dieux ne sont pas mauvais. Avec une réglementation...
+7645|Attention, maintenant. On n'est pas dans une université, et vous n'avez pas l'air d'un érudit. Ce qui fait de ces paroles une trahison. Maintenant, disparaissez de ma vue, avant que je décide d'agir.
+7646|Message reçu. Adieu.
+7647|Je fais mon devoir d'agent. Le culte des dieux est interdit, et ces gens enfreignent la Loi Apostatique.
+7648|... mais c'est difficile de ne pas compatir. La famine est rude ici, et les gens meurent de faim. Il est clair que l'Union n'en fait pas assez pour aider. Je ne reproche pas à ces gens de chercher une solution.
+7649|Je ne leur reproche rien. Mais je les punis.
+7650|Ces salauds. L'Union paiera pour ce qu'elle a fait.
+7651|Il y a cinq ans, ils sont venus et ont interdit tous les prêtres. Depuis, les récoltes se sont flétries, le bétail est mort. Les riches de la ville peuvent acheter de la nourriture importée, mais nous, ici, on meurt de faim. Même le clocher s'est effondré, sans personne pour le réparer.
+7652|Et maintenant... ils ont envoyé leurs chiens de garde pour finir le travail.
+7653|@@Ce que fait l'Union est terrible. Je veux aider.
+7654|%%Je ne peux pas vous faire confiance. Vous pourriez travailler pour l'inquisition, mais... nous n'avons plus d'options. Nous serons tous morts, bientôt.
+7655|Si vous voulez vraiment aider, cherchez une certaine ruine - au sommet de la montagne voisine. Une ruine avec une cloche brisée à l'intérieur. Sous la cloche, il y a un passage... ##Que Paeguth vous bénisse.
+7656|&&Je suis désolé, mais je ne vous connais pas. Vous pourriez travailler pour l'inquisition. Non pas... non pas que j'aie quelque chose à cacher, voyez-vous...
+7657|Je... suis désolé. Au revoir.
+7658|Salutations, nouveau venu.
+7659|<<De minuscules insectes grouillent sur le visage de l'être. La puanteur est accablante ; d'une douceur écœurante. Il se penche pour vous renifler.>> ##Je sens que votre chair est... dodue, et saine. Paeguth vous a béni, assurément.
+7660|Je répondrai de mon mieux.
+7661|Désirez-vous d'autres paroles ?
+7662|Qu'est-ce... que vous êtes ?
+7663|<<Des liquides suintent d'un sourire qui s'élargit.>> ##Ne soyez pas intimidé par ma gloire. Autrefois, j'étais mortel, comme vous. Mais Paeguth est la générosité même.
+7664|J'ai eu la bénédiction de porter son fruit ; d'endurer de douces agonies, afin de guérir la terre et de nourrir le peuple.
+7665|Pouvez-vous me parler de Paeguth ?
+7666|C'est un dieu de la croissance ; de la subsistance ; de la vie elle-même. Ceux qui le vénèrent n'auront jamais faim, et ne succomberont pas à la maladie. Ils mourront gras, boursouflés et euphoriques.
+7667|Il protège ces îles depuis de nombreuses générations. Les monuments à sa grandeur gisent en ruines glorieuses. Les mortels périssent, mais il perdure. Même la guerre blasphématoire n'a pu le purger.
+7668|Où puis-je trouver Paeguth ?
+7669|Mais il vit en vous. Dans votre souffle, dans votre sang, dans vos cellules. En ce moment même, il caresse vos organes avec tendresse, avec amour, avec... intention. Vous n'avez qu'à le laisser faire, et il vous aidera.
+7670|Ah, mais je sens que cette réponse ne vous a pas satisfait. N'ayez crainte, il est proche, tout près, dans sa glorieuse masse. Il accorde audience à ceux qui sont dévots, afin de les bénir... personnellement.
+7671|Si c'est ce que vous désirez, faites-lui une offrande ici. Je vous guiderai plus loin.
+7672|Je comprends, merci.
+7673|Je veux faire une offrande à Paeguth.
+7674|Inutile. Vous avez déjà fait une offrande amplement suffisante.
+7675|<<Son visage se contorsionne.>> J'ai bien peur que vous n'ayez pas le vin.
+7676|Très bien. Jadis, ceux qui étaient fidèles à Paeguth faisaient fermenter un vin délicieux à partir des champignons de l'île. Ils donnaient des fêtes exubérantes et se délectaient de sa grandeur.
+7677|Apportez ce vin, et Paeguth vous accordera une audience.
+7678|@@Mais je vois bien que Paeguth ne manque de rien. Mes prières ne suffisent-elles pas ?
+7679|%%Vous dites vrai, bien sûr. Paeguth est l'excès incarné ; et il est très satisfait que vous le voyiez.
+7680|&&Paeguth exige plus que des prières ; une offrande, rien de moins.
+7681|J'offre ce vin de champignons.
+7682|Oui, c'est bien ce cru. Oh, il est très satisfait - j'entends ses murmures à mon oreille.
+7683|Prenez ce symbole. Allez au château qui domine ces terres. Cherchez en dessous une grotte ; et avec ce symbole, l'entrée vous sera accordée. Allez maintenant, et baignez-vous dans sa gloire.
+7684|Ah, encore un de ces singes qui se faufile dans mon antre. Si tu portes l'une de mes clés, tu dois être un fidèle dévoué - reconnu par le plus fécond de mes enfants. Alors je te remercie.
+7685|Mais si tu es venu contempler ma gloire, je crains de devoir te décevoir. ##L'époque est depuis longtemps révolue où je dominais l'humanité, me gonflant de sa crasse. Peu me connaissent aujourd'hui. Je suis petit, flétri, oublié.
+7686|Je me demande... les Wikkans t'ont-ils envoyé m'aider dans ma détresse ? Tu portes peu de mes dons ; ta peau est lisse et immaculée. Mais peut-être cela pourra-t-il servir.
+7687|Prends cet aspect de moi-même. Introduis-le en douce dans les salles du conseil de l'Union Apostatique. Place-le au point le plus haut, et il prendra racine.
+7688|Il rendra ces fouineurs de l'Union aveugles à ma présence, et je pourrai de nouveau me mouvoir sans entraves.
+7689|Mais prends garde ; il contient un aspect de moi-même, et fait donc partie de moi. S'il tombait entre leurs mains... ils pourraient s'en servir pour me blesser. Pour me piéger...
+7690|Maintenant, va, avec ma bénédiction.
+7691|As-tu accompli la tâche que je t'ai confiée, mortel ? Je t'implore de l'accomplir rapidement.
+7692|Merci, mortel. L'aspect de moi-même a pris racine ; mes vrilles s'étendent jusqu'aux esprits de tous ceux qui l'entourent.
+7693|Bien que je me dresse ici, seuls les plus fidèles de mes serviteurs verront la vérité. Ma présence est cachée à tous les autres.
+7694|Je t'en prie, accepte ce maigre présent, en reconnaissance de tes services.
+7695|Maintenant que j'ai retrouvé une lueur de mon ancien pouvoir, la terre peut commencer à guérir.
+7696|Les récoltes pousseront. Les malades seront régénérés. Et, avec le temps, vos corps mortels subiront une transformation des plus glorieuses.
+7697|Paeguth n'est plus. On a envoyé une équipe d'intervention dans l'antre de ce salaud et on l'a embroché avec de la pierre du Vide.
+7698|Sans personne pour exaucer leurs prières, les cultistes devraient se disperser. Ils ont fait un beau gâchis ici, mais l'Union triomphe toujours.
+7699|On dirait qu'on a réussi à faire fuir tous ces salauds de cultistes. On n'a eu aucun signalement d'activité depuis un moment.
+7700|Mais tu sais, c'est bizarre... de temps en temps, notre équipement capte un énorme pic d'énergie de classe B. Comme s'il y avait quelque chose qui nous échappait... ##Ah, qu'est-ce que je raconte ? C'est sans doute juste du matériel défectueux.
+7701|Partez, citoyen. Ceci est un site cultiste de classe B, interdit à tous sauf à l'Échelon XII de l'inquisition.
+7702|Nous avons détruit une entité divine de classe B ici. Ses restes ont été envoyés à Lundel pour une analyse posthume.
+7703|Ah, vous devez être le nouveau messager. Vous êtes en retard.
+7704|Euh... désolé ?
+7705|Mieux vaut tard que jamais. Alors, quelle est la situation à Hallowshire ? L'inquisition a-t-elle toujours un échelon stationné dans le coin ?
+7706|Oui, l'inquisition a été très occupée.
+7707|Bon sang. Nous faisons de notre mieux pour cacher les vestiges du culte de Paeguth, mais à ce rythme, ils vont nous débusquer. Nous pourrions tous nous balancer au gibet le mois prochain.
+7708|Je vous en prie, rendez hommage au Fécond pendant que vous êtes ici.
+7709|Avec ses récoltes, nous pourrions mettre fin à la famine dès demain, mais nous ne pourrions jamais les distribuer avec l'Union Apostatique dans les parages. Si rien ne change bientôt, ils auront gagné.
+7710|Trahi... par mon propre subordonné... ##Suis-je le dernier à être loyal au Duc ?
+7711|Je vous en prie... trouvez le Wikkan enfermé dans le donjon. C'est le seul qui puisse mettre fin à tout ça.
+7712|<<Le villageois s'affaisse, d'une voix faible.>>##Pitié... Un peu de nourriture, pitié...
+7713|<<La bouche du villageois est barbouillée de jus luisants, son menton maculé de morceaux de fruits aux couleurs riches.>>##Regardez ! Goûtez ! Il y en a assez, assez pour tout le monde.
+7714|<<Il prend une autre bouchée.>>##Mmmph. Plus qu'assez ! Tellement ! Si bon... Si nourrissant...
+7715|Bien le bonjour, camarade. T'as entendu parler des ennuis à [[Paeguth]] ?##Oui, on est en route, on se rééquipe juste.
+7716|Ils envoient leurs toutes dernières machines de guerre. Rien que le meilleur pour ces raclures suceuses de dieux, hein ?##Bon, bonne chasse à toi.
+7717|Ça fait réfléchir, hein... s'ils tiennent tant à sauver leurs soi-disant Dieux, pourquoi l'un d'eux a-t-il livré l'emplacement de celui-ci si facilement ?
+7718|Remarque, j'imagine que t'as vu l'intérieur d'un centre de l'Inquisition, tout comme moi...##Alors peut-être que t'as pas besoin de te poser la question.
+7719|Un vrai dieu ! C'est comme la [[guerre]] qui recommence !##Enfin, pas exactement, ce serait grave, hein...
+7720|Mais quand même, c'est excitant, tu vois ?
+7721|Bonne journée.
+7722|Laissez tomber.
+7723|Je devrais y aller.
+7724|Désolé de vous déranger.
+7725|Compris.
+7726|Continuez.
+7727|Longue vie au Roi.
+7728|Taisez-vous.
+7729|[Les laisser tranquilles.]
+7730|<<Trois clients sont blottis autour de la table, serrant des tasses chaudes et discutant d'une gazette à voix basse.>>##Tu vois ? Ça dit qu'elle vient d'[[Alskop,]] mais aucun de nous ne se souvient d'un village de ce nom. Je te le dis, ils ont effacé tout le –
+7731|<<Ils remarquent que vous écoutez.>>##Oh, euh, bénédiction du Roi, citoyen ! Faites pas attention à nous, on lit juste la dernière Dépêche Royale. Ça fait du bien de savoir que la [[Guilde]] a la situation en main, hein ?
+7732|<<Trois clients sont blottis autour de la table, serrant des tasses chaudes et discutant d'une gazette à voix basse.>>##((Évidemment)) qu'il y a rien sur la panne d'invocation. Les [[Machinistes]] admettraient jamais que le [[Saboteur]] leur a mis une raclée comme ça –
+7733|<<Ils remarquent que vous écoutez.>>##Oh, euh, faveur du Roi, l'ami. Juste quelques vieux schnocks qui profitent de leur ration hebdomadaire. Tous les jours, je remercie ma bonne étoile de vivre ici et nulle part ailleurs.
+7734|<<Trois clients sont blottis autour de la table, serrant des tasses chaudes et discutant d'une gazette à voix basse.>>##Foutaises. Ma cousine à [[Yansk,]] sa fille a vu un [[Corrompu]] dans la forêt pas plus tard que la semaine dernière – ça se propage fichtrement partout –
+7735|<<Ils remarquent que vous écoutez.>>##Oh, euh, grâce du Roi, mon cher ! C'est-y pas agréable d'être bien au chaud à [[Ferropolis]], où la [[Guilde]] veille sur nous ? Nul doute que la Corruption sera bientôt nettoyée...
+7736|T'as entendu parler de la famine là-bas à [[Hallowshire]] ? On dit que l'Inquisition est assise sur un gros stock de nourriture, mais qu'elle pend quiconque en parle.
+7737|Je savais que ça sentait les ennuis quand l'Union s'est installée là-bas. Je le savais, bon sang.
+7738|Où avez-vous entendu cette rumeur ?
+7739|<<L'air fier.>>##Je l'ai lu dans la Dépêche Royale. Ouais, je l'ai lu, bon sang ! J'ai appris mes lettres y a que quelques années, remarque. Mon fils m'aide encore avec les mots techniques.
+7740|Qui vous a appris à lire ?
+7741|Les cours de la Guilde, pardi. Les Machinistes ont rassemblé un tas d'illettrés comme nous dans un vieux temple de grenouilles de bénitier.
+7742|J'avais jamais vu autant de pupitres au même endroit. Ils nous ont même donné le mois de congé pour apprendre.
+7743|Une sacrée bonne chose, ça. Mes vieux savaient pas lire, ni leurs vieux à eux non plus. Si t'avais demandé à mon père ce que c'était qu'une virgule, il t'aurait demandé si ça se mangeait.
+7744|En fait, je suis allé à Hallowshire récemment.
+7745|T'as bien l'air du genre voyageur. Tu peux peut-être confirmer la nouvelle, alors ?
+7746|C'est vrai. L'Inquisition ravage tout.
+7747|<<Hochement de tête entendu.>>##Et voilà. Des fichus assoiffés de pouvoir, voilà ce qu'ils sont.
+7748|À peine on avait déplacé notre royaume à côté de Hallowshire qu'ils ont fait pareil.
+7749|Pas question que quelqu'un montre aux gens du coin à quoi ressemble la ((vraie)) magie, hein ?
+7750|Je n'ai rien entendu à propos d'un stock.
+7751|<<Hochement de tête entendu.>>##Ça m'étonne pas. Personne va risquer sa peau pour te le dire, hein ? C'est ça le problème quand on pend les gens. Tôt ou tard, on sait plus ce que les autres pensent vraiment.
+7752|C'est faux. L'Inquisition fait de son mieux là-bas.
+7753|<<Votre position semble troubler votre interlocuteur, qui le cache mal.>>##Ah ouais ? Voilà qui est fort intéressant...
+7754|Oh là, vous avez vu l'heure ? Désolé l'ami, je suis censé retrouver quelqu'un ici.
+7755|L'Inquisition est assise sur un gros stock de nourriture, mais elle pend quiconque en parle à [[Hallowshire]].##Des fichus assoiffés de pouvoir, voilà ce qu'ils sont !
+7756|... Désolé l'ami, je suis censé retrouver quelqu'un ici.
+7757|<<Ce Machiniste est renversé sur sa chaise, tapotant sa tasse de thé du bout des doigts d'un air amusé.>>
+7758|La connaissance de ce jeu de mon adversaire est indéniablement supérieure. Il n'y a aucun coup que je puisse jouer qu'il n'anticipera pas.
+7759|Cependant, je sais quelque chose que mon adversaire ignore :##je triche.
+7760|<<Le visage de ce Machiniste ne trahit aucune émotion tandis qu'il étudie intensément le plateau.>>
+7761|Mon adversaire sait que j'ai étudié toutes les stratégies jamais jouées par l'homme ou par les dieux.
+7762|Ce qu'il ignore, c'est que mon thé est additionné d'une potion d'amnésie de ma propre recette.
+7763|Il n'est absolument pas préparé à affronter un fou !
+7764|Alors j'ai entendu cette histoire, hein ? Un homme et une femme, amoureux qu'ils étaient, comme deux pois dans une cosse.##On aurait pas pu les séparer avec un pied-de-biche. Ils vivaient à Ferropolis, mais je saurais pas dire où ils sont maintenant.
+7765|Bref, un soir, ces deux-là se sont disputés affreusement, et chacun est retourné dans sa famille pour un temps.##Tous les deux ont prié le Roi de leur faire oublier l'autre.
+7766|Et tu sais quoi ? Le Roi a répondu.
+7767|Il a exaucé leurs prières, pas vrai ? Le lendemain matin, ils se sont tous les deux réveillés sans aucun souvenir de s'être jamais rencontrés. Et ils ont vécu comme ça pendant des années, à chercher quelqu'un d'autre, sans jamais trouver le bon.
+7768|Puis un jour, ils se sont rencontrés de nouveau – dans ce salon de thé même. Et même s'ils ne se reconnaissaient pas, ils ont été irrésistiblement attirés l'un vers l'autre.
+7769|Ils se sont mariés et ont eu dix-huit gosses, à ce qu'on dit. Leur amour était si fort que même le Roi n'a pas pu les séparer.##Ils ont fini par retrouver tous les deux la mémoire, et ont juré de ne plus jamais refaire la même erreur.
+7770|<<Il jette un coup d'œil de chaque côté, comme si quelqu'un l'observait.>>##... c'est qu'une histoire, l'ami.
+7771|Qu'a fait le Roi ?
+7772|J'ai bien peur de ne pas avoir le temps pour les histoires.
+7773|Alors, comment ça s'est terminé ?
+7774|J'en ai assez entendu, merci.
+7775|Le Roi peut vraiment faire ça ?
+7776|T'as entendu l'histoire de Dmitri ? Il raconte que des conneries.##Si mon mari oubliait qui je suis, c'est pas moi qui irais lui rafraîchir la mémoire.
+7777|T'as déjà entendu l'histoire de Dmitri ?
+7778|<<Cette femme trapue a un air maternel et une voix pleine de cailloux. Une cigarette roulée à la main pend à ses lèvres.>>
+7779|Faveur du Roi, mon chou. Bienvenue au [[Salon de thé de la Roue qui Grince]]. Qu'est-ce que la vieille [[Baba Xenia]] peut faire pour toi ?
+7780|<<Xenia tire sur sa cigarette.>> Qu'est-ce que je peux faire d'autre pour toi, mon chou ?
+7781|<<Xenia retire sa cigarette de sa bouche et vous examine d'un air dubitatif.>>##Une chambre ? J'ai bien peur de devoir voir ton permis de couchage.
+7782|<<Elle esquisse un sourire.>>##C'est juste une petite blague, mon chou.
+7783|La suite céleste est à toi pour [[5 pièces]], si ça te dérange pas d'y dormir.
+7784|<<Xenia écrase sa cigarette et commence à en rouler une autre.>>##Entendu, mon chou. La chambre est à l'étage, au bout d'une longue passerelle métallique. C'est celle qui flotte en l'air, quoi.
+7785|C'est pas pour rien qu'on l'appelle la suite céleste, mon chou. Seule la magie bénie du [[Roi Mécanique]] la maintient au-dessus du sol.##Certains étrangers lui font pas confiance.
+7786|Ah bon ? Remarque, si tu veux de l'alcool, ce sera un peu plus cher que ce dont t'as l'habitude.##Le Roi l'aime pas trop, alors la plupart des gens prennent du thé ou des [[visions en bouteille]] à la place. ((Mais si t'en vends, je peux t'en donner un bon prix...))
+7787|Tu veux toujours un verre, mon chou ?
+7788|Le premier produit d'exportation du Royaume, à ce qu'on m'a dit. Un vrai rêve ou un vrai fantasme, tiré et bouché pour le plaisir de l'acheteur. Mais si c'est ton tord-boyaux, t'as intérêt à trouver un marchand de visions agréé. <<Vous percevez de la désapprobation dans la voix de Xenia.>>
+7789|Je juge pas, remarque. C'est parfaitement légal ici, et je comprends pourquoi c'est si populaire. C'est juste pas la tasse de thé de la vieille Baba Xenia. Et puis, j'ai pas envie de m'embêter avec les permis en plus.
+7790|<<Xenia souffle un panache de fumée.>> T'es pas d'ici, hein, mon chou ? ##T'en fais pas. Presque tout le monde dans le Royaume est venu d'ailleurs.
+7791|<<La fumée s'échappe du nez de Xenia.>> D'autres questions, mon chou ?
+7792|De la neige, surtout...##[[Le Roi]] – béni soit son nom – contrôle nos saisons, tu vois ? Avant, il nous donnait de longs printemps et de longs étés. Mais cet hiver aurait dû se terminer il y a des mois, et c'est la catastrophe pour nos paysans.
+7793|On dirait que cet hiver touche enfin à sa fin.##Avec des mois de retard sur le calendrier du Roi lui-même, remarque. Il faudra longtemps aux paysans pour s'en remettre. Pas que je me plaigne.
+7794|Je suis sûre que Sa Majesté a un plan en tête, cela dit.
+7795|Et crois pas ce qu'on raconte sur les réserves qui s'épuisent ! La Guilde dit que c'est juste une rumeur répandue par le Saboteur, pour nous faire tous paniquer.
+7796|Certains pensent qu'on devrait rouvrir la frontière de Hallowshire, mais je sais pas. L'Union Apostatique a une dent contre nous. Si tu veux mon avis, c'est pas une coïncidence s'ils ont commencé à faire des histoires juste après notre arrivée.
+7797|Ouais, on voit plus beaucoup d'étrangers ces temps-ci...##<<Xenia tire sur sa cigarette.>>
+7798|Oh non, mon chou. On a fait voile jusqu'ici y a dix ou quinze ans, pour commercer avec Hallowshire. C'était bien, jusqu'à ce que l'Union commence à envoyer plus de troupes à Hallowshire elle aussi.
+7799|<<Xenia vérifie que personne n'écoute, puis se penche nonchalamment.>>##Quand j'étais gamine, on appelait cette île [[Kardova]]. Un petit fief wikkan boueux, voilà ce que c'était, lié à une vieille déesse mère dont le nom... <<(elle jette un regard autour d'elle)>> n'a pas d'importance.
+7800|C'était pas tout mauvais, remarque. Je me souviens que ma mère m'avait emmenée voir une sage-femme wikkane quand je suis tombée enceinte et que j'en voulais pas.##Mais cette vieille déesse capricieuse exigeait un lourd tribut pour nous faire passer chaque hiver. Bon débarras, que je dis.
+7801|Oh, ils sont venus de partout pour nous aider à construire le Roi. Slev, Lundel, Byonne, Venna – même Puria, ou plus loin encore. Beaucoup d'entre eux s'étaient battus pour l'Union pendant la Guerre des Dieux, mais n'aimaient pas la direction qu'elle prenait.
+7802|Maintenant, les Kardoviens à l'ancienne comme moi sont presque une minorité. Pas que je me plaigne, remarque. On a les cerveaux les plus brillants de tous les Royaumes célestes qui viennent frayer ici.##Cette Académie Érudite de mes deux a rien à envier à la Roue qui Grince !
+7803|Cette ville est presque aussi haute que large. Plus tu montes, plus c'est riche, tu vois ? Certains disent que c'est dangereux en bas, dans les Conduits, mais c'est des conneries. On y fait de bonnes affaires si on sait où chercher.
+7804|Ces grands kiosques en métal devant lesquels tu verras les gens faire la queue, ce sont des [[stations d'invocation]] royales.##C'est comme ça que nous, les citadins, on a notre pain quotidien – directement du Roi, que ses engrenages tournent à jamais.
+7805|La Guilde des Machinistes a un dicton : « c'est la roue qui grince qui a la graisse ». Pour moi, ça veut dire que les bonnes choses vont à celui qui demande le plus fort, pas toujours à celui qui en a le plus besoin.
+7806|Ma défunte femme le voyait autrement. Elle disait que c'était une devise : si tu veux de bonnes choses, faut faire du bruit. <<Xenia hausse les épaules.>> On n'a jamais réglé ce débat.

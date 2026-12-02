@@ -1,0 +1,269 @@
+7337|Mais t'inquiète pas, mon pote. J'ai pas donné ton nom.
+7338|Merci, Maggotson.
+7339|Je suis un Infini. Je meurs pas facilement, tu vois ? Et même la pire douleur, c'est comme un souvenir à moitié oublié. Mais j'avais peur de ce qu'il pourrait te faire, s'il croyait que t'en savais plus que moi sur la ferme.
+7340|Tout ça, juste parce que vous avez dit que la ferme à chair était peut-être consciente ?
+7341|Ouais. Le seigneur Rhydder cherche une faille dans les fermes depuis des années. Ses prières sont enfin exaucées.
+7342|Que fait-il maintenant ?
+7343|Le seigneur Rhydder va enquêter sur les rumeurs à propos de la ferme à chair, et s'il arrive à prouver qu'elles sont vraies, il essaiera de relancer les vieilles Croisades...
+7344|Il est dans le coin, quelque part... faut que tu l'arrêtes, mon pote.
+7345|C'est sur cette colline que les derniers défenseurs sont tombés. Oh, comme les Infinis ont déferlé sur eux ! Comme ils se sont repus de leur chair et de leur sang...
+7346|Je le vois encore, mortel. Je sens la puanteur douceâtre de la mort. Je sens le froid glacial de la mort sur ma peau fantôme.
+7347|Ceci est un lieu de souvenir. Si vous n'êtes pas venu ici par respect, je dois vous demander de partir.
+7348|Que s'est-il passé ici ?
+7349|Quand les Infinis furent créés, ils furent consumés par une faim insatiable. Ils se jetèrent sur leurs frères mortels et commirent des actes innommables. C'est une époque qu'on appelle les Années de la Dévoration.
+7350|Les esprits comme moi sont un vestige du traumatisme. Je ne me contente pas de me ((souvenir)) de ces années innommables... Je les vis, encore.
+7351|Mais j'ai gardé assez de mes esprits pour distinguer le passé du présent... la plupart du temps. Alors je veille sur cet endroit. Pour que les gens se souviennent.
+7352|@@ Je suis venu rendre hommage.
+7353|%% Une intention honorable. Je vais déverrouiller la porte qui mène au reste du tombeau, pour que vous puissiez vous recueillir en paix.
+7354|&& J'apprécie le geste. Cependant, jeune mortel, vous ne pouvez espérer comprendre pleinement ce qui s'est passé ici. C'est pourquoi je dois garder le tombeau scellé.
+7355|Non, non, non ! Vous ne pouvez pas entrer ! ## Allez-vous-en !
+7356|Je m'appelle Myghar. Et je me fiche de qui vous êtes ! Trouvez-vous votre propre crypte ! J'ai payé celle-ci en bonne et due forme !
+7357|Parlez-moi de vous, Myghar.
+7358|Non !
+7359|@@ Laissez-moi entrer, Myghar. Je vous en prie.
+7360|%% <<Un long silence de l'autre côté de la porte. Puis un soupir.>>
+7361|Bon.##<<Vous entendez le bruit d'un verrou qu'on tire. La porte s'ouvre.>>
+7362|&& Non !
+7363|Pourquoi refusez-vous de me laisser entrer ?
+7364|Parce que j'ai payé le droit exclusif de vivre dans ce tombeau. Je suis censé faire le mort, pas recevoir des visiteurs ! Allez-vous-en !
+7365|Pourquoi faites-vous le mort ?
+7366|Je fais pénitence pour mon immortalité ! Si je montre mon engagement envers la vraie mort, le Passeur me portera vers l'au-delà de mon choix !
+7367|Je n'ai pas de temps pour ça.
+7368|<<Ce n'est clairement pas un Infini ordinaire. Ce « Myghar » est un fantôme, et le Myghar d'origine qui était enfermé ici reste introuvable.>>
+7369|Qu'est-ce que vous regardez, mortel ?
+7370|Vous êtes... un fantôme.
+7371|Quoi ? Balivernes. Je suis de chair et de sang, tout comme vous.
+7372|<<Pour le démontrer, il agite un bras vers vous. Il vous traverse de part en part. Il vous adresse un sourire satisfait, croyant apparemment avoir prouvé ce qu'il avançait.>>
+7373|Je crois que vous avez été mangé par une vouivre des catacombes.
+7374|<<À ces mots, le regard du fantôme se vide. Il fixe le lointain un long moment, puis recule d'un bond en poussant un cri. Il bat en retraite, les yeux levés vers un souvenir que lui seul peut voir.>>
+7375|Non, pitié... Passeur, sauvez-moi... Sauvez-moi ! Non !
+7376|<<Il se recroqueville en boule, sanglotant, et refuse de dire quoi que ce soit d'autre.>>
+7377|Bonjour ?
+7378|<<Le regard du fantôme se vide. Il fixe le lointain un long moment, puis recule d'un bond en poussant un cri. Il bat en retraite, les yeux levés vers un souvenir que lui seul peut voir.>>
+7379|<<Une fois de plus, il se recroqueville en boule, sanglotant. Combien de fois a-t-il revécu ce moment ?>>
+7380|<<Le fantôme a les yeux vitreux. De temps à autre, il laisse échapper un sanglot, ou un cri incohérent.>>
+7381|Qu'est-ce que tu veux, encore ?
+7382|Circule, respirant, c'est la route de la Reine.
+7383|Quelle Reine ?
+7384|<<Le garde fait claquer sa langue.>> Vous autres fichus respirants, vous savez vraiment rien de nous, les Infinis, hein ?
+7385|La ((Reine d'Argent)) est notre souveraine incontestée. Elle règne depuis son trône au [[Château de côtes]], au [[Sépulcre]]. Maintenant, si ça te dérange pas, on a une patrouille à faire.
+7386|Pouvez-vous m'indiquer le chemin ?
+7387|Tu vois cette immense cité qui nous domine ? C'est le [[Sépulcre]], et c'est sans doute le seul endroit où un respirant comme toi serait le bienvenu.
+7388|Au sud, t'as un [[mausolée]] et les [[Mines de Cristal]] - deux endroits où t'as pas envie de te perdre.
+7389|Y a aussi le [[Domaine de la Duchesse]] là-bas - mais je crois que personne l'a vue depuis des années.
+7390|Et enfin, au nord, y a les [[Fermes à chair]] et le [[Donjon des Cadavres]].
+7391|Maintenant circule, respirant - j'ai pas de temps à perdre à jouer les nounous pour les gens de ton espèce.
+7392|D'accord, je m'en vais.
+7393|Hmpf.
+7394|Je dois dire que la noblesse peut être une vraie malédiction !
+7395|Je détiens le titre de propriété des [[mines]] du Sud-Ouest. Entre nous, elles valent une fortune.##Mais il y a quelques mois, elles ont tout simplement cessé de produire ! Comme ça, d'un coup !
+7396|Je suis désolé de l'apprendre.
+7397|Je suis allé dans ces mines récemment.
+7398|Vos soucis de bourgeois ne m'intéressent pas.
+7399|Ah, vous les connaissez, alors ? Splendide !
+7400|Bon, j'ai envoyé [[deux serviteurs]] aux mines pour voir ce qui n'allait pas.##Comme on pouvait s'y attendre, ils m'ont tous deux faussé compagnie ; ils ont pris leur paie et disparu !
+7401|Chaque jour où mes [[mines]] ne tournent pas, je perds de l'or !##Quel gâchis !
+7402|Parlez-moi des [[mines]].
+7403|Ah, pardonnez-moi. Je suis [[Romulous Chairon VII]], seigneur et héritier du [[Territoire du Sud-Ouest]].##Les terres que je possède regorgent de ressources. Les meilleures du monde. J'emploie des marchands qui les vendent pour moi. Même la couronne achète mes minerais.
+7404|Je suis allé aux mines ; voici ce que j'ai vu.
+7405|Je dois y aller.
+7406|Mes mines sont au Sud-Ouest.##Le minerai est une exportation précieuse. Les beaux minerais se vendent à un prix diabolique dans le [[Royaume Mécanique]].
+7407|Je possède sans doute mes mines depuis avant votre naissance ! Même si je ne m'implique guère dans ce qui s'y passe. J'ai des subalternes qui s'occupaient de ces broutilles sur place.##Respirant, peut-être pourriez-vous vous en occuper pour moi ?
+7408|Ah, auriez-vous cette bonté ? Cela compterait énormément pour moi.
+7409|Je serais ravi d'aider.
+7410|@@Contre rémunération, bien sûr !
+7411|&&<<Il fronce les sourcils.>>##Vous serez payé à la livraison.
+7412|%%<<Il fronce les sourcils.>>##J'ai bien peur que 20 pièces d'or soient tout ce que je puisse offrir, je suis un peu à court en ce moment...
+7413|Merveilleux ! J'ai eu un bon pressentiment à votre sujet dès que nous avons parlé.
+7414|Les mines sont à la lisière sud-ouest de la région.##L'ascenseur est sans doute hors service, mais vous pouvez descendre par une série de ponts.
+7415|Revenez quand vous aurez réglé ce fiasco, et je vous remettrai une récompense convenable. Vous avez ma parole, respirant !
+7416|<<Au milieu de votre récit, il vous interrompt.>>##Vous compliquez tout, à croire toutes leurs histoires de cristaux. La vérité est simple : ces mineurs cupides m'ont volé mes mines !
+7417|Respirant ! Retournez-y et dites-le-leur tout de suite ! Ces mines m'appartiennent !##Vous serez généreusement récompensé, sur mon honneur !
+7418|Mon ami, j'attendais votre retour ! On m'a déjà informé de votre succès.##Une promesse est une promesse ; voici votre récompense.
+7419|Alors c'est vous qui avez libéré mes mines ! Un honneur de vous rencontrer.##Je vous ai préparé une récompense.
+7420|Merci, monseigneur.
+7421|@@Cette somme est loin d'être suffisante.
+7422|&&Hmpf. J'ai déjà été fort généreux.##Un peu de tact et de dignité ne vous feraient pas de mal !
+7423|%%Un négociateur, hein, respirant ? Ha, très bien ! J'admire les jeunes gens entreprenants.##Prenez ceci. C'est un excellent millésime.
+7424|Mon cher ami ! Quel plaisir de vous voir.##Vous avez peut-être appris la nouvelle ? Mes mines vont bientôt reprendre leur activité. J'ai payé une bande de jeunes gens pour arranger ça. Ils disent que c'est l'affaire de quelques jours.
+7425|Le minerai se vend à un prix exorbitant dans le [[Royaume Mécanique.]] Je referai fortune en un rien de temps.
+7426|Que va-t-il advenir des cultistes du cristal ?
+7427|Les mutins, vous voulez dire ? Les retardataires seront écartelés.
+7428|Je prépare une troupe de mercenaires à cette fin.##Elle devrait être prête d'ici une semaine.
+7429|Les mines ((nous)) appartiennent maintenant.
+7430|<<Il a l'air aussi choqué qu'incrédule.>>##De quoi diable parlez-vous, sac de viande !? Je possède le titre de ces terres depuis avant la naissance de votre arrière-grand-père !
+7431|Vous, là ! Crachez le morceau ! Que savez-vous de mes mines ?##Je possède le titre de ces terres depuis avant la naissance de votre arrière-grand-père !
+7432|<<Il lève les yeux au ciel.>>##Vous êtes ((désolé)) !? Je me moque bien de vous !
+7433|Oubliez les mines.
+7434|Vous plaisantez ! Mes mines constituent la majeure partie de ma fortune ! Voulez-vous que je dépérisse et meure, vagabond en haillons à la dérive dans la nature ?
+7435|<<[Tuer]>> Contemplez le [[pouvoir]] de notre déesse !
+7436|<<À cette invocation, le corps du noble se cristallise rapidement. Il a à peine le temps de pousser un cri avant que ses poumons ne se solidifient.>>
+7437|Je n'ai plus rien à vous dire.
+7438|<<L'habitant gratte la douloureuse excroissance cristalline qui lui sort de l'œil gauche...>>
+7439|Je veux juste que ce cauchemar se termine.
+7440|Aaargh ! Je la sens dans mon visage. [[Elle]] est en moi, elle essaie de sortir !
+7441|Il y a une femme... en vous ?
+7442|Des morceaux de beaucoup de gens réunis. Elle me remplit le visage d'angles tranchants.
+7443|Ne vous approchez pas des [[mines]].##Elle veut grandir...
+7444|Vous parlez des cristaux dans les mines.
+7445|Savez-vous d'où viennent ces cristaux ? Ils crient tous de douleur...
+7446|<<Cette question le bouleverse profondément, et il se met à gémir.>>##Qui étais-je ? Peut-être... non, ça ne peut pas être ça...
+7447|Je crois que j'étais contremaître... ou mineur, peut-être ? Ou soldat ?##Je me souviens d'avoir été un petit garçon quand les Croisés sont venus et... Non. J'ai dû être sa mère... Mais ça ne peut pas être moi non plus...
+7448|Certains de ces souvenirs ne sont pas les miens...
+7449|Je vais voir ce que je peux faire...
+7450|Je crois que je meurs vraiment, cette fois. J'ai tellement peur.
+7451|<<Il pleure de gratitude. Les cristaux de son visage se sont résorbés.>> Merci infiniment... Je n'arrive pas à croire que ça se termine.
+7452|Je vous en prie, prenez ceci ! Même si je sais que ce n'est pas grand-chose...
+7453|Prenez soin de vous.
+7454|Je comprends maintenant. Ce que c'est que d'être, sans les lignes et les frontières du soi.
+7455|Peu importe à qui appartenait cette douleur ; elle appartient à tous.
+7456|C'est un lieu sacré. Vous ne devriez pas être ici. Mes frères et sœurs vont vous tuer.
+7457|Vous feriez mieux de partir. [[Elle]] sait ce que vous êtes, et ce que vous comptez faire ici.
+7458|Que soupçonnez-vous que je vais faire ?
+7459|Nous ne soupçonnons pas. Nous savons, tout simplement.##Notre maîtresse révèle la vérité avec une perfection absolue.
+7460|Qu'est-il arrivé à ces [[mines]] ?
+7461|Des mines ? Une sombre malédiction vous a-t-elle aveuglé ? Ce ne sont pas des mines. Cela ressemble plutôt à l'intérieur d'un œuf fécond.
+7462|Qui est votre [[maîtresse]] ?
+7463|Ma maîtresse est celle qui sauvera cette région maudite.
+7464|Elle nous guérira du fardeau que nous portons depuis si longtemps.
+7465|Qui suis... je ?##... J'ai bien peur de ne pas suivre votre raisonnement.
+7466|Je dois partir.
+7467|<<Ils hurlent, submergés de chagrin. Ils n'ont plus la force de se battre.>>
+7468|Vous êtes devenu l'un des nôtres ! Son pouvoir est vraiment miraculeux.##Ô célébration ! Ô jouissance !
+7469|Irez-vous au-delà de cet œuf ? Quitterez-vous Son sein pour répandre Sa vérité ?##Je vous en prie, prenez ceci avec vous.
+7470|Stupéfiant. Tout devient clair maintenant. Comme c'est merveilleux. Je le vois.
+7471|J'ai été un enfant, autrefois. Beaucoup d'enfants. Nous avons commis des maux impardonnables. Mais ce sont tous Ses souvenirs, maintenant.
+7472|Mille points de vue, réfractés à travers elle.##Nous nous souvenons d'avoir été dévorés ; d'être morts. Mais nous nous souvenons aussi d'avoir dévoré.
+7473|Voilà ce qu'il y a vraiment dans ces cristaux, vous savez. De vieilles blessures.
+7474|Mais Elle est miséricordieuse, et montre la vérité même à une misérable comme moi.
+7475|Que voyez-vous ?
+7476|Un amalgame de corps. Géométrie et structure abstraites.##Parfait dans sa forme, imprégné d'un chagrin sans pareil.
+7477|La vraie forme du divin ; le grand continuum de tout ce qui est.
+7478|Est-[[Elle]] une déesse ?
+7479|Un jour, Elle le sera. Bientôt, peut-être.
+7480|Que veut-[[Elle]] ?
+7481|<<Elle marque une pause, comme si elle écoutait la réponse.>>##Ce... n'est pas si simple. Elle est faite de tant de gens.
+7482|Elle veut nous sauver de notre sort cruel.##Nous, les Infinis, sommes tous prisonniers de cette grande misère ; à trimer dans un lieu sans dieux. Un deuil éternel sur une île de tombes.
+7483|La tragédie des Croisades plane sur cette île comme une grande condamnation.
+7484|Mais... il y a autre chose. C'est difficile à expliquer.
+7485|Elle veut guérir, elle aussi... Plus que ça ; elle veut s'échapper.##Il y a de la rage, là-dedans, comme un animal acculé, ou un homme en cage.
+7486|<<Elle reste en extase devant les visions qui s'offrent à elle.>>
+7487|Je ne le vois plus. La tapisserie de la création est de nouveau cachée.
+7488|Notre lumière divine ; où est-Elle partie ?##Ces cavernes sont si sombres sans elle...
+7489|<<Il émerge d'un état de prière méditative.>>
+7490|Soyez béni.
+7491|@@Je suis ici pour montrer ma dévotion.
+7492|&&<<Il vous regarde et ferme les yeux. Après un long silence, il secoue la tête sans un mot, en signe de refus.>>
+7493|%%<<Il vous regarde et ferme les yeux. Après un long silence, il hoche la tête en signe d'acceptation.>>##<<Il déverrouille en silence la grille de la [[chambre des hymnes]].>>
+7494|Je suis une sage-femme de notre nouvelle divinité.
+7495|[[La sculptrice]] m'a confié la garde de la [[chambre des hymnes]].
+7496|Parlez-moi de la [[chambre des hymnes]].
+7497|La chambre des hymnes se trouve derrière cette grille. C'est un lieu de rituel sacré.
+7498|Par notre foi, Son rêve devient possible.##Et par Son rêve, tous les rêves.
+7499|Je suis ici pour montrer ma dévotion.
+7500|Vous avez tout gâché, misérable vermine. Maintenant, plus rien ne peut nous aider...
+7501|Qu'un grand malheur s'abatte sur vous.
+7502|@@Vous êtes vaincu. Laissez-moi passer.
+7503|%%... Je suppose que ça ne change rien pour moi, de toute façon.##<<Il ouvre la grille, l'air vaincu.>>
+7504|&&<<Il vous crache au visage.>>
+7505|Bienvenue, frère d'âme. Soyez béni.
+7506|Bien sûr, frère d'âme.##<<Il vous ouvre le passage.>>
+7507|Merci de m'avoir libéré ! J'ai cru que c'en était fini de moi !
+7508|Je suis l'Inquisiteur MCCXVII de l'Union Apostatique. À votre service.
+7509|Que fait un Inquisiteur dans ces mines ?
+7510|Nous étions quatre, envoyés enquêter sur une possible entité divine de classe C.
+7511|Mais j'ai été séparé du reste du tribunal et fait prisonnier.
+7512|Je ne sais pas ce qu'il est advenu de mes camarades...
+7513|Nous n'avons pas pu neutraliser l'entité divine. Notre mission a été un échec retentissant...
+7514|Je peux vous aider.
+7515|Désolé...
+7516|Oui, parfait ! [[Prenez ceci !]]##C'est un [[prisme terminal]]. Il peut tuer une entité divine comme celle-ci.
+7517|Vous pouvez arranger toute cette pagaille !
+7518|@@J'ai besoin de toutes les provisions que vous avez cachées.
+7519|%%Bien sûr ! Je garde ces potions de défense cachées en cas d'urgence.
+7520|&&Je... J'ai bien peur qu'ils aient tout pris quand j'ai été capturé.##Et puis, j'ai encore besoin de sortir d'ici moi-même...
+7521|Ce [[prisme terminal]]... il peut tuer un dieu ?
+7522|Seulement les entités divines naissantes, comme celle-ci, qui sont en cours d'[[apothéose]].##Le [[prisme]] n'a aucun effet sur une entité divine plus ancienne.
+7523|Avant que nous soyons séparés, mon tribunal a déterminé que cette [[entité de cristal]] est à un stade avancé d'apothéose.
+7524|À ce stade, une entité divine est encore malléable par l'imagination de ses fidèles.##C'est ainsi que le [[prisme]] tue l'entité.
+7525|Qu'allez-vous faire maintenant ?
+7526|Je remonterai à la surface dès que j'en aurai l'occasion.##Je ne suis pas en état de me battre, alors il faudra que je me faufile d'une façon ou d'une autre...
+7527|Je suis la [[sculptrice]], Lucia.##La [[déesse de cristal]] m'a dit que tu viendrais.
+7528|Alors. C'est quoi, ton intention ?
+7529|C'est vous qui avez sculpté ça ?
+7530|Ouais, j'ai été la première à l'entendre, à travers les parois rocheuses.##La plus grosse poche de cristal pur qu'aucun de nous ait jamais vue.
+7531|Je savais la forme qu'Elle devait prendre. C'était comme si je l'avais en moi depuis ma naissance. Alors j'ai commencé à sculpter en secret...
+7532|Je suis ici pour jurer fidélité à la [[Déesse de Cristal.]]
+7533|<<Elle sourit de toutes ses dents.>>##Content'd'l'entendre.
+7534|Pour sceller ton lien, présente-toi devant [[Elle]] et jure-Lui ta dévotion.##<<Lucia vous enseigne une série de>> [[signes rituels]] <<nécessaires pour conclure le pacte.>>
+7535|Quand tu seras prêt, présente-toi devant la [[Déesse de Cristal]] et jure-Lui fidélité.
+7536|Vous devez mettre fin à cette folie !
+7537|De quoi tu parles, respirant ? « Folie » !? Tu plaisantes !
+7538|Des siècles sur cette terre sans dieux, à trimer dans les mines sans issue. À manger de la fausse chair, comme du bétail. Ça, c'est de la folie.##Ces fichues [[Croisades]] ! ÇA, c'était de la folie !
+7539|Petite fille, on m'a formée pour être sculptrice. Avant les croisades. Je suis devenue mineuse pour survivre.##Les rêves qui sont morts à l'époque ont jamais disparu. J'ai porté ce poids pourri.
+7540|Chaque Infini connaît ça. C'est pour ça qu'[[Elle]] est venue à nous.##Tu oserais pas appeler ça de la folie si tu savais.
+7541|Pardonnez-moi. Je veux suivre la [[Déesse de Cristal.]]
+7542|<<Lucia vous regarde dans les yeux, jaugeant votre sincérité.>>
+7543|Ouais. Très bien.
+7544|<<Lucia vous observe avec méfiance.>>
+7545|[[Non !]] Comment t'as pu !?##Sale ordure ! [[Je vais te massacrer !]]
+7546|Vous n'avez aucune chance contre moi.
+7547|<<Lucia hurle de rage. Sa voix résonne de la magie qui imprègne son corps.>>##Tue-moi, alors ! Ça change rien !
+7548|Je n'avais pas le choix. J'essaie de vous sauver.
+7549|Me sauver !? Je vais te tuer !!
+7550|Pardonnez-moi ! C'était un accident.
+7551|<<Lucia crache dans votre direction.>>##Sale ver menteur !
+7552|Bienvenue, frère d'âme.
+7553|T'as changé d'avis ? Pardonne-moi mes paroles dures. On est de la même famille, maintenant.
+7554|<<Vous vous tenez sous une statue de cristal complexe. Elle dégage un poids psychique indéniable.>>
+7555|<<Briser la statue...>>
+7556|<<Vos armes et votre magie égratigneraient à peine le cristal massif de la statue.>>##<<Vous vous demandez s'il existe un autre moyen que la force brute, et si vous devriez explorer davantage les mines.>>
+7557|<<Utiliser le>> [[prisme terminal]] <<pour purger la statue...>>
+7558|<<Vous tenez le >>[[prisme terminal]]<< dans votre main, mais avant de le lever, vous vous demandez :>>##<<Êtes-vous sûr que c'est le choix que vous voulez faire ? La déesse >>[[ne pourra pas être reconstruite.]]
+7559|<<Lever le prisme et>> [[tuer la déesse...]]
+7560|<<La salle semble devenir totalement silencieuse. Puis un son perçant résonne à travers les cristaux.>>##<<La statue commence à s'effriter.>>
+7561|<<Reconsidérer vos options...>>
+7562|<<Admirer la statue...>>
+7563|<<Remarquablement travaillée, la position de chaque bras et de chaque jambe a clairement un sens profond pour l'artiste.>>
+7564|<<Le même bas de visage apparaît entre Ses jambes, comme en train de naître. Le mot « auto-engendrée » flotte dans votre esprit.>>
+7565|<<Plus vous regardez, plus vous ressentez d'admiration. Pas seulement pour l'artiste et son œuvre, mais pour la Déesse de Cristal elle-même et toutes les profondeurs qu'elle porte.>>
+7566|<<Jurer fidélité à la déesse de cristal...>>
+7567|<<Avant d'accomplir le>> [[rituel]] <<que Lucia vous a enseigné, vous vous demandez :>>##<<Êtes-vous sûr que c'est le choix que vous voulez faire ?>>##<<Un pacte comme celui-ci>> [[ne peut pas être rompu.]]
+7568|<<Accomplir les [[signes rituels]] et vous consacrer à la [[déesse de cristal...]]
+7569|<<Des visions traversent votre esprit : des fils géométriques convergeant vers le cœur de la statue.##Des toiles immaculées s'étendent dans toutes les directions, se tissant à travers les veines de la roche environnante.>>
+7570|<<Vous voyez la totalité cosmique unifiée à travers elle.>>
+7571|<<La déesse vous voit aussi, de son regard caressant.##Elle voit toutes choses.>>
+7572|Mon bel enfant.##Tu resteras toi-même, car tu as un autre but. Je t'ai réservé un rôle plus beau encore dans la tapisserie.
+7573|Je vais te guider, désormais. Prends ceci avec toi##<<Vous sentez quelque chose bouger dans votre sac...>>
+7574|<<En regardant à l'intérieur, vous trouvez un petit paquet, soigneusement enveloppé de pétales de fleurs.>>
+7575|<<En regardant à l'intérieur, vous découvrez que le >>[[prisme terminal]]<< - que l'inquisiteur prisonnier vous avait donné - a été brisé.##Au milieu des morceaux se trouve un petit paquet, soigneusement enveloppé de pétales de fleurs.>>
+7576|<<Partir...>>
+7577|<<Vous vous tenez sous votre gardienne jurée, la >>[[déesse de cristal.]]<< C'est Elle qui guide votre destin, désormais.>>
+7578|<<Elle ne lève pas les yeux de ses papiers.>> Ah, encore un loyal sujet de l'Union Apostatique. ## Je dois vous rappeler que les entretiens impromptus comme celui-ci ne peuvent excéder dix tic-tac d'horloge.
+7579|Êtes-vous ici pour servir l'Union ? Ou s'agit-il encore d'une affaire de... <<elle soupire>> litige de bétail... ?
+7580|Je suis ici pour du travail.
+7581|Rappelez-moi en quoi consiste la mission.
+7582|Je voulais poser quelques questions.
+7583|En fait, je crois que je me suis trompé de pièce. Au revoir.
+7584|Je veux servir l'Union Apostatique.
+7585|<<Toujours plongée dans ses papiers, elle répond d'une lassitude monocorde.>> ##Ah, oui... des questions. C'est bien entendu un plaisir de vous rendre service... <<Elle consulte une montre de poche>> pendant huit tic-tac au maximum.
+7586|<<Elle ferme les yeux et se masse les tempes.>> ##Puisque nous avons cette conversation, je ((présume)) que vous savez que je suis la Polymathe de Hallowshire. Je suis sa représentante désignée à Riova et je veille au respect de la loi de l'Union.
+7587|Hallowshire était pratiquement une zone de non-droit avant que mon conseil ne se dispute la région il y a cinq ans. Mais nous avons remporté l'élection avec des pertes minimes, et je suis fière de dire que les choses se sont bien améliorées.
+7588|Des pertes minimes ?
+7589|Vous connaissez les règles électorales, n'est-ce pas ? Les candidats et leurs conseils subordonnés doivent s'affronter en deux étapes ; une bataille et un débat.
+7590|Eh bien, lors de la dernière élection de Hallow, la racaille cultiste adverse n'a pas fait le poids face à nos conseillers de bataille. Tant d'entre eux sont tombés sous nos épées lors de la bataille organisée que, au moment du débat, peu des survivants étaient capables d'aligner une phrase.
+7591|<<Elle laisse échapper un sourire.>> Ils n'étaient guère en mesure de rivaliser avec notre rhétorique philosophique, croyez-moi.
+7592|Alors, était-ce la fin de vos... questions ?
+7593|Qu'est-ce que l'Union Apostatique ?
+7594|<<Elle fronce les sourcils.>> ##Je vois que nos politiques d'éducation du petit peuple ont rencontré un succès... mitigé.
+7595|Être apostat, c'est rejeter sa religion. Il y a quarante ans, les royaumes de Vena, Byonne, Lundel et Slev sont sortis victorieux de la Guerre des Dieux, après avoir rejeté les Wikkans et leurs dieux.
+7596|Ces nations ont fondé l'Union Apostatique ; dont les sujets sont libérés de la tyrannie du culte des dieux.
+7597|Qu'y a-t-il de si mal à vénérer les dieux ?
+7598|Après la Déchirure du Monde, les humains sont redevenus dépendants des dieux. Mais c'est un arrangement cruel. Les dieux ont leurs propres desseins, et n'accordent jamais de faveurs sans un sacrifice en retour.
+7599|De plus, les cercles wikkans avaient le monopole du culte et de la magie. Les contrats divins devaient être conclus par leur intermédiaire. Les sorts étaient approuvés par eux. Ils étaient aussi corrompus que puissants.
+7600|Les polymathes des grandes universités ont compris que l'humanité ne retrouverait jamais sa gloire passée en s'enchaînant aux dieux. Alors ils ont rassemblé de puissants alliés et brisé leurs chaînes fétides.
+7601|Qui sont les Wikkans ?
+7602|Les Wikkans sont des occultistes et des lanceurs de sorts. Contrairement aux sorts créés dans les universités de l'Union - qui reposent sur la langue véritable - les Wikkans concluent des contrats contraignants avec les dieux pour obtenir du pouvoir.
+7603|C'est tout, en fait.
+7604|<<Elle vous regarde enfin.>> Ah, un sujet du royaume plein de bonne volonté. Excellent. ##Nous traquons un dieu, et nous avons besoin de toute l'aide possible.
+7605|Comme vous le savez sans doute, Hallowshire est en proie à la famine. Les récoltes sont maigres, ce qui aggrave un problème bien plus grave ; le culte des dieux.

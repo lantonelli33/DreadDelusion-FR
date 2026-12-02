@@ -1,0 +1,237 @@
+8035|Tu vois toute cette zone ? <<Il décrit un cercle avec son cigare sur la carte, désignant une chaîne d'îles brisées au sud d'ici.>> ##Interdit. On n'entre pas, on ne traîne pas, on ne ((regarde)) même pas. Compris ? Bien.
+8036|<<Huang écoute votre récit en secouant la tête.>>##Désolé que t'aies fait tout ce chemin pour rien. Retrouver une seule personne parmi les Corrompus ? Sans parler de son ((nom)) ? C'est complètement dingue.
+8037|La Corruption déforme presque tout au point de le rendre méconnaissable. Si ce gamin a été absorbé par une masse chancreuse, il a même plus de corps.##Parfois, certains Corrompus gardent des traces de leur ancien moi – vêtements, tatouages, ce genre de choses – mais c'est rare.
+8038|<<Huang retire le cigare de sa bouche.>>##T'es un sacré numéro, toi, hein ? Fais comme chez toi, si ta vie vaut si peu. La [[Nettoyeuse Cohen]] est notre experte maison en monstres, alors si t'as d'autres questions, pose-les-lui.
+8039|<<Huang se penche de nouveau vers la trompette parlante.>> ##Attention, Nettoyeuse Cohen ! Attention, Cohen ! Laisse entrer cet hurluberlu dans la cage, tu veux ? Huang, terminé.
+8040|Tu veux dire que t'as jamais entendu les histoires ? Des héritages inestimables dans des caves oubliées ? Le butin de pirates du ciel, enterré là où personne n'ose creuser ? Des êtres d'au-delà de la réalité qui exaucent le désir de ton cœur ?
+8041|Va voir, si tu veux. Tu trouveras rien là-dehors à part des ruines et des cauchemars. Une fois que la Corruption en aura fini avec toi, on se fera un plaisir de te brûler comme les autres.
+8042|<<[Montrer l'insigne de Machiniste]>> Je viens de la Guilde, en mission officielle.
+8043|Je ne suis qu'un explorateur. Je ne vous gênerai pas.
+8044|Je cherche quelqu'un qui est peut-être passé par ici.
+8045|Ah, alors ce N'EST PAS le chemin de Ferropolis ?
+8046|Je cherche un enfant disparu.
+8047|Savez-vous quelque chose sur la ville en ruine ?
+8048|J'ai juste quelques petites questions.
+8049|Je suppose que je vais m'en aller.
+8050|<<[Montrer l'insigne de Machiniste]>> Le Roi ne mérite-t-il pas votre entière coopération, monsieur Huang ?
+8051|Faites-moi plaisir. Vous ne serez pas puni.
+8052|J'ai bien peur que ce soit une information confidentielle.
+8053|Que voulez-vous dire par « une volonté propre » ?
+8054|Si c'est contagieux, ne devez-vous pas me mettre en quarantaine ?
+8055|Que disiez-vous tout à l'heure à propos des « trésors » ?
+8056|C'est tout pour mes questions.
+8057|Que pouvez-vous me dire sur Progrès ?
+8058|Comment entrer dans la ville ?
+8059|Le Roi ?
+8060|Votre ex-femme ?
+8061|Vous ?
+8062|C'est tout ce que j'avais besoin de savoir.
+8063|Pourrais-je voir de plus près ces Corrompus dans la cage ?
+8064|Merci d'avoir essayé, je suppose.
+8065|Qu'est-ce que la Corruption, EXACTEMENT ?
+8066|Qu'est-ce que cette « Corruption », EXACTEMENT ?
+8067|Le Roi ne mérite-t-il pas votre entière coopération, monsieur Huang ?
+8068|Parlons d'autre chose.
+8069|<<Ce garde tient une sorte de longue baguette de métal fine, reliée par des fils à la machine à côté de lui. Il la pointe vers vous quand vous approchez.>>
+8070|Vous, là, citoyen ! Restez où vous êtes. Quiconque entre à Ferropolis doit être analysé pour détecter la Corruption, par ordre du Roi. ##Maintenant, dites « aaaah ».
+8071|<<Le garde enfonce habilement la baguette dans votre bouche, l'y maintient quelques secondes, puis la passe de haut en bas sur votre corps, tandis que la machine émet de petits gazouillis et trilles.>>
+8072|<<Il vous lance un regard noir.>> ##Vous pouvez passer, citoyen. Circulez avant que je vous arrête pour insolence caractérisée.
+8073|<<Le garde enfonce la baguette dans votre bouche, puis la passe de haut en bas sur votre corps tandis que la machine émet de petits gazouillis et trilles.>> ##Très bien, vous pouvez y aller.
+8074|<<Le garde vous fait signe de passer.>>##Veuillez dégager le passage.
+8075|L'ascenseur est fermé pour cause d'enquête.##J'ai bien peur de ne pas pouvoir en dire plus.
+8076|Aaaah.
+8077|« Aaaah » ?
+8078|Excusez-moi, je n'en ferai rien –
+8079|C'était quoi, ça, bon sang ?
+8080|Comment OSEZ-vous m'enfoncer ce truc ?
+8081|Vous savez vraiment accueillir les gens chaleureusement, ici.
+8082|Beurk, pas encore...
+8083|Pourrait-on en discuter ?
+8084|<<Le garde salue.>> Longue vie au Roi, votre honneur. Je peux vous assurer que notre armurerie est sûre et bien gardée.
+8085|Souviens-toi de notre marché, l'ami, et ça pourrait être le début d'un beau partenariat.
+8086|Rien à voir ici, l'ami. Juste quelques défenseurs incorruptibles du royaume qui se reposent un instant ou deux.
+8087|<<Quelque chose chez vous attire l'attention du garde. Il vous examine, puis se penche et baisse la voix.>> ##T'as l'air du genre casse-cou. Fine lame, je me trompe ? Explorateur, peut-être ?
+8088|Y a plein d'équipement en trop dans la Milice Royale. Du matériel militaire. Et on a pas été payés depuis trois semaines.##[[50 pièces]] et je te fais entrer dans cette [[armurerie]] là-bas. Ça te dit ?
+8089|<<Le visage du garde se décompose.>> ##Votre honneur ! Je, euh, ce n'est pas ce que vous croyez. Nous... menons une opération d'infiltration, voyez-vous ? Si vous aviez accepté, je vous aurais arrêté sur-le-champ.
+8090|<<Vous lui tendez les pièces de votre bourse. C'est manifestement moins que ce que vous aviez proposé, mais le garde fait semblant de ne pas le remarquer.>>
+8091|<<Il vous dévisage bouche bée quelques secondes, ne sachant manifestement pas si vous êtes sérieux.>> ##((Là)), je comprends. Vous êtes un ((accommodant)). Vous voyez comment ça ((se passe)) ici. J'admire ça.
+8092|Comme vous voudrez, votre honneur. Longue vie au Roi.
+8093|Bien sûr, votre honneur. Je posterai un garde jour et nuit. Pas même un insecte n'entrera dans cette armurerie, croyez-moi.
+8094|%% <<Le garde sourit.>> ##Là, je comprends. T'es un ((entrepreneur)). Très bien ; marché conclu. Souviens-toi juste de notre marché.
+8095|&& <<Le garde ricane.>> ##Peut-être, mais un tiens vaut mieux que deux tu l'auras. Par les temps qui courent, je m'en tiens aux paiements que je peux voir et toucher.
+8096|<<Vous tendez 50 pièces au garde.>>##Un plaisir de faire affaire. Je t'ouvre le dépôt de ravitaillement.
+8097|<<Dès que le garde corrompu se rend compte que vous n'avez pas assez d'or, il se désintéresse de vous.>>##Rassemble l'argent et reviens. Si tu traînes trop, je vendrai peut-être à quelqu'un d'autre.
+8098|[Payer 50 pièces] Marché conclu.
+8099|@@ Je tombe sur toutes sortes de trésors pendant mes voyages.##Que je vous doive une faveur vaudrait bien plus.
+8100|<<[Montrer l'insigne de Machiniste]>> De la corruption dans la Milice ? Comme c'est décevant.
+8101|Disons 20 pièces et le Roi n'a jamais besoin d'en entendre parler.
+8102|Alors l'opération est terminée. Que je ne vous reprenne pas à vendre de l'équipement royal.
+8103|Désolé, pas d'accord.
+8104|Bah, ces baraquements sont plus froids que les bijoux de famille d'un Slévien.
+8105|Si seulement il restait des [[Wikkans]] à brûler. Héhéhé...
+8106|<<Ce garde roule soigneusement une cigarette âcre. Il ne lève pas les yeux.>> ##Je suis pas de service avant une heure. Alors fiche le camp, ou je t'arrête pour harcèlement aggravé.
+8107|À chaque fois, à chaque fichue fois. Je le jure sur le Roi, je passe plus de temps à attendre qu'à transporter. Ils savent pas qu'on a des objectifs à tenir ?
+8108|La semaine dernière, c'était l'analyse chiffrée qui était en panne. La semaine d'avant, une charrette pleine de calmars du ciel morts renversée. C'est quoi la prochaine ? Des pluies de pisse ?
+8109|Bah, c'est toujours le pire moment.
+8110|Même un adepte de la [[Guilde des Machinistes]] doit être analysé comme tout le monde.##Les commandements de notre Roi s'appliquent sans crainte ni favoritisme.
+8111|<<On vous regarde avec méfiance.>> Bénédiction du Roi, votre honneur. Je suis sûr qu'aujourd'hui, Sa Majesté m'accordera ce dont j'ai besoin.
+8112|Ces ratés d'invocation me rendent fou. Je suis le premier arrivé ici tous les matins depuis deux semaines, même quand il neige, et toujours pas de ((pain)).##À quoi joue le Roi ?
+8113|<<Il secoue la tête.>> J'aimerais bien dire ma façon de penser au salaud qui entretient ces machines...
+8114|T'es pas d'ici, hein ? C'est une station d'invocation royale. C'est comme ça que nous, les gens du peuple, on obtient la plupart de notre nourriture et de nos biens. Sauf que je me rappelle plus la dernière fois que j'ai eu ce que j'avais demandé.
+8115|"J'en sais fichtre rien. La Guilde dit que c'est le Saboteur qui sème la pagaille.##La semaine dernière, j'ai essayé de demander une « baguette », au cas où ça changerait quelque chose. Rien à faire. J'ai eu une sorte de flûte, en vrai jade. Mon voisin dit que c'est une clarinette."
+8116|Ah ouais ? À qui ? Écoute, l'ami, personne achète de luxe par ici en ce moment. Que tu sois joueur de clarinette ou fichu vidangeur de latrines, ça change rien. C'est la nourriture et le combustible qui comptent, et y en a pas assez.
+8117|J'essaie de faire au mieux, mais si la Guilde te prend à vendre des biens invoqués, on te fouette dans la rue. Qu'est-ce qu'ils veulent qu'on fasse ?
+8118|<<Il renifle, visiblement sceptique.>> Très gentil, mais je l'ai déjà vendue pour trois sous. Ça fait un joli jouet pour la fille de mon pote, au moins.
+8119|<<Il reste bouche bée un instant, puis referme la bouche d'un coup.>> Euh, non, votre honneur, pas du tout ! Je parlais du ((Saboteur)). Hé, si seulement je pouvais mettre la main dessus...
+8120|<<Il déglutit nerveusement.>> B-bien sûr que non, votre honneur ! J'ai ((jamais)) rien vendu de ce que j'ai invoqué, pas moi – je le jure sur le Roi.
+8121|Oh ! Euh, oui, de toute façon c'est pas à moi – quelqu'un d'autre me les a confiés, et je comptais le signaler, mais vous savez ce que c'est... tenez, prenez-les, je vous en prie.
+8122|<<Il a l'air immensément soulagé.>> Je le ferai, votre honneur, je vous le jure.
+8123|Juste une journée comme les autres. Bénédiction du Roi à toi.
+8124|Qu'est-ce que c'est que cette machine, exactement ?
+8125|D'où viennent ces « ratés » ?
+8126|Une clarinette en jade, ça a l'air d'avoir de la valeur.
+8127|Je vous achèterais bien la clarinette.
+8128|<<[Montrer l'insigne de Machiniste]>> Est-ce trop demander que vous respectiez la loi, citoyen ?
+8129|J'espère que votre chance va tourner.
+8130|<<[Montrer l'insigne de Machiniste]>> Avez-vous une plainte à formuler, citoyen ?
+8131|Faveur du Roi à vous.
+8132|J'espère que vous ne vous êtes pas livré au marché noir ?
+8133|Remettez-moi le produit de vos activités illégales, et nous n'en parlerons plus.
+8134|Très bien, citoyen. Veillez à ce que ça continue.
+8135|Très bien, citoyen. Votre patriotisme sera noté.
+8136|Comment avez-vous fait pour ne pas mourir de faim ?
+8137|Bénédiction du Roi, votre honneur. Vous ne pourriez pas m'expliquer cette théière, par hasard ? Pardon, pardon, ça ne me regarde pas...
+8138|Le Roi nous donne des têtards quand on demande du thé, et maintenant il met une théière dans le ciel ? C'est comme une sorte de blague de mauvais goût...
+8139|Hé, on double pas !##J'étais là en premier.
+8140|J'ai entendu dire que le [[Saboteur]] envoie des centaines de pétitions chaque jour, toutes sous des noms différents, qui disent au Roi de fabriquer plus de lacets ou de poupées mécaniques ou de services à thé assortis.
+8141|C'est pour ça que les invocations sont toujours aussi merdiques !
+8142|On dit que le Saboteur a tout un cachot plein de [[dieux bonsaïs]] qui gribouillent dessus, enchaînés et ligotés depuis qu'ils étaient que des [[divinillons]]...##Théorie intéressante, en tout cas.
+8143|<<Il lève la tête vers le ciel.>> ##Me le reprochez pas, à moi. J'ai jamais demandé de théières.
+8144|On s'est déjà rencontrés ? Pardon, quelle question idiote. C'est juste que je suis sûr de connaître votre visage.
+8145|<<Ce citoyen fixe le ciel, émerveillé.>> ##Je ne sais pas où, je ne sais pas quand, mais je ((sais)) que j'ai déjà vu cette théière. Par les engrenages du Roi, comment est-ce possible ?
+8146|Pénurie de nourriture... blocus de la frontière... fichue Union Apostatique... Corruption... et maintenant ce maudit hiver !##Pourquoi on peut pas avoir un seul problème à la fois, hein ?
+8147|<<Un soupir.>>##Non, je suppose que non. Ma mère disait toujours que les malheurs arrivent par trois. Sauf que maintenant, j'ai perdu le compte.
+8148|<<Un soupir.>>##Merci. Je suis juste fatigué, c'est tout...
+8149|<<L'air abattu.>>##Je... je pensais essayer d'aller à Hallowshire. Si les choses devenaient vraiment graves, je veux dire.
+8150|<<On vous regarde de travers.>>##T'es un sacré rayon de soleil, toi.
+8151|Pénurie de nourriture... blocus de la frontière... fichue Union Apostatique... Corruption... !##Pourquoi on peut pas avoir un seul problème à la fois, hein ?
+8152|Je ne crois pas que les problèmes marchent comme ça.
+8153|N'abandonnez pas.
+8154|Si ça peut vous consoler, c'est pareil à Hallowshire.
+8155|Ça pourrait être pire. Ça pourrait être la Déchirure du Monde.
+8156|Un conseil d'ami, l'ami. Une fois que tu t'éloignes de ce panneau, oublie tout ce que t'as vu.##La Milice a l'air d'avoir ordre de laisser les gens lire librement, mais elle aime pas du tout qu'on pose des questions là-dessus.
+8157|T'es vraiment nouveau ici, hein ? C'est le [[panneau des personnes disparues]].##Comme tu vois, les avis manquent pas. Beaucoup de gens disparaissent dans ce royaume. Des gens, et d'autres choses.
+8158|Honnêtement, si tu restes pas longtemps, tu devrais peut-être même pas le lire. Ce que tu sais pas peut pas te faire de mal, hein ?
+8159|Qu'est-ce que c'est que ce panneau ?
+8160|Merci, je ferai attention.
+8161|<<Cette femme parcourt le panneau des yeux, en murmurant à mi-voix ce qu'elle lit.>>##Doyle... Aziz... petite fille... vieille femme... Chen... Krupke... non, non, non...
+8162|Bah ! Encore rien !? Cinq fichus mois...
+8163|<<La femme réconforte sa compagne d'une voix douce et basse.>>##Allons, n'abandonne pas. On ne sait jamais, quelqu'un pourrait le repérer. Et si je t'emmenais à la Roue et qu'on revenait vérifier la semaine prochaine ?
+8164|Je sais que ça a l'air dingue, mais je jurerais que cette ville était plus grande avant.##Pas juste plus de gens, je veux dire ((plus grande)) – plus de rues, plus de maisons.
+8165|Ou peut-être que c'est moi qui étais plus petite ? Ma mémoire doit me jouer des tours...
+8166|Si quelqu'un peut comprendre cette théière, c'est [[Reza.]]##Reza m'a vraiment aidé la dernière fois que j'ai eu des problèmes avec le Roi...
+8167|Si t'as des problèmes avec le Roi, va parler à [[Reza.]]##Reza m'a vraiment aidé quand la [[Guilde]] insistait pour que je fasse pousser deux arpents de pommes de terre dans ma baignoire.
+8168|"Reza m'a montré comment déposer une pétition pour suspendre tous les objectifs de production imposés sur ma propriété. Il s'avère qu'il faut la classer sous « sécurité », pas sous « objectifs ». Toutes les pétitions d'objectifs vont sur une grosse pile que personne ne lit jamais."
+8169|Oh, quelque part en bas dans les Conduits. Cherche un marchand habillé de couleurs vives. Fais juste attention à toi – c'est un endroit bizarre.
+8170|Comment Reza vous a-t-il aidé ?
+8171|Où puis-je trouver Reza ?
+8172|Où puis-je trouver ce Reza ?
+8173|Comment vous a-t-il aidé ?
+8174|Merci. Faveur du Roi à vous.
+8175|<<Il désigne théâtralement la théière dans le ciel.>> C'est un présage, je vous le dis ! Un signe du Roi ! Je vous l'avais pas dit ? Aucun de nous n'est sans faute, pas un seul !
+8176|Notre souverain n'est pas content de nous, l'ami. Les signes sont partout, si on sait où regarder.
+8177|Ce n'est qu'en redoublant d'efforts et en débusquant les déloyaux parmi nous que nous pourrons regagner la confiance de Sa Majesté.##Longue vie au Roi !
+8178|<<Ce citoyen évite obstinément de regarder le ciel en attendant à la station d'invocation.>> ##Tu vas pas me faire regarder.
+8179|Non. Je m'en fiche. J'ai pas le temps. Plein de choses à faire aujourd'hui.
+8180|Je regarde pas. ((Je regarde pas.)) Tout va ((bien.))
+8181|<<Cette citoyenne évite obstinément de vous regarder en attendant à la station d'invocation.>> J'invoque rien pour toi, alors t'embête même pas.
+8182|<<Elle vous dévisage en plissant les yeux.>> T'es bête ? Y a toujours un connard qui traîne autour des stations à proposer des pièces ou de la bouffe pour utiliser ton invocation du jour. Eh ben j'en ai rien à foutre. J'ai besoin d'oignons et je vais avoir mes foutus oignons.
+8183|Et je réponds à aucune question non plus, alors dégage.
+8184|Ah bon ? On ne dirait pas.
+8185|Mais il y a une théière...
+8186|Mais et si elle...
+8187|Oh, laissez tomber.
+8188|Si vous le dites.
+8189|Pourquoi est-ce que je voudrais que vous invoquiez pour moi ?
+8190|Puis-je vous poser une question pendant que vous attendez ?
+8191|Bonne chance.
+8192|En fait, je voulais vous poser une question.
+8193|<<Cette personne lève les yeux vers la théière flottante en secouant la tête.>> Croyez-moi, ce n'est qu'un mirage invoqué par le Saboteur pour nous effrayer. ##J'avoue que ça marche sur moi.
+8194|J'ai entendu dire que le Saboteur se cache dans des conduites royales désaffectées, en bas dans les Conduits. Mais j'ai généralement trop peur pour y descendre...
+8195|<<Cette personne a un accent bien plus distingué que ses voisins.>> ##Vous avez peut-être déjà rencontré l'intraitable [[Citoyen Kaur]] ? Kaur peut être un peu féroce parfois, mais ne le prenez pas personnellement. Kaur essaie juste de bien faire.
+8196|C'est bien triste, pour la pauvre [[Nadja]]. J'ai le cœur brisé pour sa mère. J'espère qu'elle s'en sortira ; nous sommes tous de tout cœur avec elle.
+8197|Oh, pardon, je... vous êtes un ami ? Nadja est très malade. Elle ne peut même plus sortir du lit.
+8198|Si vous êtes passé lui souhaiter un prompt rétablissement, je suis sûr que sa mère l'apprécierait.
+8199|Qu'est-ce qu'elle a, Nadja ?
+8200|Je l'espère aussi.
+8201|Quand la chambre de l'oncle Yosip s'est détachée de l'immeuble, on n'a eu aucun avertissement – aucun !
+8202|Maintenant, je dois lui monter ses provisions dans un seau avec un treuil. Vous ne ((croiriez)) pas les pots-de-vin qu'il faut payer pour une échelle, par ici...
+8203|La chaudière est un piège mortel, mais est-ce qu'ils laisseraient mon fils y jeter un œil ? Noooon, ce serait « altération de propriété royale » et trois jours au pilori.
+8204|Seul un Machiniste en bonne et due forme avec un ordre de travail du Roi est autorisé à la réparer.##Mais comment on en obtient un ? Exactement, encore une fichue pétition !
+8205|On sera tous gelés comme des glaçons d'ici à ce qu'ils s'occupent de nous.
+8206|Remarquez, la dame du numéro 12 ronfle comme un moteur de péniche du ciel. Je suis bien placé pour le savoir – je les répare.
+8207|De mon temps, un pantalon durait une décennie, deux ou trois avec de la chance. Maintenant, ça se déchire comme du papier mouillé au bout d'un an.
+8208|Enfin... pas que je me plaigne. Bien sûr que je suis content d'avoir ces choses. La moitié de ce bazar, on l'((avait)) même pas avant le Roi. ##Mais quand même, les ((bons)) pantalons me manquent.
+8209|Les vêtements vont pas. Les lampes durent pas. Les machines marchent pas. La bouffe nourrit pas. L'eau est pas propre. La Guilde écoute pas. Tout tombe en morceaux et y a rien à faire.
+8210|Comment on est censé vivre, hein ? Qui diable a jamais ((demandé)) ça ?
+8211|<<Cette femme tricote quelque chose de long et douillet.>> ##Vous avez l'air d'avoir vu un fantôme, mon petit. Vous voulez en parler ?
+8212|<<Elle a l'air sincèrement inquiète.>> ##Par les rouages du Roi, mon petit, ça a l'air horrible. Racontez-moi tout.
+8213|<<Vous passez un long moment à parler de vos soucis très inhabituels. Vous ne savez pas si elle vous croit, mais ça fait du bien.>>
+8214|Eh bien, si vous le dites, mon petit. Revenez si vous avez envie de bavarder.
+8215|Soyez indulgent avec vous-même, mon petit.##Personne ne peut tout faire à la fois.
+8216|On m'oblige à traquer une pirate du ciel folle à lier.
+8217|Le Roi m'oblige à accomplir une tâche qu'il refuse d'expliquer.
+8218|Je cherche un enfant qui n'est pas censé exister.
+8219|Ma famille me manque vraiment.
+8220|Non, ça va.
+8221|Une pièce pour une chanson, l'ami ? Je connais tous les hymnes royaux, et les chants de bataille de la Guerre des Dieux, et les vieux lais kardoviens, et plus encore... 5 pièces la chanson, prix honnête.
+8222|Ouf. J'étais pas sûr d'atteindre cette note à la fin. ##Une autre chanson, l'ami ? 5 pièces la chanson, prix honnête.
+8223|Un hymne royal, s'il vous plaît.
+8224|<<Il chante un chant officiel du Royaume Mécanique, exaltant et pieux. Il doit être impressionnant avec un orchestre, mais sa voix cassée vous touche droit au cœur.>>
+8225|<<L'hymne royal raconte la longue nuit de l'humanité, un désespoir qui recouvrait le monde. Mais, promet-il, ce n'est pas tout.>>
+8226|<<Aujourd'hui, oui, le sacrifice ; aujourd'hui la lutte et le labeur. Les vieilles coutumes, les vieilles pensées doivent être balayées ; tous doivent unir leurs forces. Mais proche est l'aube où le monde fleurira et où les mortels seront délivrés du besoin.>>
+8227|<<Vous voulez y croire, et vous y croyez presque.>>
+8228|Quelque chose de la Guerre des Dieux, s'il vous plaît.
+8229|<<Il chante une chanson de fière apostasie, sur un rythme alerte.>>
+8230|<<Elle est audacieuse, effrontée, drôle et grossière, faite pour vous donner envie de marcher vers un cauchemar grand comme une montagne et de lui cracher au visage. Prêt à mourir.>>
+8231|<<Par endroits, vous sentez que c'était autrefois un hymne wikkan, ou peut-être une ballade sur un champion divin.>>##<<Privés de leurs dieux, en chute libre à travers l'histoire, les apostats ont dû inventer de nouveaux mythes et de nouveaux héros en chemin.>>
+8232|Chantez-moi un air du vieux Kardova.
+8233|<<Il chante une chanson étrange et ancienne, terreuse et croûtée de sang.>>
+8234|<<Elle raconte l'histoire d'un mortel courageux et rusé qui tente d'escroquer un dieu, et elle est pleine de motifs musicaux inconnus et de références à des coutumes disparues.>>
+8235|<<À la fin, le mortel est pris et transformé en limace de soie.>>
+8236|<<Il est puni pour avoir imaginé qu'il pourrait jamais être plus que ce qu'il était. Ainsi vont les choses, et il ne peut en être autrement. Pas d'avenir, à jamais.>>
+8237|Pas maintenant, merci.
+8238|<<Vous n'avez pas assez d'or...>>##Ah, désolé, l'ami, je sais ce que c'est, mais un chanteur doit bien manger. Reviens quand t'auras des sous en trop.
+8239|Personne se souviendra de nous, l'ami. Y aura pas de monuments.##Ni pour moi, ni pour toi.
+8240|"T'as déjà essayé de pétitionner pour un logement dans la ville haute ? Peine perdue. Le Roi m'a refusé parce que mon « score de civilité » était trop bas. Qu'est-ce que ça veut seulement dire ?"
+8241|Je te jure, ils inventent un chiffre et ils font semblant qu'il y a de la sorcellerie derrière. Et si tu demandes comment l'augmenter, ils disent que c'est trop compliqué à expliquer.
+8242|<<Vous voyez un vieux mendiant emmitouflé dans des haillons contre le froid.>> ##L'ami ? Pardon, l'ami ? Tu sais où est ma maison ?
+8243|<<Le mendiant a l'air confus, comme s'il ne s'attendait pas à ce que vous vous arrêtiez vraiment.>> Hein ? Oh. Oui, oui, c'est ça !
+8244|Je suis ((tellement)) désolé de déranger un honorable citoyen comme toi. C'est juste que j'arrive pas à la trouver...
+8245|<<L'air penaud.>> Vérité du Roi, l'ami, j'en ai aucune idée. Je sais que j'en avais une, quelque part dans la ville haute. J'arrive juste pas à me rappeler les détails...
+8246|<<Le mendiant fouille dans les haillons autour de son cou et en sort une clé ouvragée au bout d'une ficelle, qu'il brandit entre ses ongles noircis comme un talisman.>>##Parce que j'ai ((ça)).
+8247|<<Le mendiant s'accroche à la clé comme à une poupée d'enfance.>>##Elle doit bien être quelque part par ici...
+8248|Elle est à moi, je le jure sur le Roi ! Je l'ai toujours eue. Je l'avais dans ma poche. Et je me souviens, tu vois – je me souviens de ma première nuit dans la rue.
+8249|C'était comme un cauchemar. Je ((savais)) que j'avais une maison la veille encore. Je connaissais que dalle à la vie à la rue. Je me disais sans arrêt – demain, je la retrouverai sûrement. Demain, ce sera fini.
+8250|Bon, ça, c'était il y a deux ans.
+8251|Oh, j'ai essayé plein de fois. Il s'avère que personne aime qu'on fasse ça sans demander d'abord, et si tu ((demandes)) d'abord, personne te laisse faire. Ils pensaient tous que j'étais fou...
+8252|Maintenant, la Milice connaît ma tête, alors c'est dur pour moi de quitter les Conduits. Au moins, il fait plus chaud ici en bas, là où passent les conduites de vapeur.
+8253|Oh, non, te dérange pas. Tout ce qu'il me faut, c'est retrouver ma maison, et ça ira. Retrouver mon ancien boulot, me remettre sur pied...
+8254|Attends, mais... <<Ses yeux s'embuent, partagés entre la honte et la gratitude.>> ... merci, l'ami. Je te promets, quand je retrouverai ma maison, je te rembourserai le double. Le triple ! Je te donnerai un lit chaque fois que t'en auras besoin, je te servirai un petit verre quand tu voudras...
+8255|Attends, mais... <<Ses yeux s'embuent, partagés entre la honte et la gratitude.>> ... merci.
+8256|<<Vous n'avez pas assez de pièces.>>##C'est rien l'ami, je comprends, crois-moi.
+8257|[Continuer votre chemin.]
+8258|... pardon, vous venez de me demander où est ((votre)) maison ?
+8259|Vous ne savez pas où est votre propre maison ?
+8260|Alors comment savez-vous que vous en aviez une ?
+8261|Où avez-vous eu cette clé ?
+8262|Vous ne pourriez pas simplement l'essayer sur des portes ?
+8263|Je dois y aller, mais je peux vous donner quelques pièces.
+8264|[Donner 3 pièces]
+8265|[Donner 10 pièces]
+8266|[Donner 20 pièces]
+8267|Vous devriez lever le pied sur les champignons, l'ami.
+8268|<<Cette femme garde un seau d'eau posé par terre près des machines. Quand elle vous voit, elle se raidit.>>
+8269|... Grâce du Roi à toi, citoyen. Fais pas attention à moi, j'ai rien qui vaille la peine d'être volé.
+8270|Je le ((cache)) pas. Je le réchauffe, pardi. Ces conduites vont droit au Machinarium, et... tiens, regarde. ##<<Elle vous attrape la main et la plaque contre le tuyau de métal quelques secondes. Il est brûlant.>>
+8271|Ce serait pas bien de refuser un cadeau du Roi, hein ? Je fais juste en sorte que rien soit gaspillé.

@@ -1,0 +1,234 @@
+8895|Cela dit, je ne crois pas une seconde qu'ils soient la cause première de la folie du Roi. Mais ils n'arrangent certainement rien, et ce sont les gens ordinaires – plutôt que nous, les Machinistes – qui en paient le prix.
+8896|Merci de me l'avoir signalé, mon ami. Si vous avez des doutes sur mon sort, je ferai de mon mieux pour les dissiper. Sinon, je vous exhorte à vous concentrer sur notre tâche.
+8897|<<Aphra sourit, sans parvenir à cacher son anxiété.>> Je compte sur vous, mon ami.
+8898|Je vous expliquerai tout ce que je peux, autant de fois qu'il le faudra.
+8899|Tout cela est-il clair ?
+8900|Au départ, un ensemble défini d'une centaine de qualités pourra être modifié, avec des limites strictes sur des choses comme la taille ou la densité. Le Roi ne fera rien qui mette directement en danger votre vie ou celle d'autrui – vous ne pourrez donc pas devenir un géant de vingt-cinq mètres sans poumons.
+8901|D'autres qualités deviendront modifiables avec le temps, une fois que le sort aura fait ses preuves. La plupart de ces règles pourront être modifiées par un vote de plus de la moitié du Royaume.
+8902|Partout où c'était possible, j'ai privilégié les incitations aux limites strictes. Après une période d'essai, vous serez lié à vos changements pendant un an – il faudra donc bien réfléchir. D'autres incitations garantiront une répartition optimale des qualités pour l'ensemble du Royaume.
+8903|Chaque individu doit être libre de choisir son destin. Mais du point de vue de la société, on ne veut pas que ((tout le monde)) soit artiste, ni d'ailleurs charpentier.
+8904|Les royaumes d'autrefois réglaient ça par la conscription, l'esclavage ou un rang social rigide – des méthodes brutales pour une époque brutale. Dans mon système, le Roi surveillera l'équilibre global des qualités et offrira des incitations pour celles qui viennent à manquer.
+8905|Ainsi, si trop de gens se sont rendus versatiles et créatifs, le Roi pourra récompenser la constance et le pragmatisme. Si trop peu ont le tempérament pour le travail de la terre, le Roi pourra encourager ce tempérament.
+8906|Je ne crois pas. Il n'y a rien de mal à demander aux gens de composer avec les besoins de leur communauté. Ce qui compte, c'est qu'ils soient libres de dire non.
+8907|Les défauts actuels découlent manifestement d'erreurs précises dans nos sorts précédents, nées d'un aveuglement volontaire envers des principes fondamentaux. Que Sunil le nie ne le rend pas faux.
+8908|Il y a un dicton au sein de la Guilde, qui serait séditieux s'il était répété en public : « camelote en entrée, camelote en sortie ». Ça veut dire que si on donne au Roi des données défectueuses, on obtient un résultat défectueux.
+8909|Mais l'inverse est vrai aussi. Avec des pouvoirs correctement énumérés et des objectifs correctement spécifiés, les erreurs que vous décrivez ne se produiront jamais.
+8910|Mon sort créera un équilibre autorégulé et autocorrecteur, capable de s'adapter à de nouvelles circonstances. J'ai passé huit ans à le préparer ; je suis certaine qu'il est solide.
+8911|Grands dieux, vous parlez exactement comme le Saboteur. J'avoue m'être posé la même question, quand l'heure est tardive et que le sommeil me fuit.
+8912|Mais j'ai vu le pouvoir de la magie chiffrée sauver une vie. Sans elle, j'aurais été enfermée à jamais dans la personne que j'étais. Comment pourrions-nous simplement tourner le dos à ça ?
+8913|Nous ne mâchons pas notre viande crue parce que le feu peut raser nos villes. Nous ne renonçons pas à la hache parce qu'elle tranche les cous aussi bien que les arbres. Nous ne rejetons pas la roue quand elle écrase la main d'un enfant.
+8914|Je refuse d'accepter l'abstention comme seul choix. Je ne capitulerai pas devant la faim et le désespoir qui ont jusqu'ici accablé toute l'histoire. Je n'abandonnerai pas le rêve des premiers Machinistes à ceux qui l'ont oublié.
+8915|<<Aphra fronce les sourcils.>> Mon... passé ? Que voulez-vous dire ?
+8916|Vous autres de l'Union avez un drôle de sens de l'humour...
+8917|<<Aphra écoute attentivement, avec une horreur croissante. Pour la première fois depuis que vous la connaissez, elle semble à court de mots.>>
+8918|Je... Dieux vivants. C'est... ((horrible)).
+8919|Toutes ces Aphra. Elles auraient pu être moi, et j'aurais pu être elles. Elles ((étaient)) moi, et j'((étais)) elles.
+8920|Pourquoi moi ? Pourquoi méritais-je de m'épanouir, et elles de mourir ? ##Je ne savais pas que j'avais autant de sœurs.
+8921|Je croyais changer le Roi, changer le système. Mais le Roi... m'a créée ? Pourtant, il a aussi créé mes sœurs ; il les a laissées mourir. Alors nous étions toutes des expressions de la volonté de Sa Majesté.
+8922|<<Son regard se perd au-delà de vous, quelque part très loin.>> ##Toute ma vie, je me suis demandé pourquoi j'étais là, dans ce monde brisé. À quoi je ((servais)). Pendant toutes mes années de jeune ingénieure, toutes les... humiliations que j'ai subies.
+8923|Maintenant, je sais. Il y avait une raison.
+8924|<<Elle croise votre regard avec une détermination intense.>> ##Peu de gens ont le privilège d'avoir un tel but. Ce qui est arrivé à mes sœurs ne doit jamais se reproduire.
+8925|Je vous en prie, mon ami. Aidez-moi à finir ça. Aidez-moi à réveiller le royaume de ce cauchemar.
+8926|Bon, euh... où en étions-nous ?
+8927|<<L'air soulagé.>> Eh bien, du moment que l'un de nous s'en souvient...
+8928|<<Aphra semble inquiète.>> Vraiment ? Mais il ne peut sûrement pas être au courant de nos plans... ##... et comment aurait-il bien pu détourner la magie du Roi ? Misha est un excellent marin, mais ce n'est pas un magicien.
+8929|Hmm. Il y ((a)) des rapports de gens qui voient ou entendent des fantômes dans les Terres Corrompues. Des proches morts depuis longtemps, ou même eux-mêmes. Certains disent que la Corruption peut lire vos souvenirs – pour mieux vous attirer vers votre perte.
+8930|Je suis contente que vous soyez en vie, mon ami. N'y prêtez pas attention ; notre tâche exige toute votre attention.
+8931|<<Aphra regarde autour d'elle, émerveillée.>> Par les étoiles en flammes, je ne savais même pas que j'((avais)) un [[mode débogage]]. C'est fou ce qu'on apprend sur soi-même même passé trente ans, n'est-ce pas ? ##Eh bien, puisque nous y sommes, comment puis-je vous aider ?
+8932|Ooh, c'est comme de la magie, n'est-ce pas ? Pouf, et c'est fait !
+8933|Splendide ! Euh, est-ce que je me souviendrai de cette conversation après ? Peu importe ; ça a été un plaisir de toute façon. ##Maintenant, sans plus attendre...
+8934|<<[Désigner le ciel]>> C'est normal, ça ?
+8935|Nous devons parler.
+8936|<<[Partir sans la déranger]>>
+8937|Je vous écoute.
+8938|Ça ne m'intéresse pas.
+8939|Pourquoi la ville est-elle pleine de limaces de soie ?
+8940|Aphra, j'ai quelque chose d'important à vous dire sur votre passé.
+8941|Que dois-je faire en premier ?
+8942|J'ai trouvé le message du Roi dans le cimetière.
+8943|Redites-moi où me procurer un Modérateur crânien.
+8944|<<[Se tapoter le crâne]>> La tête pleine d'engrenages, comme demandé.
+8945|Reparlez-moi de cette balise que vous voulez activer.
+8946|J'ai des questions sur votre plan.
+8947|Souhaitez-moi juste bonne chance.
+8948|Dites-moi juste ce que vous voulez que je fasse.
+8949|Que se passe-t-il si je n'insère pas votre sort ?
+8950|Dites-m'en plus sur ce que fait votre sort.
+8951|Que voulez-vous dire par « irrémédiable » ?
+8952|Je crois que je saisis l'idée.
+8953|Vous n'avez pas essayé de parler du monde du miroir à Sunil ?
+8954|Que puis-je faire avec votre insigne de Machiniste ?
+8955|Non, j'en prendrai soin.
+8956|<<[Mentir]>> Bien sûr, je ne l'utiliserai que pour notre mission.
+8957|C'est tout pour mes questions pour l'instant.
+8958|Vous avez une belle voix, vous savez.
+8959|Où trouverai-je ce cimetière ?
+8960|Je crois que je comprends.
+8961|Comment connaissiez-vous cet air bizarre ?
+8962|@@ Sincèrement, ça m'intéresse. J'ai l'impression qu'il y a eu une étincelle d'inspiration.
+8963|Très bien. Comment parlons-nous au Roi ?
+8964|Comment faisons-nous ça ?
+8965|Pardon, installé dans mon ((quoi ?))
+8966|Absolument pas.
+8967|<<[Passer la conversation]>> En fait, c'est drôle : j'ai déjà un Modérateur.
+8968|J'ai quelques inquiétudes à propos de cette machine à crâne.
+8969|Comment trouver cette Morozov ?
+8970|Êtes-vous sûre d'être toujours amies ?
+8971|Quelqu'un d'autre ne peut pas installer le Modérateur ?
+8972|D'accord, j'ai compris.
+8973|En fait, c'est drôle : j'ai déjà un Modérateur.
+8974|D'accord, je vais chercher Morozov. Mais je ne promets rien.
+8975|Je lui ai donné une bonne raison de le faire.
+8976|Il a suffi d'un peu de persuasion.
+8977|Ses systèmes de sécurité n'étaient pas aussi solides qu'elle le pensait.
+8978|D'accord, c'est tout. Mais si je deviens un monstre, c'est vous que je mange en premier.
+8979|Ça a l'air incroyablement dangereux.
+8980|Pourquoi voudriez-vous envoyer des signaux vers les Terres d'En-Bas ?
+8981|Comment aller dans les Terres Corrompues ?
+8982|Je ne suis pas très doué pour me représenter les choses dans ma tête.
+8983|Qu'est-ce que ça veut dire ?
+8984|Sommes-nous en danger ?
+8985|C'est nous qui avons fait ça ?
+8986|Que dois-je faire de cette carte perforée ?
+8987|Que dois-je faire de cette carte perforée, exactement ?
+8988|J'ai encore des questions sur votre sort.
+8989|Connaissez-vous par hasard un pilote du ciel appelé Mikhail ?
+8990|Le connaissez-vous vraiment bien ?
+8991|Diriez-vous que c'est un ami ?
+8992|Ne vous inquiétez pas, c'était juste par curiosité.
+8993|Je suis tombé sur lui par hasard, et il a parlé de vous. C'est tout.
+8994|Il m'a parlé, je ne sais comment, à travers la balise. Il m'a averti de ne pas vous aider.
+8995|Est-il possible pour quelqu'un de détourner les machines du Roi ?
+8996|Quelqu'un m'a parlé à travers la balise. M'a averti de ne pas vous aider.
+8997|J'ai ce qu'il me faut. Je vous dirai comment ça se passe.
+8998|Quelle liberté de changement votre sort permettra-t-il vraiment ?
+8999|Que voulez-vous dire par « optimal pour l'ensemble du royaume » ?
+9000|Est-ce que ça ne mènera pas au même genre de réécriture de masse que font déjà les Machinistes ?
+9001|Je vois. J'ai une autre question...
+9002|Et les erreurs ? Si votre nouveau Roi devient fou lui aussi, comment quiconque pourra-t-il l'arrêter ?
+9003|Et si un bon Roi n'était pas possible ? Et si un tel pouvoir ne pouvait jamais être juste ?
+9004|Ce sont toutes les réponses que je voulais.
+9005|Désolé, je plaisantais.
+9006|<<[Lui raconter ce que vous avez découvert sur le Projet Horoscope]>>
+9007|Vous m'avez donné votre sort à insérer dans le Roi.
+9008|Nous cherchons à obtenir une seconde audience avec le Roi.
+9009|Ne vous inquiétez pas, je me souviens de ce que je dois faire ensuite.
+9010|<<Aphra vous regarde, hébétée.>> ##Je... pardonnez-moi, mon ami. J'ai... besoin d'être seule un moment. Je vous en prie, laissez-moi à mes pensées.
+9011|<<Aphra a l'air abattue.>> ##Le Roi est en train de mourir. Personne d'autre ne voit encore les signes, mais moi, si. Les gens n'ont ((aucune)) idée de ce qui les attend. Honnêtement, moi non plus.
+9012|Je ne pourrai jamais assez vous remercier, mon ami. Vous avez sauvé ce Royaume, et offert un monde où personne ne sera enchaîné par ses origines. ##Les changements ont déjà commencé – je le sens.
+9013|<<Vous trouvez Aphra en train de fredonner. C'est un air obsédant, à la fois familier et éthéré, comme une berceuse venue du commencement même du temps.>>
+9014|<<En vous voyant, l'espoir et l'anxiété s'épanouissent sur son visage.>> ##C'est fait ? J'ai entendu les cloches...
+9015|<<D'abord, Aphra semble hésiter à vous croire. Puis vous voyez une tension, présente bien avant votre première rencontre, quitter ses épaules.>>
+9016|%% <<Un instant, vous croyez qu'elle va percer votre mensonge à jour. Mais elle a vraiment envie de vous croire, alors elle vous croit.>>
+9017|&& <<Elle a envie de vous croire, et vous croit presque. Mais en scrutant votre visage, elle fronce les sourcils...>> ##... vous ne l'avez pas fait, n'est-ce pas ? D'une certaine façon, je le savais déjà.
+9018|Vous l'avez vraiment fait. ((Nous)) l'avons fait. Oh, dieux, c'est réel. ##<<Elle ferme les yeux pour prendre une longue et profonde inspiration, puis expire.>>
+9019|Eh bien. J'ai promis une récompense, n'est-ce pas ? Vous pouvez garder mon [[Insigne de la Guilde des Machinistes]] ; je ferai semblant de l'avoir perdu. Et prenez ceci, aussi – je soupçonne que vous lui trouverez une utilité.
+9020|Nous sommes toujours là, ce qui veut dire que j'ai écrit le sort correctement. Les disparitions devraient cesser immédiatement, et certains souvenirs des disparus reviendront avec le temps. D'ici quelques mois, mes autres réformes prendront effet.
+9021|Je m'attends à ce qu'il y ait une sacrée agitation quand les gens se rendront compte de tout ce qu'on leur a volé. Et sans le pouvoir d'effacer leurs détracteurs, mes collègues auront du mal à l'étouffer.
+9022|Alors nous aurons peut-être un nouveau Porte-Parole, ou une nouvelle Guilde, ou quelque chose de complètement différent. Qui sait ? L'avenir est de nouveau ouvert.
+9023|Merci encore, mon ami. Je ne peux pas vous dire... ##<<Aphra cligne des yeux, puis lève la tête vers le ciel.>> ##... eh bien, ça alors. Vous voyez ? La neige...
+9024|<<Aphra sourit comme si elle se rappelait un souvenir chéri.>> ##Oui. Notre long hiver se termine enfin.
+9025|<<Elle vous fixe longuement, atterrée. Vous voyez ses décennies de maîtrise de ses émotions reprendre lentement le dessus.>> ##... Je vois. Puis-je vous demander... pourquoi ?
+9026|Je suppose que c'était un fantasme de croire que quiconque verrait les choses comme moi. Combien de temps avons-nous ?
+9027|<<Elle hoche la tête.>> Un arrêt incontrôlé pourrait anéantir le Royaume. En supposant que le Saboteur ne veuille pas ça, je dirais que nous avons quelques semaines, peut-être un mois ou deux.
+9028|Alors c'est fini. Le Roi va mourir, et nous verrons souffrance, famine, maladie et violence comme jamais depuis la Guerre des Dieux. Pourquoi ai-je imaginé que ça pourrait en être autrement ?
+9029|Je vous en prie, mon ami, ne remuez pas le couteau dans la plaie. Je crois que j'ai besoin d'être seule.
+9030|J'espère que vous avez raison – sincèrement. « Espérer le meilleur, se préparer au pire », c'est bien ce qu'on dit ? Nous devrions en faire notre nouvelle devise nationale.
+9031|Reza ? Vous avez parlé à Reza ? ##<<Vous voyez presque les rouages tourner dans sa tête.>> ((Oh.)) Je comprends, maintenant. Eh bien, Reza, mon cher, tu as gagné notre dispute haut la main.
+9032|Mais... l'aider ? Non, non. Reza ne veut pas me voir. De toute façon, à quoi servirais-je ? La magie du Roi est tout ce que je connais. Je ne sais même pas lancer des sorts de base toute seule.
+9033|%% Vraiment ? Peut-être... avez-vous raison. L'une des dernières choses que Reza m'ait dites, c'était : « Tu te gâches ici. La Guilde se fiche de toi. »
+9034|Oui, je vais aller trouver Reza. Peut-être que je peux encore faire un peu de bien dans son... nouveau monde. ##<<Elle n'a pas l'air très heureuse à cette idée.>>
+9035|&& Vraiment, c'est gentil. Mais vous n'avez pas entendu les mots que nous nous sommes crachés à la figure avant de nous séparer. ##<<Elle soupire.>> Une idiote comme moi ne ferait que gêner.
+9036|<<Aphra cligne des yeux, puis lève la tête vers le ciel.>> Oh. La neige a cessé... ##Notre long hiver se termine enfin. Hélas, je crains que le printemps soit bien cruel.
+9037|Autrefois, je rêvais que ce royaume pourrait être un paradis. Mais au bout du compte, nous devons tous nous réveiller.
+9038|<<Aphra écoute attentivement, avec une horreur croissante.>> ##Je... Dieux vivants. C'est... ((horrible)).
+9039|Je croyais changer le Roi, changer le système. Mais le Roi... m'a créée ? Pourtant, il a aussi créé mes sœurs ; il les a laissées mourir. Alors je suis une expression du système qui a tué mes sœurs.
+9040|Tous mes espoirs et tous mes rêves ne faisaient-ils partie que de son plan ? Ai-je jamais eu un désir ou une pensée que le Roi n'y avait pas mis ? Quelles parties de moi sont même à ((moi)) ?
+9041|<<Elle semble au bord des larmes, ses décennies de maîtrise émotionnelle enfin réduites à néant.>> ##Oh, dieux, qu'ai-je fait ?
+9042|<<Elle rit, désespérée.>> Peut-être que c'est pour le mieux, alors. Je ne sais plus.
+9043|Bonne chance, Aphra.
+9044|C'est fait.
+9045|@@ <<[Mentir]>> C'est fait. J'ai inséré votre carte perforée.
+9046|Quelqu'un m'a proposé une autre carte perforée. Le Saboteur.
+9047|Que se passe-t-il maintenant ?
+9048|Content d'avoir pu aider. Adieu, Aphra.
+9049|La neige a cessé de tomber.
+9050|Ça alors. Le sort a vraiment marché.
+9051|Aucun système ne sera jamais assez parfait pour qu'on lui confie la vie des gens.
+9052|Votre sort ne serait qu'un autre moyen de contrôle.
+9053|J'en ai fini avec les grandes visions et les plans grandioses. Brûlons tout.
+9054|Assez longtemps pour que les gens se préparent.
+9055|Assez longtemps pour que je parte d'ici.
+9056|Vous avez tort, Aphra. Les gens seront mieux sans le Roi.
+9057|Vous devriez peut-être aller trouver Reza. Demander si vous pouvez aider.
+9058|@@ Reza a parlé de vous avec affection. Je crois que votre aide serait bienvenue. Et personne ne sait mieux que vous ce qui va se passer.
+9059|@@ Je pense vraiment que vous devriez parler à Reza. Reza a parlé de vous avec affection, et vos connaissances seraient précieuses.
+9060|Vous avez raison. Oubliez ce que j'ai dit.
+9061|Vous n'avez rien fait. Je n'ai pas inséré votre sort.
+9062|<<[Ne rien dire.]>>
+9063|Aphra, attendez. Avant que je parte, j'ai quelque chose d'important à vous dire sur votre passé.
+9064|Prenez soin de vous, d'accord ?
+9065|Désolé que ça ait dû se passer ainsi, Aphra. Adieu.
+9066|<<Elle secoue la tête, incrédule.>> Vous autres de l'Union avez un drôle de sens de l'humour.
+9067|<<Vous ressortez de l'autre côté du miroir.>> ##<<Un instant, vous croyez être toujours à Ferropolis, jusqu'à ce que vous leviez les yeux et voyiez que le ciel a disparu.>>
+9068|<<Au lieu de la familière étoile neuronique rouge des Îles Oniriques, il n'y a que du noir – hormis un tourbillon de lumière bleue pâle, qui vous fixe comme un œil malveillant.>>
+9069|<<Un immeuble dérive au-dessus de vous, détaché de la terre, tournoyant lentement sur lui-même. Tout autour de vous, la ville se tord de façon impossible vers le ciel, maisons empilées sur maisons, tuyaux, égouts et gouttières déployés comme des branches d'arbre, à perte de vue.>>
+9070|<<Ce n'est plus qu'un miroir, qui reflète tout sauf vous.>>
+9071|<<Il fait un froid glacial ici. Le givre crisse sous vos pieds, et chaque surface est hérissée de stalactites de glace. Vous voyez des statues aux poses naturelles encombrer la rue, mais personne. Quelque part tout près, on entend une musique discordante.>>
+9072|<<Vous frissonnez. Pourquoi diable Aphra vous a-t-elle amené ici ?>>
+9073|<<Pas de réponse, hormis l'écho de votre propre voix.>>
+9074|<<Votre estomac se noue quand vous comprenez que cette « statue » était autrefois une personne vivante. Sa bouche est ouverte et son poing levé, comme si elle avait été figée en pleine dispute hurlante.>>
+9075|<<En explorant, vous trouvez une autre personne gelée, bordée dans un lit au milieu de la rue, coiffée d'un bonnet de nuit à pompon. Puis une famille attablée, fourchettes et tasses suspendues à mi-chemin de leur bouche.>>
+9076|<<La musique frôle le bruit aléatoire. Chaque fois que vous croyez en avoir compris la structure, elle change et vous échappe. Parfois, elle s'arrête plusieurs minutes et vous ne pouvez qu'attendre, en grelottant.>>
+9077|<<Dans les vestiges déserts d'une ancienne place, vous trouvez un piano à queue dont les touches tintent et cliquettent toutes seules. Aucune autre âme qui vive en vue.>>
+9078|<<Le temps semble fonctionner différemment ici. Vous avez l'impression d'errer pendant des heures, mais ce pourrait être des minutes. À un moment, vous vous rendez compte que vous êtes désormais à l'envers par rapport à votre point de départ. Une barque avec deux passagers pétrifiés tournoie dans les airs.>>
+9079|<<Enfin, accoudée à la rambarde d'une passerelle qui ne mène nulle part, vêtue d'un manteau de fourrure usé, vous apercevez Aphra. Elle vous fait signe.>>
+9080|<<Vous convoquez le mandala mnémonique devant votre œil intérieur, et commencez à articuler les syllabes bien rodées...>>
+9081|<<... mais tout ce que vous obtenez, c'est un violent mal de tête soudain. C'est comme si votre cerveau essayait d'escalader une immense surface noire et lisse, sans la moindre fissure où s'agripper.>>
+9082|<<Contre vents et marées, vous vous êtes habitué à ce que la magie chiffrée réponde à votre appel. En être soudain privé est absolument terrifiant.>>
+9083|<<Juste un miroir ordinaire...>>
+9084|<<[Essayer de retraverser le miroir]>>
+9085|<<[Lancer votre sort « Retour au foyer » pour sortir d'ici]>>
+9086|<<[Regarder autour de vous]>>
+9087|Ohé ? Aphra ? Il y a quelqu'un ?
+9088|<<[Examiner l'une des statues]>>
+9089|<<[Chercher la source de la musique]>>
+9090|<<[Ignorer le décor et chercher une sortie]>>
+9091|<<On renifle l'air.>>##Vous sentez la campagne, si je ne m'abuse. Endroit dangereux. Eh bien, citoyen, vous êtes au bon magasin. Je m'appelle <<Jaczemir>> ; je vends des choses qui tuent.
+9092|<<On tapote un gros registre sur le comptoir.>> ##Vous en avez besoin pour quoi ? Je dois tenir des registres, vous voyez, au cas où le Roi viendrait frapper à la porte.
+9093|<<On griffonne dans le registre.>>##J'en ai vu passer pas mal, des comme vous, au fil des années. Ils ne reviennent pas tous. Que le Roi vous bénisse et vous protège, hein ?
+9094|<<On griffonne dans le registre.>> Vous travaillez sur les navires terrestres ? Vous êtes plus courageux que moi, citoyen. Si vous voulez mon avis, les bâtiments devraient rester immobiles. Méfiez-vous des saboteurs, hein ?
+9095|<<On griffonne dans le registre.>>##Longue vie au Roi ! Je ne vois pas souvent des gens comme vous ici. La plupart se contentent de compter sur votre – pardon, je veux dire la magie du ((Roi)).
+9096|<<On vous jette un regard noir.>>##C'est toujours agréable d'avoir un peu de légèreté ici. Dites-moi juste quoi écrire, voulez-vous ?
+9097|Maintenant, il me faut juste votre nom, votre profession et votre lieu de résidence. ##<<Vous inventez quelques faux détails plausibles. Quelque chose vous dit qu'il serait imprudent de dire la vérité.>>
+9098|<<Jaczemir renifle profondément l'air.>> Ah, le fermier ! Vous n'êtes pas mort, alors je suppose que je ne vous ai pas vendu une arme pourrie. Que puis-je pour vous ?
+9099|<<Jaczemir renifle profondément l'air.>> Ah, le garde de navire terrestre ! Vous n'êtes pas mort, alors je suppose que je ne vous ai pas vendu une arme pourrie. Que puis-je pour vous ?
+9100|<<Jaczemir renifle profondément l'air.>> Bon retour, votre honneur ! Vous n'êtes pas mort, alors je suppose que je ne vous ai pas vendu une arme pourrie. Que puis-je pour vous ?
+9101|Alors, que puis-je pour vous ?
+9102|Que puis-je faire d'autre pour vous ?
+9103|Sa Majesté comprend que les gens ont parfois besoin de se protéger. Mais avec ce Saboteur qui rôde, on n'est jamais trop prudent. Il pourrait acheter des armes en secret pour monter sa propre armée, ou les faire passer en contrebande à l'Union Apostatique contre de l'argent.
+9104|À vrai dire, si le Saboteur a besoin d'armes, je suis sûr qu'il peut les trouver ailleurs. Mais les règles sont les règles.
+9105|Je suis juste content de ne pas avoir de problèmes d'approvisionnement, comme ce pauvre vieux Quarshie le tailleur. Pour une raison ou une autre, le Roi produit plus d'armes qu'on ne sait quoi en faire.
+9106|<<On hausse les sourcils, puis on consulte le registre.>>##Hmm... Compagnie du Soleil Couchant... Lanciers Mécaniques... vous avez dit Dirk Starr ? Non, je me souviens de lui. C'est un charron, pas un mercenaire.
+9107|Désolé. Si un membre des Étoiles Noires a jamais acheté des armes ici, il a utilisé une fausse identité. Difficile de croire que quelqu'un ferait une chose pareille, je sais.
+9108|Essayez peut-être [[Vidal]], le [[marchand de visions]] ? Il a combattu pendant la Guerre des Dieux quand il était jeune, et de tous les marchands de la ville, c'est lui qui traite le plus souvent avec les étrangers.
+9109|J'aimerais acheter des armes.
+9110|Je suis fermier. J'en ai besoin pour ma propre protection.
+9111|Je suis garde sur l'un de ces grands ateliers ambulants.
+9112|[Montrer l'insigne de Machiniste] Je suis en mission royale.
+9113|Le meurtre. L'homicide. Vous savez, les crimes en général.
+9114|En fait, je me suis trompé d'endroit.
+9115|Voyons ce que vous avez à vendre.
+9116|Pourquoi devez-vous tenir tous ces registres ?
+9117|Avez-vous déjà vu un ancien mercenaire des Étoiles Noires par ici ?
+9118|Rien d'autre pour l'instant, merci.
+9119|<<Ce commerçant semble très anxieux et accablé de problèmes.>>##Non, et pour la sixième fois non, nous n'avons ((pas)) encore de manteaux en graisse de baleine du ciel en stock ! J'ai ((pétitionné)), je ((pétitionne)), je ((pétitionnerai))...
+9120|<<Il vous regarde vraiment pour la première fois.>>##Oh, miséricorde du Roi. Pardonnez cette leçon de grammaire impromptue, citoyen – je vous ai pris pour un habitué. Tout est sens dessus dessous aujourd'hui.
+9121|Je suis [[Quarshie]], tailleur et armurier des citoyens de Ferropolis. En ce moment, j'ai plus de commandes que je ne peux en honorer, mais si vous voulez quelque chose qui n'est ((pas)) en rupture de stock...
+9122|<<Quarshie semble toujours aussi nerveux.>>##Non, non, non, non, ça ne va pas. Peut-être si je les cousais ensemble ? Trois ou quatre épaisseurs ? Mais alors...
+9123|Oh ! Pardonnez-moi, citoyen. Toujours aussi occupé. Que puis-je faire pour vous aujourd'hui ?
+9124|Vous avez besoin d'autre chose ? C'est que j'ai beaucoup à faire aujourd'hui...
+9125|Des Étoiles Noires ? Grands dieux, non. Je n'ai presque pas servi de mercenaires depuis la fermeture de la frontière. La moitié de mes recettes venait des exportations – nos armes et notre équipement rendent ceux de l'Union primitifs, à ce qu'on m'a dit.
+9126|Bien sûr, c'est sans doute pour ça que l'Union est devenue si belliqueuse. Pas question que ses propres marchands fassent faillite, hein ? Sa Majesté n'a eu d'autre choix que de rendre la pareille.
+9127|Vous devriez peut-être parler à [[Baba Xenia]] à la [[Roue qui Grince]] ? Elle voit passer toutes sortes de gens dans ce salon de thé.
+9128|Une conséquence naturelle de ce maudit hiver. Même les ((animaux)) ont besoin de manteaux de fourrure. Il ne semble pas y avoir assez de combustible, et j'ai entendu parler de gens morts de froid chez eux.

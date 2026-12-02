@@ -1,0 +1,191 @@
+8272|<<Cette femme réchauffe un seau d'eau grâce à la chaleur des conduites.>> ##Ce serait pas bien de refuser un cadeau du Roi, hein ? Je fais juste en sorte que rien soit gaspillé.
+8273|Pourquoi vous cachez-vous ici avec un seau d'eau ?
+8274|Désolé de vous déranger. Je me suis trompé de chemin.
+8275|Boulet ? Boulet ! T'es où, espèce de petit crétin ? Oh ! Boulet !
+8276|<<On vous dévisage en plissant les yeux, sans savoir quelles sont vos intentions.>>##Boulet ? Boulet, c'est mon animal. On l'appelle comme ça parce que c'est un vrai boulet, quoi.
+8277|((Boulet !)) Viens ici, p'tit abruti...
+8278|Pourquoi criez-vous « boulet » ?
+8279|Vous cherchez à acheter des munitions ?
+8280|[Les laisser tranquilles]
+8281|J'ai entendu dire qu'il y a un [[marin du ciel]] dans la campagne à l'est qui fait sortir des gens en douce du [[Royaume Mécanique.]]
+8282|On dit que son navire est invisible à moins de connaître son vrai nom.
+8283|J'ai vu un navire volant se poser l'autre nuit dans les terres sauvages, juste au //INSERT DIRECTION// d'ici.##On aurait dit qu'il venait du [[Royaume Mécanique]]...
+8284|Je l'ai signalé, bien sûr – je tiens à ma peau. Mais ces Inquisiteurs n'avaient pas l'air intéressés.
+8285|Et si c'était un espion du Roi Mécanique ? Et si on était sur le point d'être envahis ?
+8286|J'ai une source pour les visions en bouteille. Le Royaume Mécanique a peut-être fermé ses frontières, mais il y a des moyens d'entrer et de sortir pour qui est dans le secret.
+8287|%% Bien sûr, mon chou. Sinon, comment tu serais arrivé ici ? ##Cherche [[Mikhail le marin du ciel]] près de la pointe nord-est de cette île. Il pose souvent son bateau dans les terres sauvages.
+8288|&& Bien essayé, mon chou. T'as peut-être trouvé la Bourse Perdue, mais je sais pas qui sont tes vrais amis.
+8289|@@ Vous voulez bien partager votre sagesse ? Je sais TRÈS bien garder les secrets.
+8290|Ça ira pour l'instant, merci.
+8291|[Laisser tomber.]
+8292|<<La console de commande est couverte de saleté et de poussière. Une araignée détale dans le trou d'où un voyant lumineux a été arraché. Personne n'est venu ici depuis très longtemps.>>
+8293|<<Cependant, vous voyez une fente qui pourrait accueillir un [[Insigne de la Guilde des Machinistes]]...>>
+8294|<<Tout autour de vous, la titanesque machine s'éveille dans un grondement.##Vous sentez la vibration de son moteur sous vos pieds, et le crépitement de la magie dans l'air.>>
+8295|[Insérer votre insigne]
+8296|<<L'impulsion se répète à intervalles réguliers, chantant une chanson que seuls vos os peuvent entendre, diffusant le cri solitaire d'un monarque jusque dans les Terres d'En-Bas.>>
+8297|<<Le panneau de commande est un enchevêtrement vertigineux de leviers, de cadrans et de boutons, beaucoup brisés ou corrodés. Parmi eux se trouve une fente d'entrée, en attente de données.>> ##<<Un vent hurlant vous fouette le visage de neige et de cendre.>>
+8298|<<La carte se coince dans la fente, mais vous la poussez fermement. Un instant, rien ne se passe...>>
+8299|<<Toute la tour se met à vibrer.>>
+8300|<<Des aiguilles sautent d'avant en arrière sur leurs cadrans.>>
+8301|<<Un transistor éclate dans une gerbe de verre.>>
+8302|<<Un à un, les voyants passent au vert tandis que la balise se reconnecte à son Roi perdu depuis longtemps.>>
+8303|<<Au-dessus de vous, l'antenne géante crépite et émet une impulsion de son silencieux, que vous ressentez dans le ventre plus que vous ne l'entendez...>>
+8304|<<Soudain, le panneau de commande crépite et grince, avant d'émettre une voix familière...>> ##... ce foutu truc marche même ? Hé, crétin ! Tu entends ça ?
+8305|Misha ? Nooon, c'est la reine momifiée antique des Terres d'En-Bas, venue te dire que tu as nez stupide. Tête d'épingle ! Nigaud ! Putain de <<skkrrrsshhh>> !
+8306|Nooon, Misha diffuse juste signal machine potentiellement séditieux dans pays cauchemar mécanique pour voir si quelqu'un veut discuter de la météo. Tête d'épingle ! Nigaud ! Putain de <<skkrrrsshhh>> !
+8307|Ooooh, tu es grand méchant rouage maintenant ? Misha sait ((exactement)) où tu as eu cette broche, alors arrête tes conneries. Tête d'épingle ! Nigaud ! Putain de <<skkrrrsshhh>> !
+8308|Écoute. Nous n'avons pas longtemps avec ce <<skrrsshh>> appareil, alors fais attention. ##Misha a des amis qui t'observent, à travers les yeux du Roi.
+8309|Ils savent tout sur l'[[Interprète en chef Aphra]] et son grand plan. Assez pour <<sssskrrssshhhh>> pas digne de confiance.
+8310|Descends <<sssskrrsssshhh>> à [[Ferropolis]], et trouve un marchand appelé [[Reza]]. Demande-lui <<shhhhhkkkkrrrrrr>> la [[septième lettre]]. ##Fais-le ((avant)) de <<ssskkrrshhh>> la carte perforée d'Aphra – compris ?
+8311|<<On dirait que Mikhail ne vous entend plus.>>
+8312|Toi et moi, je crois que nous avons vu l'âme l'un de l'autre. Nous avons <<sssshhhskrrssssshhh>> et discuté de philosophie. Rien ne compte <<ssssskrrsssssshhhhhh>> ça. Misha te demande ça en [[ami]].
+8313|<<Soudain, le panneau de commande crépite et grince, avant d'émettre une voix déformée...>> ##VOUS. ARRÊTEZ CE QUE VOUS <<skrrrsshhh>> ET ÉCOUTEZ.
+8314|<<La voix est anormalement grave et monocorde, comme si on l'avait modifiée pour dissimuler son propriétaire.>> ##PEU IMPORTE QUI NOUS SOMMES. VOUS POUVEZ NOUS CONSIDÉRER COMME UNE PARTIE INTÉRESSÉE.
+8315|<<La voix est anormalement grave et monocorde, comme si on l'avait modifiée pour dissimuler à qui elle appartient.>> ##HA HA HA. NON, CE N'EST PAS APHRA. CONSIDÉREZ-NOUS COMME UNE PARTIE INTÉRESSÉE.
+8316|NOUS VOUS OBSERVONS À TRAVERS LES YEUX DU ROI. NOUS SAVONS POUR APHRA ET SON <<skrrrsshhh>>. ((NE LUI FAITES PAS CONFIANCE)). SA CARTE PERFORÉE NE DOIT PAS <<skkkkrrrrrrssssssshhh>>.
+8317|"NOUS NE POUVONS PAS MAINTENIR <<skrrrsshhh>> PLUS LONGTEMPS. SI VOUS SOUHAITEZ <<sssdddkkrrtttttrsddddhh>> TROUVEZ UN MARCHAND NOMMÉ [[REZA]] EN BAS <<skkkrrssshhh>> À [[FERROPOLIS]] ET DEMANDEZ <<skkrrssshhh>> « LA [[SEPTIÈME LETTRE]] »."
+8318|<<Pas de réponse, hormis le rugissement des parasites.>>
+8319|<<Plus rien, hormis le rugissement des parasites.>>
+8320|"<<Le panneau de commande de la balise royale bourdonne et crépite de magie. Un voyant à côté de l'étiquette « MODE DÉBOGAGE » clignote en rouge.>>"
+8321|<<Il y a un claquement mécanique. Quelque chose semble avoir changé, en tout cas.>>
+8322|<<Le voyant à côté de « MODE DÉBOGAGE » s'éteint.>>
+8323|[Insérer la carte perforée contenant le message du Roi]
+8324|... Mikhail ? C'est toi ?
+8325|Pardon, c'est à moi que tu parles ?
+8326|C'est une affaire de la Guilde, Mikhail. Ne t'en mêle pas.
+8327|C'était quoi, cette histoire de septième lettre ?
+8328|Attends, où exactement je trouve Reza ?
+8329|Allô ? Qui est là ?
+8330|... Aphra ? C'est vous ?
+8331|Pourquoi ne devrais-je pas lui faire confiance ?
+8332|Qu'est-ce qui ne va pas avec sa carte perforée ?
+8333|Venant de quelqu'un qui refuse de révéler son identité, c'est un peu fort.
+8334|<<Vous êtes confronté à un homme d'âge mûr aux yeux perçants, avec une barbe poivre et sel touffue et bien entretenue.>> ##Halte, au nom du Roi !
+8335|Voyageur, vous êtes par la présente placé en détention au nom de Sa Majesté le [[Roi Mécanique]]. Je vous en prie, ne vous faites pas de mal en résistant.
+8336|Sans importance. Vous êtes ici et vous avez un rendez-vous. Appelez ça le destin, si vous croyez à ce genre de choses primitives.
+8337|<<Il plisse les yeux.>> Silence ! Cela ne m'importe nullement.
+8338|Je suis [[Sunil]], le Porte-Parole du Roi, premier parmi ses pairs de la [[Guilde des Machinistes]]. Dans sa sagesse toujours croissante, Sa Majesté a requis votre présence dans la salle d'audience du [[Machinarium]]. Ce n'est pas facultatif.
+8339|C'est un mystère que même mon esprit n'a pas encore percé. Quoi qu'il en soit, je sers la volonté du Roi ; il n'est pas nécessaire que je la comprenne. ##Milice, s'il vous plaît... ?
+8340|%% <<Sunil vous étudie comme un papillon épinglé. Vous voyez presque les rouages tourner dans son esprit tandis qu'il pèse son scepticisme contre le coût d'une éventuelle déloyauté.>> ##... Je vois. Eh bien, citoyen, suivez-moi au Machinarium.
+8341|&& <<Sunil vous étudie comme un papillon épinglé. Puis il ricane.>> Milice, arrêtez cet abruti. Inutile d'être délicats. ##<<Les gardes se rapprochent...>>
+8342|Quoi ? Pourquoi ?
+8343|Mais je n'ai rien fait.
+8344|D'accord, d'accord, je vais rendre tout le trésor.
+8345|Que me veut le Roi ?
+8346|@@ Ah oui, bien sûr ! J'ai des informations importantes pour Sa Majesté, pour ses oreilles seulement. Conduisez-moi là-bas, mon brave.
+8347|Je ne demanderai pas ce qui s'est passé entre vous – il me suffit que la volonté du Roi soit faite. Cependant, Sa Majesté n'a donné aucune autre instruction concernant votre présence. Je compte sur vous pour trouver la sortie.
+8348|Voilà, n'était-ce pas palpitant ? Maintenant, disparaissez. J'ai de meilleurs usages pour ma puissance de réflexion que de la gaspiller davantage pour vous.
+8349|<<Les narines de Sunil frémissent.>> Non, vous n'en avez pas. Sa Majesté est tout à fait capable de me faire part de ses préoccupations directement, et mon personnel examinera les registres de votre audience. Disparaissez ; je ne vous le redemanderai pas.
+8350|<<Sunil agite la main, et un sceau chiffré brille dans l'air. Vous vous retrouvez soudain incapable de bouger ou de parler.>>
+8351|((Assez.)) Écoutez-moi, voyageur : les édits de Sa Majesté sont complexes, et facilement mal compris par quelqu'un comme vous. Toute tâche d'une réelle importance sera notée et traitée.##Vous en avez fini ici.
+8352|Les édits de Sa Majesté sont complexes, et facilement mal compris par quelqu'un comme vous. Toute tâche d'une réelle importance sera notée et traitée.##Vous en avez fini ici.
+8353|Attendez ! Je dois vous transmettre le message du Roi !
+8354|D'accord, je m'en vais...
+8355|Mais le Roi m'a choisi pour le Devoir Sacramentel ! Il a dit qu'il y aurait une réalité critique –
+8356|Mmmh mmmphh mmmh MMPH !!
+8357|Mrrrmh mrrr mmmph...
+8358|D'accord, je m'en vais.
+8359|Ne faites pas attendre Sa Majesté.
+8360|Faites toutes les révérences d'usage en entrant. Ne parlez que lorsqu'on vous adresse la parole. Vous pouvez vous adresser à Sa Majesté à voix haute, avec votre voix. Une fois congédié, reculez jusqu'à la porte. Ne tournez ((jamais)) le dos à Sa Majesté.
+8361|Parlez vite, citoyen ; mon temps est très demandé.
+8362|<<Sunil vous fixe avec une fureur à peine contenue.>> ##La seule raison pour laquelle vous n'êtes pas aux fers, c'est que Sa Majesté le veut ainsi. Maintenant, filez, et laissez les adultes travailler.
+8363|Avons-nous terminé ?
+8364|En déjouant la trahison d'Aphra, vous avez garanti que le Royaume Mécanique entrera dans une nouvelle ère de prospérité. Bien joué.
+8365|Bien que les baromètres standards du bien commun restent pour l'instant inchangés, nos projections tablent sur un certain retard dans les rapports. Long est le chemin, et ardu, qui de l'enfer mène à la lumière.
+8366|Comme prévu, nous constatons une réduction des signalements de pannes et une amélioration de nos baromètres standards du bien commun. Manifestement, nous avions raison de garder le cap. Bien qu'il y ait eu quelques invocations plutôt inhabituelles...
+8367|Ne m'importunez pas, citoyen. Des rapports préoccupants nous parviennent de tous les coins du royaume. Ils découlent sans doute de malentendus ou d'épiphénomènes passagers, mais ils requièrent néanmoins toute mon attention.
+8368|Inutile de vous alarmer. Nos meilleurs esprits étudient l'apparition. En attendant, vaquez à vos occupations.
+8369|Celle dont je vous ai dit de ne plus me parler ?
+8370|Comme je vous l'ai dit : dans le [[passage souterrain]] au pied du [[Machinarium]]. La prochaine fois que vous voulez votre chemin, demandez à la Milice.
+8371|Avez-vous songé à lire un livre ?
+8372|Est-ce tout ? Ma patience est remarquable, mais pas infinie.
+8373|Prenez des notes cette fois ; vous vous en souviendrez mieux. ##Je suis [[Sunil]], le Porte-Parole du Roi, premier parmi ses pairs de la [[Guilde des Machinistes]]. Nous sommes les serviteurs de Sa Majesté et donc, par définition, les serviteurs du peuple.
+8374|Le Roi étant un être d'une puissance de réflexion inimaginable, sa volonté n'est pas toujours facile à sonder. C'est pourquoi, à ce stade, le peuple compte sur nous pour déduire et expliquer les souhaits de Sa Majesté.
+8375|Le Roi a aussi de nombreux ennemis. Saboteurs, adorateurs de dieux, espions de l'Union Apostatique, et le vil [[Saboteur]]... tous exploitent la complexité de ces questions pour tromper notre peuple, offrant de simples mensonges à la place de la subtile vérité.
+8376|Ils ne reculent devant rien pour détruire ce que nous avons bâti, alors la Guilde ne reculera devant rien pour les écraser. Prenez garde à ne pas les aider, sciemment ou non.
+8377|Vous désignerez Sa Majesté correctement par « le Roi » ou « Sa Majesté ».
+8378|Exact, bien qu'en deçà de la vérité. Notre Roi est le plus grand assemblage de magie chiffrée jamais créé par des mains mortelles depuis l'antique Emberie.
+8379|Après la Guerre des Dieux, cette terre s'est embourbée dans les querelles de factions. Le peuple avait besoin d'un dirigeant unique doté de sagesse, de justice et d'une autorité incontestable. Les méthodes traditionnelles de sélection d'un tel souverain avaient manifestement échoué. Alors nous avons fait notre monarque de nos propres mains.
+8380|Le Roi a apporté une sécurité et une abondance inconnues depuis des siècles. Chaque jour, des gens ordinaires invoquent sa magie pour obtenir des biens ou améliorer leur vie. Oui, il y a des ratés, des erreurs même. Ce sont des nids-de-poule sur la route d'un paradis vivant.
+8381|<<Sunil esquisse un sourire narquois.>> Je vois que vous connaissez la propagande de l'Union. Mais votre affirmation est réfutée par les principes de base de la théologie.
+8382|Les désirs d'un dieu sont étrangers ; les désirs du Roi reflètent les nôtres. Les dieux dictent leurs contrats ; les termes du Roi ont été fixés par nous.
+8383|L'Union aime dire qu'elle a « libéré » la magie des dieux et de leurs larbins wikkans. Pourtant, quand certains d'entre nous ont proposé de la libérer davantage – en la mettant entre des mains ordinaires – leur zèle les a soudain abandonnés.
+8384|En vérité, l'élite de l'Union voyait la Guerre des Dieux comme un moyen d'accéder à plus de pouvoir. Elle ((aimait)) contrôler l'accès à la terre et à la sorcellerie, et a reculé devant l'idée de pousser ses idées jusqu'à leur conclusion logique. Soit. Nous la rendrons obsolète par l'exemple.
+8385|C'est un mythe, répandu par le [[Saboteur]] et d'autres agents étrangers. Si certaines régions connaissent des pénuries temporaires de certains articles, toutes nos mesures de l'approvisionnement global restent dans des limites acceptables.
+8386|Les faits, si ce genre de choses vous intéresse, montrent que Sa Majesté a été contrainte d'entreprendre un réalignement climatique contrôlé et ((temporaire)) afin de compenser les effets de sabotages antérieurs et d'accroître la fertilité à long terme de nos sols.
+8387|Au fait, êtes-vous allé à Hallowshire récemment ? Diriez-vous que la famine y est gérée équitablement par leurs nobles, leurs Polymathes, leur Inquisition ?
+8388|Quand les biens viennent à manquer, ((notre)) souverain les répartit rationnellement, selon d'inébranlables principes d'équité. C'est le Saboteur qui perturbe cette juste distribution en endommageant les fonctions de Sa Majesté et en accaparant ses dons pour profiter du marché noir.
+8389|Votre zèle est louable, mais nous disposons de ressources suffisantes. Quoique...##Il y a peut-être une chose. Moins un travail qu'une faveur. Pas de récompense ; juste les remerciements d'un homme vieillissant.
+8390|Votre zèle est louable, mais nous disposons de ressources suffisantes. Pour l'instant. ##Revenez [[plus tard]], et j'aurai peut-être quelque chose pour vous.
+8391|Il y a un [[panneau des personnes disparues]] dans le passage souterrain au pied du Machinarium. Des citoyens qui pleurent leurs proches, malheureusement perdus à cause de la Corruption ou... d'autres facteurs.
+8392|Techniquement, une grande partie relève de la trahison, mais nous le laissons en place comme une... soupape de sécurité, si vous voulez.
+8393|Lors de ma dernière visite, j'ai vu le message d'un père éploré. [[Olaf]], je crois, ou peut-être [[Omar]], qui cherchait son enfant disparu. Appelez ça de la sentimentalité, mais cela m'a ému.
+8394|Si vous choisissez de l'aider, ne me dites pas le résultat. Le Porte-Parole du Roi ne doit montrer ni parti pris ni favoritisme envers aucun citoyen.
+8395|<<Sunil vous fixe d'un regard intense.>> ##Ah ((oui)) ?
+8396|<<Sunil vous fixe d'un regard intense.>> Eh bien ?
+8397|<<Vous parlez à Sunil du plan d'Aphra pour réformer le Roi. Il écoute attentivement, sans émotion visible.>>
+8398|Vous avez bien fait de venir me voir. Lancer un sort aussi spéculatif et radical dans le dos de ses collègues – sans garde-fous, et au mépris flagrant du protocole royal – mettrait en péril tout ce pour quoi nous avons travaillé ; le Royaume tout entier et la vie de chacun de ses habitants.
+8399|Mais... il me faudra des preuves. Aphra a des alliés au sein de la Guilde. Une romantique comme elle ne serait jamais arrivée si loin sinon. ##Il fut un temps où je me serais compté parmi eux.
+8400|Eh bien, eh bien, quel esprit d'entreprise ! Oui, cela fera l'affaire.
+8401|Jouez le jeu de son petit stratagème, et une fois que vous aurez [[son sort]], apportez-le-moi. Ne serait-ce que parce que je suis curieux de voir ce qu'elle a écrit.
+8402|Faites cela, citoyen, et votre récompense sera grande. Le Roi pourvoit aux besoins de ceux qui démontrent leur loyauté.
+8403|%% Oh, tout le monde le pouvait. Ses talents n'étaient pas en cause ; son jugement, si. Je me suis battu pour elle quand d'autres doutaient de sa capacité à voir la situation d'ensemble. Il semble qu'ils avaient raison et moi tort.
+8404|&& Ce que je voyais en elle n'a plus d'importance. Si ce que vous dites est vrai, c'est une traîtresse et une menace existentielle pour ce royaume.
+8405|Le Royaume vous remercie, citoyen. Nous prenons le relais.
+8406|Y avait-il autre chose ?
+8407|<<Sunil vous regarde droit dans l'âme ; vos yeux ne font que gêner.>> ##Maintenant, l'((autre)) carte perforée, s'il vous plaît. Celle que vous avez récupérée en bas, au bazar. Une séance d'emplettes plutôt fructueuse, ne trouvez-vous pas ?
+8408|Nous espérions depuis longtemps que garder [[Reza]] sous surveillance, plutôt qu'aux fers, nous mènerait aux autres Saboteurs. Ce complot d'Aphra les a forcés à prendre des risques, et nous avons déjà pu identifier plusieurs de leurs camarades.
+8409|D'ici demain, ils auront rejoint Reza en détention, et le Royaume n'en sera que plus sûr. Vous avez ma gratitude.
+8410|Reza nous est connu. Ce n'est ((pas)) le Saboteur, seulement un autre homme de paille. Il aura sans doute déjà disparu. Vous méritez néanmoins des éloges pour votre... franchise.
+8411|Elle ne sera pas tuée, si c'est ce que vous voulez dire. Quel gâchis ce serait. Ce sort est incroyable – séditieux, mais incroyable. Nous apporterons quelques ajustements à sa vision des choses, afin que ses talents soient mieux employés à l'avenir.
+8412|Vous l'aurez, à une condition. Mieux vaut que la connaissance de ces événements reste au sein de la Guilde, pour une analyse future. Il ne servirait à rien de les laisser pourrir dans les mille bouches de la rumeur, ou nourrir nos ennemis encore plus affamés.
+8413|<<Sunil déroule un parchemin couvert d'un treillis vertigineux de symboles chiffrés, puis vous tend une épingle acérée.>> ##Vous allez verser votre sang sur cette page, et vous lier au silence sur ces questions à perpétuité.
+8414|Alors vous renoncez à votre récompense. Ce n'est sûrement pas un prix si élevé, compte tenu de ce que vous avez déjà fait ?
+8415|<<Quand votre sang touche le parchemin, un frisson électrique vous traverse. Quelque chose se resserre dans votre gorge, puis s'avale lui-même.>> ##<<Vous savez, d'une façon ou d'une autre, que vous ne pourrez plus jamais en parler.>>
+8416|Maintenant, dites-moi, pour quelle tâche êtes-vous récompensé ?
+8417|Excellent. Bonne chance pour la suite de votre vie, citoyen. Une vie plus confortable, grâce à vos bonnes actions.
+8418|<<Il vous regarde comme un insecte bizarre qu'il aurait attrapé, puis ricane.>> ##Comme vous voudrez. Puisse votre fierté valoir le prix que vous y avez mis.
+8419|Maintenant, si vous voulez bien m'excuser, j'ai du travail.
+8420|N'en dites pas plus ; ce ne sont pas mes affaires.
+8421|<<Sunil plisse les yeux.>> ##Suis-je censé reconnaître ce nom ?
+8422|<<Sunil plisse les yeux.>> ##Comme je vous l'ai dit, les choses consignées dans la Bibliothèque des Contre-vérités sont des fictions ; elles ne sont jamais arrivées. Sous cette réserve...
+8423|<<Sunil vous regarde avec une pointe de surprise ; c'est la première fois que vous le voyez déstabilisé.>> ##Comment avez-vous... ?
+8424|<<Vous racontez à Sunil ce que vous avez découvert sur la fille d'Oleg, Aphra. Quand vous avez fini, il soupire.>> ##Je suppose que c'est ((moi)) qui vous ai mis sur cette piste.
+8425|<<Vous racontez à Sunil ce que vous avez découvert sur la fille d'Oleg, Aphra. Quand vous avez fini, il soupire.>> ##Eh bien, vous avez ((vraiment)) été curieux. Si votre loyauté n'était pas si manifestement suspecte, vous auriez même pu faire un bon Interprète.
+8426|Alors ? Qu'est-ce que vous imaginez obtenir de moi ?
+8427|Les choses consignées dans la Bibliothèque des Contre-vérités sont des fictions ; elles ne sont jamais arrivées. Nous parlons d'hypothèses imaginaires. Vous comprenez ?
+8428|<<Curieusement, Sunil sourit.>> ##« Dans un certain pays, dans un certain royaume, très loin d'ici... » Oui. Tout à fait.
+8429|Dans un certain pays, il y avait un roi doté de pouvoirs magiques. Un jour, les serviteurs du Roi lui demandèrent s'il pouvait utiliser sa magie pour transformer les gens en la meilleure version d'eux-mêmes. Le Roi accepta, mais ordonna d'abord un essai.
+8430|Les serviteurs du Roi parcourraient le pays pour trouver six personnes qui, ensemble, incarnaient toute sa diversité de caractère et de tempérament. Le Roi multiplierait alors chaque candidat par six, changeant chaque copie d'une manière différente.
+8431|Les candidats d'origine resteraient inchangés, pour voir ce qui se passait quand le Roi ne faisait rien. Et, pour garder l'essai pur, le Roi ferait oublier aux 36 sujets qu'ils y avaient jamais participé.
+8432|La sixième candidate, [[Aphra]], était sauvage et désobéissante, et ne montrait guère de promesses. Pourtant, ce fut l'une de ses copies – la sixième, en fait – qui se révéla la plus sage de toutes. Alors le Roi fut satisfait, et commença à utiliser sa magie pour créer beaucoup d'autres sujets bons et fidèles.
+8433|La sixième candidate, [[Aphra]], était sauvage et désobéissante, et ne montrait guère de promesses. Pourtant, ce fut l'une de ses copies – la sixième, en fait – qui se révéla la plus sage de toutes.
+8434|Alors le Roi fut satisfait, et commença à utiliser sa magie pour créer beaucoup d'autres sujets bons et fidèles.
+8435|Ce fut un grand chagrin quand l'Aphra d'origine fut emportée par une peste déchaînée par les ennemis du Roi. Mais la peste finit par être vaincue, et tout le monde – ou presque tout le monde – vécut heureux pour toujours.
+8436|Voilà. Ainsi finit le conte de fées. Et ainsi finit votre façon de le raconter, si vous souhaitez une fin heureuse pour vous-même.
+8437|%% Je... j'ai reconnu son nom, oui. J'espérais que vous pourriez, tout au plus, l'aider à retrouver ce qu'il était advenu d'elle. Je n'aurais jamais imaginé que vous déterreriez aussi son passé.
+8438|Le Projet Horoscope a posé les fondations de notre prospérité actuelle, mais sa nature a toujours empêché de récompenser les participants comme je l'aurais voulu. Vous orienter vers le Citoyen Myshkin était le moins que je puisse faire pour quelqu'un qui a tant donné à ce royaume.
+8439|D'ailleurs, l'une des copies de son enfant m'est... chère. Ou elle l'était, il était une fois.
+8440|&& <<Sunil ricane.>> Une conjecture ridicule. Croyez-le ou non, les coïncidences existent encore – même dans le Royaume Mécanique.
+8441|Il n'y a pas d'« Oleg » dans cette histoire. Mais oui, le Roi ((fictif)) dont nous parlons ne pouvait permettre que les six sujets d'origine soient magiquement altérés de quelque manière que ce soit, de peur que l'expérience ne soit faussée.
+8442|Encore une fois, nous ne parlons que d'hypothèses imaginaires.
+8443|Ah ? Voudriez-vous expliquer votre raisonnement ?
+8444|<<Sunil vous examine en silence un long moment.>> ##Vous devez vous croire très malin. Comme un enfant qui voit une maison brûler et croit que c'est la faute du bois.
+8445|Que la Corruption soit liée aux pouvoirs d'altération du Roi est une évidence, et la Guilde ne l'a jamais nié. La ((vraie)) question est : qui ou quoi empêche ces pouvoirs de fonctionner correctement ?
+8446|Mais il est parfaitement clair que vous ne connaissez rien à la magie du Roi, et j'ai mieux à faire que de flatter les idées fausses des enfants.
+8447|Salutations. Je suis [[Sunil]], et nous sommes en mode débogage. On pourrait même dire que je suis dans ma « période débogage ». ##Choisissez avec soin ; ces options de dialogue entraînent des changements de grande importance.
+8448|Si le Roi le veut, il en sera ainsi. Était-ce tout ?
+8449|Très bien. Puissiez-vous dormir dans le lit que vous vous êtes si soigneusement fait.
+8450|Avez-vous des conseils ?
+8451|Je m'en vais, je m'en vais...
+8452|Comment se porte le Royaume ?
+8453|Pourquoi y a-t-il une théière géante dans le ciel ?
+8454|À propos de l'Interprète en chef Aphra...
+8455|À propos de cet avis de disparition...
+8456|J'ai retrouvé la fille disparue d'Oleg.
+8457|Parlons un peu du Projet Horoscope.
+8458|Où puis-je trouver le panneau ?
+8459|C'est vrai. Oubliez ce que j'ai dit.
+8460|Avez-vous du travail à faire faire par ici ?
+8461|J'ai des questions sur le Royaume.
+8462|Je vais vous laisser travailler.

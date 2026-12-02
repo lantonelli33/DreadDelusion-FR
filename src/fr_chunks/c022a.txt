@@ -1,0 +1,236 @@
+4478|Assurez-vous juste de faire le plein de [[crochets]] si vous prévoyez des activités peu recommandables. Les crochets cassent tout le temps, alors on n'en a jamais trop. ##Il y a des endroits où en acheter, si vous connaissez les bonnes personnes.
+4479|On dit que les gardes connaissent cet endroit, mais ils ferment les yeux. Quelqu'un leur graisse la patte, c'est sûr.
+4480|Bienvenue à la Bourse Perdue.
+4481|<<Le tavernier vous lance un regard noir.>> ##Bienvenue à la [[Bourse Perdue]]. Les gardes descendent pas par ici, alors on vend des articles que vous trouverez pas dans des établissements plus... ((respectables)). Faites du grabuge - ou allez jacasser sur ce que vous voyez ici - et ça finira mal pour vous.
+4482|Comment ça se fait que les gardes ne connaissent pas cet endroit ?
+4483|Voyons ce que vous vendez.
+4484|Oh, ils nous connaissent, pour sûr. Disons juste qu'ils ont intérêt à fermer les yeux. On en restera là, ((l'ami)).
+4485|<<Cette personne semble complètement assommée.>>
+4486|<<Cette personne a bu un verre de trop.>>
+4487|<<Heureusement, cette personne a le sommeil lourd.>>
+4488|<<Cette personne dort profondément.>>
+4489|Ça n'en a peut-être pas l'air sur le moment, mais presque tout ce que vous faites [[accumule de la fatigue]]. Votre seuil d'endurance baissera et vous vous retrouverez affaibli. #Vous ne serez pas seulement moins bon à l'épée ; vous serez même maladroit pour [[crocheter une serrure]] et dans d'autres compétences.
+4490|J'ai entendu dire qu'il y en avait une à vendre à l'[[Emporium des Curiosités]], en ville. Mais avec la famine, tout mon argent part dans le pain.
+4491|Je compte sur vous, maintenant.
+4492|<<Des yeux brillants luisent dans un visage crasseux. Vous attirez l'attention de la fille.>> ##Hé, vous voudriez pas donner un coup de main à une fille, par hasard ?
+4493|Quel est le problème ?
+4494|Désolé, on m'attend ailleurs.
+4495|<<Elle s'essuie le front>>. ##Je dois livrer ces soieries de Byonne à mon contact à la Caboche Branlante. Mais après avoir trimballé tout ça jusqu'ici, ma propre caboche va pas fort. ##<<Elle vous adresse un sourire éclatant.>>
+4496|D'accord, je serais ravi d'aider.
+4497|Je ferai votre livraison... contre une part des bénéfices.
+4498|Non merci, débrouillez-vous.
+4499|Oh, c'est génial ! Je vous en dois une, vraiment.
+4500|<<Elle vous tend une boîte en bois.>> ##Demandez juste Bardolph. Il est en général dans la petite salle... s'il s'est pas fait virer. ##<<Elle vous fait un clin d'œil.>>
+4501|Vous connaissez le chemin de la Caboche Branlante ?
+4502|Je demanderai simplement à un garde si je me perds.
+4503|<<Vous remarquez qu'elle fronce légèrement les sourcils.>> Vraiment, pas besoin de ça. C'est le pub avec le crâne géant, juste après le pont. Vous pouvez pas le rater.
+4504|Oui, je connais le chemin. Au revoir.
+4505|<<Son sourire s'estompe un peu.>> ##Bien sûr, c'est de bonne guerre. Vous serez payé.
+4506|Oh, re-bonjour. <<Elle rayonne.>> ##J'ai encore des livraisons pour la Caboche Branlante. Ça vous dirait de donner un coup de main à une fille ?
+4507|Halte. <<Il regarde votre boîte.>> ##Qu'est-ce que vous avez là ?
+4508|Je fais une livraison pour une amie.
+4509|<<Il glousse.>> Comme si j'avais jamais entendu celle-là. Vous savez qu'on a un vrai problème de contrebandiers à Hallow. Plein de marchandises illégales qui passent entre les mailles du filet. Alors je redemande. Qu'est-ce qu'il y a dans la boîte ?
+4510|@@Des soieries de Byonne. Mon amie est une couturière respectée, et cette livraison est urgente.
+4511|%%Bon, bon, je suis obligé de demander, c'est tout. Circulez.
+4512|&&Bien sûr, et moi je suis le duc de Lundel. Jetons un œil à l'intérieur.
+4513|On m'a dit que c'étaient des soieries, mais je n'ai pas regardé.
+4514|Des soieries, mon cul. Jetons un œil, alors.
+4515|La boîte est à moi. Fichez le camp.
+4516|Occupez-vous de vos affaires.
+4517|Une forte tête, hein ? Je ne tolérerai pas ça. Donnez-moi cette boîte.
+4518|Bien sûr, et moi je suis le duc de Lundel. Jetons un œil à l'intérieur.
+4519|<<Il entrouvre la boîte. Une créature à tentacules qui se tortille lève vers vous tout un assortiment d'yeux.>> ##Ouaip, ça, c'est un [[typhos]]. Une sale bestiole de [[Lundel]], qui sert à faire des poisons.
+4520|<<Il prend l'argent et soupire.>> ##Écoutez, je vous donne un avertissement pour cette fois. Mais on vous a à l'œil - et la prochaine fois, ce sera une cellule de prison.
+4521|Ce sont des soieries de Byonne.
+4522|Bon, bon, je suis obligé de demander, c'est tout. Y a plein de contrebandiers à Hallow, voyez. Allez-y, maintenant.
+4523|Alors, qu'est-ce qu'un vagabond comme vous fabrique avec un truc pareil, hein ?##Je peux vous dire que les [[inquisiteurs]] ne seront pas tendres. Vous serez pendu au gibet d'ici la fin de la semaine.
+4524|On m'a piégé ! Je ne savais pas ce qu'il y avait dans la boîte !
+4525|<<Il lève les yeux au ciel.>>##Pas la peine. Vous êtes tombé dans la toile de l'araignée de toute façon.
+4526|Est-ce que [[5 pièces]] vous feraient changer d'avis ?
+4527|Est-ce que [[20 pièces]] vous feraient changer d'avis ?
+4528|<<Il dresse l'oreille en entendant une offre aussi élevée>>##Oui, j'ose dire que ça se pourrait.
+4529|Hmpf. Mettez [[10 pièces]] et j'y réfléchirai.
+4530|[[10 pièces]], ça me paraît correct.
+4531|Je refuse !
+4532|Je vous en prie, prenez ce que vous voulez, mais laissez-moi partir.
+4533|<<Vous vous rendez vite compte que vous n'avez pas autant d'or que vous en avez proposé...>>
+4534|Pathétique. Vous autres, vagabonds, criminels et païens, vous devriez être écartelés.
+4535|<<Sans un mot, il prend divers objets de valeur dans votre sac.>>##Maintenant écoutez. Je suis de bonne humeur, alors je vais vous laisser partir. Mais votre petite boîte reste avec moi.
+4536|<<Après l'échange d'argent, il vous rend la boîte avec un hochement de tête.>>##Allez-y, maintenant.
+4537|Et j'ai bien peur de garder votre petit « animal de compagnie » ici.##<<Il désigne la boîte, qui fait soudain une embardée comme pour répondre.>>
+4538|@@Je suis un agent de l'Inquisition. Écartez-vous.
+4539|%%<<Vous lui expliquez brièvement votre mission>>##Ouah ! L'Inquisition vous a demandé de traquer la [[Reine des Pirates du Ciel]] en personne ? C'est incroyable ! ... Je vous en prie, ne vous laissez pas retenir plus longtemps !
+4540|&&Assez de comédie. Vous mettez ma patience à l'épreuve.
+4541|<<L'homme vous adresse un mince sourire jaune.>> ##Je m'appelle Bardolph. Je crois pas vous connaître, l'ami. Alors, à moins que vous ayez affaire ici, je vous suggère de filer.
+4542|On m'a demandé de vous livrer des soieries de Byonne.
+4543|Ah ! La nouvelle recrue d'Innogen, hein ? ##<<Son sourire s'élargit ; des dents comme du verre brisé.>> ##Fallait le dire.
+4544|Elle n'a jamais dit son nom.
+4545|Et gâcher son charme mystérieux ? Bien sûr que non. C'est pas son style.
+4546|Voici votre livraison.
+4547|<<Il force la boîte. Un amas de tentacules en jaillit, et il la referme brutalement.>> ##Aha ! De belles soieries, de très belles soieries. Elles vont rendre un heureux noble très... à l'aise.
+4548|Attendez, c'était quoi, ce truc ?
+4549|<<Son expression vire brusquement à la colère.>> ##Vous l'avez dit vous-même, l'ami. Des soieries de Byonne.
+4550|Ravi d'avoir rendu service.
+4551|C'est ce que j'aime entendre. Vous êtes réglo, vous savez.
+4552|Votre marchandise a été confisquée. Innogen ne m'a jamais dit que les soieries étaient... douées de conscience.
+4553|<<Il éclate d'un rire sifflant>>. ##Ah, j'aurais adoré voir la tête de ce garde. Innogen va être furax de perdre sa commission, mais moi, ça me fait ni chaud ni froid. Vous avez au moins prouvé votre bonne volonté.
+4554|Écoutez, on a toujours besoin de gens comme vous. Si vous voulez plus de travail, descendez dans les bas quartiers, après les quais. Cherchez un buste de squelette dans l'une des maisons.
+4555|Tirez dessus un bon coup. Ça vous ouvrira le passage vers la Bourse Perdue. Trouvez Innogen là-bas, elle aura plus de travail pour vous.
+4556|Innogen a parlé d'un paiement ?
+4557|La connaissant, je parie qu'elle n'a pas été la première à en parler, hein ?
+4558|Bref, voilà quelques pièces pour votre peine.
+4559|Allez, du vent.
+4560|Merci, Bardolph.
+4561|J'ai failli me faire arrêter à cause de votre cargaison de tentacules venimeux.
+4562|Au revoir, « l'ami ».
+4563|<<C'est la même fille que sur les quais, mais son air amical a disparu. Elle vous fixe d'un regard froid.>>
+4564|Innogen, c'est ça ? Bardolph m'a dit que vous auriez plus de travail pour moi.
+4565|Vous avez fait la livraison, hein ? Pas mal. Quand je vous ai vu partir avec, j'étais sûre que vous finiriez pendu dans une prison avant la fin de la journée. Ces trucs sont vraiment illégaux, vous savez.
+4566|Vous avez un sacré culot, vous savez. Vous avez une idée de ce que valait ce typhos ? Il a été passé en contrebande depuis les marais empoisonnés de Lundel, et vous, vous l'avez donné à un garde.
+4567|Et vous me demandez encore du travail ? Je devrais vous étriper ici même !
+4568|Ça aurait aidé que vous me disiez ce qu'il y avait dedans.
+4569|Vous êtes vraiment idiot, hein ? La boîte se tortillait dans tous les sens. Et quel genre de soie sent le cadavre en décomposition ?
+4570|Je ferai mieux cette fois.
+4571|Ouais, eh bien vous avez intérêt. Pour votre bien.
+4572|Juste pour que vous sachiez - si ça ne tenait qu'à moi, vous seriez en train de croupir dans le caniveau. Mais c'est Bardolph qui décide, alors j'imagine que j'ai du travail pour vous.
+4573|Ce paquet, ce n'était pas de la soie. Ça aurait pu me tuer !
+4574|Bref, Bardolph m'a dit de vous donner un autre boulot, alors reparlez-moi quand vous serez prêt.
+4575|Bref, Bardolph m'a dit de vous donner un autre boulot, alors allons-y.
+4576|Alors, il y a ce riche marchand qui s'appelle Vernon Berwig. Il dirige la Guilde des Marchands Ailés et vit dans une rue chic en haut de Hallow. Il collectionne les artefacts étranges, et notre client veut mettre la main sur l'un d'eux en particulier.
+4577|Bon, j'ai déjà fait repérer sa propriété. Il y a une chambre au sous-sol qui est barrée de l'autre côté. L'objet doit être là-dedans, mais un crochet suffira pas.
+4578|Donc, il doit y avoir un passage secret dans la maison de Vernon Berwig, qui mène à cette chambre. Trouvez l'entrée secrète, récupérez l'étrange artefact. Simple, hein ?
+4579|Ouah, vous avez volé cet artefact dans la maison de Berwig ? Je dois avouer que je suis impressionnée. Je vous voyais bien abandonner, c'est sûr.
+4580|Le client va être vraiment content. Vous avez bien mérité votre paie, et même plus.
+4581|<<L'homme plisse les yeux en vous regardant un instant.>> ##Ah, vous étiez là tout à l'heure, n'est-ce pas ? Je me souviens de vous.
+4582|<<L'homme sort brusquement d'une torpeur. Bien qu'il ne soit pas vieux, ses yeux trahissent une lassitude.>> ##... Orbaith, c'est toi ? ##Oh, pardon, étranger. J'ai dû rêver encore. Je ne fais plus guère que ça, ces temps-ci.
+4583|Bon, laissez-moi juste - oh, zut, zut. Où est-il ?
+4584|Mon journal de rêves - je l'ai encore perdu. J'ai dû le faire tomber en fuyant ces gobelins sur la montagne. Dites, si vous vous promenez dans le coin, ça vous dérangerait de le chercher ?
+4585|C'est quoi, cette histoire de journal ?
+4586|Oui, oui - j'ai perdu mon journal de rêves. Je crois qu'il est tombé près des gobelins qui habitent la montagne à l'est d'ici. ##Passez la forteresse et cherchez un lac ; puis remontez la rivière. Vous devriez les trouver là.
+4587|J'ai remarqué qu'ils s'en vont parfois la nuit. Si vous voulez éviter un combat, vous pouvez vous reposer un moment dans mon lit. Approchez quand l'étoile neuronique a rétréci, ils seront peut-être partis.
+4588|J'ai trouvé votre journal.
+4589|<<Il feuillette les pages avec excitation.>> ##Oui, tout y est - Orbaith. La guerre. L'âge des machines. Je vous en prie, prenez ceci, avec mes remerciements les plus sincères.
+4590|Puis-je vous demander quelque chose ?
+4591|Vous pouvez toujours essayer, mais les choses ont tendance à m'échapper ces temps-ci - et ces vieux os ne me porteront pas loin.
+4592|Avez-vous entendu parler de Vela Callose ?
+4593|Vela, Vela... Oh, vous voulez dire cette jeune commandante ? Celle qui dirige cette bande de mercenaires, là-haut, dans la vieille forteresse ?
+4594|J'étais un peu inquiet quand ils ont pris cet endroit. Je pensais qu'ils causeraient des ennuis - mais honnêtement, à part le bruit, ils ne m'ont pas dérangé.
+4595|Cette Vela est même venue me rendre visite, une fois. Elle s'est assise, a écouté mes rêves, et m'a laissé de quoi manger. Elle avait l'air d'une gentille fille.
+4596|Vos os n'ont pas l'air ((si)) vieux.
+4597|<<Il rit doucement.>> Ah, oui, beaucoup de gens me le disent. À vrai dire, je ne me rappelle pas mon âge. Mon esprit est embrumé ; mes souvenirs, voilés de brouillard.
+4598|Mais mes rêves ? Ils sont saisissants. Je rêve de ma fille, Orbaith - et d'une guerre terrible. Je tiens un journal, dans l'espoir de démêler la vérité du rêve.
+4599|Que pouvez-vous me dire sur ces îles ?
+4600|Hmm. Ce sont les Îles Oniriques, mais je ne suis pas d'ici moi-même. Voyons... une petite étoile neuronique rouge tourne autour de nous, mais vous l'avez sans doute déjà remarqué. ##Oh, oui - et dernièrement, les gens font tout un foin à propos d'une certaine Union Apostatique.
+4601|L'Union a renié ses dieux, je crois - et est même allée jusqu'à leur faire la guerre. Ils ont revendiqué ces îles, mais tout le monde n'est pas d'accord avec leur apostasie. Beaucoup de gens refusent de renoncer à leur culte.
+4602|Ça me rappelle - je crois que j'ai connu un dieu, autrefois. Ou... était-ce juste un rêve ?
+4603|Hmpf. On voit plus beaucoup de voyageurs, ces temps-ci. Écoutez-moi ; je m'attarderais pas ici. Quelque chose... cloche, ici.
+4604|La plupart du village est mort de la peste, il y a quelque temps. Depuis, les gens se comportent bizarrement.
+4605|Comment ça, bizarrement ?
+4606|Je veux dire bizarrement. Les gens ont commencé à entendre des choses. À ((voir)) des choses. Certains ont même commencé à... ((changer)). La plupart sont partis pour de bon.
+4607|Qui vit dans ce château, là-haut ?
+4608|Ce serait le Duc. C'était un brave homme, avant - mais après la peste, les gens l'ont vu errer seul la nuit en armure complète, hurlant tout seul comme une bête. Il y a environ un an, il s'est enfermé dans son château et on l'a plus revu.
+4609|Merci. Adieu.
+4610|<<Les yeux du villageois sont écarquillés tandis qu'il se frotte les bras.>>
+4611|Vous voyez ? Vous voyez ce que je suis devenu ? ## ... je me dégoûte.
+4612|Il y a quelque chose dans l'air. Qui masque la vérité. ##Mais... Graine frémissante et Paradoxius. Mélangez-les - alors vos yeux seront vraiment ouverts.
+4613|Le cauchemar s'est arrêté. Est-ce... est-ce enfin fini ?
+4614|<<Des yeux fatigués scrutent depuis un visage buriné. L'homme porte l'habit d'un prêtre wikkan, vieux et élimé.>>
+4615|Qu- qu'est-ce que c'est, un intrus ? Comment êtes-vous entré dans le donjon ?
+4616|Il n'y avait pas vraiment qui que ce soit pour m'arrêter.
+4617|Mais, la garde royale... ? Bah, déserteurs, tous des déserteurs. Alors... je suppose que la ruine de cet endroit est complète.
+4618|Je suis venu mettre fin à cette folie.
+4619|Alors, la façade s'est enfin effondrée ? Je suppose que je savais que ce jour viendrait. La ruine de cet endroit est complète.
+4620|J'ai essayé d'envelopper cet endroit de [[magie d'illusion]], pour cacher la décrépitude, mais... un simple sortilège a ses limites.##Le château pourrit, ses os mis à nu.
+4621|Comment se porte le château ?
+4622|Alors, le fils du Duc s'est proposé pour porter le fardeau sacrificiel ? Cela m'attriste beaucoup ; c'est une âme bonne, qui ne mérite pas un tel tourment.
+4623|Mais peut-être... est-ce pour le mieux. Déjà, les villageois retrouvent la normalité.
+4624|Le Duc est mort ? Alors le contrat avec Paeguth est rompu. La folie a pris fin, mais je crains que la peste ne prélève un tribut plus lourd encore.
+4625|Qu'est-ce qui ne va pas, dans ce château ?
+4626|<<L'homme pousse un long soupir épuisé.>> ##Un pacte effroyable. Il était censé sauver ces gens, pas... <<il déglutit.>> Pas les condamner.
+4627|Il y a quelques années, ce château a été frappé par une peste terrible. Même le fils du Duc était atteint. L'Union Apostatique refusait d'aider, alors les gens se sont tournés vers un dieu local. Mais Paeguth exigeait un tribut...
+4628|... alors mon cercle m'a envoyé faciliter un contrat. Le sort de Paeguth serait entretenu par un sacrifice. ##Un sacrifice non pas de vie, mais de ((douleur)).
+4629|Le Duc s'y est plié. Aujourd'hui encore, un poison le plonge dans une agonie perpétuelle, afin que la peste soit tenue à distance. Mais sa force vitale faiblit, le sort du dieu trouve de nouveaux moyens de se faire payer son dû, et l'île est de plus en plus maudite.
+4630|J'ai délibéré pendant des mois sur ce qu'il fallait faire. Ma conscience en est lourde. Mais pour que les choses changent, quelque chose de terrible doit se produire.
+4631|Il doit y avoir un moyen de lever cette malédiction.
+4632|Hmpf. Une solution ? C'est une pensée... réconfortante, je l'admets.
+4633|Derrière ce tableau se trouve une pièce secrète. Elle renferme un [[poison sacrificiel]], le même qui coule dans les veines du Duc.
+4634|Le dosage est exact. Une surdose serait mortelle. Si le Duc en buvait davantage, il mourrait, ce qui annulerait entièrement le contrat. ##La folie cesserait, mais la peste reviendrait.
+4635|Mais il existe une autre solution. Si l'on trouvait une seconde victime sacrificielle, le dieu serait rassasié. L'équilibre pourrait être rétabli, même si la souillure de Paeguth ne disparaîtrait jamais complètement.
+4636|Mais je suis las de cette affaire. Je n'ai pas le cœur d'infliger davantage de douleur.
+4637|@@Je pourrais administrer le poison, à votre place.
+4638|J'ai trouvé le poison. Je pourrais l'administrer, à votre place.
+4639|%%<<Il reste silencieux un moment.>> ##Peut-être... peut-être est-ce le choix le plus sage ?
+4640|Mon indécision a laissé ce château pourrir. Peut-être pourriez-vous être celui qui le sauve. Très bien, je vais ouvrir la porte du poison. ##Le Duc est au sommet du donjon. Pour y entrer, vous devez traverser un mur illusoire.
+4641|&&Une offre généreuse, mais ce fardeau est le mien seul. Je ne pourrais pas, en conscience, vous laisser faire cela.
+4642|Vous êtes un Wikkan, non ? Pourquoi êtes-vous ici ?
+4643|Hmpf, eh bien je suppose qu'il est inutile de le cacher. Ce serait une insulte pour nous deux.
+4644|Je suis un émissaire du Cercle Wikkan du Ver, envoyé pour superviser les contrats divins. Même une simple prière à une divinité mineure peut être une chose dangereuse, et un prêtre wikkan peut servir de... intermédiaire, en quelque sorte.
+4645|Bien sûr, de nos jours, c'est une affaire dangereuse. Depuis la Guerre des Dieux, nos cercles sont dispersés et secrets. Chacun de nous risque une mort atroce si l'Union venait à le trouver.
+4646|À moins que les choses ne changent, ce n'est qu'une question de temps avant que l'Inquisition ne me trouve ici. Je serai, bien sûr, torturé. Je leur dirai, bien sûr, tout. Si j'avais du courage, je mettrais fin à mes jours maintenant, mais je suis un lâche.
+4647|Hum. Y avait-il autre chose ?
+4648|<<Des gémissements de douleur s'échappent du heaume. L'homme se tord, visiblement à l'agonie. Il ne semble pas remarquer votre présence.>>
+4649|<<En vous voyant, l'homme pousse un hurlement effroyable, qui se répercute dans les murs du château.>> ##Vous... avez condamné mon fils... à ce sort ?
+4650|Je vous... tuerais... si je le pouvais.
+4651|Euh... Salutations ?
+4652|<<L'homme inspire brusquement, sa tête se tournant lentement vers la vôtre.>> ##Je suis... le Duc de Hallowshire. Dites... ce qui vous amène.
+4653|Qu'est-ce qui ne va pas chez vous ?
+4654|<<Un instant, le Duc ne fait que pousser un gémissement de douleur.>>##J'offre... un sacrifice, de ma propre... ((douleur...)) afin que mon duché, et... mon fils... puissent vivre.
+4655|Euh, je peux vous aider ?
+4656|Seul... ce salaud de Wikkan... peut m'aider maintenant.
+4657|J'ai le poison du Wikkan. Je pourrais mettre fin à votre douleur.
+4658|<<Pendant un moment, le silence règne, hormis la respiration rauque du Duc.>>
+4659|Depuis si longtemps... j'aspire à la mort. Même si cela doit condamner mon duché... je suis trop faible... pour refuser. ##Je vous en prie... tuez-moi.
+4660|<<Empoisonner le Duc.>>
+4661|<<Vous glissez la fiole sous le heaume du Duc et laissez le liquide couler entre ses lèvres. Au bout d'un moment, il se met à trembler violemment, son armure cliquetant.>>##<<Puis il s'immobilise.>>
+4662|Soyez... maudit...
+4663|Vous êtes... visiblement occupé. Adieu.
+4664|Salutations. Je n'ai pas souvent de visiteurs, ici en haut.
+4665|Je suis Thomas Harwicke, fils du Duc de Hallowshire. Enchanté de faire votre connaissance.
+4666|Il y a quelque chose de très anormal, ici.
+4667|En effet. Nous sommes prisonniers d'un sort - un contrat avec le dieu Paeguth, négocié par le Wikkan de ce château. Tant que mon père porte le fardeau d'une douleur sacrificielle, le château et le village alentour seront épargnés par la peste.
+4668|Sauf que... le sort a changé avec le temps. À mesure que mon père faiblit, ses sujets développent des habitudes et des difformités de plus en plus étranges. Pas si différentes... de celles des monstres qui rôdent dans les ruines à l'ouest.
+4669|J'ai peur de l'avenir. Si je pouvais apporter mon aide d'une manière ou d'une autre, je le ferais volontiers. Même si cela voulait dire porter la douleur qu'endure mon père.
+4670|J'ai une fiole de poison, donnée par le Wikkan.
+4671|Oh, mon dieu... est-ce... le poison sacrificiel ? ##<<Il examine la fiole avec curiosité.>>
+4672|Chaque jour, je regarde mon père souffrir. Je me sens inutile à ses côtés, incapable d'aider. Mais avec ceci... peut-être que nos sacrifices conjugués répareraient le sort. Peut-être que la terre serait libérée de la peste ((et)) de la corruption.
+4673|Je vous en conjure - laissez-moi prendre ce poison. J'accomplirais mon devoir - envers mon père, et envers ses sujets.
+4674|<<Lui donner le poison.>>
+4675|<<La fiole à la main, il hésite un instant. Puis il la boit d'une seule gorgée.>>
+4676|<<Un instant, rien ne se passe. Puis il pousse un cri perçant.>>
+4677|Oh, Paeguth ! Quelle est cette douleur ? L'agonie ! Le... aaargh ! ##Est-ce... ce que mon père a enduré ? C'est... insupportable. Insupportable !
+4678|Non, le fardeau serait trop lourd.
+4679|<<L'homme est d'une pâleur mortelle, et des pustules couvrent sa peau. Il est pris d'une quinte de toux à votre approche.>> ##Je vous en prie... restez en arrière. Je ne vais pas bien.
+4680|Avec la mort de mon père, la malédiction a été levée. Mais la peste... qui sommeillait dans mon sang... est revenue.
+4681|Pourtant... c'est peut-être pour le mieux. Je préfère mourir libre... que vivre maudit.
+4682|En fait, je voulais demander autre chose.
+4683|Y avait-il autre chose ?
+4684|Salutations, étranger. Si j'étais vous, je quitterais cet endroit maudit. Partez, et ne vous retournez pas.
+4685|Vous ne le sentez pas ? Le château de Hallow a été frappé d'une terrible malédiction. D'immondes créatures rôdent sur nos terres pendant que notre Duc se tord de douleur.
+4686|Tout a commencé quand ce [[fichu Wikkan]] est venu nous aider. Moi j'vous l'dis, la ((peste)) valait mieux que ça...
+4687|Si vous tenez à vous attarder, un conseil : les choses ne sont pas ce qu'elles semblent être. [[Ces grands tableaux]] ne sont qu'illusion ; vous pouvez passer au travers.
+4688|Si vous avez de la [[Graine frémissante]] et du [[Paradoxius]], vous pourriez préparer une potion pour voir à travers l'illusion.
+4689|Juste un humble serviteur. Le dernier au service du Duc, semble-t-il. Tous ceux qui avaient un peu de bon sens ont déjà fui.
+4690|Souvenez-vous, étranger ; [[les tableaux]] ne sont pas ce qu'ils semblent être.
+4691|Alors, le Duc est mort ? ##Au moins, ses hurlements de douleur ne hanteront plus ces couloirs.
+4692|Les horreurs se sont apaisées, ces derniers temps. Y êtes-vous pour quelque chose, étranger ? ##Pourtant, ces couloirs résonnent encore de cris d'agonie. Je crains que nous ne soyons jamais vraiment libres.
+4693|<<La mercenaire de l'Étoile Noire se morfond, une bière à la main. Elle remarque à peine votre présence.>>
+4694|Hmpf. Alors, t'es de l'Inquisition ? Ou un petit voleur venu nous dépouiller jusqu'à l'os ?
+4695|Hmpf, encore toi ?
+4696|Je traque votre chef - Vela Callose.
+4697|Fais comme tu veux ; je t'en empêcherai pas. Cette garce nous a mis dans assez de pétrin. ##<<Elle avale une lampée de bière, dont la majeure partie lui dégouline sur le visage.>>
+4698|Je ne fais que passer ; je n'ai rien contre vous.
+4699|Un peu, oui. Au moindre coup tordu, je te coupe la tête. ##<<Elle fait un vague geste du bras, renversant sa bière au passage.>>
+4700|Que pouvez-vous me dire sur Vela Callose ?
+4701|<<Elle plisse les yeux en vous regardant, la tête dodelinant sous l'effet de l'alcool.>> ## ... tu sais garder un secret, hein ?
+4702|Elle dirige les Mercenaires de l'Étoile Noire, alors je suis censée lui tirer mon chapeau et l'appeler « chef ». Mais entre nous, elle va tous nous faire tuer. C'est peut-être déjà fait.
+4703|Elle parle de prophéties délirantes. De briser la réalité elle-même, pour créer une sorte de paradis sans mort. Des sornettes et des mensonges, tout ça.
+4704|@@Si vous n'aimez pas Vela, laissez-moi entrer dans la réserve en dessous.
+4705|%%Tu sais quoi - pourquoi c'est toujours moi qui me coltine les boulots pourris ? Bien sûr, tu peux piller tout l'endroit, je m'en fiche. Ça apprendra deux ou trois choses à Vela. ((Hic.))
+4706|&&C'est vrai que j'ai aucune affection pour Vela ; mais trahir la compagnie de l'Étoile Noire, c'est autre chose. Ce sont encore mes... ((hic)) ... frères d'armes.
+4707|Je vous laisse à votre bière.
+4708|Respirez profondément, étranger. Laissez cette odeur terreuse emplir vos poumons...
+4709|Ça sent horriblement mauvais.
+4710|Euh... qu'est-ce que je sens, exactement ?
+4711|Comment osez-vous ! C'est le plus beau parfum de tous les royaumes célestes.
+4712|Les spores emplissent cet endroit. Je cultive des champignons - la chose la plus ancienne et la plus belle qui pousse de cette terre.
+4713|Avec un chapeau de champignon, je pourrais vous offrir des visions merveilleuses. Avec un autre - une mort atroce. Pas étonnant que les Wikkans les convoitent tant.

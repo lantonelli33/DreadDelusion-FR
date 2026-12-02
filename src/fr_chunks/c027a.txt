@@ -1,0 +1,179 @@
+5491|Cette académie est désormais sous occupation de l'Inquisition. On vous a à l'œil.
+5492|<<L'érudit a un œil collé à sa longue-vue. À votre approche, il plisse les yeux, inspire profondément et se fige soudain.>> ##Aaaah...
+5493|Ravi de vous ren-
+5494|((-TCHOUM !))##<<En éternuant, l'érudit asperge la lentille de sa longue-vue d'un épais glaviot de mucus. Il s'essuie le visage, l'air contrarié.>>
+5495|Ces... <<reniflement,>> ((fichues)) spores de champignon ! Pourquoi a-t-il fallu qu'on m'envoie à Pwyll, entre tous les endroits, faire cette [[maudite carte]] ?
+5496|<<L'érudit s'essuie le nez avec sa manche.>> Si seulement cette créature aux yeux de fouine ne s'était pas enfuie avec mon mouchoir...
+5497|<<Il renifle, s'essuie le nez sur sa manche, puis désigne la forteresse imposante derrière vous.>> ##Eh bien, le premier que j'étais censé relever, c'est la vieille forteresse de la Guerre des Dieux là-bas, qu'on appelle la [[Lumière Aveuglante.]] Seulement... j'ai entendu dire qu'elle grouille de ((pirates)) et de ((contrebandiers)), alors... j'allais attendre de me sentir mieux... <<Il a l'air penaud.>>
+5498|Ensuite, il y a une ((autre)) forteresse au sud-est de l'île, mais... <<il renifle.>> Vous avez vu l'[[énorme créature]] qui flotte au-dessus ? Non, non - celle-là devra attendre.
+5499|Et enfin, il y a le [[Champignon Sacré]], comme l'appellent les gens du coin, au nord-ouest. Seulement... c'est le plus gros champignon que j'aie jamais vu, alors il ((détruirait)) sûrement mes sinus...
+5500|<<Il déglutit et se frotte les yeux injectés de sang.>> Oh, vous voulez dire [[Pwyll]] ? Eh bien... c'est l'île la plus au nord des Îles Oniriques. ##L'étoile neuronique locale, qui fait le tour de toutes les îles en douze heures environ, est à son plus brillant quand elle passe au-dessus de Pwyll.
+5501|Il y a des décennies, les gens d'ici avaient un dieu particulièrement cruel - ce qui fait qu'ils étaient plus que disposés à prendre les armes pendant la Guerre des Dieux. <<Il renifle.>> L'endroit est devenu une ligne de front ; c'est pour ça qu'il y a tant de vieilles forteresses dans le coin.
+5502|Bien sûr, quand la guerre a pris fin, c'est redevenu un endroit endormi. Même si Pwyll fait techniquement partie de l'Union Apostatique, vous verrez que peu de gens au cœur de l'Union en ont vraiment entendu parler - à moins d'être particulièrement friands du [[thé de voyanchampi]] qu'on fait ici.
+5503|Si vous voulez rencontrer les habitants vous-même, je monterais au [[village de Pwyll]] au-dessus de nous. Mais si vous préférez la ((civilisation)) - et je ne vous en ((blâmerais)) pas - prenez la route du nord vers [[Hallowshire]], où l'Union Apostatique est plus présente.
+5504|Et surtout, comme vous l'avez sûrement remarqué, Pwyll est ((couvert)) de champignons en fleur ! Les spores collent aux vêtements, se mettent dans les cheveux, dans le nez - il y a de quoi rendre n'importe qui...
+5505|<<Il marque une pause et se fige soudain.>> ##... ((Je crois que je vais éternuer...))
+5506|<<Le jeune homme vous regarde avec prudence ; de grands yeux dans un visage émacié.>> Oh, un nouveau venu ! Euh, b-b-bienvenue au [[village de Pwyll]]. Je m'appelle Lludd. Est-ce que vous étiez... euh... mêlé à tout ce ((raffut)) au vieux fort ?
+5507|Oui. Je viens de tuer plus de gens que tu ne pourrais en compter.
+5508|<<Le jeune homme reste bouche bée, cherchant ses mots.>> ##Oh là là. Oh, ouah. J'imagine qu'il y a dû y avoir... euh... <<Il déglutit.>> ... Beaucoup de sang, et tout ça ?
+5509|Oui, bien sûr qu'il y avait du putain de ((sang)).
+5510|<<Il tressaille visiblement.>> Ah. Oui. Bien sûr. C'est ce que je pensais. ##<<Il regarde autour de lui, comme pour trouver quelque chose à dire.>> Est-ce que j'ai dit... que notre village s'appelle [[Pwyll]] ?
+5511|Non, je les ai tués avec des mots durs.
+5512|<<Il hoche vivement la tête, comme si c'était une affirmation parfaitement raisonnable.>> Ah. Oui. Bien sûr. ##<<Il regarde autour de lui, comme pour trouver quelque chose à dire.>> Est-ce que j'ai dit... que notre village s'appelle [[Pwyll]] ?
+5513|Ça va ? Tu as l'air sur le point de t'évanouir.
+5514|<<Il hoche vivement la tête, mais il semble avoir pâli depuis que vous avez commencé à parler.>> Euh, ça va, merci. Est-ce que vous... vouliez en savoir plus sur [[Pwyll]] ?
+5515|Je suis un agent de l'Inquisition - je traque les criminels de l'Union Apostatique.
+5516|<<Il frissonne et vous toise de haut en bas.>> Oh ! Pardon, je ne m'en étais pas rendu compte. Vous n'avez pas vraiment l'((air)) d'un de ces agents - vous devez être... ((sous couverture)), c'est ça ? <<chuchote-t-il,>> ##Bon, si ça peut aider... je pourrais vous parler de notre v-v-village ?
+5517|Je ne fais que passer ; je ne vous causerai aucun ennui.
+5518|<<Les épaules du garçon se relâchent et il semble sincèrement soulagé.>> Oh, d'accord. Je peux vous parler un peu de notre village, si vous voulez ?
+5519|Nous ne sommes qu'un humble village. <<Il déglutit.>> Vous avez entendu parler du [[voyanchampi ?]] C'est un champignon qui montre l'a-a-avenir. On le cultive et on le vend. Seulement... euh... les choses vont pas très bien, ces temps-ci. Les gens sont inquiets.
+5520|Qu'est-ce qui ne va pas, exactement ?
+5521|Eh bien, les récoltes sont... mauvaises. Chaque année, on cultive moins de voyanchampi. ##<<Il se gratte la tête.>> Certains commencent à s'inquiéter...
+5522|<<Il regarde autour de lui, puis se penche plus près.>> J'ai entendu dire que certains envisagent les ((anciennes voies)). ##<<Ses yeux lui sortent presque de la tête.>> Vous savez, fricoter avec des ((Wikkans)) et des ((dieux)) ?
+5523|C'est très stupide de leur part.
+5524|<<Le garçon hoche frénétiquement la tête.>> ((Évidemment)). Très illégal ! Mais aussi un peu ((excitant)), vous trouvez pas ? ##<<Il semble regretter ses mots.>> Oh, euh, je veux juste dire - c'est très ((ennuyeux)) ici, parfois...
+5525|Et alors ?
+5526|Eh bien, on fait partie de l'Union Apostatique, voyez ? Donc le culte des dieux est très... ((illégal)). <<Il déglutit.>>
+5527|En fait, laisse tomber.
+5528|<<Il a l'air nerveux.>> Oh, je me suis encore mis à radoter, hein ? Vous vouliez savoir autre chose ?
+5529|Bref, le [[Maître des Poids local, Culwych]], a été pas mal effrayé par tout ça. Il pèse tous ceux qui passent, juste pour s'assurer qu'ils ne sont pas des Wikkans.
+5530|Mais ma mère [[Olwen]] - oh, euh, c'est la maire, au fait - n'a pas l'air de s'en soucier. Elle est bien trop inquiète pour autre chose. Je l'ai entendue marmonner à propos d'[[une sorte de monstre]] dernièrement...
+5531|<<Il cligne des yeux.>> Oh, pardon, j'ai tendance à radoter, hein ? Il y a... quelque chose que vous aimeriez savoir ?
+5532|Peux-tu m'indiquer les endroits du village ?
+5533|Oh, euh, je suppose que oui. <<Il fait un geste derrière lui.>> Juste en ville, vous trouverez la [[maison des poids]]. Le Maître des Poids, C-C-Culwych, il est assez respecté ici. Tout près, il y a la [[Compagnie du Voyanchampi]], qui vend des voyanchampis évidemment. Et, euh, d'autres choses.
+5534|Plus haut sur la colline, il y a la [[maison de la maire]]. C'est là que vit ma mère - euh, je veux dire la ((maire)). Elle a parfois du travail à donner. ##Et encore plus haut, il y a le vieux [[champignon sacré]]. Seulement, euh, il est mort.
+5535|Que fait le Maître des Poids ?
+5536|Oh, Culwych ? Il est assez important. Il est allé à Riova - la capitale de l'Union Apostatique, c'est ((vraiment)) loin - pour être certifié Maître des Poids.
+5537|Il pèse des choses pour les marchands et les acheteurs, pour s'assurer que le prix est juste. Ça a l'air de rien, mais pour un petit village comme nous, ça veut dire qu'on peut commercer avec des royaumes comme Vena, Byonne et L-L-Lundel.
+5538|<<Il se penche plus près, les yeux écarquillés.>> Mais il pèse aussi les ((gens)). Dernièrement, il s'inquiète vraiment des [[sympathisants wikkans]], et il a une balance chiffrée magique qui peut ((dire)) si vous êtes ((mauvais)).
+5539|<<Il prend un air penaud.>> Il m'a pas pesé, moi. J'imagine qu'il pense pas que je suis assez c-c-costaud pour être un criminel.
+5540|Parle-moi de la Compagnie du Voyanchampi.
+5541|Eh bien, c'est Dwynn qui la dirige, sa famille cultive le voyanchampi depuis des générations. Sans sa compagnie, le village existerait pas vraiment, les champignons c'est un peu tout ce qu'il y a par ici.
+5542|Mère me laisse pas boire le thé de voyanchampi, alors qu'((elle)) en boit tout le temps. Elle d-d-dit que c'est trop intense. Qu'il faut être un adulte responsable pour voir l'avenir.
+5543|Moi je vois pas où est le problème. Elle a surtout des hallucinations où elle a un plus grand jardin.
+5544|Donc ta mère est la maire ?
+5545|<<Il hoche la tête.>> Tout le monde l'aime pas, parce qu'elle vient de loin, de Lundel. C'est un endroit lointain avec des châteaux et des landes balayées par le vent, au cœur de l'Union.
+5546|Moi, je suis né ici, alors j'y suis jamais allé. <<Il renifle.>>
+5547|Pourquoi le Champignon Sacré est-il mort ?
+5548|Oh ! Eh bien, c'est parce que Culwych a tué notre dieu, évidemment.
+5549|<<Il hoche la tête.>>
+5550|Euh, tu pourrais développer ?
+5551|Oh, euh, pardon, j'oublie que tout le monde est pas au courant ! <<Il rit timidement.>> ##Notre ancien dieu, c'était Aenguin et il était vraiment méchant. Genre, il voulait que les gens se sacrifient aux Champignons Sacrés pour que les voyanchampis poussent bien.
+5552|Alors pendant la Guerre des Dieux, Culwych et quelques autres ont piloté un énorme navire céleste kardovan et ont planté une lance dans l'œil d'Aenguin. Comme il faisait partie du Champignon Sacré sur la colline, le champignon est mort avec lui.
+5553|<<Il renifle.>> Mais c'est aussi pour ça que les récoltes sont mauvaises. En vrai, la seule raison pour laquelle on avait des voyanchampis au départ, c'est notre dieu. Il reste plus qu'un seul Champignon Sacré, et s'il meurt, on est... eh bien... ((j'ai pas le droit de dire ce mot.))
+5554|<<Il hoche la tête.>> J'espère que j'ai pas trop r-r-radoté.
+5555|Je dois y aller, petit.
+5556|Oh, euh, bien sûr. Au r-r-revoir.
+5557|Oh, re-bonjour. Vous vouliez que je vous i-i-indique les endroits de Pwyll ? Ou... je suppose pas... que vous êtes là pour nous aider avec nos problèmes ?
+5558|Oh, re-bonjour. Il y avait q-q-quelque chose que vous vouliez demander ?
+5559|Sais-tu quelque chose sur ces sympathisants wikkans ?
+5560|<<Lludd devient soudain très pâle.>> Oh, vous voulez dire les gens qui ((batifolent)) avec le ((culte des dieux)) ? ##<<Une goutte de sueur coule sur son visage.>> I-i-ils disent que c'est un ((acte criminel)), c'est ça ? Qu'on pourrait être enfermé pour toujours ?
+5561|<<Il secoue la tête.>> Désolé, mais je sais rien là-dessus. Vous pourriez essayer [[Nudd]], qui est d'habitude dans la [[maison de la Compagnie du Voyanchampi]]. Il était mercenaire et tout. Je suis sûr qu'il s'y connaît, dans ce genre de choses.
+5562|<<La puanteur nauséabonde de la bile envahit la chambre de chair. Devant vous, un énorme tube digestif palpite et pulse d'acide corrosif. ##Il semblerait que ce champignon ait des ((organes.))>>
+5563|<<Lludd se tord derrière la membrane digestive, visiblement à l'agonie. Quand il vous voit, il a l'air choqué.>> ##V-v-vous !
+5564|Il faut te sortir de là.
+5565|((Non)) ! <<Un air de détermination s'empare de Lludd.>> Si je ne ((fais)) pas ça, le village v-v-va ((périr)) !
+5566|Et si vous me libérez, vous trancherez dans les organes du champignon. Vous pourriez [[le tuer]] !
+5567|Mais tu vas ((mourir)).
+5568|V-v-vous croyez que je le ((sais)) pas ?
+5569|Même ((v-v-vous)) vous me prenez pas au sérieux !
+5570|Qui t'a fait ça ?
+5571|((Personne)) ! <<Un air de détermination s'empare de Lludd.>>
+5572|Tout le monde croit que je suis juste un g-g-gamin stupide. Juste le fils idiot de la maire. Ils me prennent pas au ((sérieux)) ! ##Mais maintenant, je peux montrer que je v-v-vaux quelque chose. Je peux ((sauver)) le village, tout seul.
+5573|J'ai trouvé les vieux rites de contrat wikkans, cachés dans la cave de ma mère. J'ai convaincu Emyr de m'aider à tout préparer, mais c'est ((moi)) qui ai murmuré à Aenguin et senti sa réponse résonner dans mes o-o-os.
+5574|Le village ne vaut pas la peine de ((mourir)), petit.
+5575|D-d-dit ((qui)) ? Culwych parle toujours de ses camarades de guerre, morts pour libérer Pwyll. Mais p-p-pourquoi c'est différent de ça ? Juste parce qu'on n'est pas en ((guerre)) ?
+5576|Je te sors de là, que ça te plaise ou non.
+5577|P-p-personne me laisse prendre mes propres ((décisions)). Je prépare ça depuis des m-m-mois ! C'est mon choix !
+5578|J'admire ton cran, au moins.
+5579|Pwyll est en train de ((mourir)). Tout le monde le dit. Depuis qu'Aenguin a été tué, la terre se d-d-dessèche. Dans une génération, il ne ((restera)) plus rien. C'est le ((seul)) moyen de sauver le village.
+5580|Certains villages dépérissent, c'est comme ça.
+5581|C'est f-f-facile à dire pour vous, vous êtes pas d'ici. Pwyll, c'est le seul endroit que j'aie jamais connu. Je ((survivrai)) nulle part ailleurs.
+5582|@@ Tu n'en sais rien. Les royaumes célestes sont pleins d'endroits impossibles, au-delà de tes rêves les plus ((fous)).
+5583|&& Je me ((fiche)) des autres endroits. J'ai qu'une seule maison, et c'est ((Pwyll)).
+5584|%% <<Il renifle.>> Une fois, j'ai goûté un peu de thé de voyanchampi, pendant que ma mère était sortie. J'ai vu... je me suis vu sur un navire, volant à travers un banc de poissons célestes, leurs écailles chatoyant dans un arc-en-ciel de couleurs...
+5585|Mère dit toujours que les visions peuvent se ((tromper)). Alors j'ai pensé que ((c'était)) le cas. Mais peut-être... peut-être que ça pourrait être vrai ?
+5586|D'accord. ((Snif.)) Je vais rentrer, alors.
+5587|<<Vous tranchez la membrane et un torrent d'acide nauséabond se déverse. Lludd glisse hors de la fange, toussant et crachotant.>>
+5588|Merci, nouveau venu. Laissez-moi reprendre mes esprits et... je rentrerai au village par mes propres moyens.
+5589|<<Alors que vous vous détournez, un violent tremblement secoue tout le champignon tandis que ses organes ondulent d'agonie. Vous comprenez qu'en tranchant dans ses entrailles, vous venez peut-être de [[tuer]] cette chose ancienne.>>
+5590|Assez. <<Le libérer.>>
+5591|Alors tu veux ((vraiment)) faire ça ?
+5592|Vous aviez pas le d-d-droit ! ##<<Il frissonne.>> La première chose que j'ai faite, vraiment ((tout seul)), et vous l'avez gâchée. Vous aviez pas le ((droit))...
+5593|Des gens tiennent à toi, petit. Tu ne peux pas gâcher ta vie.
+5594|Je pensais... que mère serait ((fière))... ##<<Le garçon frissonne et n'ajoute rien.>>
+5595|Tu me remercieras avec le temps.
+5596|J'aime juste gâcher les plans des autres.
+5597|<<Le garçon frissonne et ne dit rien.>>
+5598|Alors tu veux ((vraiment)) faire ça ? Tout en sachant que tu vas mourir ?
+5599|J'ai jamais été aussi sûr de ((rien)) dans ma vie. Je veux sauver le village - je veux que Pwyll continue de vivre, même si je dois mourir.
+5600|Eh bien, je respecte ta décision.
+5601|Merci. Je suis content qu'au moins quelqu'un m'ait pris au sérieux, à la f-f-fin. Je peux vous demander une dernière faveur ?
+5602|<<Une main sort de la membrane, gluante de bave.>> Vous voulez bien... me tenir la main ? ##<<Vous hochez la tête et prenez sa main dans la vôtre. La brûlure de l'acide mord, et vous le sentez frissonner.>>
+5603|<<Vous restez ainsi quelques instants, en silence, avant que sa main ne devienne inerte. Vous comprenez que Lludd est mort.>>
+5604|C'est pas grave. Alors est-ce que vous voulez bien au moins... attendre ici, avec moi ?
+5605|<<Vous hochez la tête et attendez en silence quelques instants, jusqu'à ce que vous remarquiez que le garçon est devenu parfaitement immobile. Oui, impossible de le nier ; Lludd est mort.>>
+5606|<<Impossible de le nier ; Lludd est mort.>>
+5607|Malgré tout, je ne peux pas te laisser faire.
+5608|Oh, c'est vous. ##Je voulais vous remercier, pour ce que vous avez fait dans le Champignon Sacré. Vous m'avez sauvé la vie.
+5609|Je sais pas ce qui va arriver à Pwyll. Ça me rend triste de penser qu'il n'existera plus, un jour... mais on pourra peut-être trouver un autre endroit où se sentir chez nous.
+5610|Oh, c'est vous. ##Je peux toujours pas vous pardonner d'avoir interrompu la digestion. Mais en voyant à quel point ma mère était soulagée de me retrouver... je suppose que je valais pas si peu que ça.
+5611|<<Les yeux de l'homme vous suivent avec méfiance. Ses cheveux grisonnants et sa peau burinée laissent penser qu'il est plus vieux que la plupart des villageois, et une cicatrice pâlie lui barre le visage.>>
+5612|Vous êtes nouveau ici, j'imagine ? Eh ben, je suis le Maître des Poids local - je m'appelle Culwych. Et sachez que, avant de faire quelque affaire que ce soit ici à Pwyll, je vais prendre votre poids.
+5613|Alors, sans un mot de plus, veuillez monter sur la balance. <<Il désigne l'énorme engin derrière lui.>> Je vous remercie ((bien)).
+5614|Attendez, pourquoi voulez-vous me ((peser)) ?
+5615|<<Il plisse les yeux.>> Par décret de l'Union Apostatique, tous ceux qui cherchent à commercer sous sa juridiction doivent prouver qu'ils sont d'une nature ((ordinaire)) ; c'est-à-dire, pas physiquement altérés par la magie chiffrée ou la dévotion à un dieu, ni porteurs de la culpabilité de crimes impunis.
+5616|Et vous pouvez savoir ça juste avec mon ((poids)) ?
+5617|Montez juste sur cette fichue balance, d'accord ?
+5618|D'accord, j'imagine.
+5619|<<Il hoche la tête.>> Allez-y, alors.
+5620|Il est hors de question que je monte sur ce truc.
+5621|Eh ben, libre à vous de refuser ; mais ce village ne voudra rien avoir à faire avec vous tant que vous serez pas monté sur cette fichue balance.
+5622|Comme je vous l'ai déjà dit, veuillez monter sur la balance. <<Il désigne l'énorme engin derrière lui.>>
+5623|<<Il étudie les cadrans et symboles au sommet de la machine, et griffonne diverses notes sur un parchemin.>> ##Intéressant. ((Très)) intéressant.
+5624|Euh... j'ai réussi ?
+5625|Le glyphe principal dit que vous êtes un... ((criminel)). <<Il vous lance un regard sévère.>> Les glyphes secondaires sont plus durs à déchiffrer. Voyons voir...
+5626|Ils disent que vous avez ((tué un homme)). Plusieurs témoins. Et, qu'est-ce que c'est - ((traumatisme de guerre)). ## <<Il soupire.>> Malheureusement, j'ai connu bien des soldats qui ont perdu la raison.
+5627|Il est écrit ici que vous êtes un ((déserteur)). Ça dit pas de quoi - ces glyphes peuvent être bien vagues. Remarquez, je peux en vouloir à personne de fuir un combat.
+5628|Hmm, je crois que celui-là, c'est... ((erreur de lancer fatale)). Ah, alors vous touchez à la magie chiffrée, hein ? Un art dangereux, pour sûr. <<Il marque une pause.>> Veillez juste à garder vos grimoires ((fermés)) ici, d'accord ? Je veux pas que vous vous fassiez sauter les doigts près de moi.
+5629|Hmm, marchand illégal. Les marchandises semblent - voyons voir - de nature ((militaire)). Alors vous étiez marchand d'armes, hein ?
+5630|Il est écrit ici que vous étiez un petit criminel. Les autres glyphes disent - hmm, voyons - qu'on vous a trouvé tout amoché. J'imagine que vous avez été trahi par les vôtres, hein ? C'est bien fait pour vous.
+5631|Ils disent que vous étiez un petit criminel. D'autres glyphes disent que vous avez été traqué pendant des années. Vous le saviez, je me demande ? Vous viviez en surveillant vos arrières ?
+5632|Des crimes de nature... ((magique)). Il est écrit ici que vous êtes entré de force sur un navire de l'Inquisition, par un... ((portail)) ? Vous êtes soit le sorcier le plus malin, soit le plus stupide dont j'aie jamais entendu parler.
+5633|Hmm, plein de glyphes accablants, ici. On dirait que vous étiez une sorte de meneur criminel. Pas étonnant qu'on vous ait attrapé.
+5634|Hm, qu'est-ce que c'est ? ((Pilleur)) de... ((tombeaux)) ? Ah, alors vous êtes dans le pillage de reliques anciennes, hein ? Très dangereux - sans parler d'illégal.
+5635|((Chiffre interdit)), hein ? Ah, alors vous êtes tombé sur un de ces mots ((illégaux)) ? Un crime étrange sans doute, mais pas sans raison. Faudrait pas faire sauter une ville juste parce qu'on a mal prononcé un de ces mots.
+5636|Il est écrit ici que vous avez provoqué une ((faille chiffrée)). J'ose pas imaginer quelle sorte de chiffrerie immonde vous trafiquiez, mais je suis bien content que vous ayez pas déchiré les royaumes célestes avec votre bêtise.
+5637|Marchand de ((marchandises illégales)). Voyons, vous faisiez commerce de... ((livres)) ? Hmpf, ça peut sembler assez innocent, mais certains vieux grimoires poussiéreux sont plus dangereux qu'une bordée de canons.
+5638|Hmm - ((corruption)). Et ce glyphe dit - politique ? Ah, alors vous avez sûrement truqué une élection, c'est ça ? J'ai entendu dire que ces affaires peuvent être brutales et sanglantes, alors je comprends que certains acceptent de porter le chapeau pour le bon prix.
+5639|Il est écrit ici que vous êtes de sang ((noble)). Et ça, c'est un glyphe étrange - je crois qu'il veut dire ((disgrâce)) ? Ah, alors vous êtes sûrement en fuite d'une de ces familles nobles corrompues.
+5640|Eh ben, voilà une étrange série de glyphes. Plusieurs... déshabillages... par le chiffre ? <<Il réfléchit un instant, puis éclate d'un rire franc.>> ##Oh, j'ai entendu parler de vous. Vous êtes l'idiot qui a mis toute une ville à poil, pas vrai ?
+5641|Ils disent que vous étiez marchand - et un riche, en plus. Mais ce glyphe veut dire... ((reliques interdites)) ? Ah, alors vous faisiez dans l'((occulte)). Pas étonnant qu'on vous ait attrapé.
+5642|Ah, mais il y a un dernier glyphe. ((Agent)) de... l'Inquisition ? ##<<Il lève les yeux de son parchemin, le visage perplexe.>>
+5643|Sauf votre respect - au premier coup d'œil, j'ai cru que vous étiez peut-être un de ces mercenaires de l'Étoile Noire, en fuite après le raid de l'Inquisition. Mais vous deviez ((combattre)) ces scélérats, hein ?
+5644|Oui, ces crimes n'étaient qu'une... euh... ((couverture)).
+5645|<<Il fait un rapide salut de l'Union.>> Mes excuses, l'ami. Cet 'umble Maître des Poids voulait pas retarder les affaires de l'Inquisition avec sa modeste bureaucratie. ##J'ai approuvé votre visite à Pwyll ; vous n'aurez pas d'ennuis.
+5646|Oui, je suis un Confesseur, j'expie mes crimes.
+5647|Ce n'est pas par choix, je vous assure.
+5648|Eh ben, loin de moi l'idée de retarder les affaires de l'Inquisition. ##J'ai approuvé votre visite à Pwyll ; vous n'aurez pas d'ennuis.
+5649|<<Il réfléchit un instant.>> Mais, euh, dites - vu votre ((profession)) - vous pourriez donner un coup de main à cet 'umble serviteur de l'Union Apostatique ? Il y aurait un [[passeport de l'Union Apostatique]] à la clé, pour vous...
+5650|Voyez, le raid de l'Inquisition est pas la ((seule)) raison pour laquelle on tient tant à peser les gens ces derniers temps. On craint aussi un fichu ((culte des dieux)) parmi les villageois. Après tout ce qu'on a traversé ! <<Il a l'air franchement agacé.>>
+5651|Ah, re-bonjour. Que peut faire le vieux Culwych pour vous ?
+5652|Je cherche des mercenaires de l'Étoile Noire, et je dois explorer les Îles Oniriques.
+5653|<<Culwych se tapote le nez.>> Ah, affaires de l'((Inquisition)), hein ? T'inquiétez pas, le vieux Culwych sait garder un secret.
+5654|Eh ben, vous pourriez essayer de demander à [[Nudd]], qui fait le gros bras à la [[Compagnie du Voyanchampi]]. Faut dire que c'est un type épineux et je me suis jamais très bien entendu avec lui, mais je sais qu'il travaillait pour les Étoiles Noires.
+5655|Mais à vrai dire, je doute que vous trouviez grand-chose dans ce vieux Pwyll. Vous voudrez rejoindre [[Hallow]], à [[Hallowshire]], au sud. Il y a un bâtiment du Conseil de l'Union et des quais animés où toutes sortes de navires célestes jettent l'ancre.
+5656|Mais pour franchir le Pont-porte de l'Union, il vous faudra un [[passeport de l'Union Apostatique]]. Chacun vous permet de traverser un seul pont.
+5657|En tant que Maître des Poids certifié, j'en ai un que j'utilise pas - mais Inquisiteur ou pas, faudra [[gagner ma confiance]] si vous voulez que je vous le donne.
+5658|Que pouvez-vous me dire sur ce village ?
+5659|Eh ben, Pwyll est un village pittoresque de nos jours. On cultive et on vend du [[voyanchampi]] depuis les premiers temps des royaumes célestes, et on l'expédie un peu partout.
+5660|Les affaires sont peut-être plus aussi bonnes depuis la [[Guerre des Dieux]] - ((tuer sa propre divinité, ça fait ça)) - mais on s'en sort mieux dans l'Union Apostatique. Je préfère les impôts de l'Union à un contrat de sang wikkan, n'importe quand.
+5661|Attendez - vous avez tué votre propre dieu ?
+5662|Ouais, il y a quarante ans. Avant ça, Pwyll était prospère - et ((misérable)). On était pris au piège d'un contrat de sang avec notre dieu tyran Aenguin, et les termes étaient ((épouvantables)).
+5663|Oh, nos récoltes étaient abondantes, mais le prix du sang était élevé. Chaque année, des dizaines de villageois disparaissaient dans les [[champignons sacrés]] pour apaiser ce ((salaud)) divin, et on les revoyait jamais.
+5664|Alors quand les Apostatiques sont venus nous demander de renoncer à notre foi et de nous joindre au combat contre les Wikkans ? On a pris les armes ((avec joie)). J'ai combattu dans la division pwyllienne, et j'ai les cicatrices pour le prouver.
+5665|Que s'est-il passé ensuite ?
+5666|D'accord, je vois le tableau.
+5667|Vous vouliez autre chose ?
+5668|On a armé un navire-lancier kardovan et on a empalé notre propre divinité avec une lance du Vide. Pour tout le malheur qu'il avait causé aux miens, ce salaud s'est vraiment pas beaucoup défendu.
+5669|Mais la guerre faisait toujours rage, alors les Apostatiques ont construit cette énorme [[forteresse]] sur la colline pour repousser les contre-attaques wikkanes. Bien sûr, quand la poussière est retombée et que la guerre a pris fin, la toute nouvelle [[Union Apostatique]] l'a laissée tomber en ruine...

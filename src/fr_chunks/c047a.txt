@@ -1,0 +1,205 @@
+10005|On est plutôt isolés ici, alors on se débrouille. Je coupe notre bois et j'attrape nos repas pendant qu'il ramène l'argent.
+10006|<<Sammol écoute vos explications avec une confusion croissante.>> Des Étoiles Noires ? Les Terres d'En-Bas ? ((Horace ?)) ##Écoutez, vous avez tout faux. Comiquement, cosmiquement faux.
+10007|Visiblement vous ne connaissez pas grand-chose d'Horace, mais moi si. L'idée qu'il soit mêlé à ces sornettes est absurde. Cet homme ne ferait pas de mal à une mouche. Et même s'il le voulait, il ne saurait pas comment.
+10008|Par le derrière du Roi, pourquoi voudriez-vous aller ((là-bas)) ? Tout l'endroit est en quarantaine. Comme le pont est fermé, j'imagine qu'il faudrait trouver un moyen de traverser cette [[grande tranchée]] au sud des montagnes.
+10009|Mais écoutez : si vous y allez sans permission, ne vous avisez ((surtout)) pas de revenir ici après. Je ne vous laisserai pas nous mettre en danger.
+10010|<<Sammol semble méfiant.>>##Ça dépend de quoi. Vous n'êtes pas un de ces drôles de fanatiques de rêves qui viennent voir Horace, hein ?
+10011|Il a emménagé il y a trois ans, après la mort de ma femme. J'avais une chambre vide, et je me sentais seul. Il lui fallait un endroit calme où on pourrait l'aider si sa maladie le reprenait. Depuis, il fait partie de la famille.
+10012|La plupart des gens le trouvent tête en l'air, mais il a une âme si bonne. Et quelle imagination ! Je n'ai aucune idée d'où il tire tout ça. Je remercie juste ma bonne étoile de pouvoir vivre avec.
+10013|Quoi ? Comment vous savez – ##<<Sammol se reprend.>> Pff, comme si j'allais vous dire une chose pareille !
+10014|J'aurais dû me douter que vous étiez un de ((ces)) visiteurs-là. Vous avez de la chance que j'aie un faible pour les originaux – sinon je vous botterais les ((fesses)) jusque dans les Terres d'En-Bas.
+10015|Je suis Sammol ; c'est ma maison. L'autre, c'est Horace Metcalfe, mon ami et compagnon le plus cher.
+10016|J'ai des raisons de croire que votre « Horace » est plus qu'il n'y paraît.
+10017|Connaissez-vous un moyen d'entrer dans les Terres Corrompues ?
+10018|Merci pour votre hospitalité. Adieu.
+10019|Vous connaissez bien Horace ?
+10020|Reparlez-moi de vous.
+10021|Ne vous inquiétez pas, c'est tout.
+10022|Horace aurait-il par hasard une phalène tatouée sur la fesse gauche ?
+10023|<<Sammol peine à faire bonne figure malgré un profond malaise.>> ##J'ai... entendu votre conversation. Si Horace pense que c'est important, je ne me mettrai pas en travers de son chemin.
+10024|Mais vous me ramenez cet homme sain et sauf, compris ? Je me fiche des sornettes que vous lui avez mises dans la tête. ((J'))ai besoin de lui.
+10025|<<Il hoche la tête, incapable de soutenir votre regard.>> ##C'est tout ce que je peux demander. Je prierai le Roi pour vous deux.
+10026|<<Il prend une profonde inspiration tremblante.>> ##Ouais, j'avais peur que vous disiez ça.
+10027|N'oubliez pas votre promesse, je vous en prie. J'ai besoin qu'Horace rentre sain et sauf.
+10028|Je sais que vous ne pouvez rien promettre, mais je vous en prie, veillez sur mon cher Horace.
+10029|Je promets de faire de mon mieux pour le protéger.
+10030|Je suis désolé, je ne peux rien promettre.
+10031|<<Bzzzt.>> [[JUGEMENT]] : LA CITÉ DE [[PROGRÈS]] EST EN QUARANTAINE STRICTE, PAR ORDRE DU ROI MÉCANIQUE.
+10032|PAR CONSÉQUENT, [[ÉDIT]] : L'ENTRÉE EST INTERDITE SAUF À CEUX QUI POSSÈDENT LE MOT DE PASSE ADÉQUAT.
+10033|<<Un souvenir de la vision de Metcalfe remonte de votre subconscient, comme une sangsue qui monte du fond d'un lac pour se nourrir à la nuit tombée.>>
+10034|<<Bzzzt.>> RÉFLEXION... ##CONTOURNEMENT D'URGENCE ACCEPTÉ. BON RETOUR, M. FROST.
+10035|<<Le [[Gardien de la Quarantaine]] ne dit rien de plus.##Il vous fixe à travers son masque vide, vous observant en silence.>>
+10036|<<Ce boutiquier a le nez plongé dans un énorme registre.>> Grâce du Roi, citoyen, je suis à vous dans un... ##<<Il lève les yeux et y regarde à deux fois.>> ... instant. Par les dents des dieux, un nouveau client !
+10037|<<Le boutiquier saisit votre main et la secoue vigoureusement.>> ##Bienvenue, bienvenue, cher citoyen. Je suis [[Vidal]], le premier marchand de visions ((entièrement)) patenté de Ferropolis, et j'ose dire du Royaume Mécanique.
+10038|Exactement, bon citoyen ! La première exportation du Royaume, célèbre dans tous les Royaumes célestes. ##Pardonnez-moi de ne pas me lever. Ces jambes ne sont plus les mêmes depuis la Guerre des Dieux.
+10039|Oh ! Toutes mes excuses, citoyen. C'est juste si excitant de voir un nouveau visage ici. ##Pardonnez-moi de ne pas me lever. Ces jambes ne sont plus les mêmes depuis la Guerre des Dieux.
+10040|<<Vous dressez l'oreille à cette dernière remarque. Jack Basalt a dit que Caxton Frost, l'un des anciens camarades de Vela, avait du mal à marcher.>>
+10041|Alors, qu'est-ce qui vous tente ? Un rêve de vol, de légèreté et de liberté ? Une rêverie du passé disparu ? Ou, pour les âmes audacieuses, un cauchemar si glaçant que votre vie éveillée vous semblera un bonheur ?
+10042|Bon retour, bon citoyen. Quel est votre fantasme aujourd'hui ?
+10043|Que puis-je faire d'autre pour vous aujourd'hui ?
+10044|Comme c'est intrigant ! Peut-être puis-je vous aider ?
+10045|Vous aviez une autre question ?
+10046|Les visions sont la première exportation du Royaume, grâce à notre aisance unique en thaumotechnologie.##L'appareil de siphonnage et de distillation est assez abordable, alors presque n'importe qui peut devenir artisan de rêves s'il s'en donne la peine.
+10047|Naturellement, l'Union Apostatique a ça en horreur. Ils disent que ça distrait les serfs de leur labeur, et leur remplit la tête d'idées dangereuses. Mais peu importe combien de cargaisons ils interceptent, ils ne peuvent pas empêcher les gens de rêver.
+10048|Quant aux prétendus effets secondaires, je peux vous assurer que l'onirisme chronique est extrêmement rare, et facile à éviter tant qu'on rêve de façon ((responsable)).
+10049|Un mercenaire ? Grâce du Roi, non. Il y ((avait)) un certain [[Caxton Frost]] qui s'était enfui pour rejoindre une bande de pirates du ciel. C'était les Étoiles Noires, je crois. Mais il a connu une fin fâcheuse quand son chef l'a fait marcher sur la planche.
+10050|<<Le visage de Vidal s'illumine tandis qu'il flaire une occasion de vente.>> ##... bien sûr, si les batailles aériennes et ce genre de choses vous intéressent, nous en avons ((plein)) en stock. C'est un fantasme assez courant.
+10051|Voyons... palanquins... voleurs de pénis... pirates !##Voudriez-vous en être un, en combattre un, en séduire un, être menacé par un, être menacé ((et)) séduit par un, aller à l'université avec un, jouer aux échecs avec un, vous retrouver inexplicablement nu avec un, ou autre chose ?
+10052|Vous êtes sûr ? Nous venons de recevoir le dernier Metcalfe, et ils sont ((très)) populaires. Si vous aviez attendu un jour de plus pour me demander, ils seraient déjà épuisés.
+10053|Alors vous serez ravi d'apprendre que nous venons de recevoir le dernier Metcalfe. Ils sont ((très)) populaires – si vous aviez attendu un jour de plus pour me demander, ils seraient déjà épuisés.
+10054|Eh bien, c'était dans le Metcalfe du mois dernier, et ils sont ((très)) populaires. Vous avez de la chance – nous venons de recevoir son dernier. Si vous aviez attendu un jour de plus pour me demander, ils seraient déjà épuisés.
+10055|Oh, les visions de Metcalfe sont on ne peut plus réelles ! L'atmosphère, les détails – tout simplement exquis. Beaucoup de clients pensent qu'il a vraiment ((été)) boucanier.
+10056|Metcalfe est le meilleur du métier. Une imagination exquise. Tous ces petits détails qu'on ne penserait jamais à imaginer – c'est comme s'il avait vraiment ((été)) boucanier.
+10057|<<Vidal se penche d'un air de conspirateur.>> Mais voulez-vous connaître son secret ? J'ai rencontré l'homme, et je peux vous dire catégoriquement...
+10058|... qu'[[Horace Metcalfe]] est un être humain ordinaire comme nous tous. ##Ça prouve bien que les rêves n'ont pas de limites, hein ?
+10059|J'ai bien peur de ne pas être libre de divulguer son adresse. Les visions en bouteille peuvent... éveiller des émotions puissantes, vous comprenez ? Certaines personnes font une fixation sur tel ou tel fournisseur. Mieux vaut pour tout le monde que les rêves restent des rêves.
+10060|Tout ce que je dirai, c'est qu'il vit hors de la ville, alors il est bien trop dangereux pour vous d'aller le chercher.
+10061|Oh, euh... attendez ! Je vous en prie, attendez un instant. ##Vous... cherchez du travail, par hasard ? C'est que vous avez l'air ((solide)), et il y a quelqu'un pour qui je m'inquiète un peu.
+10062|[[Nadja]] est une habituée – l'une de mes meilleures clientes. Elle vient d'habitude chaque semaine, mais ces derniers temps je ne l'ai pas vue du tout. Elle vit dans ce [[grand immeuble]] près du parc. Pourriez-vous aller prendre de ses nouvelles ?
+10063|J'irais bien moi-même, mais sa chambre est tout en haut de l'immeuble, et avec mes jambes je ne passerais même pas le deuxième escalier.
+10064|Ah, j'ai bien peur de n'avoir rien en trop pour vous récompenser. Par les temps qui courent, vous savez. ##Mais peut-être que la mère de Nadja aurait du travail pour vous ? On dit que sa famille était autrefois aisée.
+10065|[[Nadja]], oui. Vous avez des nouvelles ?
+10066|Ah oui. Vous avez des nouvelles ?
+10067|[[Nadja]] ? Mais oui, c'est une habituée. L'une de mes meilleures clientes, en fait. Mais je ne l'ai pas vue depuis des semaines. Il y a un problème ?
+10068|<<Le visage de Vidal se décompose d'horreur tandis que vous expliquez la situation.>> ##Oh. Oh là là. Oh là là là.
+10069|J'ai, euh, lu que ça arrivait, bien sûr. Je n'ai simplement jamais... enfin, personne que ((je)) connais... ##Écoutez, je ne sais rien ((de)) tout ça ! Je ne suis qu'un boutiquier, vous comprenez ?
+10070|<<Il semble puiser de la force dans vos paroles.>> ##... Oui. Oui, vous avez raison. Nadja est ma cliente, et j'ai une responsabilité envers elle. Le Roi sait que je n'ai ((jamais)) voulu lui faire de mal.
+10071|<<Vidal a l'air d'avoir la nausée.>> Quoi ? Non ! Enfin... ##Ce n'est pas à ((moi)) de dire aux gens ce qu'ils peuvent faire ou non. Si ? Le Roi sait que je n'ai ((jamais)) voulu lui faire de mal.
+10072|Le [[Docteur Pripp]]. Voilà l'homme qu'il vous faut. C'est un génie de la médecine, et un homme d'affaires plutôt avisé. Il a inventé une grande partie de la technologie qui fait vivre notre commerce. Je ((sais)) qu'il étudie de très près le mal des rêves.
+10073|Pripp dirige la [[Fabrique Royale de Visions]] dans l'oblast de Pin-Nuage. C'est à l'extrême [[nord-est]] du Royaume, sur sa propre petite île [[au-delà des montagnes]].
+10074|Je suis ((sûr)) qu'il aura un traitement ou un élixir pour la pauvre Nadja.
+10075|En effet, c'est arrivé par coursier spécial. J'en déduis que le Docteur Pripp n'a pas pu guérir Nadja ? ##J'ai toujours été un peu mal à l'aise avec la Fabrique de Visions, mais il semble que ce soit la bonne décision.
+10076|Même avec les cinquante pour cent de Pripp, les revenus de cet endroit peuvent être considérables. Je doute que la mère de Nadja ait encore à s'inquiéter pour l'argent.
+10077|<<Vidal semble perplexe.>> Vraiment ? Euh, bon, très bien ! Je veillerai à ce qu'il lui parvienne.
+10078|Ah. J'en déduis que le Docteur Pripp n'a pas pu la guérir ? ##Ce sera un changement difficile pour la mère de Nadja, mais bravo à elle de tenter le coup.
+10079|Naturellement, je ferai tout mon possible pour l'aider à s'installer. En fait, si elle accepte de vendre par mon intermédiaire, je ne lui facturerai aucun frais de distribution la première année.
+10080|<<Vidal remarque votre expression.>> Je veux dire, les trois premières années !
+10081|<<Vidal soupire, l'air nettement moins guilleret que d'habitude.>> ##Eh bien, que puis-je faire d'autre pour vous aujourd'hui ?
+10082|Marchand de visions ?
+10083|Vous me serrez encore la main.
+10084|À propos de cette cliente dont vous vouliez que je prenne des nouvelles...
+10085|En fait, je cherche des informations.
+10086|Voyons quelles visions vous vendez.
+10087|À plus tard, marchand de visions.
+10088|Où avez-vous dit que je trouverais cet « Horace Metcalfe » ?
+10089|Je cherche un mercenaire de l'Étoile Noire. Vous en avez vu un ?
+10090|Les visions en bouteille ne m'intéressent pas pour l'instant.
+10091|Séduire un pirate, ça a l'air intéressant...
+10092|Qui veut jouer aux ((échecs)) avec des pirates ?
+10093|Je cherche une vraie personne, pas un fantasme.
+10094|Pourquoi les visions de Metcalfe sont-elles si populaires ?
+10095|... comme c'est intéressant. J'adorerais le rencontrer.
+10096|Où trouverais-je cet « être humain ordinaire » ?
+10097|Pouvez-vous m'en dire plus sur le commerce des visions ?
+10098|Merci, vous m'avez été très utile.
+10099|Je viens de la part d'une cliente nommée Nadja.
+10100|À propos de votre cliente, Nadja...
+10101|Rappelez-moi qui je cherche ?
+10102|Ce n'est pas bon. J'ai bien peur qu'elle soit très malade.
+10103|Où avez-vous dit que je trouverais ce bon docteur ?
+10104|Je crois que vous avez de l'argent pour moi de la part du Docteur Pripp.
+10105|Yasmeen va commencer à vendre les visions de Nadja depuis chez elle. J'ai pensé que vous devriez le savoir.
+10106|Rien pour l'instant.
+10107|Vous avez des relations dans le commerce des visions. Vous devez connaître quelqu'un qui peut aider.
+10108|Je suis censé croire que vous n'avez pas remarqué que votre « meilleure cliente » était droguée ?
+10109|Merci, Vidal.
+10110|<<[Rendre l'argent]>> Donnez ça à Yasmeen quand vous la verrez. Je n'ai pas fait ça pour l'argent.
+10111|<<Quelques minutes après avoir vidé la bouteille, vous sombrez dans un sommeil profond mais agité...>>
+10112|<<Vous êtes dans la chaumière de votre enfance, dans les montagnes du Royaume Mécanique, où des dieux aux extravagants masques de laiton se sont réunis pour coordonner leurs plans pour la fin des temps.>>
+10113|<<Vous tentez toutes les manœuvres rhétoriques imaginables pour les faire reporter, mais la discussion se perd en détails sans importance.##« Que dirons-nous à l'Hydre ? »<< objecte le dieu-chirurgien de la mort.>>
+10114|<<Vous vous réveillez avec un sentiment de malheur rampant.>>
+10115|<<Vous marchez le long d'une falaise couverte de pins avec une femme magnifique, au bord d'un grand lac intérieur.##C'est votre dernier jour ensemble, et il est parfait.>>
+10116|<<Allongé à ses côtés près du feu cette nuit-là, écoutant le fracas et le sifflement rythmés des vagues, elle vous dit que tout ira bien.##Vous la croyez.>>
+10117|<<Vous vous réveillez avec un sentiment de perte inconsolable.##Plus tard, vous remarquez que l'étiquette indique>> « en souvenir affectueux ».
+10118|<<Vous essayez d'entrer dans la Guilde des Machinistes, mais chaque fois que vous allez passer l'examen, vous êtes contrecarré par des ombres malveillantes que personne d'autre ne voit.>>
+10119|<<Vous enrôlez votre propre ombre pour vous aider, mais vous devenez de plus en plus terne et vaporeux tandis qu'elle devient toujours plus consistante...>>
+10120|<<Vous vous réveillez avec l'impression d'être observé.>>
+10121|<<Heinrich vous traque dans le labyrinthe de haies. Il n'arrête pas de crier des obscénités sur vos amis pour que vous riiez et trahissiez votre position.>>
+10122|<<Il finit par réussir, et vous l'entraînez dans les ronces pour faire l'amour de la façon la plus renversante que vous ayez jamais connue.>>
+10123|<<Vous vous réveillez tout frémissant, avec le fantôme du whisky sur les lèvres.>>
+10124|<<Votre araignée chasseresse de compagnie a volé votre moustache.##Elle a l'air ridicule, mais elle est bien trop agile pour être attrapée, et croise ses pédipalpes même devant le pot-de-vin le plus succulent.>>
+10125|<<Tout le monde ricane devant votre lèvre supérieure nue. Quand vous en appelez au Roi Mécanique, il se contente de soupirer :>> « Elle ne m'écoute jamais non plus... »
+10126|<<Vous vous réveillez étrangement tenté d'adopter une araignée chasseresse.>>
+10127|<<Le coutelas de votre rival siffle et claque tandis qu'il vous repousse le long de la vergue de coups habiles. La fumée des voiles en feu vous pique les yeux.>>## « Dernière chance, chien ! » <<gronde-t-il.>> « Excuse-toi d'avoir gâché mon mariage ! »
+10128|<<On dirait que c'était hier que vous jouiez aux cartes ensemble dans le calme du faux-pont, nichés parmi des cordages enroulés épais comme votre cuisse, sous la pâle phosphorescence de la gigantesque moisissure visqueuse qui répare la coque du navire.>>
+10129|<<Dans le présent, la moisissure chante en mourant.##Votre navire gîte fortement à bâbord, et votre rival perd l'équilibre, mais sur une impulsion d'une fraction de seconde vous plongez et saisissez sa main.>>
+10130|<<Il pend dans le vide, levant les yeux vers vous avec un mélange de fureur et d'autre chose...>>
+10131|<<Vous vous réveillez les nerfs à fleur de peau, impatient de rêver à nouveau.>>
+10132|Bienvenue au [[cimetière]], mon pote. Qu'est-ce qui t'amène jusqu'ici ?
+10133|Y avait autre chose ?
+10134|Hé. Drôles de pierres tombales, hein ?
+10135|C'est là qu'on garde les choses que le [[Roi Mécanique]] fabrique et dont personne trouve l'usage.##Théières, jeux d'échecs, baignoires, pianos à queue – tout finit ici. Certains trucs, personne sait même ce que c'est.
+10136|Pourquoi Sa Majesté les fabrique, j'pourrais pas te dire.##Y a plein de trucs pour lesquels les gens donneraient leur bras gauche qui sont pas construits. Mais c'est pas à moi de questionner la logique de notre Roi.
+10137|Ben ça, tu veux dire que quelqu'un a vraiment ((lu)) mes rapports ? Mieux vaut tard que jamais, j'suppose.
+10138|C'est ces [[boîtes jaunes]], vois-tu. On les a depuis des années, mais même le Porte-Parole du Roi en personne y a rien compris. Il m'a dit de m'en occuper jusqu'à ce qu'on en ait besoin. C'est pas demain la veille.
+10139|Bon, y a un bon bout de temps, certaines des [[boîtes]] se sont mises à [[parler]], et maintenant elles se taisent plus !##Des trucs bizarres. De la musique, parfois. Remarque, je sais qu'il vaut mieux pas écouter.
+10140|Tu pourrais peut-être jeter un œil ?##La plupart des boîtes ici parlent pas, faudra [[écouter attentivement]] si tu veux trouver les bonnes.
+10141|Bref, voilà la [[clé]] pour entrer. Moi je reste là où il fait bon et chaud, si ça te dérange pas.
+10142|Désolé, mon pote. Pas de visiteurs, sauf si t'es en [[mission officielle]]. Ça me coûterait ma place de laisser n'importe quel zigoto fouiner là-dedans.
+10143|Alors, t'as compris quelque chose à ces [[boîtes jaunes]] ?
+10144|La plupart ici parlent pas, faudra [[écouter attentivement]] si tu veux trouver les bonnes.
+10145|On dirait qu'elles se sont tues...##J'imagine que ce que t'as fait a marché, hein ?
+10146|Ça ne ressemble à aucun cimetière que j'aie vu.
+10147|En fait, je suis ici pour inspecter le cimetière. Mission officielle.
+10148|Puis-je regarder à l'intérieur du cimetière ?
+10149|<<[Montrer l'insigne de Machiniste]>> Je suis ici en mission officielle.
+10150|<<La machine émet un cliquetis grinçant. Au bout d'un moment, vous réalisez que c'est le son déformé d'un ronflement humain.>>
+10151|<<Le ronflement continue, indifférent à votre présence. Il semble que vous deviez revenir plus tard.>>
+10152|<<Peut-être devriez-vous revenir plus tard.>>
+10153|<<La machine émet un bourdonnement, cette fois d'un ton encourageant. On dirait que la porte vous est déjà ouverte.>>
+10154|<<La machine émet un bourdonnement, puis une voix humaine déformée.>> ##Allez-vous-en ! Y a personne.
+10155|<<Bzzzt.>>##Je t'ai pas dit de dégager ?
+10156|<<Bzzzt.>>##Comme j'ai dit, personne. Personne ici, rien de disponible. Pigé ?
+10157|C'est comme ça que tu t'amuses ? Je ferme ce canal. ##<<Un déclic, puis le silence.>>
+10158|<<Bzzzt.>>##Ouah, désolée pour toi. Je croise les doigts, cela dit.
+10159|<<Bzzzt.>>##Jamais entendu parler.
+10160|<<Bzzzt.>>##Génial. Maintenant comme j'ai dit, dégage.
+10161|<<Une longue pause, puis un grand bruit sourd.>> ##<<Bzzzt.>> La porte est ouverte. Essuie tes bottes.
+10162|<<Une pause.>> T'as dit Cohen ? C'est ((Cohen)) qui t'envoie ? ##<<S'ensuit une série de jurons à peine intelligibles qui feraient blanchir les cheveux d'un marin du ciel.>>
+10163|<<Bzzzt.>> Écoute, mon chou : je vais t'écouter en souvenir du bon vieux temps. Mais ici c'est pas une œuvre de charité. Tu veux que je te gratte le dos, tu grattes le mien.
+10164|J'attends une ((livraison)). Deux semaines de retard maintenant. Y a des chances que le coursier soit passé de vie à trépas en essayant de traverser cette [[vieille usine en ruine]] sur le chemin.
+10165|Ramène-moi ce [[colis]], et on discutera.
+10166|<<Bzzzt.>> Si t'as pas mon [[colis]], ça m'intéresse pas.
+10167|%% <<Une longue pause, puis un grand bruit sourd.>> ##<<Bzzzt.>> La porte est ouverte. Essuie tes bottes.
+10168|&& Bien essayé, mon chou, mais je te vois aussi bien que je t'entends. Reviens quand t'auras la marchandise.
+10169|Allô ? Réveillez-vous !
+10170|<<[Laisser dormir.]>>
+10171|S'il n'y a personne, qui êtes-vous ?
+10172|Je cherche Morozov. C'est la bonne tour ?
+10173|Je vous en prie, j'ai besoin d'un abri ! Des machines renégates me poursuivent !
+10174|Je dégage.
+10175|Peut-être que j'ai envie de parler à personne de rien.
+10176|L'Interprète en chef Aphra m'envoie. C'est à propos du Problème de Sydovski.
+10177|Le nettoyeur Cohen m'envoie. Il a dit que vous pourriez m'aider.
+10178|J'ai dit quelque chose de mal ?
+10179|On dirait que vous ne vous portez pas dans votre cœur.
+10180|En fait, j'ai votre colis juste ici.
+10181|@@ <<[Mentir]>> Oh, vous voulez dire ((ce)) colis ? Il est un peu taché de sang, mais il a l'air intact.
+10182|<<La Machiniste trapue et vieillissante semble surprise de vous voir.>> ##Quoi ? Comment t'es entré ? Sors d'ici tout de suite ou ma sécurité va te griller comme une saucisse !
+10183|Quoi ? Pourquoi diable je ferais ça ? Sache que je suis au milieu d'un travail ((très)) important...
+10184|<<Elle se gratte la tête.>> Ah ouais, c'est vrai. Où est ce colis que... ? ##<<Elle vous toise de haut en bas.>> Ahhhh, fils de dieu. T'as rien du tout, hein ?
+10185|<<Elle plisse les yeux.>> T'es un vrai petit malin, hein ? Pourquoi t'inspecterais pas ((ÇA)) ?!? ##<<Elle tape sur un bouton de sa console.>>
+10186|<<Quelque chose dans le plafond crépite, puis se met à fumer.>> ##Ah, fils de dieu ! Je venais de réparer ça la semaine dernière...
+10187|Bon, qu'est-ce que tu veux, bon sang ? Sache que je suis au milieu d'un travail ((très)) important...
+10188|... et je parie que t'as pas mon ((colis)) non plus. ##Bon, qu'est-ce que tu veux, bon sang ? Sache que je suis au milieu d'un travail ((très)) important...
+10189|<<Vous remarquez à côté d'elle un roman d'amour bon marché ouvert à l'envers, ainsi que des piles d'assiettes sales et des tasses de thé à moitié vides.>>
+10190|Pff, tu peux pas laisser une fille en paix ? Qu'est-ce que tu veux encore ? ##<<Un roman d'amour bon marché est ouvert à l'envers à côté d'elle, avec des piles d'assiettes sales et des tasses de thé à moitié vides.>>
+10191|Pff, tu peux pas laisser une fille en paix ? Qu'est-ce que tu veux encore ?
+10192|On a fini, mon chou ? J'ai pas toute la journée. Ou la nuit. Il est quelle heure, déjà ?
+10193|<<Elle arrache le colis avec une rapidité inquiétante et le déchire, révélant une poignée de visions en bouteille.>> ##Oh oh oh ! Mais c'est le dernier Metcalfe. Viens voir maman...
+10194|<<Elle semble se rappeler votre présence.>> ##Pff, pourquoi t'es encore là ? T'as dit quelque chose à propos de [[Cohen]] ?
+10195|<<Elle semble se rappeler votre présence.>> ##Merde, j'imagine que je devrais te filer quelques pièces. Dommage pour le coursier, mais le malheur des uns fait le bonheur des autres, pas vrai ?
+10196|Maintenant, raccompagne-toi, tu veux ? Tata Morozov va être un peu occupée.
+10197|Modérateur, mon chou, c'est un [[Modérateur crânien]]. ##<<Elle se gratte la tête.>> Aphra, hein ? Cette garce m'écrit même pas, et maintenant elle veut un service. J'imagine qu'elle sait que je peux pas lui dire non...
+10198|<<Morozov secoue la tête.>> Cette idiote de garce...
+10199|La ((connaître)) ? Ha, bien sûr. Aphra et moi, on se connaît... depuis longtemps. À quoi elle rêve ces temps-ci ? Ahhh, me dis rien, je veux pas être mêlée à ça.
+10200|Pff. C'est un problème célèbre en théorie chiffrée, sur la question de savoir si on pourrait utiliser un sort « Avancer le Temps » pour aller en ((arrière)). On a toutes les deux été affectées à ce problème, il y a des années maintenant – c'est comme ça qu'on s'est rencontrées.
+10201|On dirait que je peux pas t'en empêcher. Qu'est-ce que tu veux savoir ?
+10202|Qu'est-ce que tu veux savoir d'autre ?
+10203|Je m'appelle [[Morozov]]. Je suis ingénieure crânienne, ce qui veut dire que je sais comment te fourrer un tas de mécanismes dans le cerveau sans te transformer en légume de concours.
+10204|Comme si ça suffisait pas, je suis aussi l'une des rêveuses les plus prolifiques de ce royaume. Si t'as déjà goûté une vision en bouteille, y a des chances que t'aies goûté les fruits de cette vieille caboche rusée. <<Elle se tape sur le côté de la tête.>>
+10205|Impliquée ? C'est quasiment moi qui fais tourner la boutique ! Je vends beaucoup de visions, mais j'en achète aussi ; on pourrait dire que je suis une connaisseuse. Faut connaître le bon art pour faire du bon art, pas vrai ?
+10206|Le commerce des visions, c'est à peu près le seul business qui nous reste dans ce royaume, et c'est pas dur de voir pourquoi. Les gens hors du Royaume en raffolent aussi. J'imagine que même quand tout va mal, nos rêves valent encore quelque chose.
+10207|J'ai vu tout ça venir, tu sais. L'hiver, la Corruption – tout ça, ou presque. Fallait pas être un génie pour voir que ça allait mal tourner. Tout est là dans les journaux de production royaux, sans parler de ce qu'on a sous les yeux.
+10208|Alors j'ai fait tout un foin en disant que j'avais besoin de calme pour mon travail. Que veux-tu ? Ta copine est une vraie diva. La Guilde m'a donné cette tour, et me voilà dans un isolement béni. Du moins jusqu'à ce qu'un balourd comme toi se pointe.
+10209|<<Elle sourit de toutes ses dents.>> Une qualité rare, hein ? Mais qu'est-ce qu'ils vont faire – me pendre ? Qui fera tourner leurs propres crânes, alors, et retapera les nouvelles recrues ?

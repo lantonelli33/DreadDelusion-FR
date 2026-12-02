@@ -1,0 +1,241 @@
+9354|Ah, le chien du Roi est revenu. Mais je ne crois pas que tu aies été invité à entrer.
+9355|Tu viens m'arrêter ?##<<Elle ricane en disant ça, comme si elle vous suppliait d'être assez bête pour le faire.>>
+9356|<<La sage vous crache au visage.>>##Tais-toi et va-t'en.
+9357|Garde ta salive. Tu m'as déjà fait perdre trop de temps.##<<Elle commence à se détourner, puis se redresse brusquement, comme si elle avait soudain perçu quelque chose de caché en vous.>>
+9358|<<La sage essaie de retenir un gloussement. Elle semble remarquablement imperturbable.>>##Très bien, viens donc m'arrêter.
+9359|<<Elle éclate de rire.>>##Non, je suppose que ce n'était pas une très bonne idée, hein ? Même un chien stupide comme toi sent le danger.
+9360|<<Elle arbore un sourire très inquiétant tandis que vous avancez vers elle.>>
+9361|<<Au moment où vous tendez la main pour l'attraper, elle pose un doigt sur votre paume d'un seul geste précis.##<<En une fraction de seconde, elle envoie une impulsion magique dans votre paume, directement à travers vos veines.>>
+9362|<<La décharge d'énergie liquéfie douloureusement votre squelette et fait enfler votre cerveau, qui explose hors de la bouillie visqueuse qui était encore récemment votre crâne.>>
+9363|<<La sage lance ensuite un autre sort pour nettoyer sans effort le gâchis que vous avez laissé, bannissant vos restes (et tous les viscères associés) dans les Plans de l'Agonie.>>
+9364|<<Vous mourez...>>
+9365|Oui, allons-y !##Je suis très fière de ma sélection.
+9366|Une question ? Bien sûr, cousin, ça ne me dérange pas.#Cet édifice est enchanté, alors nous pouvons parler librement ici.
+9367|Une question ? Très bien...##Mais ne répète rien de ce que je te dis hors de cette maison. Le Roi le saura, et ta couverture sera grillée.
+9368|Je ne veux pas être la raison de ton effacement.
+9369|C'était tout ce que tu voulais savoir ?
+9370|Le Roi ? Tu pourrais le voir comme... une sorte d'amas de puissantes malédictions et de sceaux.##Ce genre de magie était interdit, à l'époque où cette terre s'appelait [[Kardova]].
+9371|Je suis une grande sage, la dernière d'une longue lignée héréditaire.##Mon père siégeait au conseil avec les plus hauts dirigeants de l'ancienne [[Kardova]]... Mais je révèle peut-être un peu trop mon âge.
+9372|Je n'ai pas de nom.##Mon père était pareil, et sa mère avant lui. Le deuxième enfant était toujours le successeur.
+9373|Sans nom, on ne peut pas m'inscrire dans les runes. Et par conséquent, je suis immunisée contre un grand nombre de malédictions et de sorts – en particulier la [[magie chiffrée]].##Alors contrairement à la plupart des idiots de cette île, personne n'a jamais trafiqué mes souvenirs.
+9374|Je sais reconnaître quand quelqu'un s'est fait effacer des souvenirs, tu sais. ((C'est pour ça que tu m'as intéressée))...
+9375|Ah, les histoires que je pourrais raconter sur cette terre telle qu'elle était dans ma jeunesse... Je ne sais pas par où commencer.##Tout le paysage a changé après que cette maudite cité a jeté l'ancre. Même le temps qu'il fait.
+9376|Les choses étaient plus lentes, à l'époque. Chaque fois que la nourriture venait à manquer, les familles s'unissaient pour produire l'offrande nécessaire à la déesse mère. Tout le monde se connaissait.
+9377|Le Roi a effacé presque tout souvenir de la déesse mère et de ses deux filles. Mais quand j'étais plus jeune, leurs noms imposaient une puissance et un respect sans égal.
+9378|La légende dit que la déesse tomba enceinte par l'esprit, et donna naissance à ses jumelles par les oreilles.
+9379|À sa fille aînée, née de la lune, elle donna les montagnes du nord-est.##Et à sa fille cadette, née du soleil, elle donna les falaises du sud, où la Corruption sévit aujourd'hui.
+9380|Quand le Roi est arrivé, la déesse mère a connu une mort lente, émaciée et oubliée de tous sauf d'une poignée. Nos sacrifices ne pouvaient que ralentir son déclin.##Nous l'avons enterrée en secret, et ses jumelles se sont dispersées pour se cacher.
+9381|Prends soin de toi, cousin.
+9382|Oui, j'aimerais faire affaire.
+9383|Non, je suis venu pour autre chose.
+9384|<<[Montrer l'insigne de Machiniste]>> En fait, je ((suis)) au service du Roi.
+9385|Je suis venu faire affaire.
+9386|Je suis venu vous poser une question.
+9387|Vendre de la magie est illégal. Je suis venu vous arrêter.
+9388|Non, je suis venu faire affaire.
+9389|Non, je suis venu m'excuser.
+9390|Oui, je suis ici pour vous arrêter.
+9391|En fait, je ferais mieux de m'abstenir...
+9392|<<[L'arrêter]>> Par l'autorité du Roi !
+9393|Faisons affaire.
+9394|Puis-je poser une question ?
+9395|Qu'((est)) le Roi Mécanique ?
+9396|Comment vous appelez-vous ?
+9397|Parlez-moi de l'ancienne Kardova.
+9398|Parlez-moi des anciens dieux.
+9399|Cinq jours que je dors ici maintenant...
+9400|Ils disent que je suis accusé d'avoir volé mon Vrai Nom, que je peux pas entrer à [[Ferropolis]] tant que le [[Roi]] a pas statué sur mon cas.##Mais je ((sais)) rien d'aucun cas ! J'ai vécu ici toute ma vie !
+9401|Ils veulent rien me dire d'autre parce qu'ils peuvent pas être sûrs que je suis vraiment moi.
+9402|Ils veulent que je dépose une pétition, mais je peux pas le faire tant qu'ils me laissent pas entrer.##C'est de la folie...
+9403|Oh, c'est encore toi. Tu te souviens de moi ? Celui qui campait sous la ville parce qu'on disait que j'avais volé mon Vrai Nom ?
+9404|Pardon si j'ai l'air un peu hagard. Je viens de passer Dieu sait combien de temps coincé hors de la ville à cause d'un malentendu royal.
+9405|Me demande pas comment ni pourquoi, mais d'un coup, le Roi a statué sur mon cas. Une minute j'étais une non-personne qui gelait hors des murs, la suivante on m'accueillait sans poser de questions.
+9406|Par les rouages du Roi, ça fait du bien d'être chez soi.
+9407|<<En vous voyant, ses yeux s'écarquillent et sa main trace une sorte de signe occulte.>> ##Miséricorde du Roi, comment avez-vous franchi les protections ?!
+9408|<<Il attrape une poêle sur une étagère voisine et la brandit sans conviction.>> ##R-reculez ! Au nom de Sa M-m-majesté, je vous abjure ! Vous n'avez aucun p-p-p-pouvoir ici !
+9409|<<Il baisse lentement la poêle.>> ##Vous n'êtes... pas l'un d'eux, hein ? Vous voyagez vraiment par ici. Oh, je vous en prie, Votre Majesté, veillez sur cette âme courageuse.
+9410|<<Il ferme les yeux et marmonne.>> Votre Majesté, je vous en supplie, veillez sur cette âme courageuse. Protégez-la de la Corruption. Et je vous en prie, ((je vous en prie)), accordez-moi ma pétition de relogement.
+9411|<<Il grimace.>> Faites juste attention à vous là-dehors, d'accord ?
+9412|Peut-être un [[Myrmidon]] renégat, ensorcelé par le Saboteur pour désobéir au Roi.
+9413|Ou peut-être même un [[Corrompu]]...##Un des ouvriers du navire terrestre m'a dit que ça se propageait par ici.
+9414|Je les entends, vous savez. Ils griffent et cognent à ma porte une nuit sur deux.##Parfois on dirait qu'ils frappent. Parfois ils disent des choses. Mais je n'écoute pas ; je sais que ce ne sont que des mensonges.
+9415|C'est une malédiction immonde, causée quand un comportement insensé ou déloyal entre en conflit avec la magie du Roi. Du moins, c'est ce que dit la Guilde des Machinistes.
+9416|Mais je ne comprends pas. Les gens d'ici font tous les sacrifices, atteignent tous les quotas. Nous honorons le Roi à chaque lueur et à chaque pénombre.##Il doit y avoir quelque chose qui nous échappe, quelque chose de plus qu'on peut faire...
+9417|Je suis l'un des rares fermiers qui restent par ici. Je surveille les machines, j'analyse les ordres de Ferropolis, je nettoie les têtes de cristal, et je guette les fuites thaumiques.##Sauf que les machines sont devenues folles, et qu'on ne peut rien planter avec toute cette neige.
+9418|Sa Majesté doit avoir une raison pour cet hiver. J'aimerais juste que quelqu'un nous dise laquelle.
+9419|Au moins, la neige commence à fondre. Je prends toutes les victoires que je peux.##Tout est progressif. Bien sûr, les machines essaient toujours de nous tuer, mais elles sont un peu moins agressives ces derniers temps. Ce n'est pas une solution, mais c'est au moins une amélioration.
+9420|Ces derniers temps, les machines s'attaquent entre elles. Ce royaume tombe en morceaux.##Au moins, la neige commence à fondre.
+9421|Calmez-vous. Je ne suis pas là pour vous faire du mal.
+9422|Lâchez cet ustensile, ou vous le regretterez.
+9423|Tremble, mortel, car ton heure est venue !
+9424|Pour qui me preniez-vous, tout à l'heure ?
+9425|Que savez-vous de la Corruption ?
+9426|Que faites-vous ici ?
+9427|Bonne chance à vous.
+9428|<<Ce vieux paysan murmure et marmonne tout seul, poussant parfois un cri. Quand vous approchez, il se tait soudain, et l'appréhension plisse son visage tanné.>>
+9429|Ohé ? Qui va là ? Quelle sorte de chose es-tu ? Approche, si tu n'es pas Corrompu... ##... ou sont-ce mes lares, revenus montrer de la pitié à ce vieux fou ?
+9430|<<Il y réfléchit, les yeux errant sur vous et au-delà. De toute évidence, il est aveugle.>> ##Peu de voyageurs ces temps-ci, non. La frontière est barrée et verrouillée comme une porte de grange. Alors soit tu es un criminel, soit quelque chose de pire.
+9431|<<Il y réfléchit, les yeux errant sur vous et au-delà. De toute évidence, il est aveugle.>> ##Un étranger, oui ? Mais ce qui t'a pris de voyager ((ici)), voilà un vrai mystère.
+9432|<<Il tend la main pour toucher l'insigne, palpant ses bords tranchants. De toute évidence, il est aveugle.>> ##Ainsi tu l'es, et ainsi tu dois l'être. Eh bien, voilà un honneur pour le Vieux Yod. Longue vie au Roi, oui, oui.
+9433|Le Vieux Yod n'a pas eu de visiteurs depuis bien des mois, non. Aucun comme toi, du moins. Peut-être qu'il n'en reste plus... ##Ah, cruel hiver, pourquoi te moques-tu de ton souverain ? Ô lares, où vous êtes-vous enfuis ?
+9434|... doucement maintenant, ô clair de lune, verse-toi dans les mains du pauvre Yod. N'ai-je pas été bon pour toi ? Quoi, feu follet ! Peur d'un peu de givre...
+9435|<<Le vieux fermier retombe dans le silence, marmonnant parfois quelque chose d'incompréhensible.>>
+9436|Vers les lampes vives et les feux chauds, oui, vers les serrures et les clés et les signes de protection. [[Ferropolis]], c'est là qu'ils sont partis. Sur pilotis et bien gardés, à l'abri de la Corruption, en sécurité dans les bras de notre Roi.
+9437|Mais le vieux Yod est têtu, vois-tu ? Têtu comme un roc. Il travaille cette ferme depuis l'an zéro, ou à peu près. Que lui importent la neige fondue ou la neige, les monstres ou les machines ? Le Roi protégera cette maison, ou tout n'aura servi à rien.
+9438|Étoile Noire, hein ? Sûrement une créature de la nuit.##Prends garde, oh, trois fois garde à ceux qui suivent de telles sirènes célestes. Ils sont nés sous une mauvaise étoile, voguant vers un destin écrit dans le ciel pour que tous le lisent, sauf eux.
+9439|Le nom me dit quelque chose, mais le temple est en ruines. Reviens l'an dernier, ou la décennie dernière, quand la flèche brillait encore et que les chants de joie résonnaient sous les guirlandes.
+9440|Jour après jour il neige, semaine après semaine et mois après mois. Le pauvre Yod ne peut pas semer, ne peut pas récolter, ne peut rien faire pousser. Quelqu'un devrait le dire au Roi, mais qui écoute Yod ? Seuls les vents et les feux follets lui rendent visite, depuis que les lares ont fui.
+9441|Des mois de neige, et ça vient à peine de cesser. Le pauvre Yod ne peut pas semer, ne peut pas récolter, ne peut rien faire pousser. Nous mourrons de faim avant la prochaine récolte.##Quelqu'un devrait le dire au Roi, mais qui écoute Yod ?
+9442|<<Il tend la main pour toucher l'insigne, palpant ses bords tranchants, puis grimace.>> ##Un Machiniste, alors, et tu dois donc dire la vérité. Eh bien, voilà un honneur pour le Vieux Yod. Longue vie au Roi, oui, oui...
+9443|Des impôts, dis-tu ? Le vieux Yod n'a pas payé ses impôts ? Ah, flûte et trois fois flûte. Ô Yod, très négligent, implore le pardon du Roi... ##<<Il se met à fouiller dans ses affaires.>>
+9444|On ne m'appelle pas le Vieux Yod le Riche, non, non. Mais Yod le Débiteur ? Jamais ! ##<<Il vous glisse quelques pièces dans les mains.>>
+9445|Écoute-moi bien, votre honneur. Dis humblement à Sa Majesté qu'elle devrait mettre fin à cet hiver.##Personne ne t'a peut-être dit comment c'est par ici. Mais maintenant tu vois, n'est-ce pas ?
+9446|Écoute-moi bien, votre honneur. Dis humblement à Sa Majesté que nous mourons toujours de faim.##Personne ne t'a peut-être dit comment c'est par ici. Mais maintenant tu vois, n'est-ce pas ?
+9447|Si tôt, si tôt, laisser le vieux Yod tout seul ? Ah, mais tu es déjà venu ici, et ici tu reviendras. Pas longtemps, pas longtemps, non, non...
+9448|<<La main du vieux fermier trouve la vôtre et la serre doucement. Vous laissez Yod murmurer pour lui-même, ou pour quelque chose que vous ne voyez pas.>>
+9449|N'ayez crainte. Je ne suis qu'un voyageur.
+9450|Corrompu ?
+9451|[Montrer l'insigne de Machiniste] Je suis en mission officielle.
+9452|Où sont partis tous les gens d'ici ?
+9453|Y a-t-il jamais eu un ancien mercenaire des Étoiles Noires par ici ?
+9454|Depuis combien de temps dure l'hiver, maintenant ?
+9455|[Montrer l'insigne de Machiniste] Citoyen, j'ai bien peur que vous ayez des impôts impayés.
+9456|Prenez soin de vous, l'ancien.
+9457|<<Une voix mécanique sourde tonne à travers la visière de la grande machine.>> ##[[ÉDIT]] : HALTE & CONFESSE-TOI, CITOYEN, CAR TU TE TIENS DEVANT UN SERVITEUR DU ROI MÉCANIQUE.
+9458|RÉFLEXION... ##[[HÉLAS]], TA REQUÊTE DÉPASSE LES ATTRIBUTIONS DE CETTE INCARNATION. LES PÉTITIONS À SA MAJESTÉ PEUVENT ÊTRE SOUMISES AU MACHINARIUM.
+9459|[[ÉVALUATION]] : TU ES UN VAGABOND DE LOYAUTÉ INCONNUE. PAR CONSÉQUENT,##[[ÉDIT]] : NE TROUBLE PAS LA PAIX DU ROI, CAR TU ES SURVEILLÉ & TROIS FOIS SURVEILLÉ.
+9460|GLOIRE À SA MAJESTÉ MACHINUS REX, LE ROI MÉCANIQUE.
+9461|Ravi de faire votre connaissance.
+9462|Vous ressemblez plutôt à un tas de ferraille, si vous voulez mon avis.
+9463|Pardon, comment exactement « se confesse »-t-on ?
+9464|Impressionnant, hein ? T'inquiète pas, celui-là est de notre côté. Mais un mot de moi et il te sautera dessus comme une bête sauvage – alors fais la queue comme tout le monde.
+9465|L'un des plus redoutables serviteurs du Roi Mécanique – un [[Myrmidon Mécanique]]. Censé être plus loyal que n'importe quel soldat humain. Mais si t'es passé par la campagne, tu sais comment ça a tourné.
+9466|<<Le garde sourit.>> J'imagine que tu vas devoir supporter ma pomme encore un petit moment, hein ?
+9467|Qu'est-ce que c'est que cette machine ?
+9468|Je vais y aller.
+9469|<<Le garde-frontière est occupé à une sorte de jeu de lettres. Il ne lève pas les yeux.>>##Oui ?
+9470|<<Le garde retourne à son jeu, vous ignorant apparemment.>>
+9471|<<Le garde retourne à son jeu, vous ignorant apparemment.>> ##<<De toute évidence, il vous faudra trouver un autre moyen d'entrer dans le Royaume Mécanique.>>
+9472|<<Il examine votre permis à la loupe, puis tape des commandes sur une machine. Vous remarquez des touffes de coton qui dépassent de ses oreilles...>>
+9473|<<Soudain, la machine crisse comme l'ongle d'un dieu raclant le tableau noir de votre âme, et votre estomac se noue comme si vous tombiez d'une grande hauteur.>>
+9474|<<Au bout de plusieurs minutes, le garde retire ses bouchons d'oreilles.>> ##Sa Majesté dit que vous pouvez passer. Longue vie au Roi Mécanique.
+9475|En effet, non.
+9476|Ça veut dire que vous ne pouvez pas passer.
+9477|<<L'homme lève les yeux. Il a l'air de s'ennuyer, comme s'il récitait par cœur.>>##Vers le très glorieux [[Royaume Mécanique]], une terre de merveilles et d'abondance sans égale parmi les royaumes mortels, grâce à la sagesse toujours croissante du [[Roi Mécanique]].
+9478|<<Il vous dévisage, les sourcils froncés par une confusion sincère.>> Vous faites erreur. Je n'ai pas d'enfant.
+9479|<<Il lève les yeux vers vous, l'expression indéchiffrable.>> Vous faites erreur. Je n'ai pas d'enfant.
+9480|L'entrée est interdite, par ordre du Roi Mécanique.
+9481|De tels documents ne valent rien dans le Royaume Mécanique.
+9482|Vous l'appelleriez l'« Union Apostatique ».
+9483|Parce que nous ne reconnaissons pas l'Entité Défaitiste.
+9484|Sans importance. Nous ne reconnaissons ni l'Entité Défaitiste ni ses méthodes d'identification.
+9485|Parce que c'est une excroissance défaitiste de cupidité et de privilèges, dirigée par une cabale de sophistes fossilisés et d'aristocrates jaloux. ##<<Il a l'air de s'ennuyer toujours autant, et ne lève toujours pas les yeux.>>
+9486|Les exceptions ne sont permises que sur ordre spécifique du Roi.
+9487|Les pétitions à Sa Majesté peuvent être soumises par l'intermédiaire de la Guilde des Machinistes à Ferropolis.
+9488|Traversez ce pont, suivez la route. Ensuite, demandez à quelqu'un d'autre. Je suis garde-frontière, pas cartographe.
+9489|Plus maintenant.
+9490|<<Le garde ne lève pas les yeux.>>##Vous ne pouvez pas.
+9491|&& <<Le garde ne lève pas les yeux.>> Bon à savoir.
+9492|Les lettres de réclamation peuvent être adressées à l'officier du pont-porte. Toutes les réclamations seront traitées dans un délai de trois à six ans. ##Cependant, vous devez d'abord épuiser les voies habituelles en demandant une exception d'entrée.
+9493|<<Il vous fait signe de passer.>>
+9494|%% <<Le garde lève les yeux vers vous, puis les relève une seconde fois, stupéfait. Pris dans le faisceau incandescent de votre charisme sublime, il vous fixe sans défense dans les yeux, comme s'il tombait dedans.>>
+9495|... euh. Restez là. ##<<Il disparaît une minute. Vous entendez un feuilletage frénétique de pages, de nombreux jurons marmonnés, puis une série de claquements et de tintements mécaniques.>>
+9496|<<Le garde revient.>> ##Votre, euh, numéro liturgique ?
+9497|Grade ?
+9498|Tribunal ?
+9499|Très bien. Vous allez vous rendre immédiatement à [[Ferropolis]] et vous présenter au [[Machinarium]] pour expliquer votre mission.
+9500|Mais sachez ceci. Le très glorieux Roi Mécanique a été informé de votre présence. Chacun de vos pas sera enregistré par des machines aux capacités ((terrifiantes)). Vos actes, vos pensées, vos ((rêves)) mêmes seront prédits et comptabilisés.
+9501|Tout écart par rapport à ces instructions entraînera... comment avez-vous dit, déjà ? De ((graves)) conséquences diplomatiques.
+9502|<<Il marque une pause, vous fixant dans les yeux comme s'il oubliait ce qu'il était en train de faire.>>##Je... euh... Longue vie au Roi !
+9503|Longue vie au Roi !
+9504|<<Le garde avale votre crachat, rouge écarlate. Il vous regarde comme si une douce brise suffirait à le briser.>>##M... merci...
+9505|<<[Remettre votre permis de voyage pour inspection]>>
+9506|J'aimerais traverser le pont-porte, s'il vous plaît.
+9507|Non ?
+9508|Pourquoi pas ?
+9509|Qui le dit ?
+9510|Excusez-moi, où mène ce pont-porte ?
+9511|On ne s'est pas déjà rencontrés ? Le panneau à Ferropolis. Votre enfant disparu.
+9512|Bonne chance avec votre jeu.
+9513|Mais j'ai un passeport valide juste ici.
+9514|Et si j'avais un passeport valide de l'Union Apostatique ?
+9515|Et si j'avais une lettre d'un dignitaire de l'Union ?
+9516|Oh, laissez tomber.
+9517|Alors qu'est-ce que vous ((acceptez)) ?
+9518|Tout le monde accepte les passeports de l'Union.
+9519|Comment ça se fait ?
+9520|Pardon, l'entité QUOI ?
+9521|Pourquoi l'appelez-vous comme ça ?
+9522|Alors pourquoi ne la reconnaissez-vous pas ?
+9523|N'y a-t-il aucune exception à l'interdiction d'entrée ?
+9524|Comment puis-je obtenir un ordre du Roi ?
+9525|Comment aller à Ferropolis ?
+9526|Donc c'est de l'autre côté du pont, que je ne peux pas traverser parce que l'entrée est interdite ?
+9527|Y a-t-il un autre moyen d'entrer dans le Royaume Mécanique ?
+9528|<<[Offrir 30 pièces]>> Peut-être que je pourrais vous dédommager... ?
+9529|@@ Je suis de l'Inquisition. Laissez-moi passer ou il y aura de graves conséquences diplomatiques.
+9530|J'aimerais faire une réclamation.
+9531|Et si je pouvais ((vous)) obtenir un passeport de l'Union ?
+9532|Comment demander une exception d'entrée ?
+9533|XVII.
+9534|Ça ne vous regarde pas.
+9535|Confesseur.
+9536|Supérieur au vôtre.
+9537|Le Douzième.
+9538|Vous n'avez pas besoin de le savoir.
+9539|On verra...
+9540|<<[Lui cracher dans la bouche]>>
+9541|La frontière est fermée.
+9542|[[Il vous renvoie le passeport]]##Nous n'acceptons pas ça.
+9543|[[Il lève les yeux au ciel et vous congédie d'un geste.]]##Qu'est-ce qu'un rat de l'inquisition vient fouiner par ici, d'abord ? Je pourrais vous faire arrêter, vous savez.
+9544|Circulez.
+9545|Pas question. Maintenant, partez d'ici.
+9546|<<[Remettre votre passeport de l'Union]>>
+9547|Laissez-moi juste passer. J'ai besoin de rentrer chez moi.
+9548|<<Vous voyez un homme d'âge mûr aux cheveux clairsemés et aux épaisses moustaches, qui bricole un esquif du ciel. Sa peau est tannée, et une pipe reste on ne sait comment dans sa bouche pendant qu'il trime.>>
+9549|Fiche le camp, je travaille.
+9550|Un homme qui travaille et qu'on ne doit pas déranger.
+9551|Et moi, je fais que travailler. Voilà.
+9552|<<L'homme referme un panneau de son esquif, puis se tourne pour vous examiner.>> ##Hrmpf. Peut-être. Ou peut-être pas. Ça dépend de combien tu peux être utile.
+9553|Hrmpf. Tu n'as pas l'air d'un inquisiteur. Ou peut-être tu es sous couverture, oui ?
+9554|Hrmpf. De l'Union ? Tu es très loin de chez toi, parasite. On sait tous les deux que tu n'as aucune autorité ici.
+9555|Tu trouveras les papiers en règle, mais ça ne te fera pas passer devant la file. Sauf bien sûr si tu as un vrai mandat.
+9556|D'ailleurs, tu n'as pas l'air d'un inquisiteur. Ou peut-être tu es sous couverture, oui ?
+9557|D'un génie. Premier vœu, c'était l'esquif du ciel. Deuxième vœu, que des inconnus posent des questions agaçantes. Troisième, que les inconnus tombent dans une fosse à peste.
+9558|Je m'appelle [[Mikhail]], mais les amis m'appellent [[Misha]]. Toi et moi, nous ne sommes pas amis. Pas encore.
+9559|Pour ses péchés, le vieux Misha est le seul marin du ciel indépendant des Îles Oniriques avec un vrai permis de cargaison pour le [[Royaume Mécanique]].
+9560|Misha a grandi là-bas, beaucoup d'années, alors il connaît tous les trucs secrets pour faire approuver tes papiers.
+9561|Mais le Royaume Mécanique, ce n'est pas facile d'y entrer. Frontières fermées, visiteurs emprisonnés. Alors les talents de Misha sont très demandés.##Délai d'attente actuel pour nouveaux clients, environ un an.
+9562|Pour ses péchés, le vieux Misha est le seul marin du ciel indépendant du Royaume Mécanique avec un vrai permis pour importer des marchandises de et vers [[Hallowshire]].
+9563|Misha a grandi ici, beaucoup d'années, alors il connaît tous les trucs secrets pour faire approuver tes papiers.
+9564|Mais le Royaume Mécanique, ce n'est pas facile d'en sortir. Frontières fermées, émigrants emprisonnés. Alors les talents de Misha sont très demandés. ##Délai d'attente actuel pour nouveaux clients, environ un an.
+9565|Alors, tu n'es pas mort ! Tu évites les ennuis, oui ?
+9566|Alors ? Tu as quelque chose à dire qui vaut le souffle ?
+9567|Alors ? Parle vite, avant qu'on attire les yeux du Roi.
+9568|On a fini ? Ou tu as encore affaire avec Misha ?
+9569|Alors, ton harcèlement est-il arrivé à sa fin ?
+9570|Seulement quatre règles pour voler avec Misha##Un : ne pas se pencher par-dessus bord.##Deux : ne pas nourrir la méduse ; ce n'est pas ton amie.##Trois : ne pas vomir dans le bateau.
+9571|Dernière règle : Misha ne va jamais à l'intérieur des terres dans le Royaume Mécanique. Une fois que tu quittes le point d'atterrissage de Misha, tu te débrouilles seul. ##Alors ! Prêt pour le voyage palpitant du jour ?
+9572|Ça ne te regarde pas, tête d'épingle.
+9573|Ah, le temps. On croit toujours en avoir tellement.
+9574|Ne meurs pas, ami.
+9575|Hrmm. Peut-être.
+9576|Ne meurs pas. Misha déteste perdre un client.
+9577|Hein ? Les oreilles de Misha doivent être pleines de cambouis. Misha a cru t'entendre dire que tu veux ((retourner)) au Royaume Mécanique.
+9578|Encore ? Tu es coincé dans ce trou à rats ((encore)) ? Qu'est-il arrivé à tes chers petits enfants, hm ? L'un d'eux a oublié sa poupée ?
+9579|Encore ? Tu es coincé dans ce trou à rats ((encore)) ?
+9580|Hrmpf. Bon, c'est ton enterrement. Mais entrer n'est pas aussi simple que sortir.
+9581|Comme un client malin comme toi le sait sûrement, l'entrée dans le Royaume Mécanique est strictement interdite. Alors, nous devons encore une fois parler comme parlent les philosophes.
+9582|Laisse tomber, Misha ne veut même pas savoir comment.
+9583|Le marché est le même. Pour [[40 pièces]], Misha te transfigure en innocent tonneau de sardines par la magie de... ##<<Il crache.>> ((La paperasse)).
+9584|Tu es très drôle. Cargaison oui, gens non. Comme un client malin comme toi le sait sûrement, l'entrée dans le Royaume Mécanique est strictement interdite. ##Bien sûr, quand on veut, on peut, hm ?
+9585|Hrmpf. Beaucoup demandent ça à Misha. Mais je suis sûr qu'un client malin comme toi sait que l'émigration hors du Royaume Mécanique est strictement interdite. ##Sauf si tu as un permis de sortie officiel du Roi.
+9586|Pas avec Misha, attention. Misha fait tout dans les règles. Mais... si on parle dans l'abstrait, comme parlent les philosophes...
+9587|<<Il ricane.>> C'est ce que Misha pensait. Officiellement, Misha ne peut pas t'aider. ##Mais, si on parle dans l'abstrait, comme parlent les philosophes...
+9588|Si un voyageur, tout à fait comme toi, donnait à un marin du ciel, tout à fait comme Misha, un vrai [[passeport de l'Union Apostatique]], alors peut-être – en théorie, oui ? – on pourrait s'arranger.
+9589|Demandons-nous d'abord, qu'est-ce qu'une cargaison ? C'est simple : un objet transporté d'un endroit à l'autre. Doit-il être mort ? Non ; Misha a souvent transporté des bêtes et de la volaille. Alors, une personne peut-elle être une cargaison ? Peut-être, si elle est inscrite sur le manifeste.
+9590|Un passeport de l'Union, c'est un vrai trésor dans le Royaume Mécanique. Inutile pour entrer, mais aujourd'hui la plupart des gens veulent sortir. Alors, philosophiquement parlant, ce serait peut-être un échange équitable.
+9591|Mais qu'((est))-ce qu'une personne ? Beaucoup y ont réfléchi, sans résultat. Alors pourquoi une personne ne serait-elle pas inscrite comme fût de bière, ou caisse de visions en bouteille ? ##La philosophie de Misha est souple. Pour [[40 pièces]], ça peut se faire.
+9592|En cela, nous sommes pareils.
+9593|Ça conviendra très bien à Misha.
+9594|On en a parlé. Apporte à Misha un vrai [[passeport de l'Union Apostatique]], et peut-être qu'on pourra s'arranger.

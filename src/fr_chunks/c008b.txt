@@ -1,0 +1,112 @@
+1932|Par ici ##[[LES TERRES CORROMPUES]].##Sur ordre du Roi, l'entrée est interdite à tous les citoyens.
+1933|Par ici ##[[LA CITÉ DU PROGRÈS]].##((Une note jointe :)) Ces ruines sont INTERDITES D'ACCÈS.
+1934|Par ici ##[[LE CIMETIÈRE DES OBJETS]].##Dépôt sauvage interdit !
+1935|Par ici ##[[PHARE ROYAL]].##Réservé aux Machinistes.
+1936|Par ici ##[[LA BIBLIOTHÈQUE DU MENSONGE]].##
+1937|Par ici ##[[CAMP DE NETTOYAGE]].##
+1938|Hallowshire central
+1939|Hallowshire oriental, terres agricoles
+1940|Hallowshire occidental, forêt
+1941|Hallowshire méridional, marais
+1942|Région infinie du Nord
+1943|Région infinie du Centre
+1944|Région infinie du Sud
+1945|Repaire de l'Étoile Noire
+1946|Royaume Mécanique du Nord
+1947|Royaume Mécanique du Centre
+1948|Royaume Mécanique du Sud
+1949|Confins Nord-Ouest
+1950|Confins Nord-Est
+1951|Confins Sud-Ouest
+1952|Confins Sud-Est
+1953|Raid de l'Inquisition
+1954|Arbre creux
+1955|Coquille verticale
+1956|Hallow
+1957|Mausolée Nord
+1958|Mausolée Sud
+1959|Ferme à chair de Penitent Thaw
+1960|Sépulcre
+1961|Domaine du Seigneur Rhydder
+1962|Beffroi
+1963|Donjon paeguthien
+1964|Tour des brigands
+1965|Dirigeable Golden Typhos
+1966|Château de Hallow
+1967|Tente du cartographe
+1968|Étrange maison
+1969|Chambre forte emberienne
+1970|Académie Érudite
+1971|Île wikkane
+1972|Château de côtes
+1973|Ver conscient
+1974|Manoir Thornwood
+1975|Domaine de la Duchesse
+1976|Ruines de Verdant
+1977|Donjon des Cadavres
+1978|Rustburg
+1979|Ruine emberienne
+1980|Bibliothèque du Mensonge
+1981|Camp de nettoyage
+1982|Répit du Rêveur
+1983|Le Cimetière des Objets
+1984|La Fabrique Royale de Visions
+1985|Cité perdue du Progrès
+1986|Le Phare Royal
+1987|Machine excavatrice
+1988|Tour de Morozov
+1989|Champignon Sacré
+1990|Village de Pwyll
+1991|Oignons Pourris
+1992|Machine de la Guerre des Dieux
+1993|Squelette d'un dieu
+1994|Boutique secrète
+1995|Vaisseau emberien écrasé
+1996|Cercle du Château Mollusque
+1997|Bingo
+1998|Hurleur
+1999|Râle d'Agonie
+2000|L'Éventreur
+2001|Tueur de Dieux
+2002|Droog
+2003|Lâche Rien
+2004|Giclée de Sang
+2005|Os Brillants
+2006|Pétoire
+2007|Vapeur Toxique
+2008|Ver de Grimoire
+2009|Le Lâche
+2010|Terreur de la Ville
+2011|Blondinet
+2012|Sang de Fer
+2013|Mâchoires Rouillées
+2014|Chevaux-Vapeur
+2015|Jimmy
+2016|La Créature
+2017|Instruments occultes
+2018|Divers instruments occultes jonchent la salle. Ils ont été assemblés de façon brouillonne et amateure - mais ils semblent néanmoins produire l'effet escompté. Un sentiment d'effroi diffus emplit l'air, et bien que le colossal cadavre divin qui domine la pièce semble sans vie, vous sentez une présence indicible s'éveiller. ##Parmi le fatras, vous trouvez une clé couverte de minuscules champignons. Culwych voudra en entendre parler.
+2019|Notes suspectes
+2020|Le bureau contient plusieurs notes griffonnées, portant surtout sur des sorts d'illusion. D'après ce que vous trouvez, vous en déduisez que quelqu'un tentait de lancer une illusion de grande ampleur. Il y a aussi de nombreux croquis anatomiques de nautilobes... ##Il semble que le monstre géant ne soit pas du tout ce qu'il paraît. C'était une ruse, depuis le début.
+2021|Antiquités wikkanes
+2022|Vous trouvez un assortiment d'antiquités wikkanes ; des notes sur les rites contractuels, de vieux vêtements poussiéreux et plusieurs instruments inconnus.
+2023|Une puanteur écœurante
+2024|La puanteur écœurante de la bile envahit la chambre de chair. Devant vous, un énorme tube digestif palpite et pulse d'acide corrosif. ##On dirait que ce champignon a des ((organes.)) ##Vous distinguez à peine une silhouette qui se tortille derrière des couches de chair translucide ; vous devriez enquêter.
+2025|Il ne semble rien se passer.
+2026|Vous ressentez soudain un sentiment d'urgence...
+2027|Quelque part, un sablier s'est vidé.
+2028|Une soudaine euphorie : tous les crânes sont éveillés.
+2029|Meilleur temps :
+2030|Pouvez-vous battre votre meilleur temps ?
+2031|Nouveau record !
+2032|Trop lent...
+2033|Victimes du joueur
+2034|Morts du joueur
+2035|Victimes des invocations
+2036|Niveau d'Envoûtement
+2037|Thés bus
+2038|Bières bues
+2039|Le nombre total de vies, humaines ou non, que vous avez prises.
+2040|Le nombre total de fois où le Dieu Enchaîné vous a ramené du seuil de la mort.
+2041|Le nombre total de vies que vos créatures invoquées ont prises en votre nom.
+2042|Votre niveau actuel du sort Envoûtement, qui détermine si un ennemi peut être envoûté pour combattre à vos côtés. Le niveau de base dépend de votre Charme, mais certains modificateurs peuvent l'augmenter encore.
+2043|Le nombre de thés que vous avez bus. Pensez à faire régulièrement des pauses thé, de préférence avec une jolie vue.

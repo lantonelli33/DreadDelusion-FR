@@ -1,0 +1,204 @@
+9595|On en a parlé. Pour [[40 pièces]], Misha te transfigure en innocent tonneau de sardines par la magie de... ##<<Il crache.>> ((La paperasse)).
+9596|Oh, de l'or ? Je suis si impressionné. Je ne peux trouver d'or nulle part ailleurs. ##<<Mikhail ricane avec mépris.>>
+9597|Misha a rencontré beaucoup de ton espèce. Vous croyez que tout est à vendre. Vous croyez même pouvoir acheter l'amour. Tu ne vaux pas mieux qu'une bête sauvage qui renifle les cadavres.
+9598|%% <<Mikhail pousse un profond soupir.>>##Le cœur de Misha n'est pas une pierre. Tu peux partir – mais toi seul. Toute autre famille encore ici, elle doit payer. Les frais sont les frais, oui ?
+9599|&& <<Mikhail ricane.>> Alors tes enfants vont apprendre beaucoup de nouveaux talents. Misha a déjà entendu celle-là.##[[40 pièces]], c'est le prix, et pas moins.
+9600|<<Mikhail compte vos pièces, puis secoue la tête.>> ##Ce n'est pas ce qu'on a convenu. N'essaie pas d'entuber Misha – c'est très haut, là-dehors.
+9601|Maintenant, écoute : c'est un aller simple. Si tu veux voler encore, nous devons faire un nouvel arrangement.
+9602|Enfin nous avons une conversation sérieuse. Misha s'assurera qu'il trouve un bon propriétaire.
+9603|Alors. Peut-être tu penses : et si ce marin du ciel, fringant mais énigmatique, n'est qu'un vulgaire escroc ? Et s'il prend mon beau passeport et me jette par-dessus bord ? ##N'aie pas si peu de foi en Misha.
+9604|<<Il vous tend une parodie grossièrement dessinée de passeport de l'Union Apostatique.>> ##Montre ce document de voyage authentique au [[Facteur Royal]] dans la cité de [[Ferropolis]], après l'atterrissage. Bonne amie de Misha. Elle s'assurera que tu peux traverser le pont-porte à l'avenir.
+9605|Officiel ? C'est ce que tu désires ? Officiel, ça veut dire des greffiers et des tampons, des fouilles et des menottes. C'est le chevalet, l'estrapade, le sort qui fait brûler tes poumons comme si tu te noyais jusqu'à ce que tu trahisses toutes tes croyances. Oui, Misha sait tout sur « officiel ».
+9606|Ah, mais Misha oublie. Tu es un Inquisiteur. Alors tu aimes bien l'officiel, oui ?
+9607|Des questions, des questions. Toujours tant de questions. Tu ne te fatigues jamais ?
+9608|Sûrement tu n'oublies pas ton vieux copain Misha ? Ah, mais tu es si occupé, toujours à courir d'un côté à l'autre.
+9609|Le nom, c'est [[Mikhail]]. Les amis m'appellent [[Misha]]. Je vole vers le Royaume Mécanique, je reviens. Parfois tu viens avec moi. D'autres fois, non.
+9610|Trop tôt pour le dire. Quelqu'un a-t-il un vrai ami dans ce monde brisé, où chacun meurt seul ? C'est un mystère qu'il faut vivre, pas étudier.
+9611|Hrm. C'est étrange. Misha croyait être à Hallowshire au grand air, à réparer l'esquif du ciel, mais on dirait plutôt qu'il est à l'école à faire la classe à un enfant indiscipliné.
+9612|Hrm. C'est étrange. Misha croyait être dans une forêt désolée, à essayer de réparer l'esquif avant d'être dévoré par les Corrompus, mais on dirait plutôt qu'il est à l'école à faire la classe à un enfant indiscipliné.
+9613|Oh, attends ! Misha a fini l'école à treize ans. Si tu as encore besoin d'un professeur, c'est ton problème.
+9614|Ah, tu as l'habitude d'être servi sur un plateau dans une grande taverne douillette, oui ? Le service avec le sourire ? Peut-être tu crois que Misha est une servante de taverne bien en chair, avec sa... hm, comment on dit ?
+9615|<<Il vous lance un regard perplexe.>>##((Chope)) qui déborde. Le fait est, avec Misha, pas de sourire. Le sourire ne fait pas partie du service. Pourquoi ? Parce que Misha a ce que nous, gens de métier, appelons un marché captif.
+9616|Combien d'autres marins du ciel avec des papiers officiels pour le Royaume ?##Misha les connaissait tous. Grigory – mort. Anja – morte en prison. Najaf – Corrompu. Kofi – hé, censuré.
+9617|Alors : Misha ne te doit pas de sourire. Tu veux un sourire, va déterrer le crâne de Grigory.
+9618|Misha se souvient de Youssef. Bon passager. Pas d'ennuis. J'espère qu'il est heureux. ##Mais tu as mal compris. Les visions en bouteille sortent du Royaume, elles n'y entrent pas. L'Union Apostatique ne sait pas les fabriquer.
+9619|Youssef ? À Hallowshire ? Misha se souvient. Bon passager. J'espère qu'il est heureux. ##Mais tu as mal compris. Les visions en bouteille sortent du Royaume, elles n'y entrent pas. L'Union Apostatique ne sait pas les fabriquer.
+9620|Tu as attiré l'attention de Misha. Mais je pense que ce n'est pas un cadeau, oui ?
+9621|Sa sœur... ##<<Mikhail laisse échapper un petit rire étrange, difficile à interpréter.>> Un message dans une bouteille, hm ? Soit. Sur ma vie, ce sera fait.
+9622|%% <<Mikhail scrute votre visage d'un air rusé, puis hoche la tête.>> Très bien. Ces bouteilles trouveront leurs rivages.
+9623|&& <<Mikhail scrute votre visage d'un air rusé, puis ricane.>> Bien essayé, tête d'épingle. Donne les autres.
+9624|<<Mikhail scrute votre visage d'un air rusé, puis hoche la tête.>> Très bien. Ces bouteilles trouveront leurs rivages.
+9625|Le Royaume Mécanique est impossible à expliquer, mais Misha va essayer.
+9626|La campagne est pleine de [[Corruption]] – sans parler des [[myrmidons renégats]]...
+9627|Mais le pire danger, c'est le [[Roi Mécanique]] lui-même. Lui et ses sbires [[Machinistes]].##Fâche-les et ils te font disparaître – pouf ! Comme un tour de magie.
+9628|Ah, et si tu vois une grande maison sur roues ? Le conseil est simple : fais attention.
+9629|<<Une ombre passe sur le visage de Mikhail.>>##Rien de bon. Il y a une grande cicatrice taillée dans la terre, à l'est du pont-porte principal. Reste de ce côté, et tu vivras peut-être.
+9630|%% <<Mikhail soupire lourdement.>> Le Roi change les choses, oui ? C'est son pouvoir. La terre, le temps, les ressources – même les gens, à ce qu'on dit. Avec le temps, ces ((changements)) sont devenus... étranges.
+9631|Une province entière a été changée. ##C'est là que vivait la famille de Misha.
+9632|Alors : maintenant tu sais pourquoi Misha ne va jamais dans les terres. Et pourquoi on a fini de parler de la Corruption.
+9633|&& <<Mikhail vous regarde durement dans les yeux.>> Il y a des choses dont on ne parle pas dans un endroit comme celui-ci.
+9634|Exact. Une grande machine de magie chiffrée, qui peut exaucer tous les vœux que tu désires. Construite pour être un souverain sage et juste, pour l'éternité.##<<Il plisse le nez de mépris.>>
+9635|Ah, la [[Guilde des Machinistes]]. Les humbles gros bonnets du Roi Mécanique. Tu les reconnaîtras à leur œil mécanique et à leur muselière de fer.
+9636|Comment Misha peut décrire leur dévouement ? Qui a sacrifié plus pour défendre le peuple du Royaume ? ##<<Mikhail ricane.>> Si quelqu'un demande, c'est tout ce que Misha t'a dit.
+9637|La Guilde a construit le Roi, quand Misha était petit. Maintenant ce sont eux qui font appliquer ses ordres.##Ils prétendent être les chiens du Roi, sans jamais prendre de décisions eux-mêmes.
+9638|Bon, Misha n'est qu'un simple marin du ciel, mais il sait distinguer une loutre d'un oignon. Et tout le monde ici sait qui est le patron.
+9639|Alors. Tu es satisfait ? Misha n'aime pas parler de sa patrie.
+9640|Oui, oui. Tu reviendras.##<<Mikhail lève les yeux au ciel.>>
+9641|Tu es prêt pour le voyage ?##Nous partons bientôt.
+9642|Si tu veux voler encore avec Misha, trouve juste son esquif d'un côté ou de l'autre et montre le passeport.##Sur la vie de Misha, tu auras un passage sûr.
+9643|Une fois dans le Royaume, Ferropolis, tu ne peux pas la rater. Grande ville sur pilotis, oui ? ##Juste devant la porte de la ville il y a un [[poste de contrôle]], avec des gardes. Tu la trouveras là-bas, vautrée dans un bureau chic.
+9644|Excusez-moi, qui êtes-vous ?
+9645|Pas besoin d'être aigri, je ne fais que demander.
+9646|Il y a de la place pour des passagers dans votre esquif ?
+9647|Je suis en mission pour l'Inquisition. Mieux vaut coopérer.
+9648|Laissez tomber. Je vous laisse à votre travail.
+9649|Joli bateau. Où l'avez-vous eu ?
+9650|D'accord, je fiche le camp.
+9651|J'aimerais naviguer jusqu'au Royaume Mécanique.
+9652|J'aimerais naviguer jusqu'à Hallowshire.
+9653|Allons-y.
+9654|Pourquoi n'allez-vous jamais dans les terres ?
+9655|En fait, j'ai besoin de plus de temps.
+9656|À propos de ce passeport de l'Union que vous demandiez...
+9657|Pouvez-vous me faire entrer dans le Royaume Mécanique ?
+9658|Pouvez-vous me sortir de cette fichue île ?
+9659|J'ai des visions en bouteille de la part de Youssef pour vous.
+9660|À plus tard, Misha.
+9661|À plus tard, Mikhail.
+9662|Écoutez, je traverse une période très étrange de ma vie.
+9663|Écoutez, je ne vous ai pas payé pour poser des questions.
+9664|D'accord, marché conclu. Prenons les airs.
+9665|En fait, je ne suis pas encore prêt à voler.
+9666|J'ai bien peur que non.
+9667|Vous me croiriez si je disais que je l'ai laissé dans mon autre pantalon ?
+9668|Je trouverai peut-être mon propre chemin de retour.
+9669|Et si je vous payais deux fois sa valeur en pièces ?
+9670|Comme par hasard, j'ai un passeport de l'Union juste ici.
+9671|[payer 40 pièces] Marché conclu. Prenons les airs.
+9672|@@ Je vous en prie – mes enfants sont à Hallowshire, seuls.
+9673|Je vous préviendrai si j'en trouve un.
+9674|Attendez, quelle est la quatrième règle ?
+9675|Compris. Volons.
+9676|Ce « passeport » n'a pas l'air très officiel.
+9677|Merci. Je le garderai précieusement.
+9678|Qui êtes-vous, déjà ?
+9679|Attendez, on est amis maintenant ?
+9680|Bien sûr, je me souviens maintenant.
+9681|Qu'est-ce que le Royaume Mécanique ?
+9682|Pourquoi êtes-vous si grossier, Mikhail ?
+9683|La gentillesse ?
+9684|L'intelligence ?
+9685|Le décolleté ?
+9686|D'accord, d'accord, plus de questions.
+9687|Youssef a fabriqué ces visions lui-même, à Hallowshire.
+9688|Youssef, si. Il a dit qu'elles vaudraient quelque chose dans le Royaume.
+9689|La bouteille marquée « Yasmeen » doit parvenir à la sœur de Youssef. Le reste est à vous.
+9690|@@ <<[Mentir et en garder quelques-unes pour vous]>>
+9691|<<[Donner toutes les bouteilles]>> C'est tout le stock.
+9692|<<[Trahir Youssef]>> Tout ce que Youssef veut, c'est un prix juste pour sa marchandise.
+9693|<<Mikhail scrute votre visage d'un air rusé, puis hoche la tête.>> Très bien. Misha est peut-être dur, mais toujours juste. ##<<La bouteille de Yasmeen disparaît dans la soute. Peut-être que quelqu'un d'autre rêvera le rêve de Youssef.>>
+9694|Un plaisir de refaire affaire. C'est tout ?
+9695|Un plaisir de faire affaire. Maintenant, comme Misha a dit la première fois, fiche le camp.
+9696|Qu'est-ce que cette « Corruption » dont vous parlez ?
+9697|@@ Je sais que c'est difficile d'en parler, mais ma vie pourrait dépendre de cette information.
+9698|... d'accord, je resterai à l'écart.
+9699|Le Roi Mécanique est-il vraiment une machine ?
+9700|Qui sont ces « Machinistes », au juste ?
+9701|À propos de ce tarif
+9702|Je reviendrai avec plus d'or
+9703|L'argent est tout ce qui compte pour vous ?
+9704|Comment trouver ce Facteur Royal ?
+9705|<<Mikhail scrute l'horizon d'un air sombre, marmonnant de temps à autre des jurons.>> ##Ne distrais pas le timonier de son travail. Ces cieux sont traîtres, et on nous observe.
+9706|<<Mikhail semble un peu plus détendu, bien que ce soit difficile à dire.>> ##Le Royaume est derrière nous, mais nous ne sommes pas en sécurité tant qu'il n'y a pas de terre sous nos pieds. D'ici là, pas de bavardage.
+9707|<<Mikhail tire une bouffée de sa pipe. Il semble plus calme, bien que ce soit difficile à dire.>> ##Alors, tu n'es pas tombé par-dessus bord ! Peut-être qu'on fera de toi un marin du ciel, finalement.
+9708|Maintenant tu respires le noble air de l'Union Apostatique. Sans doute tu goûtes la paix et la prospérité dans le vent, oui ? ##<<Il souffle un panache de fumée, qui sent vaguement la cerise.>>
+9709|L'esquif doit se reposer un moment, avec son pilote. Reviens plus tard si tu as d'autres affaires pour Misha.
+9710|Nous ne devons pas repartir trop vite, sinon nous attirons les yeux du Roi. Reviens plus tard si tu veux voler encore.
+9711|Souviens-toi, fais-toi discret et ((ne fais confiance à personne)). Compris ? Tu ne veux ((pas)) te retrouver mêlé aux affaires des Machinistes.
+9712|<<Mikhail regarde vers les montagnes, l'expression indéchiffrable, puis secoue la tête.>> Bon, nous y voilà. Chez soi, sale chez soi, ou ce qu'il en reste.
+9713|Puisque Misha ne va jamais dans les terres, c'est ici que nous nous séparons. ##Misha ne demandera pas tes affaires, et mieux vaut que tu ne les dises pas. Mais si tu veux traverser le [[pont-porte]], parle au [[Facteur Royal]].
+9714|Quand tu arriveras à Ferropolis, fais-toi discret et ((ne fais confiance à personne)). Compris ? Tu ne veux ((pas)) te retrouver mêlé aux intrigues des Machinistes.
+9715|Alors ! Des questions ? Tu as une occasion rare. Misha est un authentique citoyen Mécanique, garanti, honnête comme le pain – pas un de ces gentils petits guides à œillères des Machinistes.
+9716|Sage décision. Ne meurs pas, oui ?
+9717|Misha n'est pas allé à Ferropolis depuis bien des années. Mais il devrait y avoir un [[poste de contrôle]] sur le viaduc qui mène à la ville. Trouve-la là-bas, montre le passeport de Misha, et les gardes-frontières ne t'embêteront plus.
+9718|Ne traîne pas ici, hm ?
+9719|J'ai des questions sur le Royaume Mécanique.
+9720|Rappelez-moi où trouver ce Facteur Royal ?
+9721|Je croyais que vous aviez dit que je pourrais toujours voler avec vous ?
+9722|Je comprends. Merci, Mikhail
+9723|S'il vous plaît. J'ai besoin de toutes les informations possibles.
+9724|Je ne devrais pas m'attarder.
+9725|Drôle de type, notre capitaine, hein ?##À vrai dire, il me rassure. C'est ceux qui font des courbettes et jouent les ((courtois)) qui vous la mettent à l'envers.
+9726|T'es encore un réfugié Mécanique, j'suppose ?
+9727|Bah, moi j'm'arrêterais pas à Hallowshire, à ta place. Va à Vena, ou à Lundel, ou même à Slev. N'importe où sauf ces fichues Îles.
+9728|Ben ça, t'es une sorte de marchand, alors ? Diplomate ? Ou...##Hé. À la réflexion, dis rien.
+9729|Moi, j'étais prêt à tenir bon. « Je suis né ici et j'y mourrai », que j'disais. Mais ma belle-fille là-bas a insisté. Les mioches ont besoin de leur grand-père, qu'elle a dit. Bah, c'est pas à moi de discuter, hé.
+9730|Quelque chose comme ça.
+9731|Non, juste un voyageur.
+9732|On n'avait pas les moyens de faire traverser toute la famille d'un coup, alors mon mari est parti d'abord avec les petits, et moi et Papa on devait suivre##Si le Roi le veut, ils nous attendent à [[Hallow]]...
+9733|... zut, je devrais plus dire ça, hein ? [[« Par la grâce du Roi »]], et tout ça...##Qui on est censé remercier pour la chance, dans l'Union Apostatique ?
+9734|Ah oui. Ça se tient. Un peu impersonnel quand même, hein ? Je veux dire, est-ce que ces trucs-là se ((soucient)) de nous ? ##Bah. Je préfère une étoile indifférente au genre de « sollicitude » que le Roi nous a donnée.
+9735|Ah oui ? Ma mère m'a appris que ça portait malheur de trop se croire. « L'orgueil attire la malédiction ! » qu'elle disait.
+9736|J'imagine que c'est plus facile de virer le prêtre du temple que celui qu'on a dans la tête, cela dit.
+9737|Hé, tu veux connaître un secret ? Moi aussi. Ça fait bizarre de pouvoir juste le ((dire)) sans que personne écoute. ##Attention, je suis pas wikkane. Mais les gens comme nous doivent assurer leurs arrières.
+9738|Je suis née dans la République de Kardova, mariée dans le Royaume Mécanique, et maintenant je vais élever mes enfants dans l'Union Apostatique. Ça fait se demander où je vais vieillir.
+9739|Ha. Bah, j'imagine qu'il y a de la sagesse là-dedans.
+9740|Un an. Ça fait un an que j'ai pas vu mes enfants.##J'ai l'impression d'être un de ces [[Infinis]], mort à l'intérieur mais qui marche encore.
+9741|Des forces abstraites. Les étoiles à neurones, les vents de la magie, ce genre de choses.
+9742|Les gens de l'Union attribuent la bonne fortune à leur propre ingéniosité.
+9743|Certains remercient encore les dieux, mais seulement quand ils sont seuls.
+9744|Remerciez l'Inquisition.
+9745|Je ne sais pas, et je m'en fiche.
+9746|<<L'homme a l'aura de quelqu'un qui souhaite disparaître.>>
+9747|<<Il lève les yeux, mais ne répond pas. Quelque chose dans son regard vous dit que c'est une personne dangereuse. Un criminel en fuite ? Un espion de l'Inquisition ? Ou peut-être...>>##Laissez-moi tranquille. C'est mieux comme ça pour tout le monde.
+9748|<<Se présenter>>
+9749|C'est quoi votre problème ?
+9750|<<Cet homme à l'allure élégante semble perdu dans sa rêverie, fredonnant doucement. Il a un visage juvénile malgré ses pattes d'oie naissantes, et sa voix est aussi douce que s'il murmurait à un nourrisson endormi.>>
+9751|Oh ! Bonjour à vous. D'où venez-vous ? Vous êtes assurément sur un chemin peu fréquenté. ##<<Il lance par-dessus votre épaule.>> Sam ! Serais-tu un ange et referais-tu du thé ? Nous avons un invité !
+9752|Grands dieux, où sont mes manières ? Je suis [[Horace Metcalfe]] – locataire, nourrice et homme à tout faire en ces lieux.##J'ai aussi une petite activité de... tisseur de rêves, si l'on veut, qui a connu un succès étonnant.
+9753|Vous êtes le bienvenu pour rester un moment et reposer vos pieds. Je suis sûr que Sammol se fera un plaisir de vous préparer des rafraîchissements.
+9754|<<Il prend une délicate gorgée dans sa tasse de porcelaine.>> Alors, en quoi puis-je encore vous être utile ?
+9755|<<Il prend une délicate gorgée dans sa tasse de porcelaine.>> ##Alors, à quoi devons-nous cette heureuse visite ?
+9756|Pas grand-chose à raconter, j'en ai peur. J'ai vécu toute ma vie dans le Royaume Mécanique – et j'en suis fort content, d'ailleurs. Ma santé m'empêche de vagabonder, mais Sammol m'a fait me sentir tout à fait chez moi.
+9757|Comme je le disais, je m'adonne aussi à la fabrication de [[visions en bouteille]]. Je me spécialise dans les rêves d'aventure dans les cieux turbulents : batailles aériennes, duels de cape et d'épée, et autres prouesses de ce genre. À en juger par les lettres que je reçois, ils sont fort populaires.
+9758|Oh, comme c'est merveilleux ! C'est toujours agréable de savoir que mon travail touche les gens. Voulez-vous que je vous signe quelque chose ?
+9759|<<Le visage de Metcalfe s'illumine d'enthousiasme.>> Ah, la Compagnie de l'Étoile Noire ! Quel sujet passionnant – je ne me lasse pas de lire sur eux. Le vieux briscard [[Jack Basalt]], l'énigmatique [[Emberian]]... sans oublier la terrifiante [[Vela Callose]] elle-même.
+9760|Bien sûr, [[Caxton Frost]] est le plus connu ici, dans le Royaume. C'était un antiquaire réputé, considéré comme l'un de nos plus brillants esprits, alors sa défection a fait tout un scandale. Hélas, il a choisi le mauvais camp lors d'une mutinerie, et a été incinéré par l'une de ses propres inventions.
+9761|<<Il semble gêné.>>##Ah, eh bien, il ne faut pas me prendre pour un expert. Voyez-vous, fabriquer des visions en bouteille, ce n'est pas comme écrire un livre. On ne peut pas contrôler où vagabonde l'esprit endormi. On peut seulement l'influencer, en choisissant de quoi il se nourrira.
+9762|Puisque les visions sont une industrie si vitale, le Roi m'autorise à accéder à la littérature étrangère.##Pamphlets d'actualité. Plans de navires. ((L'Hebdomadaire Mercenaire de Janus)). Même ces sottes histoires de Cadish Rakehill. Je dévore tout ce qui me tombe sous la main.
+9763|Cependant... ##<<On dirait qu'il veut en dire plus, mais il secoue la tête.>>##Bon, je m'arrêterai là. Un artiste doit garder ((quelque chose)) dans sa poche, hein ?
+9764|<<Il semble mal à l'aise.>>##Oh, ne vous en souciez pas. Un artiste doit garder ((quelque chose)) dans sa poche, hein ?
+9765|%% <<Cela semble le mettre à l'aise, et il rit un peu.>> Ah, fort bien dit. ##Eh bien, je... suppose qu'il n'y a pas de mal. Tant que cela reste entre nous.
+9766|&& Mon cher, ce n'est pas que je ne vous crois pas. Vraiment. Je ne suis simplement pas à l'aise d'aller plus loin sur ce sujet.
+9767|<<Il semble captivé.>> Ma parole, vraiment ? Eh bien, dans ce cas... peut-être pourrions-nous...##Oui, pourquoi pas ? Pourvu que vous promettiez de tout me raconter !
+9768|<<Il semble touché.>> Vraiment ? Eh bien, je... oui. Pour être franc, il y a une part de ce qu'on pourrait appeler ((inspiration)).
+9769|La vérité, c'est que je n'ai pas choisi ces visions ; elles me ((hantent)). Des rêves de voiles étincelantes et de citadelles en flammes. L'odeur de la poudre, et le goût du sang. J'espérais que les mettre en bouteille les apaiserait, mais elles reviennent toujours.
+9770|Parfois je rêve de choses que je ne peux pas connaître. De ruines couvertes de champignons dans la lumière vacillante d'une fusée éclairante. De cirrocalmars qui batifolent devant la proue, ou d'une traversée de la forêt scintillante des tentacules d'une méduse-sirène. D'une fraternité forgée au combat, baptisée dans le feu de l'enfer.
+9771|Et puis il y a la [[Femme Cendrée]]. C'est ainsi que je l'appelle. Elle semble être un personnage récurrent. Bien sûr, ((ces bouteilles-là)) restent enfermées dans ma [[collection privée]]. Il ne me semble pas prudent d'exposer le public à elle.
+9772|Même maintenant je la vois. Des cheveux comme la neige, et des yeux comme deux volcans jumeaux. Audacieuse, passionnée, sardonique, et pourtant pensive.##Sa main gauche tient la [[graine de tous nos avenirs]], tandis que sa main droite tient l'[[épée qui met fin au monde]].
+9773|<<Tandis que Metcalfe poursuit sa description, vos derniers doutes s'évanouissent. Vous savez exactement de qui il parle.>>
+9774|<<La tasse de Metcalfe s'arrête en chemin vers sa bouche.>> ##Je vous demande pardon ?
+9775|<<Il repose lentement la tasse sur sa soucoupe.>> ... Ah bon ? Je veux dire... j'imagine que j'ai assez souvent vu sa gravure sur bois. Et alors ?
+9776|<<Il repose lentement la tasse sur sa soucoupe.>> ##... vraiment ? Au moins l'un de nous le sait. Voudriez-vous m'éclairer ?
+9777|<<Metcalfe cligne plusieurs fois des yeux.>>##Frost ? Qu'est-ce qu'il vient faire dans... ?  ##Ma parole. Vous ne pensez tout de même pas que ((je)) suis ce Frost ?
+9778|<<Metcalfe rougit furieusement, et son attitude montre clairement que vous avez touché un point sensible.>> ##Je... enfin... je v-veux dire... sapristi, est-ce votre coutume de vous intéresser à l'anatomie de parfaits inconnus ? Pourquoi diable demandez-vous ça ?
+9779|<<Metcalfe cligne plusieurs fois des yeux.>>##... euh. Grands dieux. Êtes-vous bien sûr d'être dans la bonne maison ? Je ne vois pas ce qui a pu vous donner cette idée.
+9780|... Jack Basalt sait qui je suis ? Mais il ne pourrait pas savoir pour... ##Dites, si c'est une sorte de farce, je la trouve de fort mauvais goût.
+9781|Vous avez dit [[Frost]] ? Ma parole, vous ne pensez tout de même pas que ((je)) suis [[Caxton Frost]] ?##Si c'est une sorte de farce, je la trouve de fort mauvais goût !
+9782|Je ne comprends pas. Ce sont tous ((mes)) rêves. Si c'est une sorte de farce, je la trouve de fort mauvais goût !
+9783|Vous devez faire erreur. Comment aurions-nous pu nous rencontrer ? Si c'est une sorte de farce, je la trouve de fort mauvais goût !
+9784|Écoutez – je ne suis qu'un homme ordinaire à l'imagination débordante. Je ne connais rien aux mercenaires, ni... ni aux ((aventuriers)) ! Mes visions sont peut-être réalistes, mais ce sont de pures fantaisies. Tout ceci n'est qu'un sot malentendu.
+9785|Eh bien, merci du compliment ! Mais ne voyez-vous pas que ce que vous suggérez est impossible ? Je ne sais pas naviguer, ni manier l'épée, ni rien de tout ça. Ma plus grande aventure, c'était de me perdre dans une librairie à Byonne. Les navires du ciel me donnent la nausée. Je ne suis pas doué avec les machines. Je suis ((allergique)) au rhum !
+9786|Mais c'est impossible. Je ne sais pas naviguer, ni manier l'épée, ni rien de tout ça. Ma plus grande aventure, c'était de me perdre dans une librairie à Byonne. Les navires du ciel me donnent la nausée. Je ne suis pas doué avec les machines. Je suis ((allergique)) au rhum !
+9787|D'ailleurs, comment aurais-je pu batifoler dans de vieilles ruines dans mon état de santé ? Je peux à peine marcher cent mètres !
+9788|Je ((jure)), sur mon honneur et sur celui du Roi, que ces visions sortent d'entre mes deux oreilles ! Comme je voudrais qu'il en soit autrement, certaines nuits...
+9789|Mais je ne commettrais jamais une telle fraude envers mes clients. J'((abhorre)) ces affreuses usines à rêves !##Restez et regardez-moi les mettre en bouteille, si vous voulez. Vous pourrez vérifier tout le processus de fabrication.
+9790|Maintenant, je vous en prie. Ne voyez-vous pas que je dis la vérité ? Que dois-je faire de plus pour vous convaincre ? ##<<Un léger cliquetis de porcelaine s'élève de sa tasse et de sa soucoupe. Ses mains tremblent.>>
+9791|Mais ((comment)), par pitié ?! Comment puis-je admettre quelque chose qui n'est pas vrai ? ((Bon sang)) de ((bon sang)) – ##<<Il lève les deux mains en désespoir de cause.>> – je ne suis ((pas)) Caxton Frost !
+9792|Mais ((comment)), par pitié ?! Comment puis-je admettre quelque chose qui n'est pas vrai ? ((Bon sang)) de ((bon sang)) – ##<<Il lève les deux mains en désespoir de cause.>> – je ne suis ((pas)) une Étoile Noire !
+9793|<<Un moment de silence, seulement rompu par le goutte-à-goutte régulier du thé qu'il vient d'éclabousser sur le mur.>>
+9794|Oui. Oui, je le ((crois)) fichtrement bien, parce que c'est ce que je ((suis)).
+9795|Quoi ? Ne soyez pas absurde. Le Roi ne peut pas faire ça. Je sais qu'il y a des rumeurs, mais ce n'est que de la désinformation de l'Union.
+9796|Je suis content que vous admettiez au moins la possibilité. Je vous assure, Horace Metcalfe est exactement ce qu'il paraît.
+9797|<<De toute évidence, cette conversation est dans une impasse. Il vous faudra trouver un autre moyen de raviver la mémoire de Metcalfe.>> ##<<Cette réserve privée de visions qu'il a mentionnée doit être la clé. Mais où dans la maison la garde-t-il ?>>
+9798|Pff, quelle journée affreuse. Ça va affecter mes rêves pendant des ((semaines)). « Une nouvelle direction sombre pour Horace Metcalfe », voilà ce qu'ils diront...

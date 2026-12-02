@@ -1,0 +1,63 @@
+3364|Ces salauds - ils veulent m'((insulter)) en m'envoyant un de leurs ((larbins jetables)). Ils me traquent depuis des années, et maintenant ils ne daignent même plus envoyer un agent. ##<<Il regarde autour de lui.>> Du moins, pas en face.
+3365|<<Il siffle entre ses dents serrées.>> Alors, crachez le morceau, Confesseur. Elle l'a déjà trouvé ? Est-ce que c'est... ((vivant ?))
+3366|((Qui)) l'a trouvé ?
+3367|((Vela)), espèce d'((abruti)) aviné ! De qui d'autre voulez-vous que je parle ?
+3368|De quoi parlez-vous ?
+3369|<<Un instant, il se contente de vous fixer, les sourcils froncés.>>
+3370|Bah, ils ne vous ont vraiment ((rien)) dit, hein ? Autant parler à une limace de soie. ##Vous savez au moins où ((est)) Vela ?
+3371|Elle s'est enfuie sur un sloop.
+3372|<<Il hoche la tête.>> Ça lui ressemble bien.
+3373|J'ai essayé de l'appréhender, mais... j'ai échoué.
+3374|Évidemment, que vous avez ((échoué)). Vela Callose, redoutable cheffe des mercenaires de l'Étoile Noire, contre... ((vous.)) Pas vraiment un combat équitable, hein ?
+3375|Elle sera allée dans les [[Terres d'En-Bas]], pour retrouver les Étoiles Noires qui lui sont encore loyaux. ##<<Il regarde par la fenêtre.>> Bien sûr, toute la question est de savoir ((où)). Les Terres d'En-Bas sont bien plus vastes que les royaumes célestes ; elle pourrait être n'importe où...
+3376|C'est quoi, les Terres d'En-Bas ?
+3377|<<Il vous regarde en fronçant les sourcils.>> Vous plaisantez, sûrement. Ce que sont les ((Terres d'En-Bas ?)) Vous allez me demander ce que sont les étoiles neuroniques, ensuite ?
+3378|Non, vraiment, c'est quoi, les Terres d'En-Bas ?
+3379|<<Son froncement s'accentue.>> Ce sont les terres. Qui sont ((en bas.)) Des royaumes célestes. On vous a extrait la cervelle avec un crochet, dans cette cellule ?
+3380|<<Voyant votre air ahuri, il soupire.>> Quand le monde a été détruit lors de la Déchirure du Monde - il y a plus de quatre cents ans maintenant - sa surface est devenue un enfer inhospitalier. ((Ces)) terres-là, ce sont les Terres d'En-Bas.
+3381|Euh, c'est quoi, une étoile neuronique ?
+3382|Alors l'Inquisition cherche à se moquer de moi en m'envoyant un imbécile, c'est ça ? Eh bien, je ne m'abaisserai pas à votre bêtise.
+3383|Oui, une... belle plaisanterie. Passons.
+3384|<<Il hoche la tête, toujours renfrogné.>>
+3385|Comment savez-vous que Vela est allée là-bas ?
+3386|Elle y traque quelque chose - depuis des années. Quelque chose... d'une puissance terrible.
+3387|Je ne peux pas vous dire ((exactement)) de quoi il s'agit. Seulement qu'elle compte s'en servir pour trafiquer la ((réalité elle-même)), ce qui pourrait causer notre perte à tous.
+3388|Alors, vous allez m'aider à trouver Vela ?
+3389|C'est le marché que j'ai conclu avec votre ((Inquisition)), non ? Traquer mon ancienne camarade - et mes compagnons d'équipage de l'Étoile Noire - contre la Grâce du Polymathe. Après ça, je serai un traître aux yeux de ((tout le monde)).
+3390|<<Il soupire et se renverse en arrière.>> Bon, Confesseur. Autant faire connaissance. Qu'est-ce que vous... <<Il agite la main.>> ((faisiez)), avant de pourrir dans une cellule ?
+3391|J'étais soldat.
+3392|Hmph, un simple troufion des champs de bataille, hein ? Vous en avez sans doute vu couler, du sang, au service de quelque seigneur précieux de l'Union.
+3393|J'étais mercenaire.
+3394|Ah, un coupe-jarret selon mon cœur. Les nobles de Riova peuvent bien prêcher leurs balivernes d'((honneur)) et d'((unité)), mais nous savons tous deux qu'au bout du compte, c'est l'argent dans la bourse qui vous fait tenir.
+3395|J'étais inquisiteur.
+3396|<<Il plisse les yeux.>> Alors vous ((étiez)) vraiment un agent, hein ? Hah ! Trahi et rabaissé par vos maîtres. Dites-moi : avez-vous savouré, dans cette cellule humide, toute l'((ironie)) de votre situation ?
+3397|J'étais assassin.
+3398|<<Il plisse les yeux.>> Alors vous êtes quelqu'un à surveiller, hein ? Je l'avoue, même quand nous avons dû recourir à vos semblables, je n'ai jamais aimé ((ce)) métier. Tuer un homme dans son sommeil - il n'y a aucune décence là-dedans.
+3399|J'étais homme de main.
+3400|Je vois. Vous transportiez sans doute des drogues et des potions pour les cartels, c'est ça ? Ou vous cassiez quelques crânes quand l'argent était dû ? Pas que je puisse juger ; nous avions bien des contacts dans votre branche.
+3401|J'étais voleur.
+3402|Pas une vie facile, hein ? Bien sûr, on entend parler de ceux qui raflent des trésors sans effort et disparaissent dans la nuit - mais le plus souvent, ce sont des dents cassées et un mois au cachot, non ? Oui, vous ne le savez que trop bien, je le vois.
+3403|J'étais courtier en savoir.
+3404|Un gardien de secrets ? Intéressant. Quand le travail se faisait rare, nous allions souvent piller des lieux anciens et obscurs - et nous prenions toujours soin d'emmener un de vos ((semblables)).
+3405|J'étais arrangeur.
+3406|Le savoir, c'est le ((pouvoir)), en effet. Vous êtes quelqu'un de bon à connaître, c'est certain. Bien des fois, un murmure par-ci ou un tuyau par-là s'est révélé plus utile qu'un galion plein de canons.
+3407|J'étais aventurier.
+3408|Ah, un esprit libre - comme c'est ((charmant.)) Ça doit être agréable de partir seul, d'aller là où le vent vous porte, hein ? Bien sûr, j'en ai connu beaucoup qui ont fait exactement ça, et qui ont fini dans un fossé à retenir leurs tripes. Estimez-vous heureux.
+3409|J'étais éthériste.
+3410|Un savant du cosmos ? Je dois l'avouer, vos semblables m'ont toujours fasciné. Qu'on puisse assembler quelques bouts de bois, y tisser un sort, et se laisser emporter dans le vide infini ? Quelle bravade ! Quelle ((bêtise !))
+3411|J'étais érudit.
+3412|Ah, plus à l'aise derrière un bureau qu'une épée à la main, c'est ça ? Il n'y a pas de honte à ça. Et je suppose que ces livres sont assez lourds ; si vous vous retrouvez dans le pétrin, vous pouvez toujours assommer quelqu'un à mort avec l'un d'eux, non ?
+3413|J'étais politicien.
+3414|Je dois dire que je n'aime guère ceux qui se cachent derrière de mesquines arguties et des absurdités juridiques. Je suis allé à Riova plus souvent que je ne l'aurais voulu, et chaque fois j'aurais préféré me trouver dans un repaire de brigands ivres.
+3415|J'étais conseiller de bataille.
+3416|Ah, vous avez donc fait des campagnes électorales ? Plus éprouvantes que n'importe quelle campagne militaire, je parie. J'en ai vu une à Byonne, un jour ; le parti perdant a été découpé en morceaux sanglants. Tout ce qu'ils voulaient, c'était de meilleurs impôts.
+3417|J'étais noble, puis... voleur.
+3418|Ah, on a connu des temps difficiles, hein ? Le privilège peut s'effondrer en misère sans prévenir. Au moins, vous avez eu la présence d'esprit d'en tirer le meilleur.
+3419|J'étais occultiste.
+3420|<<Il sourit.>> Un occultiste, au service de l'Inquisition ? Alors là, j'aurai vraiment ((tout)) entendu. Je m'étonne qu'ils ne vous aient pas arraché les yeux pour avoir échangé des politesses avec un esprit du jardin.
+3421|J'étais mondain.
+3422|Ah, une dure journée de travail était ((indigne)) de vous, c'est ça ? Eh bien, on dirait que la roue a tourné. Je parie que cette langue d'argent ne vous a pas servi à grand-chose dans cette cellule humide, hein ?
+3423|Enfin, peu importe maintenant, hein ? Vous avez tout perdu. Touché le fond. ((Ça)), je peux le respecter. <<Il ricane et lève son verre vers vous.>>
+3424|Je préfère ne pas le dire.
+3425|Vous aimez garder vos cartes près de vous, hein ? Je peux le respecter. Ça montre que vous avez un peu de jugeote, au moins.
+3426|Quant à moi, je m'appelle Jack Basalt. Vous avez sans doute entendu parler de moi. <<Il boit une gorgée de sa chope.>>

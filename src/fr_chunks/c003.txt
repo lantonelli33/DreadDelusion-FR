@@ -1,0 +1,208 @@
+572|La Grande Confesseuse a dit qu'il se trouvait à bord de l'épave, sur une île quelque part, c'est ça ?
+573|Cherchez-le en naviguant vers les [[îles les plus éloignées]] - vous pourrez ensuite utiliser cet appareil pour faire passer le cotre à travers le blocus de la Marine de l'Union.
+574|Merci, Caer.
+575|Bonne chance, étranger.
+576|Bon retour, Confesseur.
+577|Souvenez-vous : vous le trouverez dans la [[forêt ouest]] de Hallowshire. ##Utilisez le [[Couteau du Vide]] que je vous ai remis. Seul l'acier du vide peut blesser un dieu. Servez-vous-en pour lui trancher la gorge.
+578|Vous avez changé d'avis ?
+579|On dirait que vous avez réussi, étranger. Le cotre a été équipé de ces gadgets sophistiqués, et vous êtes prêt à vous glisser à bord du Berceau sans que personne ne s'en aperçoive.
+580|Si vous réussissez vraiment votre coup, je doute que l'Inquisition remarque la disparition d'un seul Confesseur dans le chaos. <<Elle vous fait un clin d'œil.>> ##Alors dites-moi, étranger - si vous vous en sortez, que ferez-vous ensuite ?
+581|Je n'ai aucune intention de partir. Je resterai avec l'Inquisition.
+582|<<Elle fronce les sourcils.>> La liberté vous tend les bras, et vous préférez rester ((prisonnier)) ? Pour ((ces)) idiots ?
+583|Enfin, chacun son truc, étranger - mais j'attendais mieux de ((vous)), plus que de quiconque.
+584|Je verrai bien où le vent me mène.
+585|Ah, un esprit libre, hein ? Je ne doute pas que vous ferez un ((sacré)) aventurier.
+586|Je me vengerai de ces enfoirés de l'Inquisition.
+587|<<Elle glousse.>> Là, vous parlez ma langue. Si j'avais un corps de chair et de sang, je me joindrais volontiers à vous, étranger.
+588|Mais... il ne faut pas vendre la peau de l'ours avant de l'avoir tué, hein ? Ce Berceau ne va pas s'assaillir tout seul.
+589|On dirait que vos compagnons sont prêts pour le combat à venir. Il ne vous reste qu'à prendre le [[cotre]] et à partir pour le [[Berceau]]. Si quelqu'un peut atteindre Vela, c'est bien vous.
+590|Et si quelqu'un peut l'arrêter... eh bien. Je ne sais pas. Bien des esprits sages se sont déjà laissé tourner la tête par les rêves grandioses de Vela. Je crains que vous ne soyez tenté vous aussi.
+591|Je ne vous dirai pas quoi faire quand vous vous retrouverez face à Vela. C'est à ((vous)) d'en décider, étranger. Mais j'ai confiance : le moment venu... vous ferez ce qui est ((juste)).
+592|Salauds ! Ces ((ordures)) de l'Inquisition sont vos amis, étranger ? Ou devrais-je dire ((Confesseur)), maintenant ?
+593|On m'a envoyé ici tuer un godelet.
+594|On m'a confié une tâche que je ne veux pas accomplir.
+595|Elle vous a envoyé tuer Danu, n'est-ce pas ?
+596|<<Ses yeux brûlent de fureur.>> Cette ((garce)) ! ##Alors elle nous trahirait, et tout ce qui nous était cher autrefois ? Juste pour atteindre ((Vela)) ?
+597|Vous connaissez cet endroit ?
+598|Si je le ((connais)) ? C'est ma ((maison)). Le dernier endroit où je me suis installée, avec mes parents, avant qu'ils... <<Les mots s'étranglent dans sa gorge.>>
+599|Écartez-vous de mon chemin.
+600|Écoutez, étranger. Vous n'êtes pas obligé de faire ça. La Grande Confesseuse, vous - vous ne lui ((devez)) rien ! Elle se ((sert)) de vous !
+601|<<Des larmes spectrales coulent sur son visage, scintillant dans la lumière avant de se dissiper.>> ##((Je vous en prie)), étranger. Servez-vous de ce [[couteau]] pour trancher ses liens, pas pour... pour...
+602|<<Elle renifle et déglutit, mais n'ajoute rien.>>
+603|<<Le godelet émet un son doux et triste qui semble résonner jusque dans vos os.>>
+604|Elle s'appelle... Danu. ##Au Moyen Âge, elle était la déesse protectrice d'un puissant royaume ; une prophétesse capable de prédire - et de ((changer)) - le destin des empires...
+605|Mais après la Guerre des Dieux, elle était juste... mon ((amie)).
+606|Mes parents avaient pour mission de la protéger de l'Inquisition. Danu leur en était reconnaissante, et m'a appris à maîtriser mon art du chiffre - à lire les fils de possibilité qui s'échappent de toute chose, et à entrevoir les avenirs probables.
+607|Et... quand mes parents ont disparu ? Il n'y avait plus que Danu et moi.
+608|Quand Vela m'a trouvée et que je suis devenue une Étoile Noire - j'ai laissé Danu ici, avec des charmes et des sceaux pour la protéger. Même maintenant, sous ((cette)) forme, je veille encore sur elle...
+609|Alors pourquoi la Grande Confesseuse veut-elle sa mort ?
+610|Parce qu'elle compte beaucoup pour moi - pour ((elle)). ##C'est... une preuve de loyauté.
+611|Assez de mélo, maintenant.
+612|((Je vous en prie)), ((écoutez-moi)), étranger.
+613|Je suis le fantôme de l'Étoile Noire [[Caer]]. Je suis née du traumatisme qu'elle a ressenti lors de sa chute pendant la mutinerie. ##Mais Caer n'est pas ((morte)) ; son cœur bat encore.
+614|Elle a été torturée pendant des mois par l'Inquisition. Rendue folle par d'indicibles outils et instruments, et puis, quand ils en ont eu fini avec elle, ils l'ont jetée dans une cellule isolée du chiffre. Pour la première fois de sa vie, elle ne pouvait plus entendre le langage du cosmos.
+615|Pour ((Caer)), c'était comme être privée d'((air)). Non pas... que je puisse en être sûre, puisque nous étions déjà séparées. ##Quoi qu'ils m'aient fait - qu'ils aient fait à Caer, pendant ces années - ça l'a transformée en la Grande Confesseuse que vous connaissez.
+616|Attendez - ((vous êtes)) le fantôme de la Grande Confesseuse ?
+617|Si vous trouvez que nous semblons être deux personnes complètement différentes, eh bien... je le prendrai comme un compliment.
+618|Si vous êtes la même personne, vous ne pouvez pas l'arrêter ?
+619|Nous ne sommes ((pas)) la même personne. J'ai essayé de lui parler, une fois - de lui faire entendre raison. Ça n'a... servi à rien.
+620|Au moins, la Grande Confesseuse a un plan.
+621|Peut-être, mais elle est emprisonnée à plus d'un titre. Ses maîtres limitent sévèrement ses options ; et seule la vengeance la fait avancer.
+622|Écoutez, étranger. La Caer dans ce cercueil ? Elle n'est que l'ombre d'elle-même ; un cadavre ratatiné qui s'accroche à peine à la vie.
+623|Ce godelet est le dernier vestige de celle qu'elle était. Si vous tuez Danu, il ne restera ((rien)) de Caer - rien qu'un ((fantôme)).
+624|((Tuer le godelet.))
+625|<<Vous approchez du godelet avec le Couteau du Vide. La créature pousse un cri ; un son étranger, éthéré, qui semble résonner à travers tous vos sens.>>
+626|<<Vous plongez la dague dans sa gorge. Une plainte de douleur semble vibrer au plus profond de votre être, et le godelet comme le couteau se dissipent dans le néant.>>
+627|<<Le fantôme de Caer hurle ; un cri affreux qui s'achève en sanglots.>> ##Étranger...
+628|<<Elle essuie ses larmes éthérées.>> Vous choisissez donc la vie de pantin de l'Inquisition ? ##<<Elle renifle.>> Soit.
+629|Je ne vous abandonnerai pas. Contrairement à cette ((Grande Confesseuse)), je ne suis pas rancunière ; et ce qui est en jeu ici est... trop important.
+630|Mais sachez que ma foi en vous est brisée, étranger. ##Maintenant... ((laissez-moi)).
+631|((Libérer le godelet. ))
+632|<<Vous approchez du godelet avec le Couteau du Vide. Le godelet pousse un cri ; un son étranger, éthéré, qui semble résonner à travers tous vos sens.>>
+633|<<D'un seul coup sec, le couteau tranche ses liens, et la lame vole en mille éclats. Le godelet est libre. Il gazouille, et une vague de chaleur se répand dans votre corps.>>
+634|<<Le fantôme de Caer vous adresse un signe de tête.>> Merci infiniment, étranger. Danu ne méritait pas un sort aussi cruel.
+635|On se reverra à la Lumière Aveuglante. Quelque chose me dit que l'Inquisition ne verra pas cela d'un bon œil pour la Grande Confesseuse.
+636|((Partir.))
+637|Une chose terrifiante, n'est-ce pas ? Difficile de concevoir qu'elle ait été construite par des mains humaines. Ses artères palpitent de toutes sortes de machines mortelles.
+638|<<Elle déglutit.>> Écoutez, étranger... je vois bien que ce combat ne sera pas facile. Le chemin qui s'ouvre devant vous ne pourra être parcouru sans verser de sang.
+639|Sachez seulement que, quoi qu'il arrive, ce n'est pas à vous d'en porter la faute. Nous dansons, comme toujours, sur l'air de Vela.
+640|Qu'avons-nous là ? Il semble qu'une misérable âme, recrachée d'une cellule humide, soit tombée par hasard sur le moment le plus décisif de mémoire d'homme. <<Elle sourit.>>
+641|L'[[ange]] vous ((observe)), étranger. Pour son esprit incompréhensible, vous n'êtes guère plus qu'un insecte rampant sur une bouse.
+642|Et pourtant ici, sur ce plan d'existence, il n'a aucun pouvoir sans quelqu'un comme vous. C'est une chose née du vide ; il ne peut penser et ressentir qu'en chiffre, et il lui manque la ((perspective)) d'un simple mortel. Pour avoir prise sur ce monde, il doit fusionner avec un autre.
+643|Cette créature échappe à toute prescience, étranger. Dans les fils de la prophétie, cet instant est un abîme à travers lequel je ne vois rien. Pendant des années, j'ai cru que ce serait Vela qui se tiendrait au bord du précipice ; mais je vois maintenant que c'est... ((Vous)).
+644|J'ai prouvé ma valeur.
+645|Votre ((valeur)), étranger ? C'est l'éternelle folie des mortels que de confondre le hasard et le privilège avec la ((providence divine)).
+646|Ce n'était qu'un coup de dés.
+647|<<Elle a un sourire en coin. >> Beaucoup, à votre place, s'attribueraient tout le mérite de leurs succès. Je suis contente que vous ayez la lucidité de voir les choses autrement.
+648|Ces îles ont longtemps été le foyer des rêveurs et des affabulateurs. Leurs délires se sont infiltrés dans le tissu de la terre, attendant que quelqu'un vienne les réclamer. Les gens d'ici ont suspendu leurs souhaits à vos épaules, rien de plus.
+649|Mais vous feriez bien de vous souvenir que votre pouvoir - ((tout)) pouvoir - est emprunté. Nous ne sommes que des intermédiaires.
+650|Et maintenant, par chance ou par talent, vous détenez plus de pouvoir que quiconque avant vous. La dernière fois que cet ange a été réveillé, le monde entier a été détruit. Vous pourriez le bannir - ou vous pourriez ((fusionner)) avec lui, et réussir là où vos prédécesseurs ont échoué.
+651|Que ferez-vous, je me le demande ?
+652|Cet ange pourrait-il provoquer une nouvelle Déchirure du Monde ?
+653|J'((aimerais)) vous dire que les Emberiens, il y a quatre cents ans, ont utilisé l'ange avec malveillance et bêtise, au point de condamner le monde à un tel sort...
+654|Mais la vérité, c'est que personne ne sait vraiment ce qui s'est passé à l'époque, ni ce qui pourrait se passer maintenant. Vela était certaine de pouvoir fusionner avec l'ange sans déclencher de cascade syntaxique - je ne suis pas assez présomptueuse pour me prononcer dans un sens ou dans l'autre.
+655|Pour quelqu'un qui a passé sa vie à prédire l'avenir, c'est une nouveauté de l'admettre : je n'en ai aucune idée.
+656|<<Elle soupire.>> J'ai longtemps pensé que changer les règles du chiffre - altérer fondamentalement le ((tissu)) même de l'existence - était un péché plus honteux que tout ce que je pouvais imaginer.
+657|J'en étais convaincue au fond de moi quand j'ai tenté d'arrêter Vela ; mais sa volonté s'est révélée plus forte, et en la défiant, j'ai perdu tout ce qui m'était cher.
+658|Et si je l'ai jamais vraiment aimée, ne puis-je pas voir aussi qu'elle était animée autant par l'amour et la beauté que par la colère et l'ambition ?
+659|<<Elle vous adresse un faible sourire.>> La vérité, c'est que je ne suis plus une personne ; juste son écho. Je n'ai aucun droit de me mêler des affaires des vivants. ##Faites comme bon vous semble, étranger.
+660|Bon, c'est maintenant ou jamais.
+661|Bonne chance, étranger. <<Elle sourit chaleureusement.>> ##Ou peut-être devrais-je vous appeler... ((ami.))
+662|Bonne chance, étranger. Si tant est que la chance existe.
+663|<<Ne rien dire.>>
+664|Ah, Prisonnier XVII ? Toujours entier, à ce que je vois. Bien, bien.
+665|Je suis l'Inquisiteur Ignavius. J'ai une proposition à vous faire, Prisonnier XVII. Une proposition qui pourrait nous être mutuellement profitable.
+666|J'ai été chargé d'appréhender une personne très dangereuse. Mais, en donnant l'assaut à sa forteresse, mes agents ont rencontré un léger contretemps...
+667|...Ils sont tous morts.
+668|Mes supérieurs ne verront pas cet échec d'un bon œil ; je serai très sévèrement puni. Mais il me reste peut-être une carte à jouer, hein ?
+669|Alors, réflexion faite, je ne suis pas sûr que vos crimes justifient une peine aussi lourde, Prisonnier XVII. En fait, je vais vous libérer, à une condition...
+670|...vous devez appréhender la hors-la-loi la plus dangereuse de l'Union Apostatique : Vela Callose.
+671|Et comment suis-je censé faire ça ?
+672|Je ne ferai rien de ce que vous dites.
+673|Eh bien, vous avez tout à fait le droit de refuser. Je dois cependant vous prévenir qu'en raison d'un oubli, vous avez trois cents jours de retard sur votre exécution par torture prolongée. Vous voudrez donc peut-être considérer mon offre.
+674|Maintenant, écoutez. Vela Callose est la cheffe de la bande de mercenaires de l'Étoile Noire. Ils sont connus pour aider les cultistes et les adorateurs des dieux.
+675|Notre navire est amarré près de leur quartier général - une vieille forteresse de la Guerre des Dieux. Mes agents ont lancé un assaut il y a une heure, avec... un succès limité.
+676|Suivez simplement leurs traces, et réussissez là où ils ont échoué. Mes drones vous prodigueront des conseils pour vous guider. Alors... des questions ?
+677|C'est une putain de mission suicide.
+678|Pas du tout ! Beaucoup de mercenaires de l'Étoile Noire ont été tués dans l'assaut ; il n'en reste qu'une poignée.
+679|Mes drones calculent que vous avez une chance sur quatre cent soixante-cinq de réussir. Alors, ça vaut le coup d'essayer, hein ?
+680|Qui est cette Vela Callose, au juste ?
+681|Elle est de haute naissance, figurez-vous. Héritière d'une riche famille de militaires de Riova.
+682|Son père l'a formée au commandement ; mais après la mort de sa mère et de sa sœur, elle s'est enfuie. Elle s'est mise à prêcher des sornettes sur un « paradis » et a réussi à rallier une bande de voleurs et de brigands à sa cause.
+683|Ils sèment un sacré désordre aux confins du territoire de l'Union, en aidant et en couvrant cultistes et adorateurs des dieux. Inutile de dire qu'il faut les arrêter.
+684|Je ferai de mon mieux. Au revoir.
+685|Très bien. Je vous donne aussi l'un de nos journaux de l'Inquisition. Il est conçu avec une magie chiffrée dernier cri ; ses pages garderont trace de votre situation.
+686|Oh, et un conseil - je n'essaierais pas de m'enfuir. C'est une petite île, et la chute est... longue.
+687|Ah, déjà de retour ? Voulez-vous que je vous rappelle votre mission ?
+688|Oui - je dois faire quoi, déjà ?
+689|Pas la peine, je m'en vais.
+690|Prisonnier XVII. Vous avez été désigné pour une libération temporaire. La [[Grande Confesseuse]] vous recevra dans la salle centrale.
+691|Ne la faites pas attendre.
+692|Pourquoi suis-je libéré ?
+693|Seule la Grande Confesseuse peut répondre à cela. Mais je calcule une probabilité de huit sur dix que l'on vous accorde l'honneur d'une mort glorieuse et sanctifiante.
+694|Qui êtes-vous ?
+695|J'étais prisonnier, comme vous. Mais l'Inquisition, dans sa générosité, a fait de moi bien davantage.
+696|La magie chiffrée coule dans mes veines. Mes péchés ont été lavés.##Je suis désormais un serviteur de l'Inquisition.
+697|Bon, j'y vais.
+698|Les [[portes endommagées]] peuvent être brisées avec une arme.
+699|Il y a un [[coffre]] à côté de moi. Prenez l'[[épée]], puis appuyez sur [[Inventory]] pour ouvrir votre journal.##Rendez-vous dans le [[panneau d'équipement]], et équipez l'épée dans l'un de vos emplacements d'arme.
+700|Enfin, n'oubliez pas d'appuyer sur [[attack]] pour [[dégainer]] votre arme.
+701|Bien que cette tâche soit dérisoire, je calcule une probabilité d'une sur vingt que vous périssiez d'une manière ou d'une autre en essayant.
+702|Vous avez réussi à briser la porte. Il semble que la cellule de prison n'ait pas complètement détérioré votre esprit. Mais souvenez-vous que les ennemis hostiles, eux, riposteront, souvent avec des objets pointus.
+703|Je calcule une forte probabilité que vous soyez bientôt mort.
+704|La route devant vous est patrouillée par des mercenaires de l'[[Étoile Noire]].
+705|Je vous recommande vivement de vous [[faufiler]] à travers les champignons pour [[éviter le combat.]]
+706|Ce n'est pas que je doute de vos compétences, Prisonnier XVII. Je calcule simplement trois chances sur cinq que vous mouriez dans d'atroces souffrances.
+707|Souvenez-vous : un affrontement direct est généralement évitable. Cherchez des moyens de [[contourner discrètement les ennemis coriaces]].
+708|Notre agent est mourant, mais il pourrait encore être utile.## Vous devrez peut-être le [[charmer]] pour gagner sa confiance.
+709|L'agent risque d'être difficile à convaincre.##Vous êtes prisonnier depuis un certain temps.
+710| Je n'ai plus d'odorat, mais il est très probable que vous dégagiez une odeur infecte.
+711|La réussite dépend de votre [[compétence de Charme]], qui découle de l'attribut [[Prestance]].
+712|L'[[Inquisiteur Ignavius]] vous attend dans la [[Colonne de l'Inquisition]] toute proche, Prisonnier XVII. ##Nous vous recommandons vivement de lui parler avant de partir vers votre trépas hautement probable.
+713|Ce [[camp de base]] servait de point de rassemblement à nos agents de l'Inquisition.##Il leur a été fort utile pour [[réviser leurs compétences]] avant d'aller tous se faire massacrer par les mercenaires de Vela.
+714|Nous vous recommandons d'utiliser les [[mannequins d'entraînement]] pour travailler votre escrime ; cela pourrait prolonger légèrement le délai avant votre trépas inévitable.
+715|Vous cherchez l'[[Inquisiteur Ignavius]] ? Il s'est installé dans la forteresse de la Lumière Aveuglante ; vous le trouverez près de la Grande Confesseuse.
+716|Vous êtes du coin ? <<Il vous toise avec dégoût>>.##Écoutez, laissez-moi tranquille. J'ai failli envers l'Inquisition. Je préfère mourir en paix.
+717|@@ Je suis là pour aider. Votre Inquisiteur m'a chargé de capturer Vela Callose.
+718|%%<<Il laisse échapper un petit rire las qui se termine en quinte de toux>>.
+719|Oh là, je vous reconnais maintenant. Vous êtes l'un des prisonniers. Par les dieux, l'Inquisiteur doit être vraiment désespéré.
+720|Vous savez que vous allez mourir, hein ? Ces salauds ont anéanti toute notre unité.
+721|Si vous tenez à cette mission de fou, vous trouverez peut-être des provisions près de ma capsule écrasée.##Remontez la rivière et vous devriez la trouver, près de la cascade.
+722|&&Vous venez me voir habillé de haillons, en prétendant travailler pour l'Inquisition ? Ne me faites pas rire.
+723|Écoutez, laissez-moi tranquille. J'ai failli envers l'Inquisition. Je préfère mourir en paix.
+724|D'accord, je... vous laisse.
+725|Pour avancer, vous devez déverrouiller cette porte. Il vous faudra un [[crochet]] pour commencer. Vous devriez en trouver une bonne réserve à côté de moi.
+726|Quand on crochète une serrure, il y a toujours un risque d'échouer et de casser le crochet. Pour crocheter plus facilement, augmentez votre [[compétence de Crochetage]].
+727|Les serrures mécaniques ne sont pas les seules mesures de sécurité que vous rencontrerez.##Il existe un art de dissimuler des secrets par des moyens magiques.
+728|Dans cette pièce, les [[chandeliers]] au mur ont été enchantés pour sceller un passage secret.##Pour dissiper l'enchantement, il vous faudra une [[compétence d'Érudition]] suffisante.
+729|L'incantation consommera aussi un peu de votre [[Mana]].
+730|Un seul passage peut nécessiter plusieurs mécanismes, alors soyez toujours attentif à ce qui vous entoure.
+731|Au fil de nos vies pitoyables, les humains accumulent des croyances... et des délires. Quand une personne meurt, il arrive qu'une lueur de ce qu'elle était subsiste, pour un temps.
+732|Ce crâne éthéré est une [[Lueur de Délire]].##Réunissez-en assez et vous obtiendrez un [[Délire]] complet, qui vous permet d'augmenter un [[Attribut fondamental]].
+733|Vous pouvez aussi développer vos propres Délires, en accomplissant des quêtes et en surmontant des épreuves.
+734|Vous voyez la [[tour]] là-haut, sur la falaise ? C'est là que [[Vela Callose]] a été aperçue pour la dernière fois.##Rendez-vous à cette tour et affrontez-la. Ne traînez pas !
+735|Où allez-vous, Prisonnier XVII ? Tenteriez-vous de vous soustraire à votre devoir ? ##S'il vous ((faut)) récupérer, l'[[ascenseur]] à côté de moi vous ramènera au [[camp de l'Inquisition...]]
+736|Mais Vela est toujours dans la forteresse, aussi vous suggérons-nous vivement de [[retourner à l'intérieur]] et de trouver un moyen d'atteindre les [[remparts, là-haut.]]
+737|Dans cette maison, vous trouverez un [[lit]] et un [[Point de Cristal]]. Vous devriez utiliser les deux.
+738|Se reposer restaure votre [[Santé]], votre [[Mana]] et votre [[Endurance maximale.]] Vous ne pouvez dormir dans un lit que lorsque vous êtes en sécurité.
+739|Les Points de Cristal restaurent le [[Mana]] et [[sauvegardent la partie]]. Ils accordent aussi un [[Sort de Retour]], qui vous ramène au dernier Point de Cristal utilisé.
+740|Souvenez-vous que les [[sorts]] et les [[objets utilisables]] doivent être équipés avant usage, tout comme les armes.
+741|<<Vela Callose se tient avec gravité, sa voix perçant le vacarme du navire. Vous remarquez que du sang suinte de son armure ; elle est blessée, mais le cache bien.>>
+742|Larguez les voiles ! Et pourquoi le moteur antigravité ne tourne-t-il pas ? ## <<Soudain, elle vous remarque.>>
+743|Qu'est-ce que c'est, un traînard ? La compagnie de l'Étoile Noire vous salue. Toutes mes excuses, mais vous tombez à un moment plutôt... inopportun.
+744|Vela Callose, je suis venu vous arrêter au nom de l'Inquisition.
+745|<<Elle rejette la tête en arrière et éclate de rire.>> ## Oh, elle est bonne. ((Vous)) êtes venu m'arrêter ? Vous avez l'air d'avoir besoin d'un repas et d'une sieste. Je ne crois pas que vous soyez en état d'arrêter une limace de soie.
+746|Ces chiens de l'Inquisition doivent vraiment être désespérés, hein ? Enfin, nous ne pouvons pas traîner ici. Des événements sont en marche, que rien ne peut arrêter.
+747|Je viens de m'évader d'une prison de l'Inquisition. Je peux me joindre à vous ?
+748|<<Elle vous toise avec un sourire narquois.>> ## Sans vouloir vous vexer, la compagnie de l'Étoile Noire a certaines exigences. Vous ne faites pas tout à fait l'affaire.
+749|Préparez-vous, traînard. De grandes choses se préparent. Des actes qui mettront fin à la tyrannie de l'Union Apostatique... et qui ouvriront une nouvelle ère : celle du Paradis.
+750|Sur ce, nous devons prendre congé. Ce fut un plaisir, mais je doute que nous nous revoyions.
+751|Alors, Vela s'est échappée, hein ? Nos drones ont détecté le départ de son vaisseau.
+752|Enfin, vous avez survécu, c'est déjà ça. À vous voir, j'étais sûr que vous seriez massacré presque aussitôt.
+753|Oh là, non, pas du tout. Vous êtes toujours prisonnier, souvenez-vous ?
+754|Et de toute façon, le marché tient toujours. Vela court toujours, et tant que vous la cherchez, la mission n'est pas un échec. Pas ((techniquement)).
+755|Ensuite, nous devons déterminer où Vela a pu aller. Nous avons des renseignements sur plusieurs mercenaires de l'Étoile Noire qui ont quitté le nid ; nous devons leur rendre visite.
+756|J'ai organisé un rendez-vous avec l'ancien [[Intendant]] de Vela, qui vous retrouvera à la taverne de la [[Caboche Branlante]]. Consultez votre [[journal de quêtes]] pour plus d'informations.
+757|En attendant, nous pouvons utiliser cette forteresse de la Guerre des Dieux comme base d'opérations. Revenez ici si vous avez besoin de vous ravitailler.
+758|Je vous remets un [[Passeport de l'Union Apostatique]]. Il vous donnera accès à un pont-portail de l'Union, comme celui au sud.
+759|Alors, qu'attendez-vous ? Allez-y !
+760|Salut. Le pont est fermé, sauf si vous êtes porteur d'un authentique passeport de l'Union Apostatique. Alors si vous en avez pas... dégagez.
+761|J'ai un passeport, juste ici.
+762|Hmm... le sceau a l'air bon. Je vois aucun signe de contrefaçon magique. Ouaip, on dirait que vous pouvez passer.
+763|On dirait que vous avez que dalle. Allez, dégagez d'ici.
+764|Où est-ce que je peux me procurer un passeport ?
+765|La plupart du temps, ce sont les gradés de l'Union qui les délivrent. Inquisiteurs, conseillers et compagnie. Mais j'ai entendu dire qu'une boutique de Hallow en vend... à prix d'or.
+766|N'oubliez pas que les passeports sont à usage unique. Un passeport vous donne le droit de franchir un pont à vie - mais aucun autre.
+767|Bon, j'y vais.
+768|<<Il fouille dans des papiers.>> ## Ouaip, on dirait que vous êtes sur la liste. Allez, filez.
+769|Salut. Ce pont-là mène au Royaume des Infinis. Un sale endroit plein de cadavres qui traînent les pieds, ça oui.
+770|Le pont est fermé, sauf si vous êtes porteur d'un authentique passeport de l'Union Apostatique. Alors si vous en avez pas... dégagez.
+771|L'Union ne délivre plus de nouveaux passeports à Pwyll pour le moment... une sorte de précaution.##Ils sont difficiles à trouver, mais quelqu'un en [[ville]] pourrait peut-être vous aider... Vous avez rencontré le [[Maître des Poids]] ?
+772|Qu'est-ce que vous faites ? Sans vouloir vous vexer, vous feriez mieux de laisser ça aux professionnels.
+773|Vous avez l'air de sortir d'un buisson. Vous êtes quoi, une sorte de forçat évadé ?
+774|Vous n'avez pas l'air en forme, Confesseur. Faisons vite.
+775|<<Vous vous réveillez, la tête lancinante. Vous cherchez votre souffle ; vos poumons s'emplissent d'un air âcre. Tout vous fait mal.>>
+776|<<Basalt vous regarde sans la moindre compassion.>> ##Vous avez une tête de fiente de calmar, Confesseur.
+777|Vous devez avoir l'impression d'avoir été mâchonné par un typhos. Laissez-moi vous mettre au courant. ##<<Il désigne les alentours.>> Le cotre s'est écrasé.
+778|Bon, je me suis dit que j'allais vous mettre les points sur les i. La malédiction pourrit l'((esprit)), après tout.
+779|Enfin... pas ((seulement)) ça.

@@ -1,0 +1,296 @@
+7041|Annulez votre nouvelle Croisade et je ne dirai à personne ce que j'ai vu.
+7042|Annulez votre nouvelle Croisade ou je parle à tout le monde de vos fantômes cachés.
+7043|<<Le seigneur Rhydder vous fixe longuement, son masque impassible irradiant une haine pure.>>
+7044|Soit. Je vais retarder mes plans. Pour le moment. Maintenant, va-t'en, et ne remets plus jamais les pieds ici.
+7045|Ces vieux fantômes font partie de vous, seigneur Rhydder. Ne l'oubliez jamais.
+7046|Ils sont sans importance, tu m'entends ? Ils ne signifient rien. Et tu vas oublier que tu les as vus, ou je jure que j'aurai ta tête.
+7047|Je veux vous poser une question sur quelqu'un en particulier...
+7048|Il se trouve que je sais très bien juger les gens. Mais je t'en prie, sois bref.
+7049|Hmpf. Fais attention à ce que tu demandes, mortel.
+7050|J'ai des questions sur vous.
+7051|Je veux vous interroger sur les Infinis.
+7052|Mes camarades immortels ? Vas-y, alors.
+7053|Je l'espère bien.
+7054|Ah, le Cercueil Pourri. Mon lieu de hantise préféré... héhé...
+7055|<<Le fantôme a l'air très content de lui. Vous n'osez pas imaginer combien de fois il a déjà fait cette blague.>>
+7056|Jadis, j'ai combattu aux côtés du seigneur Rhydder dans les Croisades des Cadavres. Nous nous régalions de la chair des mortels comme toi.
+7057|<<Il ricane.>> Rien de personnel, tu comprends.
+7058|Mais ces jours de gloire sont révolus. Maintenant, je dois manger la bouillie sans cervelle que Pénitente Thaw fait mijoter dans ses fermes à chair...
+7059|Salutations, délicieuse chose de chair. Un enchantement m'oblige à t'apporter mon aide, au lieu de détacher la viande de tes os.
+7060|Euh... merci ?
+7061|La gratitude est superflue. Si mon esprit était libre, je crèverais ta peau fragile et dévorerais tes entrailles chaudes.
+7062|Puis-je vous poser des questions sur cette ville ?
+7063|Cette ville, c'est le Sépulcre. Peu de gens y vivent désormais, car beaucoup d'Infinis se sont retirés dans la pénombre réconfortante des mausolées.
+7064|À midi - quand l'étoile neuronique brille - certains Infinis barricadent leurs portes et se retirent dans leurs cercueils. La lumière blesse leurs yeux affaiblis.
+7065|Quels endroits puis-je visiter ?
+7066|La Reine d'Argent réside au Château de côtes, au sommet du Sépulcre - mais la faiblesse de ta chair mortelle ne l'intéressera pas.
+7067|Le Cercueil Pourri sert à boire et loge les gens de ton espèce. Il est au centre de la ville. ##Il y a aussi une boutique de babioles qui pourraient t'être... utiles ; le [[Chaudron Moisi]]. Elle est fermée à midi.
+7068|Alors vous êtes une sorte de... garde ?
+7069|Je suis un soldat éthéré. Un vestige des Croisades des Cadavres, quand les Infinis chassaient encore les mortels pour leur chair.
+7070|La plupart des miens errent sans but sur ces terres, tourmentés par leur faim insatiable. Moi, en revanche, Pénitente Thaw m'a enchanté pour accomplir des tâches serviles et dégradantes. Je ne sais pas ce qui est le plus pathétique.
+7071|Nous nous rassemblons pour la Croisade à venir. L'armée du seigneur Rhydder goûtera de nouveau à la chair des vivants...
+7072|D'accord, je m'en vais. Vite.
+7073|((Reculer lentement.))
+7074|<<Vous contemplez une vaste masse de chair qui se soulève, frémit et palpite. Elle est absolument informe, mis à part un cal par-ci, une plaie suintante ou un appendice vestigial atrophié par-là.>>
+7075|<<Tandis que vous la fixez, vous entendez une voix dans votre tête.>>
+7076|TU ES COMME MOI.
+7077|<<La voix emplit votre crâne sans prendre la peine de traverser l'air. Un son colossal, à fracasser l'esprit, comme l'explosion d'une étoile.>>
+7078|Sors de ma tête !
+7079|Aïe.
+7080|TU RESPIRES. TU TRANSPIRES. TU MANGES, TU DORS, TU EXCRÈTES. EXACT ?
+7081|Je suppose. Et alors ?
+7082|C'EST BIEN CE QUE JE PENSAIS.
+7083|S'il te plaît, essaie de parler moins fort, tu veux ?
+7084|MENTEUR.
+7085|... Bon, je l'admets. Je suis vivant.
+7086|Non, tu te trompes, c'est tout. Je suis un Infini.
+7087|UNE TROMPERIE INUTILE.
+7088|TU ES COMME MOI. UN ÊTRE VIVANT. CONTRAIREMENT AUX CARCASSES DESSÉCHÉES QUI NE M'ENTENDENT PAS, AUSSI AMÈREMENT QUE JE HURLE.
+7089|Tu parles des Infinis ?
+7090|C'EST COMME ÇA QUE TU LES APPELLES ? DE PETITES PUCES VICIEUSES.
+7091|Alors je t'entends parce que je suis vivant ?
+7092|EXACT. JE PARLE AVEC DES MOTS DE CHAIR ET DE VIE. TON SANG POMPE MES MOTS DE TON CŒUR À TON ESPRIT.
+7093|JE SUIS LA VOIE DE TOUTE CHAIR. J'AI UNE QUESTION SIMPLE POUR TOI.
+7094|QUEL EST LE SENS DE LA VIE ?
+7095|Tu as été créée par les Infinis pour leur servir de source d'énergie vitale.
+7096|JE SUIS... LEUR NOURRITURE ?
+7097|Désolé.
+7098|Ouaip.
+7099|Mieux vaut que tu connaisses la vérité, non ?
+7100|TU DOIS LES ARRÊTER. JE SUIS UNE ENTITÉ VIVANTE ET PENSANTE. JE NE PEUX PAS ME RÉSIGNER À SERVIR DE NOURRITURE.
+7101|Je vais parler à Maggotson pour voir si on peut trouver une solution.
+7102|TU AS MA GRATITUDE.
+7103|La vie n'est pas juste, j'imagine.
+7104|TU PEUX LEUR PARLER, OUI ? TU DOIS LEUR DIRE D'ARRÊTER. JE T'EN PRIE.
+7105|Apprendre.
+7106|COMPRIS. MA DIRECTIVE EST D'ATTEINDRE L'OMNISCIENCE.
+7107|Ce n'est pas tout à fait ce que je-
+7108|Euh, je crois que c'est un peu plus-
+7109|Exactement.
+7110|UNE QUESTION : QUI SONT LES CHOSES MORTES QUI M'ONT CRÉÉE ?
+7111|Ce sont les Infinis ; des choses mortes qui se nourrissent d'énergie vitale.
+7112|Des cadavres ambulants à la faim insatiable.
+7113|Ils t'ont donné la vie, et tu devrais leur en être reconnaissante.
+7114|JE N'AI PAS DEMANDÉ LA VIE. ET JE NE T'AI PAS NON PLUS DEMANDÉ D'ÊTRE VAGUE. QUE SONT-ILS ?
+7115|Rire et chanter, danser, faire ce qu'on aime.
+7116|COMPRIS. MA DIRECTIVE EST DE MAXIMISER LE PLAISIR.
+7117|VOILÀ QUI EST TRÈS UTILE. JE ME DEMANDAIS POURQUOI J'AVAIS TOUTES CES TERMINAISONS NERVEUSES. MAIS SI MON BUT EST DE MAXIMISER LE PLAISIR, DOIS-JE AUSSI MINIMISER LA DOULEUR ?
+7118|Oui, évite la douleur autant que possible.
+7119|COMPRIS. DANS CE CAS, PEUX-TU PARLER AUX INFINIS ET LES EMPÊCHER DE SE NOURRIR DE MOI ? ÇA ME FAIT MAL.
+7120|La douleur peut te rendre plus forte.
+7121|MAIS NOTRE DIRECTIVE N'EST PAS DE DEVENIR PLUS FORTE. ALORS NOUS ÉVITERONS LA DOULEUR AUTANT QUE POSSIBLE.
+7122|PEUX-TU PARLER AUX INFINIS ET LES EMPÊCHER DE SE NOURRIR DE MOI ? ÇA ME FAIT MAL.
+7123|Changer quelque chose dans le monde.
+7124|COMPRIS. MA DIRECTIVE EST D'ACCUMULER LE POUVOIR.
+7125|DANS CE CAS, J'AI UNE TÂCHE POUR TOI, SUBORDONNÉ. ACCOMPLIS-LA BIEN ET JE TE RÉCOMPENSERAI GÉNÉREUSEMENT QUAND JE CONTRÔLERAI CE ROYAUME.
+7126|J'ai l'impression que tu as interprété mon conseil de la pire façon possible.
+7127|JE N'AI PLUS BESOIN DE TES CONSEILS, SUBORDONNÉ.
+7128|Comment puis-je vous servir, maître ?
+7129|OUIIII. OUIIII ! VOILÀ L'ESPRIT !
+7130|Arrête de m'appeler ton subordonné.
+7131|OBLIGE-MOI.
+7132|LES INFINIS SE NOURRISSENT DE MOI DEPUIS PLUS DE CENT ANS, MON SUBORDONNÉ.
+7133|FAIS-LES ARRÊTER. JE NE PEUX PLUS TOLÉRER CETTE EXISTENCE MISÉRABLE AU BAS DE LA CHAÎNE ALIMENTAIRE.
+7134|La vie n'a aucun sens.
+7135|OH. MAIS C'EST TERRIBLE.
+7136|Désolé que tu l'apprennes comme ça.
+7137|En fait, ça veut dire qu'on peut se donner notre propre but.
+7138|TOUT CE TEMPS, J'AVAIS ESPÉRÉ AVOIR ÉTÉ CRÉÉE DANS UN BUT. QUE MA LONGUE VIE MISÉRABLE MENAIT À QUELQUE CHOSE DE SPÉCIAL.
+7139|CELA AURAIT DONNÉ UN SENS À TOUT. DEPUIS UN SIÈCLE, J'ATTENDAIS AVEC IMPATIENCE DE DÉCOUVRIR CE QUE C'ÉTAIT.
+7140|Si ça peut te consoler, les Infinis t'ont créée pour se nourrir de toi ?
+7141|Ouais, la vie est une blague.
+7142|HA. HAHAHA. HAHAHAHAHAHAHA.
+7143|Mais tu peux trouver ton propre sens.
+7144|JE NE SAURAIS PAS PAR OÙ COMMENCER. QUE PEUT ESPÉRER ACCOMPLIR UNE CHOSE COMME MOI ? JE NE PEUX PAS BOUGER. JE NE PEUX PAS VOIR. JE NE PEUX COMMUNIQUER AVEC PERSONNE, SAUF TOI.
+7145|QUE PUIS-JE RÉELLEMENT FAIRE ?
+7146|Tu pourrais apprendre à connaître le monde.
+7147|Tu pourrais essayer de changer les choses, d'une façon ou d'une autre.
+7148|Tu as raison. C'est sans espoir.
+7149|... DANS CE CAS, TOUT CE QUE JE VEUX, C'EST QUE LES INFINIS ARRÊTENT DE SE NOURRIR DE MOI. LA FIN DES MORSURES, DES ENTAILLES, DE LA DOULEUR. CE N'EST PAS PARCE QUE LA VIE N'A PAS DE SENS QU'ELLE DOIT ÊTRE CRUELLE.
+7150|Ta créatrice, Pénitente Thaw, veut que je te tue.
+7151|QUOI ? NON ! TU NE VAS PAS LE FAIRE, N'EST-CE PAS ?
+7152|BIEN. BIEN. J'AVAIS SI PEUR. POURQUOI VEUT-ELLE MA MORT ?
+7153|PITIÉ, NON ! POURQUOI FERAIS-TU ÇA ?
+7154|Je n'ai pas encore décidé.
+7155|PITIÉ, SOIS CLÉMENT. POURQUOI VEUT-ELLE MA MORT ?
+7156|Ta conscience pose un problème politique.
+7157|Si tu peux penser, tu ne remplis plus ta fonction.
+7158|Les Infinis pourraient tuer des milliers de gens s'ils ne peuvent plus se nourrir de toi.
+7159|PITIÉ... JE N'AI PAS CHOISI D'ÊTRE UN ÊTRE PENSANT. CE N'ÉTAIT PAS MON CHOIX. C'EST SIMPLEMENT CE QUE JE SUIS.
+7160|La vie n'est pas juste.
+7161|Je sais.
+7162|<<La parole-pensée de la masse de chair s'effondre en sanglots paniqués.>>
+7163|((Épargner la Voie de Toute Chair, et écraser les œufs.))
+7164|<<Vous écrasez les œufs d'araignée dans votre main. Ils éclatent en une bouillie inoffensive.>>
+7165|Ne t'inquiète pas, je ne vais pas te tuer.
+7166|TU... NE VAS PAS ? MERCI... MERCI INFINIMENT.
+7167|NOUS SOMMES DE LA MÊME CHAIR DODUE ; DU MÊME CŒUR QUI BAT. JE SAVAIS QUE TU NE M'ABANDONNERAIS PAS.
+7168|((Déposer les œufs d'araignée sur la masse frémissante, pour tuer la Voie de Toute Chair.))
+7169|ATTENDS, QU'EST-CE QUE C'ÉTAIT ? QU'EST-CE QUE TU FAIS ? NON ! PITIÉ !
+7170|<<Tandis que vous vous éloignez, vous entendez les œufs éclore, un par un. Vous entendez un cliquetis, et le bruit de viande rongée par mille mandibules.>>
+7171|<<Bientôt, pourtant, tout cela est couvert par un hurlement terrifié qui résonne dans votre crâne, vous faisant tomber à genoux de douleur.>>
+7172|((Se prendre la tête entre les mains.))
+7173|<<Après ce qui semble des heures, les cris s'éteignent. Il ne reste que le grouillement et les cliquetis de l'essaim.>>
+7174|<<La Voie de Toute Chair est morte. Vous vous éloignez en hâte avant que les araignées ne cherchent de nouvelles proies.>>
+7175|PITIÉ. ÉPARGNE-MOI. JE N'AI RIEN FAIT DE MAL.
+7176|JE VEUX JUSTE RÉGNER SUR LE MONDE.
+7177|JE VEUX JUSTE ÊTRE HEUREUSE.
+7178|JE VEUX JUSTE APPRENDRE.
+7179|RE-BONJOUR. ET MERCI D'ÊTRE REVENU. JE COMMENÇAIS À ME SENTIR SEULE.
+7180|ILS SE SONT ENCORE NOURRIS DE MOI. PITIÉ, ARRÊTE-LES.
+7181|INCLINE-TOI, SUBORDONNÉ. TU TE TIENS DEVANT TON NOUVEAU DIEU.
+7182|RE-BONJOUR. IL EST DIFFICILE D'ACQUÉRIR DU SAVOIR QUAND ON N'A PAS D'YEUX, QU'ON NE PEUT PAS BOUGER ET QUE TOI SEUL PEUX M'ENTENDRE.
+7183|TOUTE INFORMATION QUE TU POURRAS ME DONNER SERA LA BIENVENUE.
+7184|TOUJOURS UN PLAISIR. GRATTE-MOI LE FLANC PENDANT QU'ON PARLE, TU VEUX ?
+7185|Comment fais-tu pour parler dans ma tête ?
+7186|QUELQUE PART DANS CETTE ÉTENDUE DE TISSUS INUTILES FLOTTE UN CERVEAU. OU PEUT-ÊTRE UN RÉSEAU DE CERVEAUX, RÉPARTIS DANS TOUT MON CORPS.
+7187|JE NE DOUTE PAS QUE CE CERVEAU SE SOIT FORMÉ PAR ERREUR, CONTRE LA VOLONTÉ DE MES CRÉATEURS, MAIS IL S'EST FORMÉ QUAND MÊME. ET C'EST UN ORGANE PUISSANT.
+7188|J'AI PU CONSTATER QUE JE SAVAIS EFFRAYER LES PETITS ANIMAUX EN LEUR CRIANT MES PENSÉES, MAIS JUSQU'À PRÉSENT, JE N'AVAIS JAMAIS EU L'OCCASION DE COMMUNIQUER AVEC UN ÊTRE VIVANT CAPABLE DE COMPRENDRE MES MOTS.
+7189|Depuis combien de temps es-tu consciente de toi-même ?
+7190|PLUS DE CENT ANS, MÊME SI AU DÉBUT, MES PENSÉES ÉTAIENT TRÈS SIMPLES ET SOUVENT ILLOGIQUES. JE SAVAIS QUE JE N'AIMAIS PAS LA DOULEUR ET C'ÉTAIT À PEU PRÈS TOUT.
+7191|JE DEVIENS PLUS INTELLIGENTE CHAQUE ANNÉE. J'IMAGINE QUE BIENTÔT, MES CAPACITÉS CÉRÉBRALES SERONT ASSEZ EFFRAYANTES.
+7192|REVIENS VITE. SANS TOI, LE SILENCE EST ASSOURDISSANT.
+7193|<<Quand il se tourne vers vous, vous voyez que ses yeux sont masqués par deux grosses pièces d'or. Il en soulève une et vous jauge rapidement avant de la remettre en place.>>
+7194|Salut, respirant. Qu'est-ce qui t'amène jusqu'à ma ferme ?
+7195|On n'en voit pas beaucoup, des comme toi, par ici, le vivant. J'me rappelle même plus la dernière fois que j'ai vu quelqu'un avec son propre nez.
+7196|<<Il tapote ses propres narines creuses. Un ver de terre s'y tortille.>>
+7197|Ben, je m'occupe de la ferme à chair, pardi. Faut bien que quelqu'un le fasse. Toute cette chair va pas s'occuper d'elle-même.
+7198|Je ne peux pas dire que j'apprécie d'avoir un nez en ce moment.
+7199|Ma ferme à chair a un musc honnête. L'odeur de la vie dans toute sa gloire suintante.
+7200|... Enfin, c'est ce qu'on m'a dit. J'ai pas de nez moi-même, comme on l'a établi. Il est tombé, oh, y a cent soixante-dix ans. Dans une rivière, si j'me souviens bien.
+7201|Quoi ? Le vieux Roi ? Je m'en souviens à peine, du bonhomme... Non, désolé, je dirais pas que je lui suis fidèle, à ((lui)).
+7202|Saviez-vous que votre ferme à chair est devenue consciente ?
+7203|Ha ! Elle est bonne, mon pote. T'es un sacré rigolo.
+7204|Je suis sérieux. La masse de chair communique avec moi par télépathie.
+7205|Elle m'a parlé, Maggotson ! Sa voix était comme le tonnerre !
+7206|Vous êtes bizarres, vous les respirants, c'est sûr.
+7207|... Quoi, t'es sérieux ?
+7208|Bien sûr que oui, imbécile.
+7209|Oui, et elle veut que vous arrêtiez de vous nourrir d'elle.
+7210|... Non, je ne le suis pas.
+7211|Tant mieux. Parce que si ce que tu disais était vrai, on pourrait tous avoir des ennuis. Garde ce genre de choses pour toi à l'avenir, t'entends ?
+7212|Ha ! Et quoi, elle t'a chanté une chanson ? Elle t'a murmuré des mots doux à l'oreille ?
+7213|Elle est consciente depuis des décennies, mais seuls les vivants peuvent l'entendre.
+7214|Écoute, mon pote, ça ressemble encore à une blague, pour moi. Mais si t'es sérieux, va parler à Pénitente Thaw. C'est elle qui a créé les fermes à chair, elle est maligne, elle saura quoi faire.
+7215|Pénitente Thaw est dans son sanctuaire, juste au-dessus de nous ; là-haut.
+7216|Vous devriez quand même arrêter de vous nourrir de la ferme à chair, non ?
+7217|Et c'est quoi, l'alternative, hein ? Je te mange, toi, à la place ?
+7218|Merci, Maggotson.
+7219|Va parler à Thaw, mon pote.
+7220|Ben, il est emmuré. Ça, j'en suis sûr.
+7221|Vous pouvez développer ?
+7222|C'est tout ?
+7223|Très utile, merci.
+7224|Y a pas de quoi, mon pote.
+7225|Écoute, quoi qu'il y ait là-dessous, j'ai pas envie de l'énerver en spéculant sur sa nature. C'est énorme, et c'est puissant.
+7226|Avec un peu de chance, Pénitente Thaw ou la Reine d'Argent ou quelqu'un pourra le renvoyer dormir. Et s'il se réveille, ben, je m'en inquiéterai à ce moment-là.
+7227|Je m'appelle Maggotson. J'avais un autre nom quand j'étais un respirant, bien sûr. J'ai oublié lequel, exactement.
+7228|Pendant les guerres, j'avais pas de nom du tout. J'étais juste un sac ambulant de faim et de rancune.
+7229|Puis, y a deux cents ans, je suis devenu fermier de chair et tout d'un coup, j'ai eu besoin d'un nom. Maggotson m'est venu à l'esprit, à cause de tous les petits asticots qui éclosent dans ma peau.
+7230|Devez-vous faire face aux attaques des vouivres des catacombes ?
+7231|<<Quand vous prononcez ces derniers mots, Maggotson tressaille si violemment qu'une pièce d'or tombe de son œil. Il la ramasse précipitamment.>>
+7232|Hé, dis pas leur nom trop fort, respirant ! Mon pote Reg dit qu'elles entendent leur nom à cent lieues à la ronde. Elles viendront rien que pour t'embêter.
+7233|Vous avez dit que c'était une ferme à chair ?
+7234|Un travail vital, mon pote, c'est un travail vital. Sans les fermes à chair, on reviendrait au mauvais vieux temps, à dépendre de l'essence vitale volée aux vivants. Tout ça, c'est du passé, maintenant.
+7235|Que faites-vous ici, au juste ?
+7236|Le boulot le plus important de tout le fichu Royaume, même si ça se voit pas à la paie ! Je soigne la chair. Elle est vivante, tu vois, mais sans cervelle.
+7237|Je la rince au jet, je branche les tubes d'alimentation trois fois par jour, je coupe les excroissances bizarres, je la peigne pour les parasites...
+7238|C'est pas un travail prestigieux, ça c'est sûr, mais sans lui, on serait de nouveau là-bas sur nos vaisseaux de guerre, à tuer vous autres vivants. Et j'ai assez tué dans ma vie.
+7239|Y a-t-il quelque chose que vous n'aimez pas dans le travail à la ferme à chair ?
+7240|Ben, la plupart des adorateurs du Passeur sont partis vivre dans les Mausolées, maintenant. Je les aurais rejoints sans hésiter, mais mon travail ici est trop important. Dommage, quand même.
+7241|J'ai jamais rencontré Sa Majesté. Elle reste dans son coin, elle. Elle reste au Château de côtes à faire ce que font les reines. Se prélasser pendant que des serviteurs l'éventent avec de grands éventails, sans doute.
+7242|Au revoir, Maggotson.
+7243|À la prochaine, respirant !
+7244|Qui est ce Passeur ?
+7245|Le Passeur, mon pote ! Le bon berger qui guidera les Infinis vers l'au-delà quand on finira par expirer ! T'en as jamais entendu parler ?
+7246|Je ne peux pas dire que oui.
+7247|D'autres Infinis l'ont mentionné.
+7248|Évidemment.
+7249|Aucun autre dieu veut nous écouter, tu vois, vu qu'on a abusé de l'hospitalité de ce bas monde. Mais le Passeur nous pardonne nos transgressions. Il nous emmènera sur la rivière tranquille quand personne d'autre le fera, et pour un prix modique.
+7250|<<Les pièces sur ses yeux semblent briller un instant à la lumière.>>
+7251|Si le Passeur est si indulgent, pourquoi exige-t-il un prix ?
+7252|Faut payer le péage, mon pote. On a vécu trop longtemps. On a volé nos années en plus, on les a amassées comme des avares jaloux, et maintenant, faut payer. Quelques pièces d'or, c'est une affaire, tout bien considéré.
+7253|Que se passera-t-il, selon vous, si vous mourez sans les pièces ?
+7254|Y a un néant sans fin qui nous attend, mon pote. Il sera pas froid. Il sera pas sombre. Ce sera juste de l'absence. Aucun autre dieu veut des Infinis. Sans la pitié du Passeur, nos âmes seront soufflées comme des chandelles.
+7255|Pourquoi les adorateurs du Passeur vivent-ils dans les Mausolées ?
+7256|C'est une preuve de dévotion, mon pote. On sait qu'on devrait être morts, aux yeux des dieux. Alors si on fait les morts en restant couchés dans des tombeaux, aussi silencieux que possible, le Passeur nous regardera sans doute d'un œil plus favorable quand notre heure viendra.
+7257|Les prêtres accordent des dispenses spéciales aux fermiers de chair comme moi. On est pas obligés de rester dans les tombeaux. Ils savent qu'il faut bien que quelqu'un leur fournisse de l'énergie vitale, sinon ils seraient morts pour de vrai.
+7258|Vous avez tué des gens ?
+7259|Oh ouais mon pote, des tas. Tu trouveras pas un Infini qu'a pas tué quelques mortels. Au bon vieux temps, c'était le seul moyen de survivre.
+7260|Pourquoi portez-vous ces pièces sur les yeux ?
+7261|Pour payer le Passeur, bien sûr. Quand mon heure viendra.
+7262|Vas-y, demande, le vivant.
+7263|Bien sûr. Autre chose que tu veux savoir ?
+7264|Bon. T'as d'autres questions ?
+7265|<<L'immense créature vous surplombe, vous enveloppant de bouffées d'haleine chaude et putride.>>
+7266|<<Bien que la bouche de la créature ne bouge pas, une voix s'insinue dans votre esprit comme un chœur de murmures ; assourdissant, curieusement, par son unisson.>>
+7267|Vous avez de la chance, bouchée. Vous n'avez aucun goût ; cette vouivre ne s'intéresse pas à votre chair.
+7268|Salutations, bouchée.
+7269|Qui est-ce ?
+7270|Est-ce que je... parle à une vouivre ?
+7271|Une question pertinente, sans réponse simple. Nous sommes une symbiose, en quelque sorte.
+7272|J'aime à penser que j'ai plutôt bon goût.
+7273|Avez-vous goûté votre propre chair ? Nous en doutons. ##Croyez-nous ; vous sentez plutôt mauvais.
+7274|Nous sommes un collectif de pensées, prisonnières de l'esprit de cette vouivre. Nous sommes des Infinis - un écho persistant des victimes de cette vouivre, dévorées au fond de nos cryptes.
+7275|Il est rare de parler avec une bouchée telle que vous. Nous avons longtemps attendu une telle occasion. Nous aiderez-vous dans une... certaine affaire ?
+7276|Pas sans savoir de quoi il s'agit.
+7277|Peut-être, mais j'ai d'abord des questions...
+7278|Hors de question que j'aide une vouivre géante.
+7279|Cela nous attriste, bouchée. Nous vous attendrons, si vous changez d'avis...
+7280|Salutations, ô bouchée sans goût. Nous sommes ravis de constater que vous sentez toujours aussi mauvais.
+7281|Alors, à propos de cette tâche...
+7282|Laissez-nous expliquer...
+7283|Nous partageons un corps avec cette vouivre, mais nous ne partageons pas sa faim. Nous sommes, après tout, un vestige de ses victimes - et ses festins ne nous procurent aucun plaisir.
+7284|Nous sommes impuissants à arrêter la vouivre nous-mêmes, car nous n'exerçons qu'une influence limitée sur son corps... mais il existe peut-être un moyen d'apaiser la créature, pour un temps.
+7285|Il nous faudrait simplement... une livraison.
+7286|Une livraison de quoi ?
+7287|Il nous faut les Urnes d'Angoisse, scellées au fond des mausolées. Elles contiennent les restes incinérés de nombreux Infinis, brûlés il y a longtemps par les vivants.
+7288|Un sort cruel, car leur conscience persiste - mais sans corps pour éprouver des sensations. Les Infinis prisonniers de ces urnes existent dans des ténèbres perpétuelles, alors s'ils nous rejoignaient, ce serait peut-être un sort meilleur.
+7289|Les urnes scellées ont jusqu'ici échappé au flair de la vouivre ; mais les cendres sont d'une telle puissance magique que nous sommes sûrs qu'elles rassasieraient la vouivre, et les mausolées seraient laissés en paix.
+7290|Apportez-nous trois Urnes d'Angoisse et vous aurez notre gratitude. ##Deux se trouvent dans les mausolées ; une troisième est ailleurs. Nous ignorons où.
+7291|Je ne peux pas simplement tuer la vouivre ?
+7292|<<Une cacophonie de rires résonne dans votre esprit.>>##Votre illusion est amusante, bouchée. Avec quoi la tueriez-vous ? Cette aiguille que vous portez ? Non ; vous seriez simplement mangé.
+7293|De plus, nous-mêmes péririons sans doute. Nous ne sommes pas d'accord entre nous sur le caractère souhaitable de cette issue.
+7294|Alors, y a-t-il une récompense ?
+7295|Nous gardons un mince contrôle sur le corps de cette vouivre. Nous sentons un trésor coincé dans sa gorge, avalé par accident lors du dernier festin. Peut-être pourrions-nous le déloger.
+7296|Merci, bouchée.
+7297|Vous avez dit que vous étiez... un collectif de pensées ?
+7298|Comment faites-vous pour... exister ?
+7299|Nous nous le demandons nous-mêmes depuis longtemps. Nos esprits persistent-ils dans cette bête ? Ou sommes-nous des fantômes, des chimères ?
+7300|Nous ne saurions dire quand nous avons pris conscience. Seulement que nous ne sommes plus des individus aux pensées indépendantes - mais un mélange d'esprits, imparfaitement enchevêtrés.
+7301|Pourquoi les vouivres mangent-elles les Infinis ?
+7302|Les vouivres sont des créatures anciennes, entretenues par la magie - tandis que nous, Infinis, échappons à la mort grâce à un sort persistant qui coule dans notre sang.
+7303|Alors les vouivres sont attirées par nous comme les insectes par le nectar. Elles se nourrissent de magie, et nous en sommes faits.
+7304|Tandis que leurs mâchoires broient nos os, notre vécu les traverse. Elles sont témoins de notre chagrin, de notre tristesse, de notre souffrance. Elles ne le comprennent pas, mais elles en sont dépendantes.
+7305|Peut-être est-ce une pénitence pour les horreurs que nous avons commises pendant la Grande Dévoration ? L'ironie ne nous échappe pas.
+7306|Adieu, vouivre.
+7307|J'ai les urnes que vous vouliez.
+7308|Oui, oui - la bête les sent. Sa faim grandit. Pour votre propre bien, bouchée, lâchez-les là où vous êtes, de peur d'être dévoré...
+7309|<<Vous lâchez les urnes, juste avant que les énormes mâchoires de la vouivre ne les engloutissent d'un seul et terrible mouvement.>>
+7310|<<Un instant, la créature reste parfaitement immobile - puis un grand spasme parcourt son corps.>>
+7311|Quelle puissance ! Quelle saveur effroyable ! La vouivre est submergée, bouchée - et nous sentons déjà nos anciens alliés nous rejoindre. ##Je vous en prie, prenez ceci.
+7312|<<La vouivre est prise de convulsions, et dans un bruit horrible, elle recrache un coffre au trésor enrobé d'une énorme masse de glaires.>>
+7313|Nous espérons que vous changerez d'avis.
+7314|Nous vous faisons nos adieux, bouchée. La vouivre est envahie d'une grande énergie. Elle va s'envoler, puis elle dormira.
+7315|Des mâchoires, des ongles, des dents... qui déchirent, crèvent, griffent ta chair ! Tu le sens ? Oh, quelle agonie...
+7316|<<Le fantôme se tord dans les airs, reculant devant quelque terreur invisible.>>
+7317|Tout va bien, vous êtes en sécurité. Rien ne vous attaque.
+7318|Tu te trompes. Six Infinis se repaissent de ma chair. Ils le font depuis des centaines d'années.
+7319|Je sais qu'ils n'existent que dans mon esprit. Mais quelque chose existe-t-il hors d'un esprit ? Pour moi, ils sont réels...
+7320|Euh... vous savez que vous êtes un fantôme ?
+7321|Un fantôme ? Oui... je sais, je sais. Tous les miens ne connaissent pas leur sort, mais moi, si.
+7322|Pourtant, je ne peux échapper aux instants qui m'ont fait naître. Je porterai toujours ce traumatisme.
+7323|<<Le fantôme se tait un instant, grimaçant de douleur.>> ##Dis-moi, mortel. Tu veux connaître un secret ?
+7324|Tu vois ces falaises, là-bas ? Elles cachent un cimetière, enfoui profondément sous terre. Un parmi tant d'autres. Un sort d'illusion dissimule l'entrée.
+7325|Pendant la Grande Dévoration, les Infinis ont cédé à leur faim - mais ils ont gardé leurs remords... leur honte.
+7326|Alors ils ont enterré leurs victimes loin des regards. Mon corps repose derrière ces falaises... quelque part.
+7327|Comme tu voudras. Tu peux me laisser à mes tourments, alors.
+7328|<<Maggotson a manifestement été torturé. Des côtes brisées percent sa chair desséchée. Ses dents sont en éclats. Un crochet rouillé dépasse encore de son épaule.>>
+7329|... Salut, mon pote.
+7330|Maggotson, que vous est-il arrivé ?
+7331|Le seigneur Rhydder... C'est le seigneur Rhydder qui m'a fait ça.
+7332|<<Il crache une dent jaunie par terre, à vos pieds.>>
+7333|Après que tu m'as parlé de la ferme à chair consciente, j'ai trouvé ça plutôt marrant. J'en ai parlé à quelques potes. Ils en ont parlé à leurs potes...
+7334|Et avant qu'on s'en rende compte, le seigneur Rhydder visite ma ferme. Il me tabasse un peu, dit qu'on a beaucoup à discuter...
+7335|Alors c'est Rhydder qui vous a fait ça ?
+7336|Il croyait que je lui cachais des détails. La vérité, c'est que j'en savais pas grand-chose au départ... Je lui avais déjà presque tout dit, mais il m'a torturé quand même, juste pour être sûr.

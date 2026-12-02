@@ -1,0 +1,210 @@
+2607|Une belle invention qui permet de voir très loin. #Le grossissement a été encore amélioré par des inscriptions chiffrées à l'intérieur de l'appareil.
+2608|Épée rouillée
+2609|Les épées sont des armes polyvalentes et fiables, qui récompensent la vitesse comme l'agressivité. #Ébréchée et corrodée, celle-ci a connu des jours meilleurs : et elle pourrait les connaître à nouveau, si l'on parvenait à ôter un peu de rouille.
+2610|Épée en acier
+2611|Les épées sont des armes polyvalentes et fiables, qui récompensent la vitesse comme l'agressivité. #L'épée : un classique. On ne se trompe jamais avec une épée. Sauf si l'on est du mauvais côté, bien sûr.
+2612|Belle épée
+2613|Les épées sont des armes polyvalentes et fiables, qui récompensent la vitesse comme l'agressivité. #Celle-ci a été affûtée et polie jusqu'à briller, le fil tranchant et prêt au combat.
+2614|Épée de Tissechampi
+2615|Une épée éthérée en Tissechampi ; une substance longtemps convoitée par les lanceurs de sorts. #On dit qu'une arme de Tissechampi, tenue en main, rend l'incantation plus rapide et moins éprouvante pour l'esprit.
+2616|Épée mécanique
+2617|La garde de cette épée est incrustée d'ingénieux mécanismes cachés qui transforment la lame unique en deux lames d'une simple pression, prenant l'ennemi à contre-pied.
+2618|Épée du Vide
+2619|Un chef-d'œuvre forgé dans le minerai du Vide, le métal légendaire qui absorbe la lumière et annule les effets de la magie. #Une arme redoutable, même si l'on dit qu'il est dangereux de fixer la lame trop longtemps.
+2620|Épée emberienne
+2621|Une arme forgée dans le minerai emberien, récupéré auprès de la civilisation disparue qui porte ce nom. Le métal est tranchant comme un rasoir et quasi impossible à briser.
+2622|Dague rouillée
+2623|Les dagues sont rapides et discrètes, et conviennent à ceux qui possèdent les mêmes qualités. #Celle-ci, cependant, a fait son temps : la lame semble à un bon coup de s'effriter complètement.
+2624|Dague en acier
+2625|Les dagues sont rapides et discrètes, et conviennent à ceux qui possèdent les mêmes qualités. #Celle-ci est idéale pour se glisser dans les interstices d'une armure de plates.
+2626|Belle dague
+2627|Les dagues sont rapides et discrètes, et conviennent à ceux qui possèdent les mêmes qualités. #Un bel exemplaire, impatient de trouver sa place entre les côtes d'un malheureux.
+2628|Dague de Tissechampi
+2629|Une dague luisante en Tissechampi ; une substance qu'on ne trouve que dans les entrailles d'un céphalok. #On dit qu'une arme de Tissechampi, tenue en main, rend l'incantation plus rapide et moins éprouvante pour l'esprit.
+2630|Dague mécanique
+2631|Curieuse invention du Royaume Mécanique, cette dague peut se transformer en une petite arme à projectiles appelée « pistolet », la rendant mortelle à distance comme au corps à corps. #Une astuce plutôt maligne, mais ça ne prendra sûrement jamais auprès du grand public.
+2632|Dague du Vide
+2633|Une dague forgée dans la pierre du Vide : l'arme la plus subtile sous sa forme la plus subtile. #Ce chef-d'œuvre troublant est comme un éclat d'ombre, entrevu du coin de l'œil avant de se retrouver soudain sur votre gorge.
+2634|Dague emberienne
+2635|Si petite soit-elle, toute arme de la lointaine Emberia est une merveille. #Celle-ci file comme l'éclair, la lame infailliblement tranchante et précise.
+2636|Espadon rouillé
+2637|Les espadons sont des armes lentes et brutales qui tranchent et fracassent tout ce qu'elles touchent. Celui-ci, remarquez, semble désormais plus rouille qu'épée.
+2638|Espadon en acier
+2639|Les espadons sont des armes lentes et brutales qui tranchent et fracassent tout ce qu'elles touchent. #Celui-ci présente une pointe plate, caractéristique des lames de bourreau.
+2640|Bel espadon
+2641|Les espadons sont des armes lentes et brutales qui tranchent et fracassent tout ce qu'elles touchent. #Celui-ci est finement équilibré : la poignée ouvragée fait contrepoids à la lame, ce qui permet de décrire aisément de larges arcs mortels.
+2642|Espadon de Tissechampi
+2643|Un espadon chatoyant en Tissechampi ; une arme longtemps convoitée par les cercles wikkans. #On dit qu'une arme de Tissechampi, tenue en main, rend l'incantation plus rapide et moins éprouvante pour l'esprit.
+2644|Espadon mécanique
+2645|Invention du Royaume Mécanique, cet espadon peut se transformer en un gros fusil - pratiquement un canon portatif. #Bombardez vos ennemis de loin et sentez-vous capitaine de navire céleste, les deux pieds toujours sur terre.
+2646|Espadon du Vide
+2647|Un grand éclat d'un noir d'encre ; forger cette lame a dû exiger une quantité énorme de la très rare pierre du Vide. #Au combat, elle pourfend tout ce qui se dresse devant elle, comme avide de déchirer la réalité elle-même.
+2648|Espadon emberien
+2649|Un véritable espadon emberien, comme en maniaient les chevaliers et paladins de cet empire disparu. #Le porter, c'est presque revivre l'âge des mythes : mais en héros, ou en scélérat ?
+2650|Arc rouillé
+2651|Les arcs permettent de combattre à distance, alliant vitesse et habileté martiale pour dicter le cours du combat de loin. #Celui-ci a connu des jours meilleurs : un bon tir et la corde pourrait céder pour de bon.
+2652|Arc en acier
+2653|Les arcs permettent de combattre à distance, alliant vitesse et habileté martiale pour dicter le cours du combat de loin. #Bien des batailles se sont terminées avant même de commencer, grâce à une seule flèche.
+2654|Bel arc
+2655|Les arcs permettent de combattre à distance, alliant vitesse et habileté martiale pour dicter le cours du combat de loin. #Peu de choses sont plus satisfaisantes que le bruit sourd d'une flèche bien visée, tirée d'un arc de belle facture comme celui-ci, qui atteint sa cible.
+2656|Arc de Tissechampi
+2657|Un arc en Tissechampi ; une substance qui chatoie d'une puissante magie chiffrée. #On dit qu'une arme de Tissechampi, tenue en main, rend l'incantation plus rapide et moins éprouvante pour l'esprit.
+2658|Arc mécanique
+2659|Un arc spectaculairement étrange venu - d'où d'autre ? - du Royaume Mécanique ; cet engin peut se transformer instantanément en large lame tranchante, au cas où l'ennemi parviendrait à s'approcher. #Quelqu'un va avoir une sacrée surprise.
+2660|Arc du Vide
+2661|Forgée dans la pierre du Vide noire comme la nuit, cette arme troublante semble cracher des ombres mortelles sur ses cibles. #La corde est étrangement silencieuse, et décoche ses flèches dans un murmure à peine audible.
+2662|Arc emberien
+2663|Un arc de guerre de l'antique empire emberien est un objet d'une beauté mortelle, son corps courbé tendu de potentiel. #Cet exemplaire a, on ne sait comment, survécu jusqu'à nos jours, tout aussi mortel qu'autrefois.
+2664|Cotte de mailles
+2665|Une vieille cotte de mailles qui a beaucoup servi.
+2666|Armure de plates
+2667|De solides plaques de métal recouvrent une cotte de mailles renforcée. #Bien qu'elle rappelle les armures antiques du Moyen Âge, l'armure moderne intègre des protections chiffrées magiques pour une protection inégalée.
+2668|Capuche de mailles
+2669|Une capuche de mailles.
+2670|Heaume de plates
+2671|Un heaume étincelant.
+2672|Armure rouillée
+2673|Une armure rouillée. #Cet équipement a connu des jours meilleurs, mais il arrêtera encore un coup d'épée au besoin. Nombre de brigands et de voyous des royaumes célestes pillent du matériel douteux sur les vieux champs de bataille de la Guerre des Dieux.
+2674|Armure de hors-la-loi
+2675|Une armure cloutée. #Les hors-la-loi des royaumes célestes agrémentent souvent leur équipement de clous et de pointes grossiers, afin que même leur corps serve d'arme brutale.
+2676|Heaume rouillé
+2677|Un heaume rouillé, comme on en trouve sur bien des champs de bataille. #Depuis la Guerre des Dieux, les royaumes célestes ont vu se multiplier les chiens de guerre, qui vendent leur épée au plus offrant. Ils sont souvent mal équipés, avec des armures comme celle-ci.
+2678|Heaume de hors-la-loi
+2679|Un heaume clouté, modifié à la mode des hors-la-loi. #Les royaumes célestes sont vastes, et nombre d'îles inexplorées abritent des vauriens. Ce heaume a été garni de clous, peut-être pour assener de vilains coups de tête.
+2680|Un vieux haubert de mailles qui a beaucoup servi. #Rouillé par endroits, certains anneaux déformés par les coups de batailles lointaines, il offre encore une protection correcte.
+2681|Camail
+2682|Une capuche de mailles qui épouse la tête et les épaules. #Le doux tintement des anneaux emplit les oreilles du porteur à chaque mouvement.
+2683|Heaume fermé
+2684|Un heaume d'armure de plates étincelant. #Lourd, mais assez solide pour parer bien des coups qui auraient pu être fatals.
+2685|Tenue miteuse
+2686|Vêtements simples de l'Union Apostatique. #Ces habits ne risquent guère d'impressionner, mais ils ont le charme indéniable du travailleur acharné.
+2687|Tenue modeste
+2688|Des vêtements finement tissés qui donnent à leur porteur un air respectable. #Les habitants de l'Union Apostatique accordent une grande importance aux apparences ; les marchands devraient donc vous voir d'un meilleur œil.
+2689|Tenue resplendissante
+2690|Un vêtement splendide, tissé selon la dernière mode de Riova. #Une personne d'un goût si exquis sera forcément prise au sérieux.
+2691|Casquette miteuse
+2692|Une humble casquette, comme on en voit dans toute l'Union Apostatique. #Loin d'être le summum de la mode, elle a un charme simple.
+2693|Bonnet modeste
+2694|Un chapeau allongé très prisé des classes marchandes de l'Union Apostatique. #Soigner son apparence fait toujours bonne impression.
+2695|Chapeau extravagant
+2696|Un bonnet élaboré, tissé selon la dernière mode de Riova. #Bien des habitants de l'Union Apostatique se croient au-dessus de la frivolité, mais ils se laisseront tout de même séduire par une personne au chapeau élégant.
+2697|Robe de vagabond
+2698|Des vêtements élimés, sans doute portés par un scribe du chiffre tombé dans la misère. #Il n'est pas rare de voir des scribes vivre l'humble vie de vagabond, mais il ne faut pas les sous-estimer ; leurs habits mêmes peuvent crépiter de potentiel magique.
+2699|Robe d'érudit
+2700|Une robe d'érudit qui a beaucoup servi. #Dans les universités de l'Union Apostatique, la robe d'érudit marque le statut. Son propriétaire est censé tisser des enchantements chiffrés dans la doublure, pour faciliter ses tâches.
+2701|Robe de mage
+2702|Une magnifique robe de mage ; non seulement élégante, mais débordante d'énergies magiques. #Un mage est un universitaire de haut rang, qui exige une tenue à la hauteur. Les plus beaux vêtements portent des sorts chiffrés tissés en motifs magnifiques et élaborés.
+2703|Bonnet de réflexion
+2704|Les chapeaux de ce genre sont prisés des mages et autres praticiens des arcanes. #Le chiffre cousu dans la doublure stimule la pensée et l'accès aux pouvoirs magiques.
+2705|Chapeau d'arcaniste modeste
+2706|Un bonnet de réflexion plus avancé ; ce chapeau bourdonne de chiffre, comme débordant d'idées : il ne lui manque qu'un cerveau à qui les transmettre. #Il est aussi plus élégant.
+2707|Chapeau d'arcaniste
+2708|Une véritable couronne de réflexion : il suffit presque de la poser sur sa tête pour acquérir toute une éducation arcanique. #Elle est aussi d'une élégance renversante.
+2709|Cuirs râpés
+2710|Une vieille armure de cuir qui a beaucoup servi. #Bien que sa protection soit douteuse et qu'elle sente légèrement la sueur, cette armure a été modifiée pour laisser son porteur bouger librement.
+2711|Armure de voleur
+2712|Une armure de cuir correcte, parfaite pour un voleur chevronné. #Sa solide facture offre une bonne protection, mais elle a aussi été modifiée pour laisser son porteur bouger librement.
+2713|Brigandine d'assassin
+2714|Une armure sublime qui allie mobilité et défense. #Tout comme la tenue d'un assassin slevien, elle est couverte de poches et d'instruments - et gravée de magie chiffrée pour accroître la mobilité.
+2715|Capuche de voyou
+2716|Une capuche élimée, souvent portée par les petits voyous. #Elle protège bien peu, mais dissimule l'identité du porteur ; parfaite pour les tâches qui requièrent une part d'espionnage.
+2717|Cagoule de voleur
+2718|Un masque habilement confectionné qui dissimule entièrement son porteur. #Seuls les voleurs les plus accomplis portent pareille tenue, eux qui ne sont qu'une ombre dans la nuit.
+2719|Cagoule d'assassin
+2720|Un masque de crâne étincelant enveloppé d'une cagoule sombre. #On sait bien que c'est la tenue des assassins sleviens, mais peu l'ont vue - et ont vécu pour le raconter.
+2721|Armure emberienne endommagée
+2722|Très malmenée dans les lointaines guerres de conquête emberiennes, cette armure reste pourtant une merveille. Le porteur entend encore les bruits de ses antiques mécanismes, comme les murmures d'un passé lointain. #Augmente légèrement la [[Santé, le Mana]] et l'[[Endurance]] maximum.
+2724|Armure emberienne
+2725|De nouveau pleinement fonctionnelle, l'Armure emberienne enveloppe son porteur comme une seconde peau, drapant la chair mortelle d'une puissance immortelle. #Augmente considérablement la [[Santé, le Mana]] et l'[[Endurance]] maximum.
+2726|Heaume emberien endommagé
+2727|Fêlé et incomplet, peut-être, mais vous voyez tout de suite que ce heaume est emberien, issu des panoplies légendaires portées par ces guerriers morts depuis longtemps lors de leur conquête du monde et de ses civilisations « inférieures ». #Augmente légèrement toutes les [[Compétences]].
+2728|Heaume emberien
+2729|Entièrement restauré, le Heaume emberien est un chef-d'œuvre d'un âge lointain. Le porter, c'est être couronné à nouveau de la puissance qui balaya des civilisations entières. #Augmente considérablement toutes les [[Compétences]].
+2730|Masque de gobelin
+2731|Un bout de bois grossièrement sculpté en forme de visage, qui permet d'[[Envoûter]] des ennemis plus puissants. #On voit les gobelins de Hallowshire porter ces choses grossières. Quand on le pose sur son visage, un sentiment étrange vous envahit ; comme si vous étiez quelqu'un d'autre...
+2732|Capuche de cultiste
+2733|Un morceau de tissu en lambeaux qui peut masquer le visage. #Il est très étrange au toucher, et une fois enroulé autour de la tête, on a la curieuse sensation d'être observé.
+2734|Heaume de croisé
+2735|Un antique heaume de métal rouge épais. #C'est une relique des Croisades Cadavériques, quand les Infinis chassaient encore les mortels pour leur essence vitale. Même après toutes ces années, il sent encore légèrement le sang.
+2736|Une capuche râpée qui masque en partie le visage, permettant de se concentrer sur ses méfaits.
+2737|Capuche de voleur
+2738|Une capuche robuste qui dissimule l'identité, permettant de se concentrer sur ses méfaits.
+2739|Addendum d'Agilité
+2740|Augmente massivement l'Agilité et empêche de mourir d'une chute. #Il faut néanmoins l'utiliser avec prudence : si ce sort protège des grandes chutes, il n'empêche pas de dégringoler jusqu'aux Terres d'En-Bas, un sort souvent jugé pire que la mort.
+2741|Recoudre la chair
+2742|Restaure progressivement la Santé. #Les progrès du chiffre curatif ont révolutionné la médecine dans l'Union Apostatique, non sans risques ; entre de mauvaises mains, veines et artères peuvent être cousues en même temps que la chair.
+2743|Avancer le temps
+2744|Fait passer le temps à une nouvelle période de la journée. #Aux yeux des observateurs, le lanceur disparaît simplement le temps du sort. Certains érudits, désireux de contempler des époques lointaines, ont tout bonnement disparu sans laisser de trace.
+2745|Ralentissement
+2746|Ralentit la vitesse de déplacement des ennemis proches. #Des variantes de ce sort ont été interdites par l'Inquisition, après que les occupants de toute une université de Byonne eurent été ralentis à une allure d'escargot pendant un an.
+2747|Téléportation
+2748|Transporte l'utilisateur jusqu'à un cristal emberien proche. Il faut regarder le cristal pour lancer le sort. #Tous les sorts chiffrés de téléportation dérivent des anciens Emberiens, qui utilisaient d'immenses relais de cristal pour le transport de masse.
+2749|Dissipation
+2750|Retire toutes les invocations et tous les effets d'état du lanceur - bons comme mauvais. #Un élément essentiel de tout grimoire. Les sorts sont aussi dangereux que puissants : pouvoir faire taire toute logique chiffrée peut sauver une vie.
+2751|Effacement
+2752|Rend le lanceur invisible, réduisant fortement la distance à laquelle il peut être repéré. #De tels sorts sont très utilisés par les gangs criminels de Lundel et de Slev, ce qui oblige de nombreux commerçants à investir dans des protections de dissipation.
+2753|Invoquer un squelette
+2754|Invoque un serviteur squelettique pour protéger le lanceur. #Ce sort est l'un des plus élaborés que connaisse l'Union, car les os sont contrôlés par un réseau complexe de logique chiffrée. On ignore d'où viennent les squelettes invoqués ; certains portent les haillons de civilisations oubliées depuis longtemps.
+2755|Invoquer un archer squelette
+2756|Invoque un archer squelette qui attaque à distance les ennemis du lanceur. #Voir un squelette viser et décocher une flèche avec des orbites vides et des phalanges décharnées est une expérience profondément troublante.
+2757|Invoquer un mage squelette
+2758|Invoque un mage squelette qui soigne et protège le lanceur. #Les érudits s'inquiètent de ce que des mages puissent invoquer d'autres mages : une chaîne infinie de magie est-elle possible ?
+2759|Invoquer un garde squelette
+2760|Invoque un squelette portant un lourd bouclier, qui sert de garde du corps au lanceur. #On a vu au moins un mage ordonner au squelette d'utiliser son bouclier comme parapluie macabre.
+2761|Incantation d'immolation
+2762|Lance une boule de feu sur les ennemis, les blessant et leur infligeant des brûlures dans la durée. #La capacité d'embraser l'air lui-même inquiète. Certains érudits avancent qu'une incantation ratée et puissante pourrait se propager dans l'air et embraser tous les royaumes célestes.
+2763|Lance chiffrée
+2764|Lance un trait d'énergie magique qui blesse un seul ennemi. #Bien que l'Union Apostatique réglemente strictement la magie offensive, sa marine verse des sommes énormes aux universités - pour garantir le perfectionnement de tels sorts.
+2765|Fléchette éthérée
+2766|Lance un trait d'énergie magique étroitement enroulé qui blesse un seul ennemi. #Ce sort fait une arme particulièrement polyvalente grâce à son incantation inhabituellement rapide.
+2767|Fléchette de peste
+2768|Lance un trait d'énergie magique maudite étroitement enroulé, qui empoisonne.#La puissance sublime de la malédiction de Paeguth a déformé ce sort bien au-delà de ses humbles origines
+2769|Retour
+2770|Un sort de téléportation qui transporte le lanceur au dernier point de cristal touché. #Bien que très utilisé par les érudits, certains préfèrent encore marcher ; ils affirment que le risque d'être téléporté par erreur au bord d'une falaise n'est pas négligeable.
+2771|Bouclier spectral
+2772|Ce sort génère un bouclier arcanique insensible aux dégâts - tant que le lanceur a assez de mana pour le maintenir. #Épuisant à lancer et à maintenir, ce sort a pourtant sauvé bien des mages d'une mort certaine.
+2773|Bottes de vitesse
+2774|Des bottes élégantes, mais pas seulement : leurs embouts d'argent sont gravés de magie chiffrée qui accélère le pas du porteur, augmentant la vitesse de déplacement de 40 %. #Prisées des messagers, des rôdeurs et de quiconque veut faire ses courses de la semaine en vitesse.
+2775|Crochet mécanique
+2776|Un ingénieux appareil pour manier les crochets. Empêche le crochet de se briser si la tentative a presque réussi. #Cet appareil porte le sceau du Royaume Mécanique, et a sans doute été produit dans l'une de ses immenses usines.
+2777|Insecte-serrure
+2778|Cet insecte affaiblit le mécanisme d'une serrure, rendant le crochetage plus facile. #Si l'espèce est connue pour son amour des environnements complexes, celui-ci porte du chiffre gravé sur sa carapace ; pour en faire le meilleur ami du voleur.
+2779|Médaillon revigorant
+2780|Un médaillon qui augmente le seuil d'Endurance de son porteur, rendant la fatigue de long terme moins sévère. #Ouvert, ce médaillon montre une étrange forêt qui semble bouger, comme vivante. Il n'y a pas de verre ; des vapeurs revigorantes s'en échappent.
+2781|Bocle de parade
+2782|Un petit bouclier conçu pour dévier habilement les attaques plutôt que de les encaisser. Rend le timing de la [[Parade]] plus tolérant.#De tels boucliers sont rares sur les Îles. Celui-ci semble avoir été fait à la main pour un guerrier d'une grande finesse.
+2783|Gant sans poids
+2784|Un gant serti d'une gemme défiant la gravité, qui aide à contrer la fatigue au combat. #La pénalité de dégâts quand on attaque avec peu d'endurance est moins sévère, car l'arme paraît légère comme une plume.
+2785|Lunettes emberiennes
+2786|D'antiques lunettes qui mettent en évidence les objets d'Érudition. #Ces lunettes emberiennes sont remarquablement bien conservées. Leur mécanisme complexe est gravé de magie chiffrée pour révéler les objets magiques manipulables.
+2787|Familier en cage
+2788|Un familier ratatiné qui annule la perte de Mana lors de l'utilisation de l'Érudition. #Ce familier infini sert de conduit pour les épreuves de capacité magique, épargnant le système neuronal de son propriétaire. Il ricane parfois tout seul, comme dans le secret d'une plaisanterie.
+2789|Amulette vampirique
+2790|Une amulette qui draine de la Santé quand vous attaquez un ennemi. #Ce bijou paraît très ancien, et une minuscule créature semble prisonnière de sa pierre. On dit qu'au Moyen Âge, avant que la magie chiffrée ne soit bien comprise, les nobles asservissaient souvent des divinités mineures dans des bijoux.
+2791|Masque de la Guilde marchande
+2792|Un masque qui donne une chance d'obtenir une remise lors des achats. #L'Ordre des Trois-et-Un, bien que nimbé de mystère, est connu de tous les marchands de l'Union Apostatique - et même au-delà. Les commerçants cherchent souvent à s'attirer les faveurs d'une guilde aussi légendaire.
+2793|Parfum envoûtant
+2794|Un flacon de parfum gravé de chiffre, utile pour persuader autrui grâce au Charme. #Les vapeurs enchantées peuvent être puissantes, mais peu fiables. Cet objet donne une petite chance de réussir un test de Charme qui aurait sinon échoué.
+2795|Boucle d'oreille de l'invocateur
+2796|Une boucle d'oreille pendante en forme de crâne, taillée dans un véritable morceau d'os. #Cet accessoire macabre confère un pouvoir sur les morts, permettant à son porteur d'invoquer un squelette supplémentaire au combat.
+2797|Breloque du Dieu Mort
+2798|Par un rituel innommable, cette breloque a été imprégnée de la psyché résiduelle d'un dieu mort, augmentant la [[Santé]], le [[Mana]] et l'[[Endurance]] de son porteur.#Depuis la Guerre des Dieux, cette secte wikkane dissidente prépare discrètement sa vengeance.
+2799|Gant du sadique
+2800|Un gant sadique, conçu pour rendre les attaques physiques plus douloureuses.#Après le schisme sectaire et leur défaite lors de la Guerre des Dieux, la branche radicale des Wikkans a adopté une conception de plus en plus brutale de la discipline.
+2801|Anneau de l'invocateur
+2802|Un anneau terni orné d'un minuscule crâne taillé dans un véritable os, là où devrait se trouver la gemme. #Cet accessoire macabre confère un pouvoir sur les morts, permettant à son porteur d'invoquer un squelette supplémentaire au combat.
+2803|Anneau de santé
+2804|Augmente la Santé.
+2805|Anneau d'endurance
+2806|Augmente l'Endurance.
+2807|Anneau de mana
+2808|Augmente le Mana.
+2809|Anneau de santé commun
+2810|Augmente la [[Santé]] de son porteur. #Une réplique fabriquée en série d'un modèle ancien, antérieur même à la Déchirure du Monde.#La puissance de son enchantement est gâchée par une fabrication médiocre.
+2811|Anneau de santé rare
+2812|Augmente [[considérablement]] la [[Santé]] de son porteur. #Un authentique anneau de santé de l'antique Thwyf, restauré avec brio par un maître joaillier. Malgré son âge, la puissance de son enchantement témoigne de la magie avancée des royaumes de la surface.
+2813|Augmente le [[Mana]] de son porteur. #De tels anneaux de vitalité sont très répandus dans l'Union Apostatique. La gemme renferme un sort sans fin, qui se lie au système neuronal du porteur.
+2814|Grand anneau de mana
+2815|Augmente [[considérablement]] le [[Mana]] de son porteur.#Cet anneau a été façonné à la main il y a longtemps par un sorcier qui voulait défier le grand Penitent Thaw.
+2816|Augmente l'[[Endurance]] de son porteur. #La gemme renferme un sort qui se lie au système nerveux du porteur. Autrefois fabriqués en série, les anneaux anciens comme celui-ci sont devenus rares.
+2817|Anneau d'endurance bien-aimé

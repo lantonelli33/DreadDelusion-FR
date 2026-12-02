@@ -1,0 +1,180 @@
+1163|Assurez-vous juste d'être ((vraiment)) prêt, hein ? Donner l'assaut à ce Berceau, c'est pas une mince affaire - ce sera peut-être [[la ((dernière)) chose qu'on fera]].
+1164|L'endroit est une forteresse, trop risqué pour un assaut frontal. Mais si la Duchesse arrivait à distraire l'entourage de Vela avec sa magie, vous autres auriez peut-être une chance.
+1165|Frost pense avoir repéré une [[porte de derrière]] : une sorte de [[conduit technique]] qu'on pourrait forcer, pour vous faire entrer, vous et Orlaith.
+1166|Ensuite, Orlaith ira droit sur Vela et tâchera de l'occuper. ##Et vous ? [[Trouvez cet Ange]] à tout prix.
+1167|Ensuite, si tout se passe comme prévu, on se retrouvera au centre du Berceau et on pourra renvoyer cet Ange dans le Vide à coups de pied. Du gâteau, hein ?
+1168|Quel est le plan une fois au Berceau ?
+1169|J'y vais.
+1170|Je suis prêt à mettre les voiles quand vous voulez, Confesseur. Le plus tôt sera le mieux, à mon avis.
+1171|<<Orlaith semble agitée, remuant dans son armure.>> ##Vous savez, j'ai déjà affronté des situations impossibles. Je m'en suis toujours sortie. Alors pourquoi je me sens si foutrement ((nerveuse)) ?
+1172|<<Elle regarde sa main ; elle tremble légèrement. Elle la serre en un poing.>> ##J'imagine que j'ai toujours admiré Vela. Elle m'a sauvée plus de fois que je ne peux le compter - alors même si je ((sais)) que c'est la bonne chose à faire, j'ai l'estomac noué.
+1173|<<Elle vous regarde.>> Écoutez, Confesseur... ##Quand on s'est rencontrés, vous m'avez dit qu'on terminerait ce que j'avais commencé - la mutinerie contre Vela - et qu'on l'arrêterait avant qu'elle commette l'impensable.
+1174|Vous le pensez toujours ? Vous croyez vraiment qu'on peut y ((arriver)) ?
+1175|<<Elle hoche la tête.>> J'apprécie votre confiance en moi, Confesseur.
+1176|<<Elle hoche la tête.>> C'est peut-être pas ce que j'((espérais)) entendre, mais... je crois que vous avez raison.
+1177|<<Elle vous foudroie du regard.>> Sauf votre respect - c'est quoi ce ((bordel)), Confesseur ?
+1178|Les dieux savent que Vela peut être persuasive. J'ai entendu sa langue d'argent mille fois. Mais on avait un ((marché)), Confesseur ! Je vous ai suivi jusqu'ici parce que je veux ((arrêter)) Vela, pas l'aider à détruire le ((monde)).
+1179|<<Elle raille.>> Eh bien, si vous ne m'aidez pas, je le ferai ((seule)). Dès qu'on arrive au Berceau, je traque Vela - avec ou ((sans)) vous.
+1180|Écoutez, Confesseur... ##Quand on s'est rencontrés, vous m'avez dit qu'on arrêterait Vela sans effusion de sang. On peut dire sans trop se tromper qu'on a ((essayé)) et ((échoué)) sur ce point, hein ?
+1181|Alors cette fois, je pose pas de questions ; je laisse mon ((épée)) parler. Vous avez intérêt à être ((d'accord)) avec ça.
+1182|<<Elle sourit.>> J'entends une soif de ((vengeance)) dans votre voix, Confesseur ? C'est vrai qu'elle vous a ((bien)) embroché, là-bas...
+1183|<<Elle soupire.>> C'est pas si simple. Une fois que les épées s'abattent, c'est une question de vie ou de mort. Mais... je ferai de mon mieux.
+1184|Écoutez, Confesseur... ##Quand on s'est rencontrés, vous m'avez dit que vous vouliez ((aider)) Vela à réaliser son idée tordue du Paradis. Après lui avoir parlé - après avoir vu ce qu'elle est ((devenue)) - vous le pensez toujours ?
+1185|<<Elle raille.>> Après qu'elle vous a embroché avec son épée, je pensais que vous auriez changé d'avis. ((Maudites)) soient Vela et sa langue d'argent.
+1186|Eh bien, si vous ne m'aidez pas, je le ferai ((seule.)) Dès qu'on arrive au Berceau, je traque Vela - avec ou ((sans)) vous.
+1187|<<Elle esquisse un sourire.>> Je suis contente que vous ayez changé d'avis, Confesseur. Qu'est-ce qui vous a fait changer ? Avoir été transpercé par l'((épée)) de Vela, peut-être ?
+1188|Quoi qu'il en soit, je suis contente de vous avoir à mes côtés. Je pensais que je devrais affronter Vela ((seule)), et c'est pas une perspective facile.
+1189|<<Elle esquisse un sourire.>> S'il y a bien une chose qui pouvait vous faire changer d'avis, c'est ((ça))...
+1190|Quoi qu'il en soit, je suis contente de vous avoir à mes côtés. Je pensais que je devrais affronter Vela ((seule,)) et c'est pas une perspective facile.
+1191|<<Orlaith se tait un moment.>> ##Vous savez... je n'ai jamais eu l'impression d'((appartenir)) à quelque part. Naître dans un tube de verre, ça fait ça.
+1192|Même ces premières années avec Vela, quand on croyait vraiment changer les choses - c'était quand même le rêve de ((Vela)) qu'on poursuivait, vous voyez ?
+1193|Mais maintenant... je crois que je sais enfin quel est mon but. ((Empêcher)) que les maux de mes ancêtres se répètent. <<Elle tord le coin de sa bouche.>> Ou mourir en essayant.
+1194|Pour le meilleur ou pour le pire, c'est grâce à ((vous,)) Confesseur. Alors je suppose que je voulais juste dire... merci.
+1195|<<Elle vous adresse un sourire chaleureux.>>
+1196|<<Elle a un sourire en coin.>> Bien sûr.
+1197|Je vous ai ((vue)) vous battre. Vela n'a aucune chance.
+1198|Je ne sais pas, mais tout ce qu'on peut faire, c'est de notre mieux.
+1199|Vela m'a convaincu ; je veux faire de son Paradis une réalité.
+1200|Vous avez raison ; l'heure n'est plus aux discours. Faites de votre pire.
+1201|Essayez juste de ne pas la ((tuer)), d'accord ?
+1202|Changement de plan. Je veux faire de son Paradis une réalité.
+1203|Oui, je veux voir son Paradis devenir réalité.
+1204|Non, on devrait essayer de l'arrêter.
+1205|Cette garce m'a poignardé ! Elle ne quittera pas le Berceau vivante.
+1206|Avec plaisir, Orlaith.
+1207|On a juste besoin de vos talents d'épéiste, c'est tout.
+1208|Ce fut un plaisir, Confesseur. On se retrouve sur scène.
+1209|<<Frost sirote une tasse de thé, qu'il lève en guise de salut à votre approche.>> ##Ah, Confesseur ! Ravi que vous vous joigniez à nous.
+1210|Eh bien, nous y voilà enfin. L'entracte touche à sa fin. Le rideau va bientôt se lever. Tout est en place pour l'acte final. ##Espérons juste que je me souviendrai de mon texte.
+1211|<<Il sirote.>> Oh, naturellement, je suis mort de ((trouille)). C'est la confrontation que je fuis depuis le début. ((C'est)) pour y échapper que je suis devenu Horace.
+1212|<<Il sirote.>> Néanmoins, un peu de trac est tout à fait naturel. C'est la confrontation que je fuis depuis le début. ((C'est)) pour y échapper que je suis devenu Horace.
+1213|Pourtant, je trouve que la peur est moins... ((mordante)) qu'avant. C'est apaisant, d'une certaine façon, de marcher enfin ((vers)) mes problèmes, avec une ferme résolution. ##<<Il renifle.>> C'est drôle comme on résiste longtemps aux leçons les plus simples.
+1214|Confesseur, vous souvenez-vous de notre première rencontre ? Ces derniers temps, je me surprends à y repenser. ##À l'époque, vous souteniez que nous devrions utiliser le pouvoir de l'Ange pour bâtir un monde meilleur.
+1215|J'hésitais, bien sûr. Je me faisais à peine confiance pour choisir une paire de rideaux, alors le destin de l'humanité...
+1216|Mais... ##<<Il soupire, puis vous regarde dans les yeux.>> J'en suis venu à la conclusion que vous aviez raison, et que j'avais tort.
+1217|Confesseur, vous souvenez-vous de notre première rencontre ? Ces derniers temps, je me surprends à y repenser. ##À l'époque, vous m'aviez persuadé que nous devions détruire l'Ange, de peur qu'il n'anéantisse le monde.
+1218|C'était si ((libérateur)) d'être d'accord avec vous. De me débarrasser enfin du fardeau de mes rêves, et de tourner la page sur toutes ces années sacrifiées à la promesse impossible de ma patrie.
+1219|Mais... ##<<Il soupire, puis vous regarde dans les yeux.>> J'en suis venu à la conclusion que nous avions tort tous les deux.
+1220|Confesseur, vous souvenez-vous de notre première rencontre ? Ces derniers temps, je me surprends à y repenser. ##À l'époque, vous m'aviez persuadé que la promesse de l'Ange était un mirage ; qu'un monde meilleur ne se bâtit qu'une brique à la fois.
+1221|C'étaient de sages paroles. Les Étoiles Noires auraient pu améliorer ((tant)) de vies avec tout le pouvoir et les trésors que nous avions amassés. Si nous avions fait le travail difficile, et pris les décisions difficiles. Au lieu de cela, nous avons choisi la facilité, en suivant notre cheffe vers la damnation pour un prix qui pouvait absoudre n'importe quel crime.
+1222|Mais... ##<<Il prend une profonde inspiration, et plonge son regard dans le vôtre.>> Les choses sont différentes maintenant. Vous ne voyez pas ? Le Berceau s'est élevé. La porte de l'écurie a été arrachée de ses ((fichus)) gonds.
+1223|Tout ce que le Royaume Mécanique a jamais tenté n'était qu'un jeu d'enfant comparé à l'Ange. C'est ((ça)) ; la vraie chose. Et maintenant que nous sommes au bord du précipice... je découvre que je ne peux pas tourner le dos.
+1224|Tout est la faute d'Horace, j'en ai peur. Ses visions étaient si belles parce qu'il gardait espoir. L'espoir que chaque personne pouvait être rachetée ; que l'amour était vraiment plus fort que le désespoir.
+1225|Quand vous avez réveillé mon ancien moi, cet espoir n'est pas mort. Il est resté en moi, contagieux, mêlé à tout ce que j'ai vu et fait.
+1226|<<Frost sourit avec tristesse.>> Alors, voyez-vous, je dois croire qu'Horace n'avait pas tort d'espérer. ##Je le dis au sens propre : je n'ai pas d'autre choix que de croire. Pour Sam, pour ma famille, et pour tous ceux que j'ai aimés.
+1227|<<Frost sourit avec tristesse.>> Alors, voyez-vous, je dois croire qu'Horace n'avait pas tort d'espérer. ##Je le dis au sens propre : je n'ai pas d'autre choix que de croire.
+1228|<<Le sourire de Frost s'élargit.>> Vous êtes sérieux ? ##Très bien, alors. Prenons nos places pour la représentation de notre vie.
+1229|<<Frost vous contemple un moment, puis hoche la tête, l'expression étonnamment sereine.>> ##Très bien. Si cet acte final doit faire de nous des ennemis, jouons nos rôles avec panache.
+1230|<<Frost rit.>> D'une honnêteté rafraîchissante, Confesseur. Très bien ; vous improvisez, et je réagis. S'il s'avère que nous sommes distribués en ennemis, jouons nos rôles avec panache.
+1231|<<Il soupire.>> Je vais ((sacrément)) regretter tout ça, n'est-ce pas ?
+1232|Comment vous sentez-vous ?
+1233|Vous vous en sortirez très bien, Frost. Après tout, on a beaucoup répété.
+1234|Si vous dites que vous voulez activer l'Ange, je suis avec vous.
+1235|Je suis désolé, Frost. Je ne vous laisserai pas activer l'Ange.
+1236|Honnêtement, je n'ai aucune idée de ce que je ferai une fois devant l'Ange.
+1237|Depuis que nous l'avons vu, je ne cesse de penser à cet Ange. ## J'ai longtemps lu des récits sur de telles entités sinistres, dérivant dans le Vide au-delà de la réalité ; mais jusqu'ici, elles étaient purement ((théoriques)).
+1238|Mais voir une telle créature en ((chair et en os)) ? Je pouvais ((sentir)) son... incongruité, sa vaste contradiction, comme une épine dans mon cerveau. Avec quelque chose d'aussi étranger à ce monde, peut-être que Vela ((peut)) vraiment plier la réalité à sa volonté...
+1239|<<La Duchesse joue distraitement avec sa dague du Vide, la regardant glisser dans les airs.>> ##Oh, Confesseur. Pardonnez-moi, j'étais perdue dans mes pensées...
+1240|C'est cet ((Ange.)) J'ai longtemps lu des récits sur de telles entités, dérivant dans le Vide au-delà de la réalité ; mais jusqu'ici, elles étaient purement ((théoriques)). Malgré toute la complexité de notre art du chiffre, nous ne comprenons qu'une infime partie du Vide.
+1241|Mais voir une telle créature en ((chair et en os)) ? Je pouvais ((sentir)) son... incongruité, sa vaste contradiction, comme une épine dans mon cerveau. Pas une seule partie d'elle n'a jamais été censée croiser ce monde.
+1242|Que Vela ait réussi à s'emparer de la créature est tout à fait remarquable. Peut-être peut-elle vraiment réaliser ce ((Paradis)) audacieux.
+1243|Confesseur, vous m'avez dit que Vela pourrait accorder aux Infinis une vraie mort, si son Paradis l'emportait. ##J'y ai beaucoup réfléchi ces derniers jours.
+1244|Il est ironique que sa quête d'immortalité puisse accorder à mon peuple le sommeil sans rêves dont tant rêvent. <<Elle sourit.>> Ironique, mais pas indésirable.
+1245|<<Elle ferme les yeux.>> Tant d'années d'agonie apathique. Tant de vies gaspillées dans une demi-vie ; sans pouvoir sentir l'air dans nos poumons, ni le vent dans nos cheveux...
+1246|Mais... comptez-vous vraiment aider Vela ? Orlaith et Basalt, semble-t-il, sont décidés à s'opposer à elle.
+1247|Confesseur, vous m'avez dit que Vela pourrait accorder aux Infinis une véritable immortalité, si son Paradis l'emportait. ##J'y ai beaucoup réfléchi ces derniers jours.
+1248|Cela fait bien des années que je n'ai pas senti l'air dans mes poumons ou le vent dans mes cheveux, ni... ni vu le sourire de ma fille. Penser que ces choses pourraient encore être possibles ? ##J'ai compris que je... le voudrais vraiment beaucoup.
+1249|Confesseur, vous m'avez dit que Vela devait être arrêtée, et que nous autres Infinis devions apprendre à accepter notre sort. ##J'y ai beaucoup réfléchi ces derniers jours.
+1250|Le fardeau de mon peuple est le nôtre, et même si nous déplorons notre supplice, je crois qu'un peu de bien, aussi infime soit-il, peut être tiré de la pire des tragédies.
+1251|L'idée du Paradis de Vela pourrait profiter à mon peuple, mais je ne doute pas qu'elle sèmerait le chaos et le désordre pour tous les autres. C'est pourquoi je vous aiderai à arrêter Vela, quoi qu'il en coûte.
+1252|...vous ((allez)) toujours essayer de l'arrêter, n'est-ce pas ?
+1253|<<Elle hoche la tête.>> Je m'en doutais. Ce sera un combat risqué, mais je ferai de mon mieux pour vous aider.
+1254|<<Elle détourne le regard et se tait un moment.>> ##Je... comprends. Même si je suis contrariée que vous ayez éveillé en moi un si faux espoir, je vois ce qui est en jeu.
+1255|<<Elle fronce les sourcils.>> Eh bien, vous ((êtes)) d'une humeur bien changeante, Confesseur. Je croyais l'affaire réglée.
+1256|Je ne nierai pas que les Infinis tireraient bien des... ((bienfaits)) du plan de Vela. Alors, faites comme bon vous semble ; je mettrai ma sorcellerie du chiffre au service de la cause, d'une manière ou d'une autre.
+1257|<<Elle hoche la tête.>> Merci, Confesseur. Ensemble, nous irons jusqu'au bout.
+1258|Quand nous atteindrons le Berceau, j'occuperai les forces principales de Vela avec un bouclier de chiffre. Cela devrait vous laisser le temps de trouver une autre entrée.
+1259|Mais quoi qu'il arrive, ce sera une mission périlleuse. J'ai parlé à Caer, et je me suis arrangée pour que la main de ma fille soit ramenée à la maison si je devais... connaître un sort ((semblable)) au sien.
+1260|Après qu'elle m'a transpercé de sa lame, je ne vais certainement pas l'((aider)).
+1261|Son soi-disant Paradis est une idée trop chaotique ; il faut l'arrêter.
+1262|Malgré ses actes, je l'aiderai à réaliser ce Paradis ; pour le bien de tous.
+1263|Bon, malgré tout, ça s'est plutôt bien passé, hein ? <<Il sourit.>> ##Sacrément mieux que le dernier atterrissage, en tout cas.
+1264|Quel est le plan, maintenant qu'on est là ?
+1265|Nous sommes à bord du vaisseau le plus abominable jamais construit, cernés par la Marine de l'Union ; en route pour affronter ((Vela Callose)) et son horreur indicible captive.
+1266|<<Elle sourit.>> Attention, Confesseur. Un peu plus dangereux et je pourrais commencer à m'((amuser)).
+1267|J'ai de nouveau dressé ma [[tente de ravitaillement transpositionnelle]]. Servez-vous-en pour faire le plein, mais ne traînez pas ; nous devons frapper vite maintenant que nous sommes là.
+1268|Les larbins de Vela vont nous tomber dessus en force, mais j'essaierai de les tenir à distance aussi longtemps que possible. ##Une fois lancés, vous devez [[trouver Frost]] et l'aider à ouvrir son passage.
+1269|<<Frost est lancé, apparemment possédé par le fantôme de son passé de pirate.>> ##En avant, mesdames ! On ne lambine pas, on ne flâne pas, et on ne ((glandouille)) pas ! Le dernier arrivé au [[conduit d'aération]] nous doit à tous un petit-déjeuner lundelois complet !
+1270|<<Il vous jette un regard, découvrant les dents en un sourire féroce.>> ##En scène, Confesseur. Merde, comme on dit.
+1271|Les autres sont en position, Confesseur - qu'est-ce que vous attendez ? Trouvez [[Caxton Frost]] et aidez-le à accéder à l'intérieur du Berceau.
+1272|Qu'est-ce que [[Frost]] fabrique ? Il faut [[((ouvrir)) ce truc]], sinon tout est fichu !
+1273|<<La Duchesse peine visiblement à maintenir son puissant sort de chiffre.>> ##Ne vous... inquiétez pas pour ((moi))... Confesseur ! J'ai affronté pire... que ((ça)).
+1274|Trouvez juste [[Frost]]... et entrez ((dans)) cette chose !
+1275|<<Frost tripote de nouveau son appareil portatif de crochetage de portes, mais cette fois il est visiblement sous pression.>> ##Confesseur ! Vous arrivez juste à temps. ((Diantre)) de ces Emberiens obstinés !
+1276|J'essaie d'arrêter cette turbine d'aération pour nous ménager un accès, mais il semble qu'il y ait un [[interrupteur de sécurité]] quelque part à proximité ; très probablement sur la plateforme en dessous.##Il y a un [[ascenseur]] pour descendre, tout près. Trouvez cet interrupteur, coupez-le, et vous aurez votre porte.
+1277|<<Derrière vous retentit un hurlement assourdissant de magie offensive, et un éclair de lumière bleue projette brièvement des ombres profondes sur le visage de Frost. Il a l'air inquiet.>> ##Vite, Confesseur ! Ne ratons pas notre réplique !
+1278|<<Frost a les yeux fermement clos, et ne semble plus entendre ce que vous dites.>> ##L'Ange... je vous en prie. Il faut... nrggh. Sam ? Sam...
+1279|<<Le corps de Frost gît, mutilé, dans les débris tordus de son armure mécanique, ses beaux vêtements trempés de sang.>>
+1280|Ah, ((putain)).
+1281|<<Frost tente de se redresser en criant avec une véhémence surprenante.>> Non ! ##<<Une quinte de toux le submerge.>>
+1282|<<Il lève les yeux vers vous.>> Non. Ne vous arrêtez pas pour moi. Vous devez... hrrfff... atteindre Vela. Avant qu'il ne soit trop tard.
+1283|<<Frost sourit faiblement.>> Non, je suppose que vous n'avez pas besoin... hrff... d'un génie de la philosophie naturelle... pour vous dire que je ne suis... nfff. Plus de ce monde pour longtemps.
+1284|<<Frost vous adresse un sourire faible mais sincère, avant de cracher du sang.>> ##Hrfff. Héhé. Allez... allez vous faire foutre, Confesseur.
+1285|<<Il grimace.>> Pas une... mauvaise fin pour ce vieux Caxton Frost, hm ? Un dernier baroud. Une chute... hrrff... héroïque. Pas un œil s-sec... dans la salle. Théâtral... hrrfff... jusqu'au bout.
+1286|Mais... le r-rideau n'est pas encore tombé, hein, t-très cher ? Si vous pouvez... bâtir quelque chose de meilleur... sur toutes ces cendres, alors... nrrgh. Alors ce n'aura pas été pour rien.
+1287|<<Il tend la main et serre fermement la vôtre.>> ##Je vous en prie, C-confesseur. Activez l'Ange. Que tout ceci... hrrrfff... vaille quelque chose.
+1288|<<Il lâche votre main et s'affaisse, ses forces l'abandonnant.>> ##Oh, et... dites à Sam, je vous prie... que je suis désolé. Je voulais v-vraiment... nrgh... revenir auprès de lui.
+1289|<<Il s'affaisse, ses forces l'abandonnant.>> ##Oh, et... dites à Sam, je vous prie... que je suis désolé. Je voulais v-vraiment... nrgh... revenir auprès de lui.
+1290|Tenez bon, Frost. Je vais vous ramener au cotre.
+1291|Je suis désolé, Frost. Ça ne se présente pas bien.
+1292|Vous avez enfin juré. Je suis fier de vous.
+1293|Je le lui dirai. Promis.
+1294|Vous pourrez le lui dire vous-même.
+1295|On dirait que Frost a réussi à ouvrir cette [[porte de derrière]]. Alors qu'est-ce que vous ((traînez)) ici ?
+1296|Frost est peut-être tombé, mais on peut pas se permettre de traîner. Entrez dans ce [[conduit]] et trouvez l'[[Ange]] - pour lui !
+1297|La Duchesse est peut-être tombée, mais on peut pas se permettre de traîner. Entrez dans ce [[conduit]] et trouvez l'[[Ange]] - pour elle !
+1298|Nos camarades sont peut-être tombés, mais on peut pas se permettre de traîner. Entrez dans ce [[conduit]] et trouvez l'[[Ange]] - pour eux !
+1299|<<Basalt vous fixe, les sourcils froncés.>> Confesseur...
+1300|S'il est vraiment parti, vous pouvez pas y ((penser)) tant qu'on a pas fini ici. Il connaissait les risques et il a choisi de venir quand même. Maintenant, gardez les idées claires et retournez-y.
+1301|S'il est vraiment parti lui aussi, vous pouvez pas y ((penser)) tant qu'on a pas fini ici. Il connaissait les risques et il a choisi de venir quand même. Maintenant, gardez les idées claires et retournez-y.
+1302|<<Vous entendez Basalt marmonner entre ses dents.>> ##Pauvre gars...
+1303|Hmph, la ((Duchesse)), abattue ? Ça... doit vraiment chauffer là-dehors.
+1304|Merde, la ((Duchesse)) est tombée aussi ? Ça... doit vraiment chauffer là-dehors.
+1305|Mais si quelqu'un sait se recoudre, c'est bien elle. Restez concentré sur la tâche. ((Trouvez Vela)).
+1306|Frost est mort.
+1307|La Duchesse est... en morceaux.
+1308|Je... vous avez raison. J'y vais.
+1309|Ne ((traînez)) pas, Confesseur. Trouvez... Vela. Trouvez l'[[Ange]]. C'est... tout ce qui compte désormais.
+1310|<<La Duchesse a été taillée en pièces ; vous voyez des morceaux de son corps éparpillés sur le sol, comme les restes d'une fête macabre.>>
+1311|<<En réponse à votre voix, un doigt se met à pointer frénétiquement. Vous suivez son geste jusqu'à un tas de morceaux de corps, et vous en tirez une mâchoire.>>
+1312|Je suis désolée... Confesseur. Je n'ai pas pu... tous les retenir...
+1313|Héhé. Avez-vous... apporté votre fil et votre aiguille ? Quelle... charmante image. ##Hélas, je crains qu'il n'y ait... pas le temps pour ça.
+1314|Vous n'en ferez rien ! Non, Confesseur, vous... ne devez pas faire d'histoires pour moi. Il n'y a tout simplement... pas le temps.
+1315|C'est juste, Confesseur. Vous ne devez pas... faire d'histoires pour moi. On s'est... assez occupé de moi pour... dix vies.
+1316|Je savais que ça finirait ainsi, tôt ou tard. Je le... mérite sans doute, après tout ce que j'ai fait. Peut-être même que ce sera... un changement de rythme intéressant, non ?
+1317|Trouvez juste... [[Vela]], et cet [[Ange]] qui est le sien. ##Maintenant ((partez)), Confesseur !
+1318|<<Un instant, vous êtes déconcerté de découvrir une ((troisième)) main - jusqu'à ce que vous compreniez qu'elle a dû emmener sa fille avec elle.>>
+1319|Hmm ? Qu'est-ce que... c'est que ça ? Que faites-vous ? Je... vous l'ai dit, il n'y a pas le temps pour les histoires !
+1320|<<Les deux mains se touchent, et frémissent de surprise. Puis, après un instant, leurs doigts s'entrelacent.>>
+1321|<<Jamais encore vous n'aviez entendu la voix de la Duchesse emplie d'une telle émotion.>> ##Oh. ((Oh.)) Ma... chérie. Mon petit pétale. Je... je te tiens. Je te tiens.
+1322|Duchesse ? Vous... m'entendez ?
+1323|Je suis désolé, Duchesse...
+1324|On peut vous réparer ?
+1325|Je vais chercher de l'aide...
+1326|Je suis désolé, mais il n'y a pas le temps.
+1327|<<[Fouiller les morceaux du corps de la Duchesse pour trouver quelque chose d'utile.]>>
+1328|Adieu, Duchesse. Bonne chance.
+1329|<<[Placer la main de sa fille à côté de l'une des siennes.]>>
+1330|<<À mesure que vous approchez de l'Ange, une pression monte dans votre crâne, jusqu'à ce que vous ayez l'impression que votre tête va se fendre en deux. Votre corps frissonne d'une énergie nauséeuse ; vous savez, sans savoir comment, que l'Ange est ((en)) vous.>>
+1331|<<Une aiguille de douleur vous laboure l'esprit. Des souvenirs de votre enfance, de gens et de lieux que vous avez connus, défilent sous vos yeux ; arrachés par la volonté de cette créature. Essaie-t-elle de vous ((comprendre)) ?>>
+1332|<<Encore de la douleur - mais cette fois, les souvenirs ne sont pas les vôtres. Une sensation de possibilités illimitées, de liberté incompréhensible et de ((temps)) sans fin, vous enveloppe.>>
+1333|<<L'espace d'une fraction d'instant, vous comprenez ce que signifie être véritablement ((infini)) - s'étendre au-delà des limites de cette réalité. Vous comprenez que l'Ange essaie de... ((partager)) son expérience avec vous, même si beaucoup se perd dans la traduction.>>
+1334|<<Un fouillis de sensations traverse votre esprit. Un vaisseau emberien envahissant votre essence vitale, s'accrochant à vous d'une façon ou d'une autre ; vous ((tirant)) à travers les couches de la réalité jusqu'à ce que vous soyez petit, si petit, et prisonnier de cette cage.>>
+1335|<<Vous comprenez, d'une façon ou d'une autre, que l'Ange est gravement diminué dans ce monde. Les limites du temps et de l'espace, les ((règles)) inhérentes à une existence aussi rigide, emprisonnent l'Ange dans cette forme corporelle.>>
+1336|<<Ce que vous savez de la Déchirure du Monde - bribes d'histoire, ouï-dire et une terreur culturelle omniprésente - remonte au premier plan de votre esprit.>>
+1337|<<Une note de confusion vous traverse. L'Ange ne semble pas sûr. Mais vous comprenez que, lorsqu'il a été amené ici, quelqu'un d'autre a tenté de fusionner avec lui - ((sans succès)).>>
+1338|<<À cet instant, un simple cri de douleur de l'un ou de l'autre aurait pu anéantir ce monde ; comme un humain peut écraser par mégarde une colonie d'insectes.>>
+1339|<<Votre corps bouillonne... d'((impuissance)) et d'impatience. Oui, vous comprenez ; l'Ange ne peut rien faire seul. Pas dans cette réalité, pas dans ce ((corps)) : il est prisonnier ici.>>
+1340|<<Il doit fusionner avec un autre - un être conscient de ((ce)) plan matériel - pour avoir la moindre prise sur ce monde.>>
+1341|<<Il suffirait d'un instant, et l'Ange pourrait se séparer à nouveau, se détachant de sa nouvelle forme pour retourner dans le Vide. ##Ou il pourrait rester, et tisser une nouvelle réalité au sein de celle-ci.>>
+1342|<<Vous voyez un cadavre descendu dans une tombe - puis un bébé qui se fraie un chemin de l'((autre côté)) de la terre, couvert de sang et de placenta. Fusionner, ce serait mourir et renaître.>>

@@ -1,0 +1,205 @@
+4714|Ah, les champignons avaient prédit votre retour. ##Remarquez, ils avaient aussi prédit que je donnerais naissance à mon propre père.
+4715|Vous avez des champignons à vendre ?
+4716|@@Je peux voir vos champignons ?
+4717|%%Ah, un connaisseur, à ce que je vois ? Je vais vous ouvrir la porte. Touchez juste pas aux p'tits orange, à moins que vous vouliez que vos doigts tombent.
+4718|&&Désolé, étranger. Je peux pas laisser n'importe qui fouiner dans ma champignonnière.
+4719|Que pouvez-vous me dire sur les champignons ?
+4720|Avant la Déchirure du Monde, des forêts de champignons couvraient la planète ; elles prospéraient dans l'ombre humide des îles volantes.
+4721|Ils s'entrelacent sous terre, formant de grandes colonies. Quand vous contemplez une vaste forêt de champignons, vous regardez peut-être un seul champignon géant.
+4722|C'est pour ça que les Wikkans s'en servaient pour communiquer avec les dieux. Autrefois, ils évidaient les plus grands ; ils s'en servaient comme temples... des lieux de vérités et de terreurs.
+4723|Je vous laisse à vos champignons.
+4724|<<La créature vous regarde de ses yeux enfoncés. Elle remue derrière son énorme mâchoire ; elle semble physiquement incapable de lever la tête.>>
+4725|Restez calme, humain. Seuls ceux qui acceptent leur misère peuvent revendiquer leur second soi.
+4726|Attendez, c'est quoi, un second soi ?
+4727|Il y a longtemps, les gobelins de cette forêt ont commis un mal odieux. Aujourd'hui encore, ceux de leur espèce portent le fardeau de cette culpabilité.
+4728|Alors ils se taillent un nouveau soi, sous la forme d'un masque. Quand les gobelins les portent, ils semblent... changés. Est-ce par quelque magie, ou simple comédie ? Je ne saurais le dire.
+4729|Nous portons tous une part de culpabilité, humain. Si vous souhaitez reconnaître vos propres fautes, vous pouvez revendiquer un masque pour vous-même.
+4730|@@J'ai accepté ma misère. Puis-je passer ?
+4731|%%Votre pénitence semble sincère. Très bien, vous pouvez revendiquer votre second soi. La porte est ouverte.
+4732|&&Prononcer les mots est une chose ; en comprendre vraiment la portée en est une autre. Je ne crois pas que vous soyez prêt, humain.
+4733|Je suis... l'un des derniers de mon espèce. La plupart d'entre nous ont été tués il y a longtemps, et ceux qui ont survécu sont... maudits pour toujours.
+4734|Comme vous le voyez, je n'ai aucune grâce. Si je me tenais droit, mon cou se briserait. Me déplacer, même sur de courtes distances, est... difficile.
+4735|Mais quand même - je respire, et cela suffit. J'ai trouvé la paix dans cette forêt, et les gobelins me protègent.
+4736|<<Le vieil homme tousse violemment, son corps secoué à chaque quinte. Il crache du sang et des glaires par terre.>>
+4737|Ma vie vacille, ma vue s'en est allée... qui va là ? ##Êtes-vous le Troisième, venu me relever ?
+4738|Oh, non, non... nous ne pouvons pas dire... pas divulguer. Ce serait trahir le code. Trahir l'ordre.
+4739|Ils sont toujours trois, voyez-vous - trois et un. Un pour diriger, les autres pour suivre. Mais nous ne pouvons divulguer nos vrais noms. Non, nous travaillons dans le secret.
+4740|J'ai parcouru les royaumes célestes pour l'Ordre, voyez-vous. À trouver des contacts, chercher des acheteurs - conclure des marchés...
+4741|J'ai visité des terres brûlées par les étoiles neuroniques les plus vives et des îles désolées faites de la glace la plus éclatante, la plus belle. Tout cela au nom du profit. Pour l'Ordre des Trois et de l'Un.
+4742|<<Le vieil homme reste immobile un moment - silencieux, hormis sa respiration sifflante et pénible.>> ## ... Pardon, j'ai dû m'assoupir. Quelle était la question ?
+4743|@@Oui, je suis le Troisième.
+4744|%%Alors il est temps. L'Un m'a enfin remplacé. Je vais ouvrir la porte, et vous pourrez revendiquer votre nouvelle apparence.
+4745|&&Ah, mais comment en être sûr ? N'y avait-il pas un mot de passe, ou quelque chose comme ça ? Oh, maudite soit ma mémoire...
+4746|Reposez-vous, vieil homme.
+4747|Bienvenue dans ma prison, humain. ## <<Les mots s'écrasent contre votre crâne avec un sinistre présage. Impossible de s'y tromper ; vous parlez à un dieu.>>
+4748|Ah, je le sens en toi. Cette horreur abjecte ; ce choc brûlant. Ton cœur bat si vite qu'il pourrait éclater, humain...
+4749|Attendez, est-ce que je... suis mort ?
+4750|<<L'entité rit ; de grandes pulsations d'énergie surnaturelle résonnent dans vos os.>> ##Non, humain - tu n'es pas mort. Pas encore.
+4751|Comment suis-je arrivé ici ?
+4752|Tu étais à deux doigts de la mort. Je t'ai arraché à un péril certain, aussi facilement que ceux de ton espèce arrachent une mauvaise herbe.
+4753|Mais ce n'était pas un acte de bonté. J'exige quelque chose en retour.
+4754|Je n'ai pas demandé à être sauvé.
+4755|Et je n'ai pas demandé ton consentement. Ne t'y trompe pas, humain - ta vie compte peu. Sans moi, tu ne serais qu'un tas d'os de plus s'enfonçant dans la terre.
+4756|Tu m'aideras, ou tu périras.
+4757|Alors, que voulez-vous ?
+4758|Vela Callose, dans son ((arrogance)), m'a enchaîné ici avec des fers d'acier du Vide. Je veux être libre, et pour cela, elle doit mourir.
+4759|Tu traques Vela, n'est-ce pas ? Sans mon aide, ta mission est vaine ; tu connaîtrais à coup sûr une fin atroce.
+4760|Alors je te sauverai. Je t'arracherai au bord de l'oubli, encore et encore, jusqu'à ce que l'acte soit accompli.
+4761|Bon retour, humain.
+4762|Comme les temps ont changé, pour qu'un humain demande une chose pareille.
+4763|Il fut un temps, dans les âges passés, où mes sanctuaires se dressaient dans mille villages. Où chaque Wikkan connaissait mon nom. Où mon esprit résonnait des prières de ton espèce.
+4764|Je ne m'abaisserai pas à me présenter. Mais sache ceci : il en reste qui me sont fidèles, et qui préservent mes sanctuaires cachés. C'est vers ces lieux que je t'appellerai, si ta mort est imminente.
+4765|Pourquoi Vela vous a-t-elle capturé ?
+4766|Pourquoi d'autre ? Elle convoitait mon pouvoir. Je suis unique dans le panthéon des dieux majeurs, car je sens l'instant où l'on va mourir... et je peux arracher la personne à son destin.
+4767|Mais dans son arrogance, cela ne lui suffisait pas ; car je ne peux pas ranimer quelqu'un mort depuis longtemps. Aucun dieu ne le peut, sauf - peut-être - les rêveurs eux-mêmes.
+4768|Alors elle m'a gardé enchaîné ici. Le monde est en si piteux état qu'aucun fidèle n'est venu me sauver. Pas même les Wikkans ne sont venus à mon secours. ((Maudite)) soit cette Guerre des Dieux.
+4769|Souviens-toi de notre pacte, humain.
+4770|Avez-vous vu l'immense statue, dehors ?
+4771|C'est un ancien artefact wikkan. Il a été construit il y a longtemps, avant la Déchirure du Monde. À l'époque où seuls des occultistes fous osaient mettre le pied dans les royaumes célestes.
+4772|Elles ont peut-être été érigées pour marquer d'importants sites rituels wikkans, mais... ce n'est qu'une théorie.
+4773|Les Wikkans [[masquent souvent la vérité des choses]] avec une magie puissante, alors il est incroyablement difficile d'en être sûr.
+4774|<<La femme semble plus âgée que son âge, comme accablée par un épuisement que le sommeil ne peut guérir.>> Vous fuyez Hallowshire, vous aussi ? On avait la même idée, jusqu'à ce que notre fichu Intendant tombe en panne.
+4775|Exactement. Vous connaissez le meilleur chemin pour partir ?
+4776|J'aimerais bien, étranger. On espère que n'importe où vaudra mieux qu'ici. Je vous proposerais bien de vous emmener, mais... <<Elle désigne la machine d'un geste désespéré.>> ##Peut-être que les Infinis nous accueilleront, même si ce qu'on raconte sur eux glace le sang.
+4777|Pourquoi est-ce que je fuirais Hallowshire ?
+4778|Vous êtes plus courageux que nous, étranger. Ou peut-être que vous êtes nouveau ici ? ##S'il n'y avait que cette [[famine]], on s'en sortirait. Mais entre la répression de l'Inquisition et la colère qu'elle a attisée... <<elle frissonne.>> Non, non. On a déjà vu comment ça se termine.
+4779|On est arrivés ici il y a six ans, du [[Royaume Mécanique]]. Partir a été la décision la plus difficile de ma vie. On espérait que Hallowshire serait un endroit plus sûr pour nos enfants... et ça l'a été, pendant un temps. ##<<Elle soupire.>> J'aimerais juste...
+4780|<<Une voix d'enfant crie depuis l'intérieur de la charrette : « M'man ! Ishtar a encore caché Gobbie ! »>> ##<<La femme crie par-dessus son épaule.>> Ishtar, tu rends cette poupée tout de suite ou je viens te faire conjuguer de l'emberien ! <<Un autre enfant se lamente : « Ohh, M'maaan... ! »>>
+4781|<<La femme se retourne vers vous avec un sourire fatigué.>> Les enfants sont un cadeau, hein ? ##Oh, où sont mes manières ? Je suis Bina, et mon mari, là, c'est Youssef. Si vous faites une petite pause, je peux vous offrir du thé ?
+4782|J'adorerais un peu de thé.
+4783|Tout de suite. <<Elle se retourne et ouvre un panneau de la charrette, révélant un samovar plein de valves et de tuyaux. Elle tape dessus plusieurs fois, puis remplit de thé fumant deux belles tasses en vieille porcelaine et vous en tend une.>>
+4784|Merci, mais ça ira.
+4785|Ça vous dérange pas si je m'en sers un, hein ? <<Elle se retourne et ouvre un panneau de la charrette, révélant un samovar plein de valves et de tuyaux. Elle tape dessus plusieurs fois, puis remplit de thé fumant une belle tasse en vieille porcelaine.>>
+4786|Hélas, je ne peux pas rester. Bonne chance.
+4787|Je vois que vous êtes du genre curieux, alors demandez ce que vous voulez. C'est pas comme si on allait bouger avant un moment.
+4788|Demandez ce que vous voulez. On ne va pas bouger avant un moment.
+4789|C'est quoi, cette chose, exactement ?
+4790|L'Intendant ? J'imagine qu'ils ne sont pas vraiment courants par ici. Une machine de fer et de laiton, animée par la magie chiffrée. Le Royaume Mécanique en a construit des dizaines, mais pour les détails, il faudrait demander à Youssef. C'est lui l'ingénieur ; moi, je ne suis qu'une simple traductrice.
+4791|Que traduisez-vous ?
+4792|L'emberien ancien, vous le croiriez ? C'était très demandé dans le Royaume. Certaines de nos... je veux dire, de ((leurs)) machines les plus prodigieuses reposent sur de vieux savoirs emberiens. Ils sont allés plus loin que quiconque pour retrouver ce qui a été perdu.
+4793|Pourquoi avez-vous quitté le Royaume Mécanique ?
+4794|Par où commencer ? Au début, le [[Roi Mécanique]] faisait des merveilles. De la nourriture, de la boisson, du combustible, et des luxes que mes parents n'auraient jamais imaginés, à la portée de tous... comme dans ces contes de fées où un bûcheron trouve dans une grotte un dieu qui exauce tous ses vœux.
+4795|Plus tard, le Roi est devenu... imprévisible. Peut-être que les Machinistes ont mal interprété ses ordres, ou lui ont donné de mauvais conseils... ##<<Vous comprenez qu'elle hésite à critiquer directement le Roi, même maintenant.>> Puis des gens ont commencé à disparaître, et tout le monde faisait comme s'ils n'avaient jamais existé.
+4796|<<Elle pousse un lourd soupir.>> C'est l'an dernier que j'ai enfin arrêté de garder un œil sur la sortie. J'avais vraiment commencé à me sentir chez moi ici, vous voyez ?
+4797|Comment êtes-vous partis ?
+4798|Ça n'a pas été facile. On a écumé le marché noir pour trouver des passeports de l'Union Apostatique, puis un ami nous a mis en contact avec un contrebandier du ciel. On est partis en pleine nuit, comme des voleurs.
+4799|On a eu de la chance. On avait assez d'argent pour emporter presque toutes nos affaires. Certains arrivent à Hallowshire avec rien d'autre que les vêtements qu'ils ont sur le dos. On essaie de les aider quand on les croise, mais on ne peut pas donner grand-chose.
+4800|Je n'ai jamais aimé me considérer comme une réfugiée. Une sorte de fierté mal placée, peut-être. Mais maintenant que tout recommence, comment le nier ?
+4801|D'accord.
+4802|Votre mari va bien ? On dirait qu'il a vu un fantôme.
+4803|<<La sollicitude et la méfiance luttent un instant dans son regard. La sollicitude l'emporte.>> Honnêtement ? Je ne sais pas. On s'est fait dévaliser par des [[déserteurs]] il y a quelques nuits, et il est encore secoué, mais il y a quelque chose de plus profond aussi.
+4804|Entre nous, il passe de plus en plus de temps dans les visions en bouteille – des rêves distillés exportés du Royaume. Vu les circonstances, je ne lui en veux pas, mais je m'inquiète.
+4805|Je crois qu'il cherche quelque chose dans ces visions. J'aimerais qu'il me dise quoi.
+4806|Je ferais mieux d'y aller. Bonne chance.
+4807|<<L'homme a l'air anxieux et hanté, comme poursuivi par quelque chose qu'on ne peut distancer. Il examine l'étrange machine, les mains tachées d'huile sur les hanches.>> ##Ah, d'abord la famine, puis les voleurs, et maintenant ça... quand est-ce que ça s'arrête ?
+4808|Je peux vous aider ?
+4809|Sans vouloir vous vexer, l'ami, j'en doute. Je suis ingénieur depuis des décennies, et même moi je comprends à peine ce bazar. À moins que vous ayez un puits d'éther du Vide de rechange sur vous ?
+4810|Je n'ai aucune idée de ce que c'est.
+4811|Parole de Roi, moi non plus. Et si vous voulez mon avis, les crétins qui l'ont conçu non plus.
+4812|Je l'ai laissé dans mon autre manteau.
+4813|Hah ! Sacré manteau, alors. J'espère qu'il est doublé de plomb.
+4814|Ça, c'est un Intendant universel... <<Il lui donne un coup de pied de frustration,>> quand il daigne marcher. Châssis arachnoïde standard, configuration de corvée. Chez nous, au [[Royaume Mécanique]], ils font les boulots les plus pénibles, pour que vous et moi n'ayons pas à les faire.
+4815|Mais où sont mes manières ? Je suis Youssef, et celle-là, c'est ma charmante épouse, Bina. Je suis le meilleur ingénieur à louer de tout Hallowshire, mais plus pour longtemps. On prend les gosses et on s'en va, dès que j'aurai fait marcher ce satané truc.
+4816|<<Une voix d'enfant crie depuis l'intérieur de la charrette : « Baba ! Ishtar arrête pas de me tirer les cheveux ! »>> ##<<L'homme crie par-dessus son épaule.>> Ishtar, tu arrêtes tout de suite ou je viens te réexpliquer l'algèbre linéaire ! <<Un autre enfant se lamente : « Ohh, Babaaa... ! »>>
+4817|Youssef, puis-je vous demander quelque chose ?
+4818|Reparlez-moi de vos bouteilles volées.
+4819|Désolé, je ne peux pas m'arrêter. Prenez soin de vous.
+4820|Bah, j'ai le cerveau plus grillé qu'un des petits-déjeuners de Nour. C'est l'heure de la pause de toute façon, et c'est encore mieux avec de la compagnie.
+4821|Je suis pas pressé de me remettre au travail. Y avait autre chose ?
+4822|Qu'avez-vous dit que c'était, cette machine ?
+4823|Ça, c'est un Intendant universel... <<Il lui donne un coup de pied de frustration.>> Quand il daigne marcher. Châssis arachnoïde standard, configuration de corvée. Chez nous, au [[Royaume Mécanique]], ils font les boulots les plus pénibles, pour que vous et moi n'ayons pas à les faire.
+4824|L'Intendant est venu avec vous du Royaume Mécanique ?
+4825|<<Il a l'air offensé.>> Attention, on volerait jamais rien au Royaume. Celui-là, je l'ai construit moi-même après notre départ, avec des bouts récupérés à droite à gauche. J'étais pas sûr d'y arriver en partant de rien, mais je l'ai fait. <<Il lui jette un coup d'œil.>> J'ai essayé, en tout cas.
+4826|D'accord, merci pour l'explication.
+4827|Sur quel genre de machines travailliez-vous ?
+4828|Des fermes mécanisées, qui sèment et moissonnent toutes seules. Des ateliers géants qui roulent, crachant de la fumée. Des sanctuaires chiffrés qui font venir le pain directement de la boulangerie. Des tours qui envoient des messages à travers les airs sur des ailes invisibles. Des choses que vous pouvez pas imaginer. Et les Intendants, bien sûr.
+4829|On dit qu'une partie se base sur de vieux savoirs emberiens. Faudrait demander à Bina, cela dit. C'est elle la savante ; moi, je suis qu'un simple bricoleur.
+4830|Les machines de l'Union sont primitives en comparaison, mais au moins on pouvait gagner sa vie en les réparant. Puis la famine a commencé, et tout ce qui était plus compliqué qu'une serrure valait moins pour son mécanisme que pour le grain qu'on pouvait acheter avec.
+4831|Mes parents sont venus du Wikkanlaw au Royaume quand j'étais tout petit. Baba était chiffonnier, M'man cueilleuse de champignons. Je me disais, regarde-moi maintenant – un ingénieur ! Mais regardez-nous tous à présent, de pauvres souris qui détalent pour se mettre à l'abri.
+4832|Vous allez bien ? On dirait que vous avez vu un fantôme.
+4833|J'ai une question sur vos bouteilles volées.
+4834|C'est tout. Bonne chance avec la machine.
+4835|Ah, merci de demander. On s'est fait braquer par des déserteurs il y a quelques jours, et j'ai dû leur donner mon stock de visions en bouteille. Depuis, j'ai du mal à dormir la nuit, et j'ai froid et des frissons toute la journée.
+4836|Vous avez déjà essayé une vision en bouteille ? Des fantasmes enivrants, distillés à partir des rêves des gens. Seul le Royaume Mécanique sait les fabriquer. Il y a plus beaucoup de lettres ou de livres qui en sortent, alors c'est mon meilleur moyen de garder le contact avec chez moi.
+4837|Une de ces bouteilles volées était importante. Vraiment importante. Mais bon, on n'y peut rien.
+4838|Ah, c'est la vie.
+4839|Pourquoi une bouteille était-elle si importante ?
+4840|Je... <<Youssef hésite, ne sachant pas s'il doit vous le dire.>> J'avais une sœur, au Royaume Mécanique. [[Yasmeen]], elle s'appelait. Et une nièce. ##Je sais pas si elles se souviennent de moi. Ceux qui défient le Roi ont tendance à être oubliés, allez savoir comment.
+4841|Il y a quelques mois, j'ai revu Yasmeen dans une vision. Plus âgée, tellement plus fatiguée. Elle semblait me reconnaître. Je l'ai appelée, mais vous savez comment sont les rêves. On n'obtient jamais ce qu'on veut.
+4842|Ça m'a fait comprendre : si je pouvais faire parvenir une vision jusqu'à ((elle)), elle saurait au moins que je suis en vie. ##Alors j'ai commencé à apprendre à distiller mes propres rêves. Quand on a une pipe à visions, c'est pas difficile de reconstituer un collecteur.
+4843|Bref, maintenant ce sont ces fichus voleurs qui l'ont.
+4844|De qui était ce rêve ?
+4845|Impossible à dire. Est-ce que cette personne connaissait ma sœur, ou l'a juste croisée dans la rue un jour ? Ça semblait récent, en tout cas. Comme si elle était encore en vie quand le rêve a été distillé.
+4846|Pourquoi ne pas simplement lui envoyer une lettre ?
+4847|Ah, Yasmeen a jamais su très bien lire. En plus, une lettre peut être arrêtée ou censurée. Les conseillers du Roi sont paranos avec les espions, vous voyez ? Mais les visions sont pas contrôlées d'aussi près – tout le monde sait qu'elles sont pas réelles, de toute façon.
+4848|Vous ne pouvez pas faire une autre vision ?
+4849|Vous savez combien de nuits il m'a fallu pour rêver quelque chose de digne de lui être envoyé ? J'allais quand même pas lui envoyer un fichu cauchemar... ##<<Il prend un air penaud.>> ... Encore moins un de mes rêves à propos de Bina.
+4850|Je peux peut-être vous aider à la récupérer.
+4851|Que savez-vous des déserteurs ?
+4852|Vous connaissez le grand classique : « La bourse ou la vie. » Il nous restait pas grand-chose, alors on a dû leur donner toute ma réserve – c'était ça ou l'Intendant. Ils l'ont sûrement encore, s'ils ont pas tout consommé.
+4853|Les [[déserteurs]] avaient l'air d'anciens de l'Inquisition, ou peut-être de ces mercenaires de l'Étoile Noire que l'Union traque. Quoi qu'ils aient été, ils en avaient eu assez. Je les ai entendus parler d'un camp de base, près de la vieille tour là-bas.
+4854|Qu'est-ce que vous aviez besoin que je fasse, déjà ?
+4855|Je peux peut-être vous aider à récupérer vos bouteilles.
+4856|Vraiment ? Vous êtes sûr ? Elles sont sans doute encore entre les mains de ces [[déserteurs]]... mais vous savez peut-être gérer un peu de grabuge.
+4857|Je ferai ce que je peux.
+4858|Merci, l'ami. Vous êtes trop bien pour ces îles maudites.
+4859|Si vous trouvez la réserve, me la rapportez pas. Il y a un pilote du ciel du nom de [[Mikhail]] à Hallow qui pourrait la faire passer en contrebande au Royaume. Il me connaît : c'est lui qui nous a fait sortir.
+4860|Demandez-lui de livrer la bouteille marquée « [[Yasmeen]] » à ma sœur, au Royaume. Avec un peu de chance, il pourra la trouver. Le reste de la réserve couvrira largement ses frais – les visions de l'extérieur sont rares, là-bas.
+4861|J'aimerais pouvoir vous récompenser, mais on n'a plus rien à donner. Vous pourrez peut-être vous arranger avec Mikhail. ##Je vous en prie, l'ami. Ma maison me manque. Ma famille me manque.
+4862|Désolé, je ne crois pas être à la hauteur.
+4863|<<Son visage s'assombrit, et il hoche la tête.>> Je comprends. Tout le monde peut pas affronter des voyous comme eux. Bon, si vous tombez sur une vision en bouteille marquée « Yasmeen », gardez-la précieusement, s'il vous plaît.
+4864|J'espère que vous dormirez mieux bientôt.
+4865|D'accord, c'est tout ce que je voulais demander.
+4866|Ouais, d'accord.
+4867|<<Le vieil homme est assis à tailler un morceau de bois. Ses yeux sont enfouis sous des sourcils broussailleux et une épaisse moustache, et vous vous demandez s'il voit seulement son couteau.>>
+4868|Hmpf. On dirait qu'on a un intrus, hein ? ##Alors dites-moi, étranger - qu'est-ce que vous fichez à rôder sur des îles qui vous regardent pas ?
+4869|J'aime explorer. C'est un peu mon truc.
+4870|<<Son couteau s'arrête.>> Et qu'est-ce qui vous en donne le droit, hein ? Y a des endroits privés. ((Interdits)).
+4871|On récolte ce qu'on sème, disait mon vieux père. Tôt ou tard, cette insouciance va vous attirer des ennuis, croyez-moi...
+4872|Désolé, je ne savais pas que l'endroit était occupé.
+4873|Pah ! Eh ben il l'est, vous entendez ? Depuis cinquante ans, ma famille veille sur ce manoir. Mon père m'a transmis cette charge, et j'irai nulle part.
+4874|Je vais où je veux, vieil homme.
+4875|<<Il pose soigneusement son bois, puis son couteau, sur la table.>> ##Mais bah, qui j'essaie de tromper. Cet endroit est une ruine. Y a quelque temps, je vous aurais viré de cette île à coups de pied, mais de nos jours j'ai plus le cran.
+4876|Allez juste pas fouiner dans le manoir, vous entendez ? Même si l'Union essaie de le vendre, ce manoir a encore une propriétaire - et un jour, elle reviendra.
+4877|Encore là, hein ?
+4878|Dans le temps, tout le monde à Hallowshire connaissait le nom de ce domaine. Ses jardins étaient si grandioses, ses murs si solides, que même les nobles de Byonne en suaient à sa vue.
+4879|Mais bah, c'était avant mon temps. Maintenant c'est une ruine, et la dame du manoir est partie depuis si longtemps que cette fichue Union l'a mis en vente, les idiots.
+4880|Alors le manoir est à vendre ?
+4881|Ouais, c'est l'Union Apostatique qui détient les titres de propriété, de nos jours. Elle les propose au plus offrant, au [[bâtiment du Conseil de l'Union]] à [[Hallow]]. ##J'ai essayé de leur dire qu'il est encore occupé, mais ces salauds veulent rien entendre.
+4882|Qui achèterait un taudis pareil ?
+4883|<<Il vous regarde avec dégoût.>> ##Quelqu'un le ferait, j'vous l'dis. Quelqu'un le ferait.
+4884|C'est l'Union Apostatique qui détient les titres de propriété, de nos jours. Elle les propose au plus offrant, au [[bâtiment du Conseil de l'Union]] à [[Hallow]].
+4885|Seulement... personne peut l'acheter pour l'instant. À cause de ce promoteur qui traîne.
+4886|Attendez... vous avez dit promoteur ?
+4887|Ouais, ce promoteur immobilier. Un homme chic de Lundel, il a fait une offre y a quelque temps, mais on dirait que l'affaire risque de tomber à l'eau.
+4888|D'accord, je comprends.
+4889|<<Il ne dit rien, et retourne à sa taille.>>
+4890|Que faites-vous ici ?
+4891|Je suis le [[gardien]] de cette île. J'entretiens le terrain, la maison, seulement...
+4892|Le manoir est vide depuis longtemps, voyez. L'Union Apostatique essaie de le vendre, et je vais pas le bichonner juste pour leur faire plaisir.
+4893|Bien sûr, j'suis sûr que mon vieux se retourne dans sa tombe. Ma famille veille sur cette île depuis des générations, voyez. Et me voilà, à tailler du bois pour tuer le temps.
+4894|Que taillez-vous, là ?
+4895|<<Il sourit.>> Ce sont des pièces de Voyna. Vous connaissez ? Un jeu à deux joueurs, sur un grand plateau.
+4896|De temps en temps, un vieil ami vient faire une partie avec moi. De temps... en temps...
+4897|<<Son regard passe au-delà de vous, et il reste longtemps silencieux.>>
+4898|Je vous laisse à votre taille.
+4899|Attendez, vous avez dit que ce manoir avait une propriétaire ?
+4900|Ouais. Il a été construit par une dame nommée Ezra Thornwood, il y a quelque deux cents ans. Quand mon père a repris la charge de gardien, sa descendante - l'actuelle dame du manoir - est partie parcourir les royaumes célestes.
+4901|Un jour, elle reviendra et, avec la fortune de sa famille, rendra à cet endroit sa splendeur d'antan. ##Du moins... si cette fichue Union le vend pas d'ici là.
+4902|<<Le vieil homme est assis à tailler un morceau de bois, mais quand il vous voit - il jette violemment ses outils sur la table.>>
+4903|Alors c'est ((vous)), le salopard qui a acheté ce terrain, hein ? Je vous attendais...
+4904|Vous avez fait une erreur, vous entendez ? Ce manoir ((a)) une propriétaire. Je suis peut-être qu'un gardien, mais la famille Thornwood possède toujours cette terre, et ils reviendront !
+4905|J'ai payé cher pour cet endroit. Il est à moi, maintenant.
+4906|Pah ! Et alors, si l'Union Apostatique vous a vendu un joli titre de propriété ? Cette terre est pas à vous, un point c'est tout !
+4907|Cet endroit est clairement abandonné !
+4908|Il l'est pas ! Je suis le gardien de ce manoir, et j'entretiens le terrain jusqu'au retour de la dame !
+4909|<<Il s'affale dans son fauteuil.>> Ah, mais je vois bien que ça sert à rien de vous raisonner. Vous êtes là pour rester, un point c'est tout...
+4910|Alors laissez-moi vous donner un conseil, pour votre ((propre bien.))
+4911|Ezra Thornwood a construit cet endroit il y a quelque quatre cents ans, mais elle avait des secrets... ((dangereux)). Il y a des endroits sur ce domaine qui sont bien verrouillés, comme la cave. Ne les ouvrez jamais. N'y entrez ((jamais)).
+4912|Promettez-le-moi et on pourra peut-être s'entendre.
+4913|Attendez, c'est quoi, ce sombre secret ? Vous devez me le dire !
+4914|Non. J'ai fait vœu de silence envers la famille Thornwood. Mes lèvres sont scellées.
+4915|Je refuse d'être interdit d'accès à ma propre propriété.
+4916|C'est ((vous)) l'intrus, ici. Je me fiche du joli bout de papier que l'Union vous a donné ; la famille Thornwood possède ce manoir, et j'ai juré de protéger ses secrets.
+4917|D'accord. Marché conclu.
+4918|Et je suis content de l'entendre.

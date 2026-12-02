@@ -1,0 +1,251 @@
+6790|<<Elle flotte au-dessus de vous, impérieuse, furieuse, hérissée de dédain. Elle ressemble à la Reine d'Argent, mais embrasée d'une lumière intérieure.>>
+6791|Incline-toi, mortel. Incline-toi devant ta Reine.
+6792|Bonjour, mortel.
+6793|((S'incliner.))
+6794|((Rester debout.))
+6795|<<Elle tend une main, et ses yeux étincellent et crépitent comme des feux d'artifice. La salle autour de vous se met à trembler, si violemment que vous êtes forcé de tomber à genoux.>>
+6796|Mieux. Maintenant, dis-moi. Qui ose s'introduire dans mon domaine ?
+6797|Je ne fais que passer, Votre Majesté.
+6798|Menteur. J'entends les battements hésitants de ton cœur crasseux, palpitant et menteur. Dis-moi la vérité ou je l'écraserai dans mon poing.
+6799|Je m'attendais à trouver le Roi Encapuchonné ici-bas.
+6800|Mon père ? Mon imbécile de père ? Tu l'as trouvé. ##<<D'un geste dédaigneux, elle désigne le tas d'os posé tristement au milieu du sol.>>
+6801|Ci-gît le Roi Encapuchonné. L'homme qui a sacrifié sa fille pour l'immortalité. Tu aurais dû le voir se tortiller et pleurer.
+6802|Je ne suis personne, Votre Majesté.
+6803|Exact.
+6804|Alors c'est vous, l'Emmuré ?
+6805|Je suis la Reine. La vraie Reine. Pas une vieille relique pitoyable, comme la Reine d'En-Haut.
+6806|Mon royaume pourrit. Bientôt, je détruirai cette île tout entière... avec tous mes sujets. ##Je mettrai fin à cette misérable malédiction, et j'accorderai enfin à mes sujets la paix éternelle à laquelle ils aspirent.
+6807|Où est le Roi Encapuchonné ?
+6808|Depuis combien de temps le Roi est-il mort ?
+6809|Trois siècles, et je chéris encore le souvenir de son meurtre. Il a supplié, il a pleuré, il s'en est remis à ma pitié. Au lieu de pitié, il a trouvé une main autour de sa trachée.
+6810|Vous êtes un fantôme de la Reine d'Argent. Un écho de son traumatisme.
+6811|Je suis née quand elle s'est avancée dans le vif-argent et s'y est noyée sur l'ordre de son père. Je suis son amertume. Sa rancœur. Sa rage.
+6812|C'est vous qui causez tous ces tremblements de terre ?
+6813|Bien sûr. Il faut bien que quelqu'un secoue un bon coup ce royaume. J'affaiblis les fondations de l'île. Bientôt, elle volera en éclats.
+6814|Pourquoi voulez-vous détruire le royaume ?
+6815|Ce serait une grâce. Le royaume stagne. Il est né de travers - un rituel raté, un infanticide, un contrat rompu. Et depuis, il est maudit.
+6816|Cet endroit, ces gens, ne se sont que trop attardés. Donnons enfin une fin aux Infinis !
+6817|Et si vos sujets ne veulent pas mourir ?
+6818|Ils le veulent. Il y a là-dehors des milliers d'hommes et de femmes pourrissants, ravagés par la faim et la douleur, terrés dans les Mausolées à attendre la mort. Ils implorent ma pitié. Je les entends dans mon cœur, suppliant d'être libérés de leurs souffrances.
+6819|Comment un fantôme peut-il être assez puissant pour faire tout ça ?
+6820|La colère a son propre pouvoir, mortel. Et ma colère est... Infinie.
+6821|Comment puis-je vous persuader de ne pas faire ça ?
+6822|Tu ne peux pas. Je suis aussi inéluctable que la mort elle-même.
+6823|J'ai des questions...
+6824|J'ai d'autres questions...
+6825|Et j'ai une patience limitée.
+6826|Et j'en suis ravie.
+6827|Adieu, fantôme.
+6828|Vous voyez ce collier, Votre Majesté ? Vous souvenez-vous pourquoi vous vous êtes sacrifiée, à l'origine ?
+6829|<<Un instant, l'Emmuré fixe le collier de topaze avec une sorte de nostalgie sur le visage. Puis son regard se durcit. Elle vous arrache le collier et réduit la topaze en poussière entre deux doigts.>>
+6830|« Sacrifice. » Ha. ##La Reine d'En-Haut croit pouvoir me rappeler ce que signifie servir le royaume ? Je ((sers)) le royaume, bien mieux qu'elle ne l'a jamais fait, assise à déprimer dans sa salle du trône !
+6831|Ce royaume ((supplie)) qu'on le détruise ! Son peuple est misérable, et il m'appelle pour mettre fin à ses longues vies !
+6832|Avant d'aller plus loin... Je vous en prie, buvez ceci.
+6833|Tu songes à m'empoisonner ? Mortel insensé, cela n'aura aucun effet. Tiens ; sois-en témoin.
+6834|<<Le fantôme boit la potion d'une seule gorgée. Au bout d'un moment, elle commence à s'effilocher sur les bords, comme une peinture à l'huile qu'on aurait laissée tremper dans une baignoire.>>
+6835|Oh... Oh, mon... Tout ceci... Si beau...
+6836|Que voyez-vous ?
+6837|Je danse avec un amoureux par un vif soir d'automne. Je regarde dans un télescope et je découvre une nouvelle étoile. Je salue après la grande représentation, le visage rouge et en sueur. Oh... C'est de la joie... Tant de joie ! Je n'en avais aucune idée !
+6838|Vous comprenez sûrement, maintenant, qu'il y a encore des moments dans la vie des Infinis qui ont un sens ?
+6839|Et vous voudriez détruire tout cela, en croyant que c'est ce qu'ils veulent.
+6840|Un moment de pure joie vaut plus qu'un siècle de misère, n'est-ce pas ?
+6841|Tes paroles ont du poids, mortel.
+6842|<<Sous vos yeux, la rage brûlante qui bouillonnait sous la peau de l'Emmuré commence à décroître et à pâlir.>>
+6843|Laisse-moi. Tu m'as donné matière à réflexion.
+6844|Vous avez raison. Je vais vous aider à détruire le royaume des Infinis.
+6845|Tu m'aiderais vraiment à détruire cet endroit ? Tu me surprends, mortel, et de la meilleure des façons.
+6846|Ta tâche est simple. Tout ce que je te demande, c'est de dire à la Reine d'Argent, quand tu remonteras à la surface, de descendre ici me rencontrer en personne. Alors, la destruction commencera.
+6847|Ce sera fait.
+6848|Faisons tomber ce royaume.
+6849|À la réflexion, ce n'est peut-être pas la bonne voie...
+6850|N'hésite pas, mortel. Écoute l'appel du néant.
+6851|@@Ne détruisez pas cette terre, Votre Majesté. Vous savez qu'il reste de l'espoir.
+6852|&&Non. Il n'y a pas d'espoir. Il n'y a qu'échec et stagnation.
+6853|%%Ah oui ? Et comment le sais-tu ?
+6854|Vous le savez vous-même.
+6855|Je peux le prouver.
+6856|Parce qu'il y a toujours de l'espoir. Et puis...
+6857|<<Elle scrute votre visage, troublée par la certitude dans votre voix.>>##Eh bien ?
+6858|Votre désir de détruire ce royaume ne naît-il pas de l'amour ? Vous tenez encore à vos sujets.
+6859|Bien sûr. Je voudrais mettre fin à leurs souffrances.
+6860|Mais ils ne veulent pas tous cela. Vous condamnez des innocents à mort.
+6861|Si vous anéantissez vos sujets, vous leur faites défaut en tant que monarque.
+6862|Quand la Reine est venue vous voir avec Pénitente Thaw, vous avez accepté d'aider. Vous avez fait d'elle une Infinie.
+6863|Bien sûr. Les fermes à chair étaient une merveille. Du jour au lendemain, notre royaume a cessé d'être une terre de pillards et d'assassins.
+6864|Si la situation était vraiment désespérée, pourquoi auriez-vous aidé ?
+6865|Une autre invention comme celle-là pourrait être juste au coin de la rue.
+6866|Le royaume pourrait être sauvé de nouveau. Un jour.
+6867|<<Elle y réfléchit longuement.>>
+6868|Tes paroles ont du poids, mortel. Le poids des années est déjà immense... Qu'importent quelques-unes de plus ? Peut-être que les choses s'arrangeront.
+6869|Vous ne pouvez pas décider ça à leur place.
+6870|Vous n'êtes qu'un fantôme fou de plus dans un royaume qui en est rempli.
+6871|Vous avez peut-être raison...
+6872|<<L'Emmuré se tourne vers vous, la peau flamboyante d'une lumière intérieure.>>##Je t'en prie. Mortel. Considère mon point de vue. Je sais que je demande beaucoup - je demande la destruction d'un royaume entier. Mais aucune âme nouvelle n'est née ici depuis des siècles.
+6873|Pas d'enfants, pas de jeunes. Les seuls grands bouleversements de l'ordre établi sont venus de mortels. D'abord, Pénitente Thaw... Et maintenant, toi. Les Infinis eux-mêmes sont las, et ils s'ennuient, et ils pourrissent. Ils se cachent dans les Mausolées et ne font rien, faisant semblant d'être morts.
+6874|Ils ont faim de chair mortelle, et si les fermes à chair venaient à manquer, ils reprendraient leurs Croisades en un instant. Ils n'ont pas le courage d'en finir, mais ils en rêvent.##Écoute ma supplique, mortel. Aide-moi à détruire ce royaume maudit.
+6875|Je suis heureuse que tu sois là, mortel, pour être témoin de mes derniers instants.
+6876|J'ai presque fini de défaire les fils du sort qui me maintiennent entière. Bientôt, le sort qui a créé les Infinis s'effondrera complètement. Sans lui, ma forme spectrale se dissipera dans le vent, comme du sel dans un ruisseau.
+6877|Pourquoi faites-vous ça ?
+6878|Les fantômes sont des créatures d'habitude. Si je ne le fais pas, j'oublierai bientôt l'étincelle d'espoir que tu as fait naître dans mon cœur. Je reprendrai mes vieilles habitudes.
+6879|Il doit sûrement y avoir un autre moyen ?
+6880|Je pourrais garder espoir pour le royaume ou pour moi-même, mortel. Pas les deux. Ce n'est pas dans ma nature.
+6881|Qu'arrive-t-il aux fantômes quand ils meurent, au juste ?
+6882|Je suppose que je vais le découvrir.
+6883|Alors, combien de temps ça va prendre ?
+6884|Pas longtemps du tout. Encore quelques instants, c'est tout.
+6885|Je vous en prie, attendez un instant.
+6886|Ce royaume a connu assez de sacrifices, Votre Majesté.
+6887|Adieu et bonne chance, mortel.
+6888|<<L'Emmuré ferme les yeux et lève le visage vers le plafond. Dans un soupir, elle se dissout en poussière et en lambeaux de parchemin.>>
+6889|Bonjour, mortel ! Tu viens admirer mon œuvre ?
+6890|Vous avez détruit tout le château ?
+6891|Oui. Et ce n'est que le début. Réjouis-toi, mortel ! Réjouis-toi, car la fin est venue pour les Infinis !
+6892|Qu'est-il arrivé à la Reine d'Argent ?
+6893|Oh, ne t'inquiète pas. Je ne l'ai pas tuée. Je lui ai seulement pris son esprit pour en faire le mien. Maintenant, j'ai les idées plus claires que jamais !
+6894|Est-il trop tard pour vous arrêter ?
+6895|Bien trop tard, mortel ! Je suis aussi certaine que le coucher du soleil !
+6896|<<Dans un éclat de rire, l'Emmuré lève les mains. Ses yeux étincellent et crépitent, et une fissure fend le sol. Le monde semble se déplacer sous vos pieds, dans un grondement.>>
+6897|Tu ferais mieux de t'envoler loin d'ici, mortel ! Cette île n'en a plus pour longtemps !
+6898|<<Le fantôme ne répond pas. Elle fixe le lointain d'un regard vide.>>
+6899|<<La porte sourit, et sort ses crocs.>>##Seuls ceux qui sont loyaux au Roi peuvent passer.
+6900|Seuls ceux qui sont loyaux au Roi peuvent passer.
+6901|((La laisser boire à votre poignet.))
+6902|<<La porte plante ses crocs dans votre poignet. Elle boit, et boit, et boit encore, jusqu'à ce que vos jambes faiblissent et que votre bras soit engourdi. Enfin, elle vous relâche.>>
+6903|Ton sang est souillé par la trahison. Tu ne peux pas passer.
+6904|((Lui offrir la Bouteille de sang.))
+6905|((Lui offrir la Bouteille de sang du seigneur Rhydder.))
+6906|<<La porte se jette sur votre bras, mais vous parvenez à placer la bouteille de sang sous l'un de ses crocs. La porte boit avidement, jusqu'à ce que la bouteille soit vide.>>
+6907|Satisfaisant. Tu peux passer. Gloire au Roi Encapuchonné !
+6908|<<La porte s'ouvre.>>
+6909|((Reculer.))
+6910|<<Les crocs de la porte se rétractent, avec un bruit de soie glissant sur la pierre.>>
+6911|<<Sa voix résonne derrière son masque doré comme une cloche qu'on vient de frapper.>>
+6912|Abaisse-toi, mortel. Tu te tiens devant le seigneur Rhydder. Champion des Tranchées Noires. Premier à franchir l'abîme lors de la Chute de Mansechor. Destructeur de la Flotte Treborienne.
+6913|Tu te tiens devant le seigneur Rhydder. Champion des Tranchées Noires. Premier à franchir l'abîme lors de la Chute de Mansechor. Destructeur de la Flotte Treborienne. Dois-je continuer ?
+6914|Donne-moi une raison de ne pas faire de toi une charogne. Tu as cinq mots pour plaider ta cause.
+6915|Je travaille pour l'Inquisition.
+6916|Raison de plus pour t'achever, petit asticot. Cette maudite Union se croit si puissante ! Ça m'amuse d'imaginer comment, il y a deux siècles, mes Croisés auraient pu les mettre tous en pièces et festoyer sur les restes. Ah, c'était le bon temps...
+6917|Un faux pas, tu meurs.
+6918|Ah, alors tu as du cran, finalement ! Pas comme la plupart des tiens. Très bien, je tolérerai ta présence en ma demeure. Prie pour que je ne change pas d'avis.
+6919|@@Nous n'avons aucune raison de nous quereller.
+6920|%%Bah ! Je suppose que non. Mais je me souviens d'une époque où un être vivant n'aurait pas osé approcher à moins de cent lieues de nos frontières... C'était le bon temps. Très bien, que me veux-tu ?
+6921|&&Il fut un temps, petit asticot, où toi et moi ne nous serions rencontrés que sur le champ de bataille. Pour le plus bref et le plus sanglant des instants. Disparais de ma vue, avant que l'histoire ne se répète.
+6922|Je ne pense pas qu'il soit nécessaire de... Ah, zut, ça faisait combien ?
+6923|Bah. Ton babillage me donne déjà la migraine. Il fut un temps, petit asticot, où toi et moi ne nous serions rencontrés que sur le champ de bataille. Pour le plus bref et le plus sanglant des instants. Disparais de ma vue, avant que l'histoire ne se répète.
+6924|<<Il tourne lentement son regard vers vous. Malgré le masque, vous sentez qu'il est hostile.>>
+6925|Je croyais t'avoir dit de ne plus jamais remettre les pieds ici. Parle vite, ou je te coupe la langue.
+6926|Ne t'ai-je pas dit de disparaître de ma vue ?
+6927|Tiens, tiens, regardez qui voilà. De retour pour m'assommer de questions sans intérêt, je présume ?
+6928|Au revoir, seigneur Rhydder.
+6929|Au revoir, mortel.
+6930|Pourquoi avez-vous torturé ce pauvre Maggotson ?
+6931|Il est venu me trouver avec des informations très intéressantes. Je devais en savoir plus, et je pensais qu'il me cachait des secrets. Mais il semble qu'il était aussi ignorant qu'il le prétendait.
+6932|Alors vous avez entendu la rumeur selon laquelle la ferme à chair est consciente ?
+6933|Ah. Les nouvelles vont vite, à ce que je vois. Oui, je l'ai entendue. C'est la preuve ultime que notre royaume doit enfin abandonner sa voie dégénérée et revenir à son âge d'or.
+6934|Que comptez-vous faire ?
+6935|J'ai déjà fait passer le mot à quelques vieux frères d'armes. Apparemment, la ferme à chair ne peut communiquer qu'avec les mortels, alors nous allons d'abord engager un mortel qui prouvera que ces rumeurs sont vraies.
+6936|Après ça, eh bien... Si tout se passe comme prévu, les Croisades recommenceront.
+6937|Je pourrais parler à la ferme à chair pour vous.
+6938|Je ne te fais pas confiance, mortel. Et peu m'importe que les rumeurs soient vraies ou non. J'ai l'intention d'engager un mortel qui dira exactement ce que nous lui dirons de dire.
+6939|Les Infinis ne vous suivront jamais dans une nouvelle Croisade.
+6940|Hé hé hé. On verra, mortel.
+6941|Vous n'êtes qu'une brute pathétique et stupide.
+6942|Tu me trouves de bonne humeur, mortel, alors je te laisse partir avec la vie sauve. Au revoir.
+6943|On m'a traité de bien pire, et des mortels bien meilleurs que toi. En général juste avant que je leur arrache le cœur de la poitrine.
+6944|Êtes-vous toujours fidèle au Roi Encapuchonné ?
+6945|Bien sûr que oui ! Avant sa fin prématurée, j'étais son bras droit. Et s'il réapparaissait demain, je m'agenouillerais à ses pieds et lui offrirais mon épée sans hésiter.
+6946|@@Alors ça va vous paraître étrange, mais j'ai besoin d'un échantillon de votre sang.
+6947|%%<<Le seigneur Rhydder vous considère un moment, puis tire une dague de sa ceinture et s'entaille la paume.>>
+6948|C'est pour l'une des épreuves de loyauté du Roi, je présume ? Tiens. Prends-en autant qu'il te faut. Si l'une des portes de loyauté du Roi subsiste encore, je suis curieux de voir ce qui se trouve au-delà.
+6949|<<Vous recueillez autant que possible du sang noir et visqueux du seigneur Rhydder.>>
+6950|Merci, seigneur Rhydder.
+6951|Répugnant.
+6952|Quoi, vous vous attendez à ce que le Roi revienne après toutes ces années ?
+6953|On a vu plus étrange, petite mouche.
+6954|&&Te donner mon sang ? À toi ? Hah. Certainement pas. Disparais de ma vue.
+6955|Bon à savoir.
+6956|Tu es un drôle de petit mortel, tu le savais ?
+6957|Que pensez-vous de la Reine d'Argent ?
+6958|Elle est la souveraine légitime des Infinis et, je suppose, elle le sera toujours. C'est tout ce que je peux dire. Je ne dirai pas de mal d'elle à un étranger.
+6959|@@Allons, monseigneur, vous pouvez sûrement exprimer vos vrais sentiments sous votre propre toit ?
+6960|Très bien, je n'insisterai pas.
+6961|Une sage décision de ta part.
+6962|%%Malgré ta durée de vie douloureusement courte, tu parles sagement, pour une fois. Pourquoi devrais-je prendre des gants avec notre coquille vide de Reine ?
+6963|C'est une simple d'esprit, sans volonté et sans cœur, l'esprit embrumé par la mélancolie. ##Au bon vieux temps, mon Conseil de Guerre la contrôlait. Aujourd'hui, son marionnettiste a changé. Mais elle reste une marionnette.
+6964|Vous voulez dire que vous dirigiez autrefois les Infinis ?
+6965|Il faut comprendre qu'à l'époque, les Infinis étaient voués aux Croisades des Cadavres. Alors les guerriers détenaient le pouvoir, et j'étais le plus grand guerrier de tous.
+6966|Après que moi et quelques autres seigneurs du même avis eûmes formé un Conseil de Guerre, la Reine ne lisait même plus les ordres que nous lui demandions de signer. Nous avions les mains libres.
+6967|Qu'est devenu le Conseil de Guerre ?
+6968|La plupart sont morts à présent, tués en combattant pour leur royaume. Et les rares qui restent se sont ramollis. Ils font semblant d'avoir oublié combien il est bon d'écraser la vie d'un crâne mortel.
+6969|N'est-ce pas une bonne chose que les Croisades des Cadavres soient finies ?
+6970|Bonne pour toi et les tiens ? Oui, sans doute. Mais pas pour nous. Les Infinis étaient forts, à l'époque. On nous craignait. Aujourd'hui, nous ne sommes que des reliques oubliées du passé.
+6971|Le nouveau marionnettiste de la Reine... Vous parlez du Sénéchal ?
+6972|Ha ! Ne me fais pas rire. Ce petit toutou nerveux ? Non. Dieu merci, notre royaume n'est pas encore tombé si bas.
+6973|Son nouveau marionnettiste, c'est Pénitente Thaw ?
+6974|Hmpf. Je ne saurais me prononcer.
+6975|&&Que je sois chez moi ou non, le fait est que je ne te fais pas confiance, mortel.
+6976|Il s'agite. Autrefois, le sol tremblait une fois tous les cinq ans environ. Maintenant, c'est chaque semaine. Il se réveille, et j'ai hâte de voir le flot de sang qui coulera bientôt.
+6977|Savez-vous qui pourrait être l'Emmuré ?
+6978|C'est le Roi Encapuchonné. Mon suzerain. Il se réveille parce que nous avons oublié notre faim et que nous sommes devenus faibles et indignes.
+6979|Bientôt, il se lèvera de sa tombe, balaiera les traîtres du Château de côtes, et reprendra le commandement de notre royaume. Et je serai là, pour lui offrir mon épée.
+6980|Pah ! Non. Les adorateurs du Passeur sont des imbéciles sans volonté qui ont oublié que nous sommes immortels - nous avons vaincu la mort il y a longtemps, et nous n'avons nul besoin de la craindre.
+6981|Savez-vous ce qui a fait apparaître les vouivres des catacombes dans le royaume ?
+6982|Non, mais ce sont des créatures magnifiques, n'est-ce pas ? Colossales. Dévastatrices. D'une faim impossible à arrêter. Elles me rappellent moi-même. J'ai fait modifier mes armoiries pour les y inclure.
+6983|Parlez-moi des Infinis.
+6984|Nous sommes la forme d'existence la plus élevée. Bénis de la vie éternelle. Libérés des exigences grossières de la chair. Notre royaume a perdu sa gloire d'antan, mais un jour, nous nous relèverons, et le monde tremblera.
+6985|Comment puis-je devenir comme vous ?
+6986|Je demanderais la même chose, si j'étais à ta place. Mais il est trop tard. Une seule femme a réussi à rejoindre nos rangs depuis le premier rituel qui a créé les Infinis. Elle s'appelle Pénitente Thaw, et elle a causé la chute de notre royaume.
+6987|Quelles sont ces tombes colossales que j'ai croisées en venant ?
+6988|Tu dois parler des Mausolées. Des centaines d'Infinis s'y entassent, silencieux et misérables, par dévotion envers ce dieu maudit qu'ils appellent le Passeur.
+6989|Pathétique. Lâche. Méprisable.
+6990|Que pensez-vous de Pénitente Thaw ?
+6991|Une sorcière infâme venue d'une terre lointaine, qui est venue ici apprendre nos secrets. Bêtement, le Conseil de Guerre l'a accueillie, lui a même fourni un sanctuaire et tout le matériel qu'elle demandait. Nous espérions que sa magie nous aiderait dans nos Croisades...
+6992|Que nous étions aveugles. Nous n'aurions jamais dû écouter ses promesses.
+6993|Parlez-moi du rituel qui a créé les premiers Infinis.
+6994|C'est le Roi Encapuchonné, le père de l'actuelle Reine, qui a orchestré notre ascension. C'était un roi fort - il ne craignait presque rien en ce monde.
+6995|Mais il était terrifié par la vieillesse. Il a convoqué des centaines de Wikkans, de sorciers et de théurges de tous les Royaumes, et les a chargés de trouver le secret de la vie éternelle.
+6996|Ils ont réussi.
+6997|Vous n'êtes qu'une bande de squelettes moisis, accrochés au passé.
+6998|Peux-tu nous le reprocher ? Quel passé glorieux ! Je m'y accrocherai jusqu'à ce que mes os tombent en poussière. Nous sommes les Infinis. Nous avons vaincu la mort.
+6999|Le Sénéchal m'a dit que le Roi Encapuchonné avait conclu un marché avec un dieu maléfique.
+7000|Pah ! Ce pleurnichard t'a-t-il dit que c'est ((lui)) qui a fait échouer le rituel ? C'est ((lui)) qui a interrompu la cérémonie, ce qui a déréglé le sort et touché la moitié du royaume !
+7001|S'il n'avait pas fourré son nez partout, les seuls immortels de ce royaume seraient le Roi et quelques-uns de ses Grands Seigneurs, régnant éternellement sur de vils mortels comme toi.
+7002|Et l'un de ces Grands Seigneurs, ce serait vous ?
+7003|Naturellement.
+7004|Comment a-t-il interféré ?
+7005|Il a fait irruption au milieu du rituel et a brisé le cercle que nos théurges avaient tracé. Imbécile sentimental. Je lui ai enfoncé mon épée dans la poitrine jusqu'à la garde, mais il était déjà trop tard. Je me souviens d'un rire moqueur, et de quelque chose qui déployait des ailes aussi vastes et sombres que le ciel nocturne...
+7006|Je ne me souviens pas de grand-chose ensuite. Seulement de m'être éloigné en titubant du Château de côtes tandis que le sol tremblait et que le ciel bouillonnait de feu noir.
+7007|Certains des autres Infinis semblent penser qu'ils ont été maudits, et non bénis.
+7008|Et pourtant ils vont toujours aux fermes à chair, n'est-ce pas, se nourrir de la force vitale anémique qu'elles contiennent ? S'ils veulent rejeter le don de la vie éternelle, il leur suffit de se laisser mourir de faim quelques années, et ils tomberont en poussière. Mais ils ne le font pas. Ils ne le feront jamais.
+7009|Ces hypocrites ont beau jacasser sur la malédiction de notre immortalité, ils s'y accrochent encore à deux mains.
+7010|J'ai d'autres questions pour vous.
+7011|Je suppose que je vais devoir les endurer. Tout ce qui me reste, de nos jours, c'est du temps.
+7012|Bien que tu aies sans doute d'autres... <<Il soupire.>> ...((questions.))
+7013|Quel est votre problème avec les vivants ?
+7014|Je n'ai pas de problème. J'ai de l'appétit. Ta chair chaude, ton sang qui palpite, tes yeux jeunes et brillants... En te regardant, je ne désire rien tant que t'arracher la tête et vider de sa force vitale ta viande frémissante et puante. Cela répond-il à ta question ?
+7015|Euh... Je suppose que oui.
+7016|Ma faim te met mal à l'aise, mortel de chair ? Bien. C'est normal.
+7017|Faites un pas de plus et je vous abats.
+7018|Ha. Il y a deux siècles, je n'aurais jamais imaginé qu'un jour on permettrait à un mortel de chair de me parler ainsi. Que les Infinis sont devenus pathétiques.
+7019|N'avez-vous pas les fermes à chair pour vous fournir la force vitale dont vous avez besoin ?
+7020|Bah. Les fermes à chair fournissent une énergie pâle et maladive. Ça ne remplace pas la vraie. Ça fait si longtemps... Tu ferais mieux de déguerpir, mortel de chair. Je commence à avoir un petit creux.
+7021|Quand vous êtes-vous nourri d'une personne vivante pour la dernière fois ?
+7022|Je m'en souviens bien. C'était en ces jours chaotiques où les Croisades touchaient à leur fin, mais où les fermes à chair peinaient encore à répondre à la demande. Quelques-uns de mes pairs et moi avons monté une expédition vers une île voisine et enlevé une douzaine de jeunes gens bien frais.
+7023|Tendres et doux, ils étaient, et débordants de vie. Un dernier banquet glorieux.
+7024|N'avez-vous pas une once de remords pour tout ce que vous avez fait ?
+7025|Ma vie a été bien, bien plus longue que la tienne, mortel de chair. Il y a eu quelques décennies où j'ai fait l'expérience de la culpabilité. Au bout du compte, j'ai décidé que ça n'en valait pas la peine.
+7026|J'ai trouvé votre fantôme enfermé dehors.
+7027|Quoi - ? Comment as-tu - ?
+7028|<<Dans un rugissement, il arrache son épée au-dessus de la cheminée et frappe sauvagement un trophée de chasse voisin, le manquant complètement.>>
+7029|Je ne t'ai pas donné la permission de- ! Comment oses-tu fourrer ton nez dans mes affaires privées, espèce de petit cafard crasseux ? Je devrais te tuer sur-le-champ !
+7030|Vous avez beaucoup souffert pendant les Croisades des Cadavres, n'est-ce pas ?
+7031|Pas du tout ! Elles étaient glorieuses. Honorables. J'en ai savouré chaque seconde. Tu n'y étais pas ! Tu ne sais pas ! Comment oses-tu !
+7032|Pourquoi tenez-vous tant à cacher vos fantômes au monde, je me le demande ?
+7033|Je n'ai rien caché ! Tais-toi, rat pathétique !
+7034|Vous avez peur, n'est-ce pas ? Peur que le monde voie votre traumatisme ?
+7035|Sors d'ici ! Un mot de plus, et je te démembre !
+7036|Donnez-moi quelque chose qui en vaille la peine, ou je parle à tout le monde de vos fantômes cachés.
+7037|Vous savez quoi ? Donnez-moi quelque chose qui en vaille la peine et je ne dirai à personne ce que j'ai vu.
+7038|<<Dans un sifflement de rage, le seigneur Rhydder jette son épée à vos pieds.>>
+7039|<<Dans un sifflement de rage, le seigneur Rhydder jette une bague à vos pieds.>>
+7040|Prends ça. Et ne remets plus jamais les pieds ici.

@@ -1,0 +1,240 @@
+6268|La Duchesse ? Elle est difficile à trouver, celle-là. Peu de gens l'ont même ((vue)) depuis qu'elle est revenue de ses virées avec des pirates et des mercenaires, il y a quelques années.
+6269|La rumeur dit qu'elle s'est terrée dans son vieux [[manoir]] familial, à l'[[extrémité sud]] du Royaume Infini...
+6270|Mais bonne chance pour obtenir une visite. C'est une puissante sorcière du chiffre et elle a toute une panoplie de défenses magiques pour empêcher le petit peuple comme nous de se promener sur son domaine.
+6271|Je cherche la Duchesse.
+6272|Ah, oui - tout le monde a entendu parler de la Duchesse ! Seulement, je crois que personne l'a vue depuis des années. Aux dernières nouvelles, elle volait avec cette bande de respirants cinglés - comment ils s'appelaient, déjà ? Les Étoiles Ternes ? Les ((Lumières Faiblardes))... ?
+6273|Bref, le [[manoir]] de sa famille est au [[sud]]. Si tu la cherches, j'irais là-bas - mais j'ai entendu dire que l'endroit grouille de [[squelettes magiques]], alors fais attention.
+6274|Je ne suis jamais entré dans un mausolée. Quand je respirais encore, il y a si longtemps, je savais que je ne pourrais jamais quitter ces arbres. L'air sentait si... si... ##Bah, je ne me rappelle plus l'odeur de l'air, mais elle devait être bonne.
+6275|Alors j'ai traîné, et les mausolées se sont remplis. Et le truc, quand on est Infini, voyez-vous, c'est que la douleur émousse tout. L'anhédonie s'installe, le plaisir s'en va... et ces vieux arbres ne font plus que se moquer de moi, maintenant.
+6276|Hmm, qu'est-ce que c'est ? Un respirant ? Oh, merveilleux ! Je vous en prie, restez là une seconde. Laissez-moi prendre quelques notes. Votre peau est-elle toujours aussi moite ? Vous arrive-t-il d'oublier de respirer ? Qu'est-ce que ça fait, quand vos cheveux poussent ?
+6277|Ah, pardon, ça doit être assez déroutant. Je suis dramaturge dans un mausolée, voyez-vous - mais la scène est devenue si... stagnante !
+6278|Depuis un siècle environ, les drames historiques d'avant les Infinis sont à la mode. Sauf que nous autres écrivains ne quittons jamais nos tombeaux, et je suis ((convaincu)) que nos œuvres sont pleines d'inexactitudes. ##C'est drôle, les choses qu'on oublie. Les livres d'histoire ne mentionnent jamais les petits détails...
+6279|Ah, un respirant ! Bienvenue au [[Chaudron Moisi]]. ##T'es mon premier client vivant depuis des mois. Ou est-ce que ça fait des années ? Le temps file, à mon âge...
+6280|Ah, mon client préféré ! ##Bon, t'es aussi mon ((seul)) client, mais les morts peuvent pas faire les difficiles, hein ? ##Re-bienvenue au [[Chaudron Moisi]].
+6281|Comment vont les affaires ?
+6282|Ha ! Les affaires ? Je reste surtout assise là à regarder les rongeurs me grignoter les pieds.
+6283|Il y a quelque temps, c'était un peu plus animé. De temps en temps, des gens de Hallowshire venaient commercer. Ils avaient toujours l'air pétrifiés et s'attardaient jamais, mais les marchandises de respirants se vendent bien dans les mausolées.
+6284|Mais dernièrement, le commerce avec les respirants s'est tari. On m'a dit que c'était à cause d'un truc appelé l'Unyon Apoftatique, mais j'ai aucune idée de ce que c'est.
+6285|Vous voulez dire depuis que le château a explosé et que l'île a commencé à s'effondrer ?
+6286|... pareil, en gros. Je reste surtout assise là à regarder les rongeurs me grignoter les pieds.
+6287|Y a-t-il une maison à vendre au Sépulcre ?
+6288|Tu cherches à investir dans un marché immobilier plein de vieux croûtons immortels, hein, respirant ? <<La marchande glousse toute seule.>> ##... Oh, attends, t'es ((sérieux ?))
+6289|Ah, eh bien, je crois que j'avais un vieux [[titre de propriété de maison au Sépulcre]] qui traînait dans mon [[inventaire]]. C'est pour la vieille cabane près du [[pont d'entrée ouest]].
+6290|Juste à côté de moi, il y a le seul [[Poste de propriété]] du Sépulcre ; faudra t'en servir si tu veux [[améliorer]], [[meubler]] ou [[décorer]] la maison.
+6291|Comment entretenir la maison ?
+6292|... et vu l'état de cette vieille cabane, je suis sûre que tu voudras le faire.
+6293|Sers-toi de ce [[Poste de propriété]] juste à côté de moi. Les améliorations coûtent des [[pièces]] et des [[ressources]], mais ça vaut le coup si tu veux pas vivre dans une vieille ruine moisie.
+6294|D'abord, tu veux [[construire]] une amélioration, genre un Jardin ou une Annexe ou un truc du genre. La construction peut prendre un peu de temps, alors tu pourrais piquer un somme en attendant.
+6295|Mais une amélioration toute neuve aura pas de meubles. Donc l'étape suivante, c'est de la [[meubler]] moyennant un coût supplémentaire. Ensuite, t'auras des jolies choses à montrer à tes amis. Si les ((tiens)) sont encore en vie, bien sûr.
+6296|Tu peux [[décorer]] une maison dans n'importe quel [[style]] que t'as débloqué. ##Mais faut d'abord acheter un style. Ici même, on a de l'[[Ameublement infini]] à vendre, par exemple.
+6297|Un seul [[style décoratif]] peut être appliqué à ta maison, et il ne s'applique qu'aux parties qui ont été [[meublées]].
+6298|Une fois que t'as [[meublé]] une partie de ta maison, tout un tas de [[supports à trophées]] apparaîtront. Sers-t'en pour choisir les trophées que tu veux exhiber.
+6299|Mais les trophées doivent être [[débloqués]] avant que tu puisses les exhiber. Aucune idée de comment on fait, respirant ; là, t'es tout seul.
+6300|Bien sûr, respirant. Autre chose ?
+6301|Salut et bienvenue, mon ami mortel ! Comment puis-je vous être utile aujourd'hui ?
+6302|Salutations une fois encore, mortel. Comment puis-je vous aider ?
+6303|Aha, un voyageur mortel ! Inhabituel de voir l'un des vôtres au royaume des Infinis ! C'est un plaisir de vous accueillir au Château de côtes. Dites-moi, mon ami, qu'est-ce qui vous amène dans notre royaume ?
+6304|Je traque un ancien membre de la compagnie de l'Étoile Noire.
+6309|Comme c'est excitant, aha ! Je peux vous apporter mon aide, si vous voulez ? Je vais faire passer le mot à ma suite et lui faire ratisser le pays à la recherche de votre proie.
+6310|Je visite, c'est tout.
+6311|Aha ! Je connais cet élan de découverte, ce ((besoin)) brut et spontané de savoir ce qui se trouve au-delà de l'horizon ! J'ai un peu voyagé dans ma jeunesse, vous savez. Il y a plusieurs centaines d'années, quand mon cœur battait encore. Les royaumes célestes étaient bien différents à l'époque, croyez-moi !
+6312|Une curiosité insatiable.
+6313|Je veux apprendre à tromper la mort.
+6314|Oh là là. Pas encore un. Combien de mortels faudra-t-il renvoyer avant que vous ne compreniez la leçon ? Les Infinis ne recrutent pas. Et je vous en prie, ne m'accablez pas d'une autre histoire larmoyante.
+6315|Je suis venu rendre visite à la Reine d'Argent.
+6316|Hélas, la Reine ne reçoit pas de visiteurs en ce moment. Ni à aucun moment, en fait. Elle est... renfermée. La plupart du temps, elle ne parle qu'à moi, et à moi seul.
+6317|Je répondrai à vos questions du mieux que je pourrai.
+6318|Je pourrais peut-être lui remonter le moral.
+6319|J'en doute. Mais je suppose que je n'ai rien à perdre à vous laisser essayer. Allez-y. Si vous parvenez à la sortir de sa dépression, je vous serai - sans exagérer - éternellement reconnaissant.
+6320|N'a-t-elle pas de responsabilités, en tant que monarque ?
+6321|En théorie, si. Mais quand un monarque néglige ses responsabilités pendant plusieurs centaines d'années, l'État a tendance à s'adapter.
+6322|Je ne vois aucun garde. Comment allez-vous m'arrêter ?
+6323|... Je suppose que c'est vrai. Mais ne vous attendez pas à un accueil chaleureux de la part de la Reine.
+6324|C'est dommage. J'ai fait un long voyage pour la voir.
+6325|... Très bien, allez-y. Je ferai semblant de ne pas vous avoir vu.
+6326|<<Le Sénéchal s'écarte, vous laissant pénétrer plus avant dans le Château de côtes.>>
+6327|Je vous ai déjà accordé l'accès à la Reine.
+6328|J'ai d'autres questions pour vous.
+6329|Je répondrai du mieux que je pourrai.
+6330|Avez-vous déjà quitté le royaume des Infinis ?
+6331|J'ai un peu voyagé dans ma jeunesse. Il y a plusieurs centaines d'années. Les royaumes célestes étaient bien différents à l'époque, croyez-moi !
+6332|En quoi étaient-ils différents ?
+6333|Eh bien, ce n'était qu'un siècle après la Déchirure du Monde. Tout était en mouvement - chaque jour, de nouveaux royaumes éclosaient et mouraient comme des roses d'hiver.
+6334|Il n'y avait pas d'Union, bien sûr, et il fallait la protection d'un dieu, ou au moins d'un puissant Wikkan, pour survivre à un voyage à travers le ciel. J'ai vu des choses merveilleuses. Et des horreurs, aussi.
+6335|Parlez-moi des merveilles.
+6336|Mais bien sûr ! Avez-vous déjà vu un dieu ? J'en ai vu un, une fois, qui dérivait dans le brouillard. Aussi vaste qu'une montagne. Des dizaines d'yeux, chacun aussi brillant et rond que la lune.
+6337|Quand je l'ai vu, j'ai ouvert la bouche, et le plus bel hymne en est sorti. Je ne sais pas chanter en temps normal, mais ce jour-là, ma voix était comme du miel et du tonnerre...
+6338|Parlez-moi des horreurs.
+6339|Je préférerais ne pas me rappeler ces choses, mais... j'ai vu une ville entière dévorée par des flammes d'argent, tandis que des prêtres hilares tournoyaient au-dessus comme des vautours. ##J'ai vu une moissonneuse-conscriptrice entraîner des hommes hurlants dans sa gueule et les transformer en machines de guerre sans cervelle.
+6340|J'ai vu une baleine-bibliothèque lentement écartelée par des crochets de fer, et des bouchers-archivistes fouiller ses entrailles à la recherche de tomes oubliés...
+6341|Fascinant, mais je voulais demander autre chose...
+6342|Vous souvenez-vous de ce qui a causé la Déchirure du Monde ?
+6343|Je n'ai jamais su ce qui l'a causée. Mais je me souviens de l'éclair aveuglant qui a souillé le ciel. Je me souviens de l'impact, qui a secoué nos tombeaux et dispersé les îles.
+6344|À l'époque, les Infinis étaient l'un des rares peuples des royaumes célestes. C'est devenu beaucoup plus encombré après ça, avec tous les réfugiés.
+6345|Votre jeunesse ? C'était avant que vous ne deveniez Infini ?
+6346|Oui, en effet. Je n'aurais pas pu voyager après. Les mortels avaient de bonnes raisons de craindre les Infinis, à cette époque... On m'aurait tué à vue, et je l'aurais mérité.
+6347|C'est relatif ; car la pourriture ne s'était pas encore complètement installée. ##Malgré tout, c'était parfois difficile. Les mortels avaient de bonnes raisons de craindre les Infinis, à cette époque... On aurait pu me tuer à vue, et je l'aurais mérité.
+6348|J'ai quelques questions.
+6349|Puis-je vous poser des questions sur vous ?
+6350|Je vous en prie, allez-y.
+6351|Qui êtes-vous, exactement ?
+6352|Je suis le Sénéchal. J'administre les affaires de la Reine d'Argent, je veille à ses besoins, et je gère les affaires courantes du royaume. Même si le royaume tourne à peu près tout seul, de nos jours.
+6353|Êtes-vous un fidèle du Passeur ?
+6354|Je dirais que je suis agnostique. J'ai lu les écrits, et parfois je ferme mon bureau à clé et je m'allonge dans le noir avec des pièces sur les yeux, juste pour voir si j'ai une grande révélation. Rien pour l'instant.
+6355|Le seigneur Rhydder prétend que c'est à cause de vous que le rituel du Roi Encapuchonné a échoué.
+6356|Pourquoi le seigneur Rhydder vous parle-t-il, d'abord ? Je croyais qu'il haïssait les vôtres.
+6357|Ne changez pas de sujet.
+6358|C'est le cas. Mais il semble vous haïr encore plus.
+6359|C'est vous qui avez condamné ce royaume, Sénéchal.
+6360|Qu'étais-je censé faire ? La princesse était si jeune, à peine une femme, et ils la noyaient. Ou plutôt... elle se noyait elle-même.
+6361|Elle est entrée dans le mercure de son plein gré, semblait-il, et a plongé la tête sous sa surface argentée. Elle ne s'est même pas débattue. Le mercure l'a engloutie, puis tout était si immobile... comme un miroir...
+6362|On aurait dit qu'elle se sacrifiait de son plein gré ?
+6363|Oui. Ce devait être une magie noire, qui tordait son esprit, qui faisait bouger ses muscles contre sa volonté. N'est-ce pas ?
+6364|Alors vous l'avez sauvée ?
+6365|Oui. J'ai couru la tirer en lieu sûr, et j'ai reçu une épée dans la poitrine pour ma peine. Mais j'ai fait une bonne action, n'est-ce pas ? Sans moi, la Reine serait morte !
+6366|Comment avez-vous survécu à ce coup d'épée ?
+6367|Je suis resté longtemps étendu, mourant, sur le sol de marbre de la salle du trône. Jusqu'à ce que je réalise que je n'étais plus du tout en train de mourir. J'étais devenu Infini... Et une simple blessure d'épée ne suffisait plus à me tuer. Plus maintenant.
+6368|Vous souvenez-vous d'autre chose du rituel ?
+6369|Non. Juste de la douleur et des ténèbres.
+6370|<<Il soupire profondément, se massant les tempes.>>##Je vous en prie, pouvez-vous me laisser en paix un moment ?
+6371|Puis-je vous poser des questions sur les Infinis ?
+6372|Ceux de notre espèce doivent vous sembler étranges ; je suis heureux de satisfaire votre curiosité.
+6373|Comment les Infinis ont-ils été créés ?
+6374|... C'était l'œuvre du Roi Encapuchonné. Mon ancien suzerain.
+6375|Pourquoi ne l'en avez-vous pas dissuadé ?
+6376|Qu'étais-je censé faire ? C'était mon Roi, et il avait le soutien de tous les Grands Seigneurs. Je n'étais que le Sénéchal, et il riait de mes avertissements !
+6377|Que s'est-il passé ?
+6378|Le Roi Encapuchonné a convoqué des Wikkans et des théurges de tous les royaumes célestes. Ils ont essayé cent potions, cérémonies et sorts différents pour le rendre immortel, mais rien n'a marché...
+6379|Jusqu'à ce qu'ils tombent finalement sur une sorte de rituel. Une magie sombre et étrange, comme je n'en ai jamais vu. Elle impliquait de conclure un marché... Et un sacrifice.
+6380|Un marché ?
+6381|Ils ont passé un contrat avec un dieu venu d'un coin oublié du monde. Je ne l'ai vu qu'une fois, l'œil collé au trou de la serrure de la salle du trône... C'était une chose tordue, faite de faim et de ténèbres, recroquevillée sur le sol de marbre comme une créature de cauchemar.
+6382|Un sacrifice ?
+6383|Sa fille unique. La princesse. Au point culminant du rituel, elle devait être noyée dans un bassin de mercure.
+6384|Mais si le rituel a fonctionné, où est le Roi Encapuchonné ?
+6385|Assez de bavardages. Je suis un homme très occupé, vous savez ! Je ne peux pas rester planté là à parler toute la journée !
+6386|Au revoir, Sénéchal.
+6387|Allez en paix, mortel.
+6388|Vous êtes-vous déjà nourri d'une personne vivante ?
+6389|J'ai honte de le dire, mais oui. Mais n'ayez crainte - le dernier mortel que j'ai mangé, c'était il y a plus de deux siècles. Nous avons les fermes à chair maintenant, qui nous nourrissent sans qu'il faille verser le sang.
+6390|Pourquoi y a-t-il tant de fantômes au royaume des Infinis ?
+6391|Les fantômes sont des manifestations de traumatismes. Il y a longtemps, quand les Infinis furent créés, il y avait encore beaucoup d'âmes vivantes dans le royaume. Les Infinis, dévorés par la faim, les ont traquées dans une frénésie folle...
+6392|Au cours des années qui ont suivi, la Grande Dévoration, notre royaume s'est dévoré lui-même. Beaucoup de fantômes sont nés de ce bain de sang, à la fois des victimes, et des Infinis rassasiés qui ont compris ce qu'ils avaient fait.
+6393|J'ai honte de dire que certains ont aussi été... créés, délibérément. Les abominables armures qui errent sur ces terres étaient autrefois des fantassins - des vestiges des Croisades des Cadavres.
+6394|Avez-vous pris part à la Grande Dévoration ?
+6395|... Oui. Aucun membre de ma famille n'a survécu à ma faim.
+6396|Donc les fantômes viennent à la fois des dévoreurs et des dévorés ?
+6397|Oui. Je n'ai jamais rencontré mon propre fantôme, mais je suis certain qu'il est quelque part, toujours rongé par la faim et la culpabilité.
+6398|Je suis vraiment désolé que cela vous soit arrivé.
+6399|Ce n'est pas une période de ma vie sur laquelle j'aime revenir. Je suis désolé... Je vous en prie, laissez-moi un moment.
+6400|Vous n'êtes rien de plus qu'un ignoble tueur.
+6401|Je... Je sais. ##<<Le Sénéchal semble perdu dans sa détresse, et ne répond plus à vos questions.>>
+6402|Je... sais.
+6403|Comment pouvez-vous en parler si calmement ?
+6404|C'était... C'était il y a longtemps.
+6405|Êtes-vous techniquement vivant ? Ou mort ?
+6406|Oh, les érudits infinis en débattent depuis des siècles. Nous ne respirons pas, nos cœurs sont immobiles, et nous pourrissons au lieu de vieillir. Mais nous ne sommes jamais vraiment ((morts.)) Et nous avons toujours faim, mais pas de nourriture.
+6407|Je sollicite une audience auprès de la Reine d'Argent.
+6408|Pouvez-vous m'apprendre à tromper la mort ?
+6409|Pourquoi ne pouvez-vous pas faire une exception pour moi ?
+6410|Vous ne voulez pas être comme nous, mortel. Avec le temps, votre chair pourrira. Vos yeux couleront de leurs orbites comme du lait de la semaine dernière. Vous ressentirez la faim, la ((vraie)) faim, pour la première fois de votre existence, et elle ne. S'en. Ira. Jamais.
+6411|N'avez-vous pas fait de Pénitente Thaw une Infinie ?
+6412|Hmpf. Ce n'était pas ma décision. Et quand nous l'avons fait, nous avons tous juré de ne plus jamais créer d'autre Infini.
+6413|Un membre de la compagnie de l'Étoile Noire a-t-il visité le Château de côtes récemment ?
+6414|Non, mais je peux vous aider à les trouver si vous voulez ? Je peux simplement faire passer le mot à ma suite et lui faire ratisser le pays.
+6415|Ce serait utile.
+6416|Ce sera fait ! Puis-je vous aider pour autre chose ?
+6417|Vos soldats n'ont-ils rien de mieux à faire ?
+6418|Non, la Reine les a relevés de leurs fonctions il y a longtemps. La plupart sont partis vaquer à leurs propres affaires, ou se sont rangés du côté de Thaw, mais quelques-uns me restent fidèles.
+6419|Non merci. Je travaille seul.
+6420|Aha, nous avons un loup solitaire, n'est-ce pas ? Un franc-tireur, peut-être ? N'ayez crainte ! Je ne vous gênerai pas.
+6421|Toujours pas de chance pour retrouver vos camarades de l'Étoile Noire. Mes gardes ont passé l'île au peigne fin. Peut-être feriez-vous mieux de chercher ailleurs ?
+6422|Savez-vous ce qui cause ces tremblements de terre ?
+6423|Hmm. Beaucoup pensent que c'est l'Emmuré qui cause les perturbations récentes.
+6424|Avez-vous des théories sur l'Emmuré ?
+6425|Ah, oui. Avez-vous vécu l'un des récents tremblements de terre ? Une terrible affaire.
+6426|J'ai des raisons de croire que l'Emmuré est le spectre persistant du Roi Encapuchonné, qui se venge du royaume qui l'a laissé pour mort. Quelqu'un doit le trouver et le persuader d'abandonner sa vendetta... Par la force, s'il le faut.
+6427|Je peux essayer.
+6428|Vous feriez cela ? Je serais votre débiteur. Tenez, prenez ceci - c'est une clé de la crypte sous le Château. L'Emmuré est quelque part là-dessous.
+6429|Merci, mortel. Pour votre bien, j'espère que la situation n'empirera pas pendant que vous êtes ici.
+6430|Il y a une porte à crocs dans les cryptes qui refuse de me laisser passer.
+6431|Oh là là. On dirait l'une des petites épreuves du Roi Encapuchonné. Je pensais que nous les avions toutes trouvées et dissipées...
+6432|Il vous faudra trouver quelqu'un qui est encore fidèle à l'ancien Roi, et le convaincre de vous donner son sang. Pas une tâche facile, j'en conviens.
+6433|Pourrais-je utiliser votre sang ?
+6434|Non, j'ai bien peur que le sort ne me considère sans aucun doute comme un traître. Vous feriez mieux de chercher ailleurs.
+6435|Merci pour votre aide.
+6436|J'ai parlé à l'Emmuré.
+6437|Ah, vraiment ? Avais-je raison ? Est-ce le Roi Encapuchonné ?
+6438|Non. C'est un fantôme du sacrifice de la Reine.
+6439|Vraiment ? Je n'avais aucune idée qu'un fantôme pouvait être si puissant... Peut-être devriez-vous en parler à Pénitente Thaw. Elle en saurait plus.
+6440|Avez-vous au moins persuadé le fantôme de la Reine d'arrêter de causer des tremblements de terre ?
+6441|Oui, vous aviez raison.
+6442|Non. Pas encore.
+6443|J'ai essayé, mais le fantôme n'entend pas raison.
+6444|Alors vous devriez parler à la Reine. Elle comprend mieux que moi la nature de son père.
+6445|J'ai essayé, mais elle est trop loin.
+6446|Alors vous devriez parler à la Reine. C'est son fantôme, après tout. Peut-être pourra-t-elle vous éclairer.
+6447|Absolument.
+6448|Merveilleuse nouvelle ! Eh bien, dans ce cas, nous pouvons considérer cette affaire comme close, n'est-ce pas ?
+6449|Il y a un Infini nommé Myghar dans une crypte qui refuse de me laisser entrer.
+6450|Oh, mon Dieu, j'avais complètement oublié qu'il était là-dessous. Oui, c'est bien Myghar. Il a payé une somme formidable pour avoir l'usage exclusif de la crypte du château comme « dernière demeure ».
+6451|Depuis combien de temps est-il là-dessous ?
+6452|Oh, pas longtemps. Seulement une vingtaine d'années.
+6453|Vingt ans ? Comment a-t-il survécu si longtemps sans essence vitale ?
+6454|Si je me souviens bien, il s'était fait installer sa propre petite ferme à chair. En théorie, il peut survivre là-dessous indéfiniment.
+6455|Pourquoi veut-il rester dans les cryptes du château ?
+6456|Le prestige, je suppose. Myghar était l'un des citoyens les plus riches du royaume, et il a toujours voulu qu'on le voie surpasser ses pairs. Ils se sont retirés dans les Mausolées, mais lui ne voulait rien de moins que la crypte royale.
+6457|Comment puis-je le convaincre d'ouvrir la porte ?
+6458|Ce sera difficile. Ça a toujours été un imbécile entêté. Mais j'imagine qu'il s'ennuie ferme, enfermé dans cette crypte - peut-être que si vous lui proposiez de nouvelles lectures ?
+6459|Savez-vous où je peux trouver une femme nommée Wren ?
+6460|Wren... Wren... Ah, oui. Terriblement triste. Elle a été dévorée par un wyrm des catacombes il y a une dizaine d'années. Vous la connaissiez ?
+6461|Non, mais un ami à moi la connaissait.
+6462|Ah. Eh bien, je suis désolé d'être porteur de mauvaises nouvelles.
+6463|J'ai déterré son mari récemment.
+6464|Oh, vous avez trouvé Mermero ? Merveilleux ! Je pensais qu'il était perdu pour de bon.
+6465|Oui, nous étions très proches.
+6466|Oh là là. Je suis vraiment désolé. Faites-moi savoir si je peux faire quoi que ce soit.
+6467|Une idée de la raison pour laquelle un corbeau qui parle me demande de mettre ses plumes dans des braseros à travers le royaume ?
+6468|... Je ne saurais le dire. Mais ne touchez pas à ces braseros. Le Roi Encapuchonné les a placés dans tout le Royaume dans le cadre du rituel destiné à le rendre immortel. Une magie noire a été tissée dans le fer. Promettez-moi de ne pas y toucher.
+6469|Je le promets.
+6470|Merci.
+6471|Je ferai ce qui me plaît.
+6472|Soyez prudent, je vous en conjure.
+6473|<<La femme pourrie s'avance vers vous, ses robes traînant par terre. Tout près se trouve une cage flottante, habitée par un cadavre agité de tics qui baragouine. La cage dérive vers vous, prenant de la vitesse.>>
+6474|Encore vous, mortel. Je présume que vous avez... <<Elle soupire.>> ##... des questions.
+6475|Attendez. Restez là. Ne bougez pas d'un pouce.
+6476|Quoi ?
+6477|Un pas de plus et je vous coupe la tête.
+6478|<<Le cadavre en cage ouvre la bouche et se met à chanter une mélodie étourdissante. Votre ombre se soulève du sol et s'enroule autour de vos genoux, vous plaquant au sol.>>
+6479|Pourquoi êtes-vous venu ici ? Êtes-vous un assassin ? Un voleur ? Un mage rival, venu voler mes secrets ?
+6480|Que m'avez-vous fait ?
+6481|Mon familier a lancé un sort pour vous empêcher de faire quoi que ce soit que vous pourriez regretter. Maintenant, répondez à mes questions.
+6482|Je m'appelle Pénitente Thaw. Certains me disent la plus grande mage vivante des royaumes célestes. Personnellement, je ne suis pas sûre d'être vraiment vivante, mais le reste est exact.
+6483|Alors vous feriez mieux de répondre prudemment à mes questions.##Êtes-vous un assassin ? Un voleur ? Un mage rival ?
+6484|Rien de tout ça. Juste un mortel de passage.
+6485|Et que fait un mortel dans le royaume des Infinis ? N'avez-vous pas écouté toutes les histoires effrayantes sur cet endroit ?
+6486|Si. Je voulais voir si elles étaient vraies.
+6487|Aha. Quelqu'un selon mon cœur, à ce que je vois.
+6488|Quelles histoires ?
+6489|Oh, vous savez. Des histoires sur le royaume qui s'est dévoré lui-même. La terre des fantômes et des cadavres. D'anciennes armées pourries en croisade à travers les cieux pour massacrer tous les mortels. Ce genre de choses.
+6490|Je ne serais pas là si je les avais écoutées.
+6491|Eh bien, vous auriez peut-être dû.
+6492|Je poursuis quelqu'un de la compagnie de l'Étoile Noire.
+6493|L'Étoile Noire, hein ? Je suppose que vous êtes après Vela Callose.
+6494|Vous la connaissez ?
+6495|Seulement de réputation. Contrairement au reste des Infinis, je fais l'effort de me tenir au courant des affaires du monde extérieur. Alors pourquoi poursuivez-vous la mercenaire la plus dangereuse de tous les royaumes célestes, exactement ?
+6496|Sans commentaire.
+6497|Ha. Une réponse sage. Mais j'entends votre cœur s'accélérer à son nom, je vois vos pupilles se dilater un tantinet. Vous êtes après elle. Pourquoi ?
+6498|L'Inquisition m'y a forcé.
+6499|Intéressant. Ils doivent être bien désespérés, pour essayer d'amener un pion comme vous au bout de l'échiquier.
+6500|Ça semblait une bonne idée sur le moment.
+6501|Hmm. Vous m'intriguez, mortel.
+6502|Tout ça à la fois, et plus encore !
+6503|Vous me ((plaisez)). Très bien, je vous laisse traîner par ici. Mais un seul faux pas et je vous transforme en masse aveugle et informe de terminaisons nerveuses à vif.
+6504|<<Elle fait un geste dédaigneux de la main. Aussi soudainement qu'elles sont venues, les ombres reculent, vous laissant libre de vous relever.>>
+6505|J'ai des questions. Sur vous.
+6506|Eh bien, soyez bref, mortel. Je suis une femme occupée.
+6507|C'est quoi, comme nom, « Pénitente » ?
+6508|Mes parents étaient religieux jusqu'à la folie. Mon nom complet est « Approche-Ta-Mort-D'Un-Cœur-Pénitent ». Croyez-moi, si vous aviez un nom pareil, vous le raccourciriez aussi.
+6509|Ceci est mon sanctuaire. Ici, je soulève les couches de la réalité et j'entrevois les vérités terrifiantes qui se cachent au-delà. J'apprends seule des langues bannies de l'histoire. Je pousse l'alchimie et la nécrothéurgie jusqu'à leurs limites. Je suis plus qu'une simple mage, mortel - je suis une pionnière.
+6510|C'est quoi, cette chose dans la cage ?
+6511|C'est mon familier. L'âme de mon ex-mari. J'en ai fait l'incarnation, et l'amplificateur, de tous mes sorts et protections. S'il s'échappe un jour de la cage, vous avez intérêt à courir sans vous retourner.

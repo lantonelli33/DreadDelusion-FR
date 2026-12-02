@@ -1,0 +1,278 @@
+6512|@@Pourquoi avez-vous transformé votre ex-mari en familier ?
+6513|%%On m'avait mariée à mon mari pour sceller une alliance pour ma famille, et je ne l'ai jamais beaucoup aimé. Un homme qui avait la cervelle dans les poings.
+6514|Un jour, je lui ai promis que lorsque je serais une mage puissante, je reviendrais dans notre village minable et créerais un Enfer de ma propre conception, rien que pour lui.
+6515|J'ai tenu ma promesse.
+6516|&&Mon mari et moi ne nous aimions pas. Restons-en là.
+6517|J'ai des questions sur les Infinis.
+6518|Demandez. Loin de moi l'idée de faire obstacle à un esprit curieux.
+6519|Que pensez-vous de la Reine d'Argent ?
+6520|J'ai une piètre opinion de la royauté. Inutile, pour l'essentiel. Et la Reine n'est pas forcément une exception, mais elle m'a donné ce sanctuaire et la liberté d'expérimenter à ma guise. Alors elle sert mes desseins, et si quelqu'un la défie, je le détruirai avec grand plaisir.
+6521|Comment êtes-vous devenue une Infinie ?
+6522|Contrairement aux autres cadavres ambulants que vous avez sans doute rencontrés, je ne suis arrivée ici qu'il y a deux siècles. Je mourais d'une maladie incurable et embarrassante qui me faisait tousser et crachoter comme une idiote. J'ai demandé à devenir l'une des Infinis, mais ils ont refusé.
+6523|Enfin, d'abord ils ont essayé de me manger, mais je les ai tenus à distance par la magie. ((Ensuite)), ils ont refusé. Mais mes sorts les ont impressionnés, et ils m'ont permis de rester un temps dans le royaume.
+6524|Comment les avez-vous convaincus ?
+6525|Qu'avez-vous fait ?
+6526|Au cours de l'année suivante, accrochée à la vie par un fil, j'ai créé en secret la première des fermes à chair. Et j'ai dit à la Reine que je pouvais en faire d'autres, assez pour nourrir tout le royaume sans verser le sang... Mais que j'allais bientôt mourir, et que j'emporterais mes secrets avec moi.
+6527|Eh bien, je suis devenue Infinie assez vite après ça, je peux vous l'assurer.
+6528|Le seigneur Rhydder ne semble pas vous apprécier.
+6529|Évidemment. Quand je suis arrivée, je lui ai promis de lui fabriquer des armes de guerre magiques capables de transformer une île entière en cratère. Il m'a accordé tous les fonds et tout le matériel que je demandais.
+6530|Au lieu d'une arme, j'ai créé la première ferme à chair, et détruit la raison même pour laquelle les Infinis partaient en croisade. Le pouvoir du seigneur Rhydder a volé en éclats du jour au lendemain.
+6531|Je veux vous demander autre chose...
+6532|Allez-y, allez-y, mais faites vite. Je commence à m'ennuyer.
+6533|Hmpf. Bon, vous allez jacasser sur autre chose ?
+6534|Mmm.
+6535|À propos de ces cuves de chair en bas...
+6536|Les fermes à chair. Une belle invention, si je puis dire.
+6537|C'est vous qui avez créé les fermes à chair ?
+6538|Oh, oui. J'ai toujours été intéressée par la transgression des frontières de la chair. Les Infinis avaient besoin de force vitale, voyez-vous, et ils l'obtenaient par les moyens les plus barbares...
+6539|D'abord, ils ont mangé leurs compatriotes, puis quand ils ont été à court de mortels, ils ont commencé à attaquer d'autres îles.
+6540|Puis je suis arrivée, et j'ai mis fin à tout ça. La magie était assez complexe, alors je n'entrerai pas dans les détails, mais les fermes à chair ne sont pas conscientes, et fournissent assez de force vitale pour que les Infinis s'en gavent jusqu'à l'écœurement. Et tout cela sans faire de mal à une seule âme.
+6541|Le seigneur Rhydder sait que la ferme à chair est consciente.
+6542|Bon, c'est fini, alors. J'espérais que nous n'aurions pas à en arriver là, mais... Tenez. ##<<Elle vous tend un paquet d'étranges orbes.>>
+6543|Ce sont des œufs d'araignée phage. Avec assez de ces bestioles, on peut réduire un village entier à l'état de squelettes en quelques heures. Elles détruiront la ferme à chair sans laisser de trace, une fois écloses.
+6544|Déposez simplement les œufs sur la masse de chair et partez aussi vite que possible. Une fois écloses, les araignées dévoreront la chair en environ trente-cinq minutes.
+6545|Vous voulez que j'anéantisse une forme de vie totalement unique ?
+6546|Pour le bien du monde entier, oui. Si les Infinis ne peuvent pas se nourrir des fermes à chair, nous lancerons une deuxième Croisade des Cadavres. Peut-être pas aujourd'hui, peut-être pas demain, mais quand nous aurons assez faim, le seigneur Rhydder commencera à paraître très convaincant...
+6547|Ce serait grave à quel point ?
+6548|La première a tué des dizaines de milliers d'êtres humains. Vous voulez ça sur la conscience ?
+6549|Il doit y avoir un autre moyen.
+6550|Le seul autre moyen, c'est de continuer à se repaître des fermes à chair. De les garder captives, tout en sachant qu'elles ressentent la douleur. C'est juste une autre saveur d'atrocité.
+6551|D'accord, je vais le faire.
+6552|Je suis ravie que vous compreniez la gravité du problème. Maintenant, filez.
+6553|Je refuse de prendre part à ça.
+6554|C'est le problème avec vous, les mortels. Vous n'êtes pas pragmatiques. Maintenant, partez.
+6555|Saviez-vous que la ferme à chair prend conscience d'elle-même ?
+6556|Intéressant. Développez.
+6557|J'ai eu une longue conversation avec elle dans ma tête.
+6558|Elle ne peut parler qu'aux vivants, mais elle peut parler.
+6559|... Vous êtes le mortel le plus exaspérant que j'aie jamais rencontré, vous le saviez ?
+6560|De quel niveau d'intelligence parlons-nous ? A-t-elle montré des traits inhabituels ou des préférences particulièrement étranges ?
+6561|Elle semble être devenue obsédée par la recherche du plaisir... d'une façon ou d'une autre.
+6562|Une hédoniste. Hmmm. Pas bon. Autre chose ?
+6563|Elle semble être devenue obsédée par l'accumulation de pouvoir... d'une façon ou d'une autre.
+6564|Une mégalomane. Hmmm. Pas bon. Autre chose ?
+6565|Elle semble être devenue obsédée par la quête du savoir... d'une façon ou d'une autre.
+6566|Une érudite. Hmmm. Bon, ce n'est pas trop grave. Autre chose ?
+6567|Seulement qu'elle ne veut pas servir de nourriture.
+6568|Je suppose que ça se comprend. Moi non plus, je ne voudrais pas.
+6569|Elle se sent seule.
+6570|Compréhensible, je suppose. Vous êtes sans doute la première personne à qui elle parle. De toute son existence.
+6571|Elle semble remarquablement intelligente, pour un tas de chair.
+6572|C'est inquiétant.
+6573|Écoutez, mortel. Ce que vous dites devrait être impossible...
+6574|Mais si vous dites la vérité, nous avons un problème. Si les fermes à chair deviennent conscientes et ne veulent pas être mangées, alors... Eh bien, les Infinis n'auront plus de moyen moral de se nourrir. Cela pourrait signifier un retour aux mauvaises vieilles habitudes.
+6575|Les mauvaises vieilles habitudes ?
+6576|Que voulez-vous dire ?
+6577|Oh non...
+6578|Oh, si.
+6579|Avant que j'arrive et crée les fermes à chair, les Infinis se nourrissaient en menant des guerres sanglantes contre d'autres îles et en mangeant leurs ennemis. On appelait ça les Croisades des Cadavres.
+6580|Depuis qu'elles ont cessé, quelques vieux salauds fous comme le seigneur Rhydder poussent à leur retour.
+6581|Pourquoi quiconque voudrait revenir à ça ?
+6582|La soif de sang. L'arrogance. Le pouvoir. Faites votre choix.
+6583|Mais les Infinis ont sûrement changé depuis ?
+6584|Les circonstances changent. Les gens, non. Et si les circonstances redeviennent ce qu'elles étaient...
+6585|C'est quand même plus facile de manger la chair d'élevage, non ?
+6586|Mais est-ce plus éthique ? Le seigneur Rhydder dira que c'est une atrocité. Qu'il vaut bien mieux sortir chasser honnêtement sa nourriture, plutôt que de garder un être conscient en esclavage et sous la torture. Et il pourrait même avoir raison.
+6587|Que devrions-nous faire, alors ?
+6588|Avant tout, il faut tuer la ferme à chair qui a développé une conscience. C'est peut-être la seule. Il y a des dizaines de fermes à chair dans le royaume, enfouies sous les mausolées - et nous ne voulons pas que cette infection se propage à d'autres.
+6589|Mais elle a sûrement droit à la vie ?
+6590|C'est un tas de chair inanimée, on lui rendrait service.
+6591|C'est un meurtre !
+6592|Vous êtes quoi, avocat ?
+6593|Bonne idée.
+6594|De plus, nous devons nous assurer que le seigneur Rhydder n'en entende jamais parler. L'avez-vous dit à quelqu'un d'autre ?
+6595|Seulement à Maggotson.
+6596|Imbécile. Vous devez aller le voir, immédiatement. Allez !
+6597|Quel soulagement. Si vous l'aviez fait, et que cette personne était allée le crier sur les toits, elle serait en grand danger. Maintenant, partez.
+6598|Alors depuis le début, vous connaissiez l'identité de l'Emmuré ?
+6599|Je suis une mage, mortel. J'amasse les secrets comme un avare amasse l'or. Et vous savez le moyen le plus rapide de ne plus avoir de secrets ? Les raconter à tout le monde !
+6600|J'ai entendu dire que c'est l'Emmuré qui a fait de vous une Infinie.
+6601|Oui, c'est exact. L'Emmuré est le vestige vivant du sort raté originel, mêlé à un fantôme vengeur. Une combinaison particulièrement toxique.
+6602|Mais utile pour moi. Comme le sort avait persisté, j'ai pu bénéficier de tous ses effets.
+6603|Peut-on arrêter l'Emmuré ?
+6604|Tout est possible. Mais celui-là est délicat. Le fantôme-sort est profondément instable, et il s'est si bien incrusté dans le tissu magique du paysage que l'attaquer simplement pourrait déchirer le royaume.
+6605|Je recommande la diplomatie. La Reine est une femme raisonnable. Son fantôme est sûrement raisonnable aussi ?
+6606|Mais si la diplomatie échoue ?
+6607|J'ai une solution de secours en tête. ## <<Pénitente fouille dans ses étagères. Finalement, elle revient avec une fine fiole à la main.>>
+6608|C'est une potion condensée des souvenirs les plus heureux que j'ai récoltés dans de la bouillie d'esprit. J'espérais la garder pour, euh, un usage personnel... Mais peut-être qu'elle servira à persuader l'Emmuré que cet endroit mérite d'être sauvé.
+6609|Avant mon temps. Quand je suis arrivée au royaume des Infinis, le Roi avait déjà disparu depuis un siècle. Pourquoi cette question ?
+6610|Une porte magique me demande du sang loyal.
+6611|Hmm. C'est tout ? Si ça ne vous dérange pas d'attendre un peu, je suis sûre que je pourrais vous concocter un échantillon convaincant de loyauté contrefaite...
+6612|Ça ne me dérange pas d'attendre.
+6613|Donnez-moi votre bras, alors.
+6614|Désolé, je préfère ne pas prendre le risque.
+6615|Comme vous voudrez !
+6616|J'ai changé d'avis. Je veux ce sang contrefait.
+6617|<<Thaw vous attrape le bras et y plante une aiguille. Une fois qu'elle a prélevé ce qui vous semble être un litre entier de votre sang, elle se met à s'affairer dans son sanctuaire en sifflotant faux.>>
+6618|<<D'abord, elle verse votre sang dans un chaudron. Puis elle marmonne quelques sorts au-dessus. Enfin, elle y ajoute plusieurs ingrédients supplémentaires : une fleur bleue, une touffe de cheveux, un poisson rouge vivant.>>
+6619|((Attendre.))
+6620|<<Au bout d'un moment, le mélange est prêt. Elle vous tend une bouteille d'un liquide rouge qui clapote.>>
+6621|Voilà. Du sang à la loyauté convaincante. Il devrait passer l'examen de tous les sorts, sauf les plus rigoureux.
+6622|Merci, Pénitente.
+6623|Partez.
+6624|Comment être sûr que ça marchera ?
+6625|C'est moi qui l'ai fait. Ça marchera. ##Maintenant, partez.
+6626|Comment puis-je vous remercier ?
+6627|En me laissant en paix un moment.##J'ai déjà perdu trop de temps avec vous.
+6628|Je me suis occupé de la... situation.
+6629|Alors, la ferme à chair a été détruite ? Bien ; elle est facile à remplacer. Vous avez bien agi, mortel.
+6630|Rhydder aura besoin de preuves pour lancer sa nouvelle croisade... et il n'en trouvera aucune.
+6631|Je suppose que je peux vous donner quelques pièces, pour votre peine. Prenez-les et partez.
+6632|Pauvre imbécile de mortel. Savez-vous ce que vous avez fait ? Avec cette preuve, Rhydder va lancer une nouvelle croisade...
+6633|Enfin, au bout du compte - ce sont les vôtres qui souffriront, mortel. J'espère que vous êtes satisfait de votre pathétique démonstration de ((morale)) à courte vue.
+6634|J'ai détruit les œufs. La ferme à chair vivra.
+6635|Hmpf, mortel insensé. Le temps que je concocte un autre moyen de détruire cette chose, le seigneur Rhydder aura rassemblé ses alliés...
+6636|Oui, impossible de l'arrêter maintenant. Il y aura une autre Croisade. ##Cela va retarder mes recherches de plusieurs années. ((Des années !))
+6637|Cela dit, je suppose que j'ai gagné un nouveau sujet d'expérience... <<Ses sourcils se détendent, et un mince sourire se dessine sur son visage.>> ##Oui... la ferme à chair peut garder sa conscience, tant qu'elle se révèle utile... d'autres façons.
+6638|Maintenant, partez, mortel. Vous avez semé assez de chaos.
+6639|<<Quand la Reine pose son regard sur vous, vous êtes submergé par une vague de mélancolie si profonde qu'elle manque de vous faire tomber à genoux.>>
+6640|Oh... Bonjour. J'ai bien peur de ne pas recevoir de visiteurs en ce moment. Je vous prie de vous adresser à mon Sénéchal, il s'occupera fidèlement de vous.
+6641|@@Qu'est-ce qui ne va pas, Votre Majesté ?
+6642|%%<<Des lèvres en lambeaux se retroussent sur de longues dents jaunes. Elle semble tenter un sourire.>>##Vous êtes curieux, n'est-ce pas ? Mais je peux vous assurer qu'il n'y a rien d'inhabituel.
+6643|Pour le dire simplement, je me sens comme hier, et comme je me sentirai demain. Il y a deux cents ans, vous m'auriez trouvée dans ce même château, sur ce même siège, ressentant la même chose qu'aujourd'hui.
+6644|C'est affreux.
+6645|Je m'y suis faite. J'existe désormais dans la tranquillité, et je n'ai nul besoin de votre pitié.
+6646|Ça a l'air ennuyeux.
+6647|J'ai laissé l'ennui derrière moi il y a longtemps. J'existe désormais dans la tranquillité, et je n'ai nul besoin de votre pitié.
+6648|Oh, quelle tragédie, devoir vivre dans un immense château luxueux entourée de richesses accumulées depuis des générations.
+6649|<<Elle marque une pause, choquée. Puis quelque chose comme un rire lui échappe.>>
+6650|Vous êtes audacieux, petit mortel. Et vous avez raison. Je n'endure aucune grande épreuve.
+6651|&&<<Des lèvres en lambeaux se retroussent sur de longues dents jaunes. Elle semble tenter un sourire.>>
+6652|Cela ne vous concerne pas, mortel. Comprenez bien que je ne veux pas vous manquer de respect. Mais quelqu'un de si jeune, de si vivant, ne peut pas comprendre ma peine.
+6653|Mais je suis venu vous parler à vous, pas à votre laquais.
+6654|<<Elle reste immobile et silencieuse pendant ce qui semble un très long moment. Puis elle soupire.>>
+6655|Très bien, mortel. Je n'ai pas la force d'appeler mes gardes. En fait, je ne suis même pas sûre d'avoir encore des gardes. Dites ce que vous avez à dire.
+6656|Toutes mes excuses pour le dérangement.
+6657|Ce n'est rien.##<<Elle se remet à fixer le vide.>>
+6658|... Je suis désolé d'avoir traité votre Sénéchal de laquais.
+6659|Il aurait le cœur brisé d'entendre qu'on le décrit ainsi. Le pauvre, la seule chose qui lui reste au monde, c'est sa dignité.
+6660|J'espère que nous ne sommes pas partis du mauvais pied ?
+6661|Je ne m'en offusque pas. Ou plutôt, je m'en offusque un peu, mais je n'ai pas l'énergie de l'exprimer.
+6662|Je suis si ((honoré)) que vous daigniez me parler.
+6663|Vous autres mortels aimez tant le sarcasme. Cela vient avec la jeunesse. La conversation est déjà si épuisante pour les vieux, la répétition de ces mêmes mots et phrases usés, que nous ne ressentons pas le besoin d'emballer nos piques dans du joli papier.
+6664|On dirait que vous n'avez pas vraiment un emploi du temps chargé.
+6665|C'est vrai. Pourtant, mon temps m'appartient, même s'il a peu de valeur, alors je vous demande de ne pas le gaspiller.
+6666|Vous seriez surprise, je pense.
+6667|Je n'ai pas été surprise depuis deux siècles, mortel.
+6668|J'ai beaucoup de questions, Votre Majesté.
+6669|Oh. Bien.
+6670|Je ne vous ferai pas perdre plus de temps.
+6671|Salutations, mortel. Aviez-vous d'autres questions ?
+6672|J'avais d'autres questions, Votre Majesté...
+6673|Je vois. Eh bien, allez-y.
+6674|Au revoir, Votre Majesté.
+6675|Certaines de mes questions sont d'ordre plus personnel...
+6676|S'il le faut.
+6677|Avez-vous des héritiers ?
+6678|Pas besoin d'héritiers. Je serai là pour toujours. Et les Infinis ne peuvent pas avoir d'enfants.
+6679|Quand avez-vous interagi avec un mortel pour la dernière fois ?
+6680|Voyons... Il y a quelques années, j'ai oublié combien, une mortelle est venue au Château de côtes en cherchant à devenir elle-même Infinie. Le Sénéchal n'a pas pu la dissuader ; elle a fait irruption dans la salle du trône, un peu comme vous.
+6681|Je l'ai renvoyée, comme je renvoie tous ces pèlerins. Nous n'agrandirons plus nos rangs. Thaw doit être la dernière.
+6682|Parlez-moi de votre père.
+6683|Mon premier souvenir, c'est lui assis sur son trône, l'air si sombre, pendant que je chantais pour lui. Puis, quand j'ai atteint une note particulièrement aiguë, son visage austère s'est fendu d'un si large sourire. C'était comme de la magie. Comme le soleil qui se lève sur un cimetière.
+6684|À cette époque, je m'agenouillais près de mon lit et priais une déesse dont j'ai oublié le nom pour que mon père ne meure jamais. J'étais trop jeune pour savoir que les dieux ne prêtent aucune attention aux prières de leur peuple.
+6685|Le Sénéchal vous a sauvé la vie, n'est-ce pas ?
+6686|<<Elle vous lance un regard perçant, puis la passion fond en elle comme neige au printemps. Elle se remet à fixer mollement le lointain.>>##C'est exact. Contre ma volonté.
+6687|Alors vous vous êtes sacrifiée de votre plein gré ?
+6688|Mon père m'a persuadée de le faire, pour le bien du royaume. Il m'a dit que je ne pouvais espérer régner aussi fermement ni aussi sagement que lui, mais que je pouvais au moins m'assurer qu'il reste sur le trône. Il m'a dit que ce que je faisais était noble.
+6689|Vous êtes sûrement contente qu'il vous ait sauvée ?
+6690|Je sais que le Sénéchal était bien intentionné, et je n'ai jamais eu le cœur de le lui reprocher. Mais il a attiré une terrible malédiction sur le royaume.
+6691|Votre père avait l'air d'un monstre.
+6692|Je ne crois pas que c'était un monstre. Je crois qu'il avait terriblement, terriblement peur.
+6693|C'est dommage que le rituel n'ait pas réussi.
+6694|J'aurais fait la même chose, à la place du Sénéchal.
+6695|J'espère que vous seriez intervenu plus tôt, quand vous auriez pu faire quelque bien. Le Sénéchal a vraiment attendu le tout dernier moment avant d'oser défier mon père.
+6696|Puis-je vous poser des questions sur les Infinis ?
+6697|Mon royaume ? Je vous répondrai.
+6698|Où sont vos serviteurs ? Votre cour ?
+6699|Pas de serviteurs. Pas de cour. Je les ai renvoyés il y a longtemps.
+6700|Depuis combien de temps régnez-vous sur les Infinis ?
+6701|Des centaines d'années. J'ai oublié le nombre exact. Ces premiers temps n'étaient que feu et guerre.
+6702|Des sourires rouge sang dans le noir de la nuit. Des réunions à voix basse au-dessus de cartes grossièrement dessinées. Nous étions jeunes, alors. Nous ne nous appelions pas les Infinis... Tout ce que nous savions, c'est que nous avions faim.
+6703|Non. Je ne fais pas confiance à ce dieu parvenu. D'où vient-il ? Pourquoi n'avons-nous aucune trace de lui d'avant la création des Infinis ? Où était-il pendant la Guerre des Dieux ?
+6704|Quelque chose ne va vraiment pas, mais mes sujets sont assez désespérés pour vénérer aveuglément n'importe quelle entité qui leur promet le salut.
+6705|Est-il vrai que le seigneur Rhydder était autrefois l'éminence grise derrière votre trône ?
+6706|L'éminence grise. Hmpf. Oui, je le laissais faire des sorties vers d'autres îles et mener ses petites Croisades des Cadavres à sa guise. Il se prenait sans doute pour un grand marionnettiste, mais la vérité, c'est que je m'en moquais.
+6707|Ce sera tout pour l'instant.
+6708|Je l'espère bien.
+6709|Un rituel, orchestré par mon père. De l'histoire ancienne. Je ne voudrais pas vous ennuyer avec ça.
+6710|@@Non, je vous en prie. Racontez-moi tout.
+6711|Une autre fois, peut-être.
+6712|Oui. Peut-être.
+6713|%%Mon père était un homme en bonne santé. Jamais malade. Jamais fatigué. Il semblait se remettre sans peine d'accidents qui auraient laissé un homme moins solide avec des os brisés.
+6714|C'était donc étrange, à quel point il était terrifié par la mort. Cette seule idée l'ébranlait jusqu'au plus profond de lui.
+6715|Alors que j'approchais de l'âge adulte, il rassembla une légion de mages, de théurges et de prêtres de tous les royaumes célestes, et les chargea de trouver le secret de l'immortalité.
+6716|Le grand classique.
+6717|En effet.
+6718|Vu que vous êtes encore là aujourd'hui, on dirait que ça a marché.
+6719|Et l'ont-ils trouvé ?
+6720|D'une certaine manière, oui.
+6721|Après de nombreuses tentatives ratées, ils mirent au point une solution. Elle exigeait que des dizaines de mages lancent un sort simultanément ; la construction de sanctuaires, braseros et idoles cérémoniels dans tout le royaume ; un marché conclu avec un dieu ancien ; et un sacrifice.
+6722|Pouvez-vous me parler du sacrifice ?
+6723|Je... n'ai pas envie d'en parler maintenant.
+6724|Quel était le nom du dieu ?
+6725|Je l'ignore. Une fois, j'ai entendu mon père l'appeler l'ombre d'un rêve, ou le rêve d'une ombre. J'ai oublié lequel.
+6726|Pour faire court, le rituel a échoué. Il a créé une parodie tordue de l'immortalité, affligée de faim et de pourriture. Et au lieu de n'affecter que mon père, il a maudit la moitié du royaume.
+6727|Seulement la moitié ?
+6728|La moitié du royaume était Infinie, et affamée. L'autre moitié n'a pas tenu longtemps. ##La Grande Dévoration commença.
+6729|Que s'est-il passé ensuite ?
+6730|La Grande Dévoration commença.
+6731|Et qu'est-il arrivé à votre père ?
+6732|Je l'ignore. Peut-être faisait-il partie de ceux qui sont restés mortels. L'univers est cruel ainsi.
+6733|&&Je suis désolée, mais ce n'est pas une histoire que j'aime raconter. Demandez-moi autre chose.
+6734|Que savez-vous de l'Emmuré ?
+6735|Je crois que c'est mon père. Après l'échec du rituel censé lui accorder l'immortalité, il s'est enfui sous le château, et s'est perdu dans les passages tortueux.
+6736|Ne devriez-vous pas faire quelque chose ?
+6737|Faire quoi ? Envoyer des gardes là-dessous ? Je l'ai fait ; ils ne reviennent pas. Y descendre moi-même ? Jamais. Je ne supporte pas l'idée de le revoir.
+6738|Êtes-vous sûre que c'est lui ?
+6739|Je le sens au plus profond de moi.
+6740|Et si je descendais là-bas pour essayer de l'empêcher de mettre l'île en pièces ?
+6741|Libre à vous d'essayer ; je crois que mon Sénéchal a la clé. Mais je ne m'attends pas à ce que vous réussissiez.
+6742|L'Emmuré est un fantôme créé par votre sacrifice, Votre Majesté.
+6743|Oui. Je sais.
+6744|Vous le saviez déjà ?
+6745|Oui.
+6746|Mais vous m'avez dit que l'Emmuré était votre père.
+6747|Je ne mentais pas. Je vois davantage mon père dans ce fantôme que moi-même.
+6748|Comment l'avez-vous découvert ?
+6749|Je sais qu'elle est là depuis le tout début de mon règne.
+6750|Pourquoi ne me l'avez-vous pas dit ?
+6751|Pour des raisons évidentes, je garde secrète l'existence de mon fantôme. Si mes sujets apprenaient un jour qu'une ombre de leur propre Reine essaie de les détruire...
+6752|Quand avez-vous vu l'Emmuré vous-même pour la dernière fois ?
+6753|Je l'ai vue pour la dernière fois il y a deux siècles, quand j'ai emmené Pénitente Thaw là-dessous pour qu'elle devienne l'une des Infinis.
+6754|Pénitente était au courant, elle aussi ?
+6755|C'est la seule autre à savoir. C'était inévitable - le seul moyen d'accéder à sa demande de devenir Infinie.
+6756|Pourquoi l'avez-vous enfermée là-dessous ?
+6757|Je ne l'ai pas enfermée. Elle pourrait s'échapper facilement si elle le voulait, mais elle refuse de cesser de hanter les os de mon père.
+6758|Qu'est-elle exactement ?
+6759|Elle est à la fois sort et sacrifice. En partie fantôme, et en partie le vestige persistant du sort qui a transformé tout le royaume en Infinis. C'est l'une des raisons pour lesquelles elle est si puissante, et pourquoi j'avais besoin de son aide pour faire de Pénitente une Infinie.
+6760|Mais son pouvoir grandit, bien au-delà de ce dont elle était capable autrefois. Je pense qu'elle se nourrit de la foi croissante de mes sujets envers le Passeur.
+6761|Leurs écritures leur disent d'attendre la mort avec impatience, et leurs prières pour leur propre anéantissement sont comme du combustible pour la flamme de l'Emmuré.
+6762|Elle pourrait s'échapper facilement si elle le voulait, mais elle refuse de cesser de hanter les os de mon père.
+6763|Comment puis-je la persuader de ne pas détruire le royaume ?
+6764|Je ne vois qu'une chose...##<<La Reine vous dépose quelque chose dans la paume. Un collier de topaze. La pierre est gravée d'un sceau complexe.>>
+6765|C'est le collier que je portais pendant le rituel. Peut-être lui rappellera-t-il que la raison d'être d'une Reine, avant tout, est de servir les besoins du royaume.
+6766|L'Emmuré a cessé ses efforts pour détruire le royaume.
+6767|Excellent travail, mortel. Je ne pensais pas voir ce jour. Qu'est-ce qui l'a persuadée, au bout du compte ?
+6768|L'espoir d'un avenir meilleur.
+6769|L'Emmuré voulait détruire le royaume, et pourtant elle gardait secrètement une parcelle d'espoir. Remarquable. L'espoir me semble si étranger.
+6770|Le bonheur.
+6771|Ah. Vous avez dû chercher partout, pour trouver ça.
+6772|L'abus de substances.
+6773|Eh bien... Tant que ça a marché.
+6774|En toute honnêteté, je lui ai raconté un tas de jolis mensonges.
+6775|Tout ce qu'il faut, mortel. Préserver un royaume n'est pas toujours indolore.
+6776|Pas votre collier, en tout cas.
+6777|Le sacrifice. Voilà ce que nous devons faire. Encore et encore et encore, pour empêcher cet endroit pourri de tomber en ruine.
+6778|<<La Reine d'Argent soupire, se calant de nouveau dans son trône.>>##Et ainsi, nous achetons quelques années de plus à notre existence infinie. Quelle joie.
+6779|L'Emmuré est prête à conclure une trêve, mais elle doit vous parler en personne.
+6780|Excellent travail, mortel. Je vais descendre lui parler sur-le-champ.
+6781|Êtes-vous toujours fidèle à votre père ?
+6782|Non. Je ne suis fidèle à rien ni à personne, sauf à mon royaume.
+6783|Oh... bonjour. Est-ce que je vous connais ?
+6784|Que vous est-il arrivé ?
+6785|Je ne sais pas. Tout ce dont je me souviens, c'est d'une lumière vive, et d'une main dans ma tête.
+6786|Avez-vous parlé à l'Emmuré ?
+6787|Qui est-ce ? Je suis désolée. Tout est flou.
+6788|Vous vous souvenez que vous êtes une Reine, n'est-ce pas ?
+6789|Ah bon ? C'est gentil.

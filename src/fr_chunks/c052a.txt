@@ -1,0 +1,194 @@
+11045|Il y a aussi la question de leurs salaires. Beaucoup de leurs familles dépendent du revenu qu'ils procurent. Ceux qui nous ont rejoints volontairement pourraient être fort indignés que vous ruiniez leurs projets.
+11046|Quoi qu'il en soit, je ferai comme vous l'ordonnez. Après tout, c'est vous qui tenez l'arme.
+11047|Fort aimable de demander. Je dois dire qu'elle s'est adaptée à notre activité avec une certaine aisance. Fort imaginative. Je soupçonne qu'elle se révélera l'une de nos travailleuses les plus rentables.
+11048|Ses rêves ont une certaine ((fantaisie)) – un charme désuet propre au Royaume Mécanique – qui est très apprécié sur nos marchés étrangers.
+11049|<<Le Docteur Pripp écoute votre récit avec un détachement studieux, les sourcils légèrement froncés.>>
+11050|C'est un cas fort malheureux. Hélas, c'est aussi un cas familier. Voulez-vous d'abord la bonne nouvelle, ou la mauvaise ?
+11051|La bonne nouvelle, c'est que je peux proposer au moins deux solutions au malheur de la pauvre fille. Sa mère ne les aimera peut-être pas, mais je suis médecin et non un dieu mineur.
+11052|La mauvaise nouvelle, c'est qu'il n'existe [[aucun remède connu]] à l'onirisme chronique une fois qu'il atteint un stade aussi avancé. Naturellement, c'est un axe majeur de mes recherches, mais selon mon avis professionnel, il est peu probable qu'il porte ses fruits avant au moins une décennie.
+11053|<<Pripp soupire.>> Encore un échec pour ma « délicatesse au chevet du patient », j'imagine. Je n'ai jamais su m'y prendre.
+11054|Il n'existe [[aucun remède connu]] à l'onirisme chronique une fois qu'il atteint un stade aussi avancé. Néanmoins, il y a peut-être encore un moyen pour moi d'aider.
+11055|L'option la plus simple est que Nadja [[rejoigne notre joyeuse équipe]]. Beaucoup de nos travailleurs sont des cas chroniques comme elle, et je peux vous assurer qu'ils sont à l'aise et bien soignés.
+11056|Sa mère partagerait les bénéfices, tout en étant soulagée du fardeau de s'occuper d'elle, et pourrait lui rendre visite régulièrement pendant nos heures d'ouverture. ##Naturellement, nous vous verserions aussi une [[prime de recrutement]].
+11057|Sinon, Yasmeen pourrait [[acheter son propre siphon à visions]], aussi appelé [[couronne de rêves]]. Je crois que le prix actuel est de [[120 pièces]], frais de permis compris. Cela lui permettrait de subvenir aux besoins de Nadja à la maison en mettant en bouteille et en vendant ses visions de façon indépendante.
+11058|Regardez autour de vous. Ai-je l'air de plaisanter ? ##Nadja et Yasmeen ne sont pas les premières à subir ce malheur, et j'ai bien peur qu'elles ne soient pas les dernières.
+11059|Je dois vous corriger sur un point. Seul un très faible pourcentage des consommateurs de visions souffrent d'onirisme chronique, et nous constatons invariablement qu'ils ont des antécédents de consommation ((excessive)). L'étiquette vous met en garde contre cela, vous savez.
+11060|Mais oui, il y a peut-être une certaine ironie poétique dans la situation. En tant que médecin et serviteur public, je ne me soucie pas de telles choses impalpables.
+11061|Les onirismes chroniques forment une cohorte intéressante. Malgré leur léthargie apparente, leur imagination reste superbement active – autrement dit, rentable.
+11062|Ici, à la Fabrique, nous pouvons mettre leurs visions en bouteille en masse, avec un équipement de pointe, et nous entretenons de bonnes relations et des tarifs très avantageux avec les distributeurs du pays comme de l'étranger.
+11063|Nous organisons aussi un groupe de soutien hebdomadaire pour les familles des onirismes chroniques, auquel Yasmeen serait la bienvenue.
+11064|Si ma mémoire est bonne, elle pourrait en acheter une à la boutique de Vidal. Il lui faudrait un permis, mais puisque je préside l'organisme qui approuve lesdits permis, ce ne sera pas un problème.
+11065|Je dois vous prévenir que sans notre vaste réseau de distribution, ni notre monopole royal sur les exportations, cette option serait inévitablement moins lucrative pour Yasmeen.
+11066|D'un autre côté, avec de la pratique, Yasmeen pourrait apprendre à capturer ses ((propres)) rêves et à les administrer à Nadja – ce qui permettrait potentiellement une forme de communication bidirectionnelle entre elles.
+11067|Pourquoi ne pas emporter un de nos contrats types pour qu'elle le lise ? Une enveloppe préaffranchie de la Poste Royale de classe 0 est incluse.
+11068|Si Yasmeen accepte notre offre, je laisserai votre [[prime de recrutement]] chez [[Vidal le marchand de visions]] à Ferropolis.
+11069|Souvenez-vous, ce n'est pas une décision à prendre à la légère. J'encourage Yasmeen à prendre tout le temps qu'elle souhaite.
+11070|<<Pripp bafouille, couvert d'une averse de papiers.>> ##Ouf ! Vous avez assurément le sens du drame.
+11071|<<Il vous regarde froidement par-dessus ses petites lunettes en chassant une page de son épaule.>> ##Votre irritation mise à part, mon offre reste valable.
+11072|L'onirisme chronique est un mal tragique, qui a causé la ruine de plusieurs familles. Dans un cas tristement célèbre, une femme lourdement endettée fut pendue pour avoir empoisonné son mari qui ne se réveillait plus.
+11073|Yasmeen trouvera difficilement quelqu'un d'autre capable d'offrir notre niveau de soins. Quoi qu'il en soit, elle sait où nous trouver.
+11074|Qu'est-ce que c'est que cet endroit ? On dirait un hôpital mais on se croirait en prison.
+11075|<<[Dégainer votre arme]>> Cet endroit est malsain. Je suis ici pour libérer vos « travailleurs ».
+11076|Je suis ici de la part d'une femme qui ne peut pas se réveiller.
+11077|J'ai d'autres questions sur les options de Yasmeen.
+11078|Comment Nadja s'adapte-t-elle ?
+11079|Rien pour l'instant. Je trouverai la sortie.
+11080|Et que signifie le mot « Royale » ?
+11081|... Je vois. Laissez-moi vous interroger sur autre chose.
+11082|<<[Rengainer votre arme]>> ... d'accord. Mais j'ai encore à faire avec vous.
+11083|Ne vous inquiétez pas. Je reviendrai avec des amis.
+11084|La bonne nouvelle.
+11085|La mauvaise nouvelle.
+11086|Ne jouez pas avec moi. Pouvez-vous aider, oui ou non ?
+11087|Vous ne pouvez pas être sérieux.
+11088|Dites-m'en plus sur le fait que Nadja devienne l'une de vos « travailleuses ».
+11089|Dites-m'en plus sur l'achat d'une couronne de rêves par Yasmeen.
+11090|Très bien. Je vais voir ce qu'en pense Yasmeen.
+11091|Si je comprends bien, les visions en bouteille rendent les gens malades, et ensuite vous utilisez ces gens pour fabriquer plus de visions en bouteille ?
+11092|... d'accord, laissez tomber.
+11093|<<[Lui jeter le contrat à la figure]>> Mettez-vous-le où je pense, Pripp.
+11094|DEUX
+11095|TROIS
+11096|QUATRE
+11097|SIX
+11098|SEPT
+11099|<<Cette femme d'âge mûr a l'air usée jusqu'à l'os, avec des cernes sous les yeux et de profondes rides d'inquiétude sur le front. Ses cheveux d'un noir de jais sont en désordre mais tenus par une longue épingle ornée d'une finesse surprenante.>>
+11100|Oh, bonjour. Vous êtes un des amis de [[Nadja]] ? J'ai bien peur qu'elle ne reçoive personne en ce moment.
+11101|<<Un nuage passe sur son visage.>> ((Vidal ?)) Le marchand de visions ? Quel ((culot)) – !
+11102|<<Quelque chose dans votre attitude semble la toucher, et quand elle parle, sa voix se brise comme si elle allait pleurer.>> ##Je... non. Non, elle ne va ((pas)) bien.
+11103|<<La femme ferme les yeux et prend une profonde inspiration.>> ##Je m'excuse, étranger. Vous... ne me voyez pas sous mon meilleur jour en ce moment.
+11104|<<Elle émet un petit bruit d'amusement poli.>> ##Cet immeuble est un vrai labyrinthe, n'est-ce pas ? S'il y a une logique dans les numéros des chambres, je ne l'ai jamais saisie.
+11105|Eh bien, étranger, j'espère que vous trouverez ce que vous cherchez.
+11106|Je suis la mère de Nadja, [[Yasmeen]]. Ce dernier mois, je suis aussi devenue son aidante à plein temps. ##Ce sont ces [[visions en bouteille]], voyez-vous.
+11107|Notre famille a traversé quelques années difficiles, et il n'y avait pas beaucoup de joie dans nos vies. Alors quand Nadja a commencé à s'intéresser aux visions, j'étais contente pour elle.
+11108|Puis elle s'est mise à passer tout son temps libre à rêver. Bientôt elle dormait jusqu'à midi, ratait le travail. ##Maintenant elle [[se réveille à peine]], et elle n'est jamais lucide quand ça arrive.
+11109|Elle ne peut pas travailler ; elle ne peut même pas se nourrir seule. Mais elle a ((besoin)) de nourriture, et de combustible pour se chauffer. Avec tous ces dysfonctionnements d'invocation, je dois payer en espèces au marché noir, et nous en sommes aux dernières miettes de nos économies.
+11110|<<Yasmeen hausse les épaules avec désespoir.>> ##Je ne sais vraiment pas comment nous pourrons ((survivre)) comme ça encore longtemps.
+11111|Il y a quelques années, mon mari est mort, et je suis tombée très malade. La Toux Rampante, vous savez. Même aujourd'hui, je ne peux pas vraiment travailler, à cause de toutes les spores dans mes poumons.
+11112|Puis, l'an dernier, nous avons dû quitter [[notre maison]] à la campagne à cause de la Corruption. Pour autant que je sache, elle est toujours là-bas, à s'enfoncer lentement dans la boue. Cette pièce et ce qu'elle contient sont tout ce qui nous reste.
+11113|Je ne veux pas me plaindre, vraiment. Il y en a tant dans ce royaume qui sont plus mal lotis que nous. Je sais juste que ça a été dur pour Nadja, c'est tout.
+11114|<<Yasmeen lève les mains, frustrée.>> Je ne sais pas ! Je ne suis pas alchimiste, ni experte en visions. Nous avons demandé au Roi la visite d'un médecin, mais vu la situation, il faudra des ((mois)) avant d'avoir une réponse.
+11115|<<Un espoir timide s'allume dans ses yeux.>> Oh, vous feriez ça ? ##Oui, vous pourriez demander à [[Vidal le marchand de visions]]. Je doute de pouvoir lui faire face moi-même sans l'assommer et saccager sa boutique...
+11116|<<Un espoir timide s'allume dans ses yeux.>> Oh, vous croyez ? ##Je doute de pouvoir lui faire face moi-même sans l'assommer et saccager sa boutique. Mais si ((vous)) pouviez lui demander de ma part...
+11117|Vidal a ((forcément)) déjà vu des cas comme celui de Nadja. S'il y a un moyen de l'aider, il le saura sûrement. ##<<Elle hausse les sourcils.>> Et s'il refuse, dites-lui qu'il aura affaire à moi.
+11118|Merci, mon cher. ##Mais, euh, pourrais-je vous demander une faveur ? Je comprendrai si ce n'est pas possible, bien sûr...
+11119|Si jamais vous passez par la [[boutique de visions en bouteille de Vidal]], vous pourriez peut-être lui parler de Nadja ? S'il y a un moyen de l'aider, il le saura sûrement.
+11120|<<Vous trouvez Yasmeen en train de faire manger du porridge à sa fille dans un bol en bois, en chantant une douce berceuse. Elle a l'air usée jusqu'à l'os.>>
+11121|<<Yasmeen jette un œil dans votre direction.>> ##Ah, rebonjour. Vous avez eu de la chance ?
+11122|<<Yasmeen a l'air un peu mieux que la dernière fois, et ses cernes ont bien diminué.>> ##Ah, rebonjour. Puis-je faire quelque chose pour vous ?
+11123|<<Yasmeen fait de son mieux pour sourire.>> ##Vous vouliez autre chose ?
+11124|Vous voulez dire ((votre)) maison ? <<Elle vous adresse un sourire espiègle.>> ##Elle est hors de Ferropolis, [[au nord]].
+11125|Si vous sortez par le poste de contrôle principal et continuez tout droit, vous devriez la trouver sur une falaise qui surplombe la forêt.
+11126|Oh, c'est facile. C'est un peu un monument – un élément central de cette ville. <<Elle ricane amèrement.>>
+11127|Ce n'est pas loin d'ici. Juste en face du Machinarium, à côté des marches qui montent de la ville basse.
+11128|<<Elle réfléchit longuement avant de répondre. Quand elle le fait, ses mots sont d'un calme inquiétant.>>
+11129|Parfois j'ai juste envie de ((hurler)). Hurler et hurler et hurler et hurler. Et continuer à hurler jusqu'à m'abîmer la gorge et ne plus pouvoir faire aucun bruit.
+11130|Et vous savez quoi ? Je ne crois pas qu'il se passerait quoi que ce soit. Personne ne réagirait. Nous sommes tous si dressés à rester dans nos petits cercles de lumière de bougie. À ne jamais vraiment ((penser)) à ce qui se passe tout autour de nous.
+11131|Parce que si on y pense, ça devient réel pour soi aussi, et pas seulement pour un autre pauvre bougre qu'on ne connaît pas. ##Peut-être que je serais pareille, sans ce qui est arrivé à Nadja.
+11132|Oh, eh bien, tout change ici. Tant de paperasse ! Mais j'ai signé le contrat du Docteur Pripp, et ils ont déjà emmené Nadja à la Fabrique pour commencer sa nouvelle vie.
+11133|Oh, eh bien, tout change ici. Tant de paperasse ! Mais j'ai signé le contrat du Docteur Pripp, et il enverra une voiture et des infirmières chercher Nadja la semaine prochaine.
+11134|Ce sera... difficile, de vivre ici seule. Même cette petite pièce semble vide sans elle. J'oublie sans cesse qu'elle est partie, et je fais du porridge dont je n'ai pas besoin...
+11135|Ce sera... difficile, de vivre ici seule. De ne la voir que quand je lui rends visite. Mais je prie le Roi pour qu'un jour on trouve un remède. Et quand ce sera le cas, j'essaierai d'avoir une belle vie prête à l'accueillir.
+11136|Mais je lui rendrai visite deux fois par semaine, et je prie le Roi pour qu'un jour on trouve un remède. Ce jour-là, j'aurai une belle vie prête à l'accueillir.
+11137|Oh, eh bien, tout change ici. Comme vous voyez, j'ai déjà installé la couronne de rêves. J'ai été surprise de la rapidité avec laquelle mon permis a été approuvé.
+11138|Oh, eh bien, tout change ici. J'ai demandé un permis de mise en bouteille, et Vidal m'a gentiment donné un livre sur comment se lancer dans le commerce des visions. Je dois dire que tout est ((très)) compliqué.
+11139|Vidal m'a gentiment donné un livre sur comment se lancer dans le commerce des visions – même si je dois dire que tout est ((très)) compliqué.
+11140|C'est peut-être un plan idiot. Peut-être que dans un an je serai de nouveau fauchée et que je retournerai voir le Docteur Pripp, chapeau à la main. Mais si je peux encore parler à Nadja, même dans ses rêves, ça en aura valu la peine.
+11141|Peut-être qu'un jour on trouvera un remède, et que Nadja se réveillera pour découvrir qu'elle est célèbre. Ce serait drôle, non ?
+11142|Oh ! Oui. Oui, en effet. Vous l'avez vu ? Il est en sécurité ? ##Quelle drôle de coïncidence. J'ai récemment reçu un message de lui, quoique plutôt étrange.
+11143|Oh ! Oui. Oui, en effet. Vous l'avez vu ? Il est en sécurité ? Je n'ai pas eu de nouvelles depuis des ((années))...
+11144|Par la barbe du Roi. Eh bien, ça explique certaines choses dans son message... ##Merci de me l'avoir dit. Je suis contente qu'au moins il tourne encore.
+11145|Par la barbe du Roi, c'est horrible. J'espérais vraiment qu'il avait échappé à ce genre de choses pour de bon. ##Merci de me l'avoir dit. Je suis contente qu'au moins il tourne encore.
+11146|Ah, je vois. Eh bien, je suis contente qu'au moins il tourne encore. ##<<Elle soupire.>> Que ne donnerais-je pas pour goûter encore son goulasch de poisson !
+11147|<<Elle soupire.>> Que ne donnerais-je pas pour goûter encore son goulasch de poisson ! Ou pour entendre encore Bina chanter...
+11148|<<Vous lui tendez la liasse de papiers que Pripp vous a donnée, et commencez à expliquer...>>
+11149|<<À la façon dont Yasmeen écoute, vous voyez qu'elle a une grande habitude de garder son sang-froid face à la tragédie.>> ##<<Cette fois, pourtant, ça ne suffit pas.>>
+11150|<<Quand elle a fini, elle regarde longuement Nadja.>> ##Oh, ma chérie. Comment ai-je pu laisser ça t'arriver ?
+11151|<<Yasmeen vous regarde à nouveau.>> ##Je sais que vous avez fait de votre mieux, mais c'est tout un dilemme que vous m'apportez. Qu'est-ce que ((vous)) pensez que je devrais faire ?
+11152|Oui. En théorie, c'est le choix évident. Je ne sais pas comment m'occuper correctement de Nadja, encore moins mettre ses visions en bouteille. Mais ((eux)), si. Et évidemment, l'argent ne serait pas de refus.
+11153|<<Elle tapote le contrat que vous lui avez donné.>> Si les chiffres indiqués ici sont ne serait-ce qu'à moitié exacts, je pourrais vivre confortablement tant que durera la maladie de Nadja.
+11154|Oui. La famille n'a pas de prix. Je ne sais peut-être pas comment bien m'occuper de Nadja, ni mettre des visions en bouteille. Mais je peux apprendre. Le Roi sait que j'ai vu beaucoup de changements dans ma vie.
+11155|Cela dit... ce ((serait)) beaucoup de travail. Si ma maladie reprend, je ne pourrai peut-être pas faire tourner l'affaire. Nous pourrions facilement revenir au point de départ, sans un sou.
+11156|Mon cœur me dit que je devrais garder Nadja ici. Peu importe le temps qu'il me faudra pour apprendre le commerce des visions, ou la difficulté de m'occuper d'elle.
+11157|Et s'il y a ((le moindre)) moyen de communiquer encore avec elle – même si ce n'est qu'à travers les rêves – je veux le saisir.
+11158|Mais en vérité, la question ne se pose pas. Je n'ai pas [[120 pièces]] pour acheter une [[couronne de rêves]] à Vidal, et je doute de les avoir un jour. Mes voisins m'ont énormément aidée, mais il n'y a pas autant d'argent dans tout cet immeuble.
+11159|J'imagine que je vais contacter ce Docteur Pripp et commencer les démarches. Que puis-je faire d'autre ?
+11160|%% <<Yasmeen semble touchée.>> C'est vrai. Elle me disait toujours de ne pas me soucier de travailler. Qu'elle s'occuperait de tout, pour que je ménage mes poumons. C'est peut-être vraiment ce qu'elle voudrait.
+11161|<<Vous voyez que vous l'avez aidée à se sentir mieux avec sa décision.>>
+11162|&& <<Vos paroles ne semblent qu'approfondir le chagrin de Yasmeen.>> ##C'est vrai. Elle me disait toujours qu'elle s'occuperait de tout, qu'elle nous ferait vivre toutes les deux. Mais je n'ai jamais voulu qu'elle le fasse comme ((ça !))
+11163|<<Vous voyez que Yasmeen est partagée face à votre offre.>> ##Quoi ? Oh non, non, je ne pourrais jamais accepter ça. Vous nous avez déjà tant aidées...
+11164|Je crois que c'était [[120 pièces]]. Mais, par les oreilles du Roi, vous ne devriez pas avoir à payer ça – vous avez déjà tant fait pour nous.
+11165|<<Elle sourit un peu, puis lève vers vous des yeux pleins de larmes.>> ##Très bien, alors. Ce sera assez de temps, je pense.
+11166|<<Si elle est déçue, elle prend soin de ne pas le montrer.>> ##Bien sûr, mon cher. Je sais ce que c'est. Bon – j'imagine que je vais contacter ce Docteur Pripp et commencer les démarches.
+11167|Quelle que soit l'issue, vous avez aidé Nadja plus que je n'aurais pu le demander. J'aimerais pouvoir vous payer pour votre temps, mais... eh bien, peut-être que ceci suffira.
+11168|Voici l'[[acte de propriété]] de notre ancienne maison familiale, [[juste à l'extérieur de Ferropolis]]. Techniquement, il faudrait demander au Roi Mécanique un changement de propriétaire... mais comme la Milice a pratiquement abandonné la campagne, on devrait vous laisser tranquille.
+11169|Oh si, vous pouvez ! Qu'en ferions-nous de toute façon ? Restaurer cet endroit est un travail à plein temps – pour quelqu'un ((sans)) les poumons pleins de spores.
+11170|<<Yasmeen hausse les sourcils d'un air espiègle.>> ##Appelez ça un prêt, si vous voulez. Sans intérêts, rendez-la juste avant la fin du monde.
+11171|Appelez ça une garantie, si vous voulez. Quand ce Royaume sera assez paisible pour que notre famille y retourne, je pourrai vous la racheter.
+11172|Ce n'est pas loin d'ici, [[au nord]]. Si vous sortez par le poste de contrôle principal et continuez tout droit, vous devriez la trouver [[sur une falaise]] qui surplombe la forêt.
+11173|<<Cette fois, son sourire est chaleureux et sincère.>> ##Puissiez-vous avoir plus de chance avec elle que nous.
+11174|<<Il semble que cette affaire soit réglée. Il ne reste plus qu'à récupérer votre prime de recrutement à la boutique de visions de Vidal à Ferropolis.>>
+11175|Très bien. J'attendrai avant de signer le contrat. ##Mais je vous en prie, ne tardez pas. Je dois prendre une décision bientôt.
+11176|C'est une bonne question. Elles font tellement partie de la vie ici, dans le Royaume, que je n'y ai jamais vraiment réfléchi.
+11177|La première vision en bouteille que j'aie jamais essayée s'est révélée être le cauchemar de quelqu'un – des dents-ciseaux qui claquent et des sueurs froides. Pourquoi quelqu'un mettrait en bouteille un rêve aussi horrible, je n'en ai aucune idée, mais ça m'en a dégoûtée pour de bon.
+11178|Mon frère [[Youssef]] dit que la plupart ne sont pas comme ça, cela dit. C'est un vrai amateur. Honnêtement, ça me fait me demander s'il n'y a pas une tendance à l'addiction dans notre famille.
+11179|<<Elle hausse les épaules.>> Mais les gens n'aiment pas vraiment parler de ce genre de choses, vous savez ? Surtout quand l'industrie des visions est si fortement soutenue par le Roi.
+11180|Pas exactement. Vidal m'a demandé de prendre de ses nouvelles.
+11181|Elle va bien ? On dirait qu'elle est K.-O.
+11182|Non, pardon, j'ai dû me tromper de chemin.
+11183|Que lui est-il arrivé ?
+11184|Qu'en est-il des visions en bouteille ?
+11185|Vous disiez que votre famille avait traversé des moments difficiles.
+11186|N'y a-t-il pas un traitement ?
+11187|Je pourrais peut-être aider à trouver un médecin pour Nadja.
+11188|Vidal saurait peut-être où trouver un médecin.
+11189|Je suis vraiment désolé. Je vais vous laisser.
+11190|Où avez-vous dit que se trouvait votre ancienne maison ?
+11191|Où trouverais-je la boutique de visions de Vidal ?
+11192|J'ai réussi à trouver un médecin. Mais ce n'est pas une bonne nouvelle...
+11193|Combien avez-vous dit que coûtait une couronne de rêves ?
+11194|Comment allez-vous, Yasmeen ? Je veux dire ((vous)), pas Nadja.
+11195|Je voulais juste voir comment vous allez toutes les deux.
+11196|Dites, auriez-vous par hasard un frère nommé Youssef ?
+11197|Vous avez dit que vous aviez un frère nommé Youssef ?
+11198|C'est tout pour l'instant. Bonne chance à vous deux.
+11199|Pas encore. Je vous tiendrai au courant.
+11200|C'est tout. Bonne chance à vous deux.
+11201|Il a dû fuir Hallowshire à cause de la famine, mais il est en vie, et sa famille aussi.
+11202|Je ne sais pas grand-chose. Je l'ai juste croisé par hasard.
+11203|<<[Maladroitement]>> Euh... là, là.
+11204|<<[Lui offrir un mouchoir pour s'essuyer les yeux.]>>
+11205|<<[La prendre dans vos bras en silence.]>>
+11206|Je l'enverrais à la Fabrique de Visions. Comme ça, vous n'aurez plus à vous inquiéter.
+11207|Je garderais Nadja à la maison, même si ce sera parfois difficile.
+11208|Et si je payais une couronne de rêves ?
+11209|@@ La Fabrique de Visions est le bon endroit pour Nadja. Après tout, ne voudrait-elle pas que vous viviez confortablement ?
+11210|Très bien. C'est votre décision.
+11211|Vraiment, j'insiste. Appelez ça un prêt si vous voulez. Sans intérêts, remboursez-le avant la fin du monde.
+11212|Je n'ai pas l'argent sur moi, mais je reviendrai. ((Ne)) dites pas encore oui à Pripp.
+11213|Je n'ai pas l'argent sur moi pour l'instant, mais je reviendrai.
+11214|En fait, je suis désolé. Je ne crois pas pouvoir me le permettre finalement.
+11215|Yasmeen, je ne peux pas accepter ça de vous.
+11216|Où est cette maison, exactement ?
+11217|Merci, Yasmeen.
+11218|Pardonnez mon ignorance, mais que ((sont)) les visions en bouteille ?
+11219|Oh. Bonjour. Vous avez dit que c'était le [[mode débogage]] ? C'est assurément l'un des rêves les plus étranges que j'aie faits.
+11220|J'imagine que je ne peux pas le contester.
+11221|Ce n'était pas si mal, pour un rêve. Soyez gentil avec Nadja, voulez-vous ?
+11222|<<La réceptionniste gazouille d'une voix chantante qu'elle a visiblement répétée des centaines de fois.>> ##Bonjour citoyen, et bienvenue à la [[Fabrique Royale de Visions]] ! Êtes-vous ici pour vous-même ou pour quelqu'un d'autre ?
+11223|Charmant ! Soyez rassuré, vous êtes entre de bonnes mains. Le bien-être de nos travailleurs est primordial pour tout le monde ici, et on ne vous forcera à rien. La décision finale vous appartient.
+11224|Charmant ! Maintenant, je dois vous informer que nous ne pouvons pas signer de contrat sans rencontrer le candidat en personne, ou l'examiner s'il en est médicalement incapable. Mais je serai ravie de vous expliquer les détails.
+11225|Nous avons plusieurs postes ouverts, avec des contrats allant de trois mois standards Mécaniques à 12 ans. Combien de temps pensiez-vous rester ?
+11226|<<Elle glousse.>> Ne vous inquiétez pas, vous n'êtes pas le premier à demander. Beaucoup de personnes âgées ont encore du mal avec le calendrier. ##Un mois Mécanique compte soixante jours – en comptant le Jour Zéro, bien sûr.
+11227|<<La réceptionniste gazouille d'une voix chantante qu'elle a visiblement répétée des centaines de fois.>> ##Bonjour votre honneur, et bienvenue à la [[Fabrique Royale de Visions]] ! Comment puis-je vous aider ?
+11228|<<La réceptionniste gazouille d'une voix chantante qu'elle a visiblement répétée des centaines de fois.>> ##Bonjour citoyen, et bienvenue à la [[Fabrique Royale de Visions]] ! Comment puis-je vous aider ?
+11229|Puis-je vous aider pour autre chose ?
+11230|Le bon docteur est au [[dernier étage]]. Je suis sûre qu'il sera ravi de vous aider.
+11231|Oh ! Eh bien, bien sûr. Ce serait pour vous-même, ou pour quelqu'un d'autre ?
+11232|Eh bien, devenir un [[travailleur des visions]] ! C'est pour ça que vous êtes là, non ?
+11233|Tous nos travailleurs sont logés et nourris, et bénéficient de soins médicaux de premier ordre prodigués par l'illustre [[Docteur Pripp]]. La moitié des revenus de leur travail est conservée par l'institution, et l'autre moitié leur revient.
+11234|Vous pouvez faire verser l'argent deux fois par mois à un bénéficiaire désigné, ou le garder en sécurité jusqu'à la fin de votre contrat. Et bien sûr, tout votre travail sera dûment crédité à votre nom.
+11235|Voulez-vous lire quelques exemples de contrats ? Ou essayer un échantillon de notre potion de sommeil brevetée ?
+11236|<<Elle cligne des yeux.>> Oh. Alors vous êtes venu voir quelqu'un ? J'ai bien peur de ne pouvoir admettre que la famille directe, ou les personnes nommées dans la lettre de directives du travailleur.
+11237|Euh... eh bien, c'est comme je l'ai dit. C'est la Fabrique Royale de Visions. Nous fabriquons des visions en bouteille.
+11238|<<La réceptionniste sourit froidement.>> Si vous n'êtes pas ici pour une raison particulière, j'ai bien peur de ne pas pouvoir vous aider. Je n'ai pas vraiment le temps de faire des mondanités.

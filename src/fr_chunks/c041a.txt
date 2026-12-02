@@ -1,0 +1,186 @@
+8709|Et le monde tel qu'il est contient la magie, avec son immense pouvoir de faire le bien. Vous devez le reconnaître, sinon votre « sagesse » n'est qu'un conte de fées colporté par les puissants pour nous garder enchaînés. <<Elle parle très vite maintenant.>>
+8710|Oui ! Oui, exactement. Vous comprenez. Alors la même question se pose : pourquoi devrions-nous accepter que seuls les riches et les puissants puissent partager la joie de la transfiguration ? <<Elle parle très vite maintenant.>>
+8711|Ah, vous êtes magicien, vous aussi ? Alors vous comprenez. Les gens ont une idée rigide de ce qui est possible ou non, mais tout ça n'est que du faire-semblant ! Les gens n'ont ((aucune idée)) de ce qui est possible. <<Elle parle très vite maintenant.>>
+8712|<<Elle cligne des yeux.>> Oh ! Oui, bien sûr, le mot. Euh... ##Écoutez. Vous savez déjà que quelque chose ne va pas du tout dans ce royaume, n'est-ce pas ? ##Inutile de faire semblant. Tout le monde peut le voir, même s'ils ont peur de le dire.
+8713|Ce ne sont pas seulement les pénuries, ou cet affreux hiver, ou même la Corruption. Les altérations de la réalité par le Roi ont perdu toute logique. Et des choses ((disparaissent)) : des gens, des maisons, des villes, des mots, même des souvenirs.
+8714|Beaucoup de gens accusent les Machinistes, mais la vérité, c'est que même nous ne comprenons plus les actes de notre Roi. ##Ainsi, je soupçonne que tous ces problèmes ne sont que les différentes facettes d'un seul et même problème...
+8715|<<Aphra soupire.>> Vraiment ? Je suppose que je ne peux pas vous en vouloir. « Qui punit la vérité ne l'entendra jamais... » ##Laissez-moi être celle qui prononce l'hérésie. Cette broche que je porte doit bien servir à quelque chose.
+8716|Pour être franche, le Roi Mécanique devient fou, et personne ne sait pourquoi. ##Enfin, personne sauf moi.
+8717|En tant qu'Interprète en chef, mon devoir sacré est d'analyser les souhaits de Sa Majesté. Je suis devenue convaincue que le Roi essaie de nous dire quelque chose d'énorme – quelque chose que nous ne voulons pas entendre.
+8718|"Qu'est-ce que le Roi vous a dit ((exactement)) ?##Le [[Porte-Parole Sunil]] refuse de me laisser lire les registres tant qu'il n'a pas expurgé toute information « confidentielle ». Mais ça prendra des mois, et nous n'((avons)) peut-être pas des mois."
+8719|Le Devoir Sacramentel ? Je n'ai jamais entendu parler d'une telle chose. Il n'a pas expliqué ce que ça voulait dire ?
+8720|<<Aphra cligne des yeux.>> Une... critique ? Oh ((non)). Ça arrive encore plus vite que je ne le pensais. ##Le Roi a-t-il dit comment l'éviter ?
+8721|Bien sûr. Ces symboles que le Roi crache sont du langage chiffré Sextuple. Je pourrais les lire facilement, si seulement j'avais accès aux registres. Bon sang, Sunil, pourquoi refuses-tu d'((écouter)) ?
+8722|Mon ami, voilà qui confirme mes pires craintes. <<Son débit s'accélère.>> Car vous ne voyez pas ? Tout est lié ! Si le chiffre est la vraie langue de la réalité, et que la magie chiffrée est alimentée par la cognition, cela signifie que nous devons prendre en compte ((toute)) la cognition pertinente au sein d'un thaumo-espace défini...
+8723|... qui en l'occurrence est un ((royaume)) entier. Or, la Loi de Karak énonce que les interactions chiffriques cumulées de ((n)) entités cognitives peuvent s'exprimer sous la forme d'une variété vermiforme à six dimensions selon la fonction –
+8724|<<Elle s'arrête et prend une grande inspiration.>> Je suis désolée. Ça... ne se passe pas comme je l'avais imaginé. Tout est si ((affreusement)) emmêlé. ##Si seulement...
+8725|Il y a une maison ici, à Ferropolis. Sa... suppression est programmée, mais je me suis assurée d'un délai. Assez long pour que vous puissiez la visiter. ##Prenez cette [[clé]]. À l'intérieur de la maison, vous trouverez un [[miroir]]. Traversez-le.
+8726|<<Aphra sourit énigmatiquement.>> Exact.
+8727|La maison est nichée au niveau le plus bas de la ville – ce que les gens d'ici appellent les [[Conduits]]. C'est un vrai labyrinthe là-dessous, alors il faudra peut-être chercher un peu.
+8728|Les Conduits ne sont guère un endroit recommandable, mais on y rencontre des gens si ((intéressants)). J'adorais visiter le bazar, quand je n'étais qu'Interprète débutante.
+8729|Hélas, avec mon rang actuel, il serait fort imprudent qu'on m'y voie.
+8730|Assez dangereux, oui. Mais à peine plus que le simple fait de se trouver dans le Royaume, après tout. ##Couvrez-vous bien, ne restez pas trop longtemps au même endroit, et essayez de ne rien ((toucher)).
+8731|<<Elle claque ses doigts mécaniques.>> C'est ça. Il faut que vous le voyiez par vous-même.
+8732|<<Aphra saute d'un sujet apparemment sans rapport à l'autre à une vitesse vertigineuse, de plus en plus troublée tandis qu'elle peine à exprimer les contours d'une vaste structure dans sa tête. Parfois, vous entrevoyez des détails, mais la forme d'ensemble vous échappe.>>
+8733|Puis-je vous demander votre nom ?
+8734|Seriez-vous « un ami », par hasard ?
+8735|Je vais juste profiter des arbres, alors.
+8736|Êtes-vous... « un ami » ?
+8737|Ne faites pas attention à moi, je profite juste des arbres.
+8738|Redites-moi comment atteindre ce miroir.
+8739|Pas encore.
+8740|Enchanté, j'en suis sûr.
+8741|Pourquoi ?
+8742|Ça ne me dit rien qui vaille.
+8743|Mon corps. J'ai toujours eu du mal à regarder mon reflet dans les yeux.
+8744|Mon cœur. J'aimerais être plus gentil, plus lent à la colère, plus prompt à faire confiance.
+8745|Mon charisme. J'ai l'impression que tout le monde partage une blague que je ne comprends pas.
+8746|[Mentir] Rien. Je suis content de moi.
+8747|Quel rapport avec quoi que ce soit ?
+8748|La magie est dangereuse, et elle a toujours un prix.
+8749|La sagesse consiste à accepter le monde tel qu'il est.
+8750|Parce que je ne suis ni riche ni puissant. C'est aussi simple que ça.
+8751|J'en ai l'intention. Je n'ai juste pas encore trouvé comment.
+8752|Mais quel rapport avec votre mot ?
+8753|Dites-moi juste pourquoi vous m'avez fait venir ici.
+8754|Je ne vois pas ce que vous voulez dire.
+8755|Venez-en au fait.
+8756|Il m'a dit d'accomplir le « Devoir Sacramentel ».
+8757|Il a dit qu'il pourrait y avoir une « exception de réalité critique ».
+8758|Oui, mais c'était dans une langue bizarre que je n'avais jamais vue.
+8759|Non, juste un tas de symboles absurdes.
+8760|<<[Écouter attentivement.]>>
+8761|Vous m'avez complètement perdu.
+8762|Je ne suis pas venu ici pour un cours magistral !
+8763|Vous voulez que je traverse un miroir ?
+8764|Où exactement trouverais-je cette maison ?
+8765|C'est dangereux ?
+8766|<<L'haleine d'Aphra forme de la buée dans l'air tandis qu'elle vous adresse un sourire en coin.>> ##Vous savez, il faut qu'on arrête de se rencontrer comme ça.
+8767|Très bien. On y va ?
+8768|<<L'haleine d'Aphra forme de la buée dans l'air tandis qu'elle vous adresse un sourire en coin.>> ##Eh bien, quelle surprise de vous voir ici.
+8769|Tout ceci n'est que spéculation, vous comprenez.
+8770|De la même façon que vous. J'ai découvert cet endroit par hasard il y a environ un an, et je l'étudie depuis. Pour autant que je sache, aucun autre Machiniste vivant n'en connaît même l'existence.
+8771|Ma meilleure hypothèse, c'est que nous sommes dans une dimension de poche créée ou réaffectée par le Roi. Ou alors, ce pourrait être le tout début de notre cosmos, avant la naissance des étoiles neuroniques – ou la fin, après leur mort.
+8772|Avez-vous essayé de lancer des sorts ici ? Je pense que la syntaxe chiffrée fondamentale est ((cassée)) d'une façon ou d'une autre, ou différente. Cela signifierait que les clauses définissant les objets matériels restent incomplètes et rebouclent vers le Vide, en déversant leur énergie au passage. Et la chaleur n'est que de l'énergie, au fond.
+8773|Cette hypothèse serait jugée assez hérétique dans l'Union Apostatique, mais disons simplement que l'existence de cet endroit remet en question la cosmologie orthodoxe.
+8774|Oui. ((Voilà)) ce que fait le Roi. Tout ce que vous voyez ici a été effacé de notre monde par la magie du Roi. Quand les choses disparaissent, la réalité s'ajuste autour d'elles comme si elles n'avaient jamais existé.
+8775|Il y a des ((centaines)) de personnes ici. Des maisons, des rues, des villes. C'est un massacre silencieux auquel personne n'a le droit de penser... ##... et ça s'accélère.
+8776|Ne bavardons pas trop longtemps, de peur de devenir des résidents permanents.
+8777|Il y a des années, avant que je rejoigne les Machinistes, nous avons donné au Roi le pouvoir d'altérer les gens par la magie.##L'idée était qu'une nouvelle société aurait besoin d'un nouveau genre de citoyen, avec de nouvelles vertus et de nouvelles compétences.
+8778|Bientôt, mes collègues ont commencé à utiliser ce pouvoir pour réécrire les personnalités gênantes, voire les effacer de l'existence. J'aurais aimé y prêter plus attention – ce n'était pas mon département, vous comprenez.
+8779|Mais ceci... ceci dépasse tout ce que nous avons jamais demandé. J'ai épluché les registres, et presque tout ce qui se trouve ici a été effacé par le Roi de sa propre initiative. Autrement dit, nous avons perdu le contrôle.
+8780|<<Aphra grimace.>> Peut-être. J'aurais dû poser plus de questions, soulever plus d'objections. Mais croyez-moi, je vous en prie : la plupart de mes collègues ne sont pas des gens mauvais. Personne ne voulait ça.
+8781|En fait, j'ai trouvé la preuve qu'au moins douze Machinistes de mon propre département ont disparu sans que personne ne s'en souvienne. L'un d'eux a-t-il essayé de donner l'alerte ? Suis-je ((vraiment)) la première à trouver cet endroit ?
+8782|Pas étonnant qu'on ait toujours l'impression de manquer de personnel.
+8783|Supposons que vous ayez deux acariens des spores, et qu'ils se reproduisent. Vous en avez alors quatre, et ((ils)) se reproduisent. Alors vous en avez huit, et ((ils)) se reproduisent...
+8784|<<Elle agite la main, légèrement agacée.>> C'est une métaphore. Je ne suis pas fermière.
+8785|<<Aphra a l'air peinée.>> Tout ce qui reste ici plus de six heures et demie environ devient irrévocablement touché par le Vide, et se désintégrerait en retournant dans notre monde. Le mieux que nous puissions faire, c'est essayer d'arrêter l'afflux.
+8786|<<Aphra retrousse le coin de sa bouche en un sourire sans joie.>> J'espérais que vous demanderiez ça. ##Nous nous sommes assez attardés ici. Si vous voulez bien aider, traversez ce miroir et retrouvez-moi au [[Parc de l'Unisson]], après la [[tombée de la nuit]].
+8787|Une position raisonnable. Mais comprenez bien : sans votre aide, il ne restera peut-être plus grand-chose du Royaume pour nous autres.
+8788|Savez-vous ce que veut dire « exponentiel » ?
+8789|<<Le miroir vous est fermé.>>
+8790|<<Vous vous rappelez qu'Aphra vous a dit de la retrouver au parc la nuit.>>
+8791|<<La poussière s'est déposée sur le verre.##Aphra est partie.>>
+8792|J'ai une question sur cet endroit.
+8793|J'ai une question sur les disparitions.
+8794|Sortons d'ici.
+8795|Comment êtes-vous arrivée ici ?
+8796|Pourquoi fait-il si froid ?
+8797|Alors c'est ça que vous vouliez me montrer.
+8798|Comment est-ce possible ?
+8799|On dirait que votre souhait a été exaucé.
+8800|Que voulez-vous dire, ça s'accélère ?
+8801|Oh merde.
+8802|Ce n'est... pas comme ça que marchent les acariens des spores.
+8803|Ne peut-on pas aider ces gens ? Les ramener, d'une façon ou d'une autre ?
+8804|Comment arrêter ça ?
+8805|J'ai d'abord une autre question.
+8806|Je ne veux rien avoir à faire avec ça.
+8807|Comment puis-je vous aider autrement ?
+8808|<<Le bras mécanique d'Aphra vous adresse un salut fluide.>>
+8809|Alors, mon ami. Vous avez vu le prix de la folie du Roi. M'aiderez-vous ? ##Je vous dédommagerai, bien sûr, autant que le peut une humble ingénieure...
+8810|Oh, par la miséricorde du Roi, ((merci)). Vous ne pouvez pas savoir à quel point je suis reconnaissante que quelqu'un comprenne.
+8811|<<Vous voyez que le refus la blesse.>> Bien sûr. Vous me connaissez à peine, après tout. ##Prévenez-moi si vous changez d'avis, voulez-vous ? Et sinon... je vous en prie, ne vous attardez pas dans ce royaume. Pour votre bien.
+8812|Comment avance notre tâche, mon ami ?
+8813|<<Elle regarde autour d'elle.>> Oh là, ((encore)) ? J'avais le nez dans mes notes en venant, j'en ai peur. ##L'affection du Roi pour les limaces de soie est un mystère de longue date, mais ce n'est pas le plus urgent.
+8814|Splendide ! Vous êtes pratiquement des nôtres maintenant, hein ? Je vous promets, vous ne le regretterez pas.
+8815|Toute la chance du monde.
+8816|Oh, et mon ami ? Je vous en prie, ne soufflez mot de notre plan à personne, surtout pas au [[Porte-Parole Sunil]]. Je frémis à l'idée de ce qu'il nous ferait s'il l'apprenait.
+8817|<<Aphra scrute le ciel, les sourcils froncés, pensive.>>
+8818|<<Elle détourne les yeux de la théière céleste.>> Je vous en prie, allez-y. Nous n'aurons peut-être pas d'autre occasion.
+8819|Je travaille sur un [[sort]]. Il arrêterait les disparitions et réformerait le pouvoir du Roi pour qu'il ne puisse altérer les gens qu'à leur demande, avec leur consentement. Exactement comme on en a parlé, vous voyez ?
+8820|Mon Dieu, j'espère que tout ça avait du sens ! Je crois que vous êtes la première personne à avoir entendu le tout à voix haute. ##Revenons à la tâche qui nous occupe...
+8821|Malheureusement, mon sort doit être promulgué [[dans la salle d'audience du Roi]], et ces temps-ci, seuls le [[Porte-Parole Sunil]] et son cercle restreint y sont admis. Ils sont tous si paranoïaques à propos du Saboteur...
+8822|Mais ((vous)) – le Roi vous a convoqué ((personnellement)). Vous rendez-vous compte à quel point c'est rare ? Sa Majesté ne fait pas d'erreurs, seulement des choix que nous ne comprenons pas encore. Et Sa Majesté a décidé que vous étiez important.
+8823|Si nous pouvons amener le Roi à vous convoquer de nouveau, Sunil ((devra)) vous laisser entrer – il ne désobéirait jamais à un ordre royal ! Alors vous pourrez insérer mon sort. ##Tout cela est-il clair ?
+8824|Tout ce qui est obscur, je m'efforcerai de l'éclairer.
+8825|Que puis-je éclaircir d'autre ?
+8826|Alors j'essaierai de trouver un autre moyen. Mais je crains que le temps presse. Le Roi nous donne un million d'avertissements et nous les ignorons tous. Il n'y aura peut-être pas d'autre occasion avant que la situation ne devienne... irrémédiable.
+8827|Dans le meilleur des cas, Sunil a raison et j'ai tort. La folie du Roi se corrigera d'elle-même avec le temps, et tout s'équilibrera.
+8828|Dans le cas intermédiaire, tout le monde dans le Royaume disparaît et cette île entière est engloutie par la Corruption. ##Quant au pire des cas...
+8829|D'après mon analyse, il existe une faible probabilité que nous subissions un événement arcanique catastrophique semblable à une Déchirure du Monde miniature. Le fait qu'il serait ((probablement)) limité à cette île est une maigre consolation pour ceux d'entre nous qui y vivent.
+8830|En fait, j'y travaille depuis des années. La magie chiffrée m'a permis de devenir qui je suis aujourd'hui, et je crois que tout le monde devrait avoir ce pouvoir. Alors pourquoi ne pas laisser le Roi altérer quiconque le demande ?
+8831|Mais une fois que j'ai compris l'ampleur des disparitions, je me suis rendu compte que mon sort était peut-être le seul moyen de les arrêter assez vite sans introduire un autre défaut potentiellement catastrophique.
+8832|Si mon analyse est correcte, cela commencerait à guérir la folie du Roi, tout en améliorant la vie de tous les habitants du Royaume. ##Hélas, le Porte-Parole Sunil n'a pas été réceptif à ces idées.
+8833|Oui. Il m'a dit que je me trompais, que tout cela n'était qu'un mirage de la Corruption, que ce n'était pas mon département. Il s'est même demandé si je n'étais pas moi-même en train de succomber à la Corruption. Je suis sous surveillance depuis.
+8834|Eh bien, la Guilde des Machinistes est habilitée à agir avec l'autorité même du Roi. Mes collègues utilisent leur insigne pour enquêter sur des crimes, réquisitionner des biens, et d'une manière générale imposer l'obéissance...
+8835|<<Elle fronce les sourcils.>> J'insiste, cette broche est un privilège, pas un jouet. J'espère que vous n'en ferez pas mauvais usage ?
+8836|<<Elle a l'air soulagée.>> Bien. Après tout, si la Guilde venait à l'apprendre... ##Enfin, peu importe. J'enfreindrai mille règles s'il le faut pour sauver le Royaume.
+8837|D'abord, nous devons attirer l'attention du Roi. ##Il y a environ un mois, des phénomènes étranges ont été signalés dans un [[cimetière]] à l'extérieur de Ferropolis. Mon analyse suggère que ces phénomènes sont un message secret de Sa Majesté.
+8838|Prenez mon [[Insigne de la Guilde des Machinistes]] et enquêtez sur le cimetière. Le [[gardien du cimetière]] pourra peut-être vous aider. ##Utilisez-le avec prudence, mon ami. Ces insignes confèrent un grand pouvoir dans tout le Royaume.
+8839|Je peux me tromper, mais je soupçonne que le message commencera par de la musique – comme ceci. ##<<Elle fredonne un air obsédant, à la fois familier et éthéré, comme une berceuse venue du commencement même du temps.>>
+8840|Alors, votre mission est-elle claire ?
+8841|<<Elle a l'air sincèrement ravie.>> Comme c'est gentil ! Eh bien, si cette histoire de Machiniste ne marche pas, je pourrai peut-être gagner ma vie comme troubadour.
+8842|À l'extérieur de Ferropolis, au [[nord-ouest]]. Si vous sortez par la chaussée principale, vous verrez des [[pylônes telluriques brisés]] qui descendent la colline sur votre gauche. Suivez-les jusqu'au cimetière.
+8843|Vraiment ? <<Elle lit la transcription avec excitation.>> ##Voyons... hmmm. Se pourrait-il... ? Non... attendez. ##Oh ! ((Oh !))
+8844|<<Elle vous adresse un sourire radieux.>> Par les étoiles en flammes, je n'((imaginais)) donc pas des choses. ##Voilà qui confirme mon analyse. Le Roi nous parle, et nous devons montrer que nous l'avons entendu.
+8845|<<L'air gêné.>> Oh, eh bien, ce n'était qu'une supposition. Le Roi produit tellement d'informations chaque jour, et je cherche juste des motifs... ##Ah, mais je ne dois pas vous ennuyer.
+8846|&& <<Elle sourit du bout des lèvres.>> Inutile de me ménager par simple politesse. Passons à l'affaire qui nous occupe, voulez-vous ?
+8847|%% <<Elle semble surprise.>> Oh, eh bien... à vrai dire, j'en ai rêvé. Je me suis vue marcher dans un cimetière, suivre cet air, et puis trouver...
+8848|... Écoutez, je ne veux pas que vous pensiez que je suis une sorte de... mystique dérangée ! Je passe tellement de temps plongée dans les registres royaux que je m'endors parfois sur le parchemin. Je pense que le rêve était juste la façon dont mon esprit me signalait un motif que j'avais manqué.
+8849|Le Roi parle un dialecte du langage chiffré appelé [[chiffre Sextuple]]. Il est extrêmement difficile à analyser pour un cerveau humain. ##Alors, pour votre audience, il vous faudra un [[Modérateur crânien]] installé dans votre crâne.
+8850|Bref, revenons à nos moutons. ##Le Roi parle un dialecte du langage chiffré appelé [[chiffre Sextuple]]. Il est extrêmement difficile à analyser pour un cerveau humain.
+8851|Alors, pour votre audience, il vous faudra un [[Modérateur crânien]] installé dans votre crâne.
+8852|Ne vous inquiétez pas, c'est tout à fait sûr ! Tous les nouveaux Machinistes en reçoivent un quand ils réussissent leurs examens. ##Il ne reste qu'une seule ingénieure crânienne en vie qualifiée pour les installer. Heureusement, elle a un faible pour moi.
+8853|Allez trouver [[Morozov]] dans les montagnes au nord de Ferropolis. Dites-lui que c'est moi qui vous envoie – mentionnez le « Problème Sydovski » – et elle vous arrangera ça. ##Des questions ?
+8854|D'autres questions ?
+8855|Qu'y a-t-il de si alarmant ? Hésiteriez-vous à améliorer vos yeux avec des lunettes, ou à remplacer une dent pourrie par de l'or ? Comprenez bien, la langue royale ouvre de nombreuses portes ici. La plupart des gens donneraient leur main gauche pour la parler.
+8856|Morozov et moi sommes de vieilles amies, même si je ne l'ai pas vue depuis une éternité. Ces temps-ci, elle ne communique que par lettres et colis. Vous repérerez facilement sa [[tour]], [[tout en haut d'un sommet au nord]].
+8857|Quant à la façon de l'atteindre, j'ai bien peur qu'elle n'ait pas daigné m'indiquer le chemin, malgré mes supplications. Elle n'aime pas les visiteurs, voyez-vous.
+8858|Ah, comme elle me manque, cette folle.
+8859|J'en suis... assez sûre. Notre lien était trop profond pour être brisé par une simple distance. Oui, nous étions très proches.
+8860|Nos autres ingénieurs crâniens ont été victimes de... désaccords académiques. La Guilde a ((bien)) essayé de faire appel à des ingénieurs moins qualifiés, avec des résultats salissants. Hélas, Morozov est trop maligne pour former des remplaçants.
+8861|<<Aphra cligne des yeux, vous dévisage en plissant les yeux, puis penche la tête en arrière, comme si elle vous voyait sous un nouveau jour.>> ##((Vraiment ?)) Vous avez obtenu ça de ((Morozov)) ?
+8862|Votre initiative est louable. Eh bien...
+8863|J'ai étudié le message que vous avez rapporté du cimetière. Je pense que Sa Majesté veut que nous le transmettions ailleurs – mais pas par les canaux habituels.
+8864|Dans les Terres Corrompues, il y a une [[balise de diffusion royale]], autrefois utilisée pour envoyer des signaux vers les Terres d'En-Bas. Elle a été abandonnée quand la Corruption a envahi la zone, et elle est depuis tombée en ruine. Mais le Roi ne l'a pas oubliée.
+8865|Malheureusement, la balise ne répond plus aux commandes à distance, ce qui veut dire que vous – et j'en suis sincèrement désolée – devez livrer le message en personne.
+8866|<<Elle vous tend un lourd classeur de cuir vert forêt.>> ##C'est ce que nous, Machinistes, appelons une « carte perforée ». C'est une manière d'enregistrer des informations pour que le Roi puisse les comprendre – en l'occurrence, de la musique.
+8867|Utilisez la [[carte perforée]] pour ouvrir la porte de la tour, puis insérez-la dans l'appareil au [[sommet de la balise]].
+8868|Autre chose ?
+8869|C'est tout à fait juste.
+8870|Très dangereux, oui. Normalement, je n'envisagerais pas un tel voyage, et j'aimerais sincèrement pouvoir y aller moi-même. Mais si Sunil remarque mon absence trop longtemps, tout notre plan tombera à l'eau.
+8871|Mon conseil : évitez d'entrer dans toute structure qui n'est pas fixée au sol. Les nettoyeurs sont vos amis. Si vous sentez un goût de lilas, faites demi-tour immédiatement. Et si vous voyez un globe oculaire, ne croisez ((surtout pas)) son regard.
+8872|Si vous avez besoin de répit, je crois qu'il y a un [[Camp de nettoyage]] royal dans cette zone, même si je n'y suis jamais allée moi-même.
+8873|Nous avons posé la même question au Roi. Sa Majesté a insisté sur le fait que quelqu'un ou quelque chose pourrait être en vie là-dessous, et que les contacter était d'une certaine façon crucial pour l'avenir du Royaume. Hélas, aucune réponse n'est jamais venue.
+8874|Les Terres Corrompues sont au [[sud-est]] d'ici, de l'autre côté d'un grand gouffre creusé par les machines du Roi. Officiellement, il n'y a aucun moyen d'y entrer, mais j'ai trouvé des archives mentionnant une vieille [[foreuse]] abandonnée dans la zone qui ((pourrait)) vous offrir un passage.
+8875|Je vais demander au Roi de conjurer le [[code d'accès]] directement dans votre Modérateur crânien. Représentez-vous simplement mon visage, avec autant de détails que possible, et il vous viendra.
+8876|<<Elle sourit malicieusement.>> Pourquoi ne pas essayer quand même ? Avec toute cette nouvelle tuyauterie dans votre crâne, vous pourriez être surpris.
+8877|<<Elle détourne les yeux de la théière céleste.>> Non, je dirais certainement que c'est nouveau.
+8878|J'avoue que je suis perdue. Est-ce un signe ? Une instruction ? Une réponse à notre diffusion ? Mais alors pourquoi une ((théière)) ?
+8879|Si les dysfonctionnements du Roi s'aggravent, alors oui. Si c'est censé être un message, peut-être pas. Mais alors pourquoi une ((théière)) ?
+8880|Peut-être. Je n'arrive juste pas à comprendre ce qu'une ((théière)) vient faire là-dedans. Peut-être que Sa Majesté nous invite à prendre le thé ?
+8881|<<Elle hausse les épaules, impuissante.>> J'ai vérifié et revérifié mes calculs ; tout ce que nous pouvons faire, c'est nous en tenir au plan.
+8882|... oh ! Oui ! J'allais presque oublier. Le Roi vous a convoqué pour une autre audience, exactement comme nous l'espérions.
+8883|<<Aphra vous tend un classeur de cuir, bien plus lourd que le précédent.>> ##Le voici, mon ami. Huit ans de ma vie, et les espoirs d'un royaume, reposent désormais entre vos mains.
+8884|Mon ami, je ne sais pas ce qui se passera après ça, alors si vous avez des inquiétudes, c'est le moment de les exprimer.
+8885|Autre chose ? C'est peut-être votre dernière chance.
+8886|Quand vous retournerez au [[Machinarium]], la [[salle d'audience]] sera ouverte. Insérez ma carte perforée dans le port de pétition du Roi, et ma magie fera le reste.
+8887|Oh, Misha ? C'est un amour, n'est-ce pas ? Je serais si distraite sans ses médicaments. On ne peut pas les importer sans une lettre du Roi – l'un des petits avantages de mon poste. ##Pourquoi cette question ?
+8888|C'est difficile à dire, n'est-ce pas ? Cet homme est comme une rivière profonde, toute gelée. On patine à la surface en pensant qu'elle ne cédera jamais, puis soudain on plonge dans un autre monde. Mais le lendemain, tout est de nouveau glace.
+8889|Je sais qu'il est né à Slev. Sa famille est venue ici après la Guerre des Dieux pour chercher une vie meilleure, quand il n'était qu'un petit garçon. ##C'est pour des gens comme eux que ce royaume devrait travailler.
+8890|Comme c'est mignon ! Je vous en prie, ne lui dites rien de notre plan. Si la moindre allusion parvient aux mauvaises oreilles, nous pourrions tous deux disparaître – ou pire.
+8891|Les détourner... ? Oui, en théorie, c'est tout à fait possible. Toutes les installations royales fonctionnent au chiffre, à la magie, et comme toute langue, le chiffre peut être déformé. Pourquoi cette question ?
+8892|Mais qui pourrait bien... ? ##<<Ses yeux s'écarquillent.>> ((Oh.)) Ce n'est pas bon du tout.
+8893|Écoutez, vous êtes manifestement quelqu'un d'intelligent. Il vous est sans doute venu à l'esprit qu'une grande partie des fanfaronnades de la Guilde à propos du Saboteur n'est qu'une fiction commode.
+8894|Mais les registres de sortie indiquent qu'il y a vraiment quelqu'un – ou un groupe – qui détourne la magie du Roi exactement de la façon que vous décrivez. Nous soupçonnons que l'un d'eux est un ancien Machiniste, aigri par un renvoi pour quelque crime passé.

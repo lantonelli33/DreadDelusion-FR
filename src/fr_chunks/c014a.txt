@@ -1,0 +1,110 @@
+2818|Augmente [[considérablement]] l'[[Endurance]] de son porteur.#Un anneau fabriqué en série, qu'un certain puissant propriétaire a beaucoup aimé. Ce lien a aiguisé l'anneau, qui se lie plus profondément au système nerveux de ses porteurs.
+2819|Anneau du Robuste
+2820|Un anneau polyvalent qui augmente légèrement la [[Santé]], le [[Mana]] et l'[[Endurance]].#Il y a bien longtemps, une matriarche royale portait cet anneau enchanté à la guerre. Au fil des générations, les récits et le sens de cet héritage se sont estompés.
+2821|Bague de rajeunissement
+2822|Cet anneau permet à la [[Santé]] de se [[régénérer]], selon la statistique de Régén. du porteur. #Une babiole bien rare, qui modifie en profondeur la physiologie de son porteur.
+2823|Bague de rajeunissement usée
+2824|Cet anneau permet à la [[Santé]] de se [[régénérer]] lentement, selon la statistique de Régén. du porteur. #Une babiole bien rare ; des siècles d'usure ont émoussé son enchantement autrefois puissant.
+2825|Bague de stimulation
+2826|Cet anneau permet au [[Mana]] de se [[régénérer]], selon la statistique de Régén. du porteur. #Une babiole bien rare, qui modifie en profondeur la physiologie de son porteur.
+2827|Anneau d'art magique
+2828|Cet anneau donne une chance d'[[incantation critique]], augmentant brièvement l'Incantation de l'utilisateur. #Une babiole peu fiable, mais un soudain afflux de potentiel magique peut tout changer.
+2829|Anneau de peau de pierre
+2830|Cet anneau augmente la [[Défense]] de son porteur. #Ces charmes protecteurs durcissent la peau du porteur ; mais un usage prolongé peut raidir les articulations et - dans les cas plus inquiétants - provoquer une pétrification.
+2831|Anneau de peau de fer
+2832|Cet anneau amélioré augmente fortement la [[Défense]] du porteur en durcissant sa peau. #Un artisan oublié depuis longtemps semble avoir ajouté à cet anneau de fins détails en minerai emberien pur.
+2833|Anneau de pied léger
+2834|Cet anneau [[empêche les dégâts de chute]]. #Souvent utilisé par les acrobates comme par les cambrioleurs ; aucune chute n'est trop haute pour le porteur d'un tel charme, mais il est toujours conseillé de s'assurer qu'on pourra remonter d'où l'on a plongé.
+2835|Anneau de marchandage
+2836|Cet anneau augmente le [[Marchandage]] du porteur. #De tels charmes sont mal vus sur les marchés de Vena, ce qui n'empêche pas les marchands eux-mêmes de se couvrir les doigts de babioles semblables.
+2837|Anneau de l'escroc
+2838|Cet anneau augmente fortement le [[Marchandage]] du porteur. #Le sort de séduction modifié de cet anneau s'apparente à du vol. C'est pourquoi on l'appelle parfois « l'anneau des doigts perdus ».
+2839|Anneau de puissance
+2840|Cet anneau augmente l'[[efficacité des potions]]. #Nombre d'alchimistes utilisent de tels objets magiques pour tirer la moindre goutte d'utilité de leurs mixtures.
+2841|Anneau du serpent
+2842|Rend le porteur insensible au poison. #Ces babioles utiles sont très prisées des politiciens de Riova, surtout en période d'élections.
+2843|Anneau de robustesse
+2844|Cet anneau réduit fortement les [[dégâts]] subis en [[bloquant]]. #Forgé bien avant l'avènement du Royaume Mécanique, à une époque où la phalange kardovane était quasi invincible sur le champ de bataille.
+2845|Clé de Paeguth
+2846|Une clé confiée aux fidèles de Paeguth. On dit que l'antre du dieu est niché sous un vieux château ; mais rares sont ceux qui affirment avoir rencontré la terrible créature en personne.
+2847|Artefact de Paeguth
+2848|Cette statue est douce au toucher et semble bouger lentement, comme si elle respirait...#La guilde des marchands volants paiera sûrement grassement une telle relique.
+2849|Aspect de Paeguth
+2850|Un aspect de Paeguth lui-même. Issu directement du corps du dieu, il peut aider à répandre son influence. Ou peut-être, entre de bonnes mains, pourrait-il servir à porter au dieu un coup fatal...
+2851|Clé de vieille ruine
+2852|Une vieille clé rouillée, trouvée au fond d'une ruine. #Paeguth est un dieu ancien, dont les fidèles remontent à la nuit des temps. On dit que bien des temples antiques recèlent encore des trésors intacts.
+2853|Caisse de « soieries »
+2854|Une fille vous a demandé de porter cette caisse de « Soieries de Byonne » à Bardolph, dans la salle annexe de la Caboche Branlante. #Elle semble bouger quand vous la portez, et une étrange puanteur s'en dégage.
+2855|Artefact du marchand
+2856|Un artefact volé à l'éminent marchand Vernon Berwig. Le bon acheteur pourrait être intéressé.
+2857|Passeport de l'Union Apostatique
+2858|Ce document permet de franchir sans encombre un pont-portail de l'Union. Chaque passeport ne vaut que pour un seul pont, après quoi il est annulé. #L'Union Apostatique surveille de près les voyageurs - toujours méfiante envers les adorateurs de dieux et les cultistes.
+2859|Journal de l'Inquisition
+2860|Un journal de l'Inquisition, fourni d'office à ses agents. #L'appareil marie la technologie mécanique et le chiffre magique. Ses pages semblent en papier, mais l'écriture change selon l'intention de l'utilisateur.
+2861|Journal de rêves
+2862|Un vieux journal aux pages jaunies. En le feuilletant, on découvre des descriptions manuscrites d'événements étranges. Un mariage dans un château antique ; un empire aux machines impossibles ; un cataclysme, auquel on a échappé de justesse.
+2863|Poison sacrificiel
+2864|Ce flacon de liquide cramoisi porte l'étiquette « Poison sacrificiel ». #Il a été trouvé dans une pièce secrète du [[château de Hallowshire]] - le prêtre wikkan du château pourra peut-être expliquer à quoi il sert.
+2865|Collier du sacrifice
+2866|Un simple collier serti de topazes. Le sceau se traduit à peu près par « Sacrifice » - ou peut-être « Martyre ». #Ce collier était porté par la [[Reine des Infinis]] quand elle n'était qu'une princesse, sacrifiant docilement sa vie pour son royaume comme son père l'ordonnait.
+2867|Fiole des plus heureux souvenirs
+2868|Une potion préparée par [[Penitent Thaw]] à partir des plus heureux souvenirs récoltés dans la bouillie mentale.#Elle sent l'herbe fraîchement coupée et le pain tout juste sorti du four ; le parfum d'un être aimé ; une pluie battante qui met fin à des décennies de sécheresse, réveillant enfin la terre morte.
+2869|Sang d'un serviteur loyal
+2870|Un flacon de sang, censément celui d'un fidèle du [[Roi Encapuchonné]]. #Il est noir et visqueux. Quand on retourne le flacon, le sang s'accroche obstinément au verre et coule aussi lentement que du magma.
+2871|Clé de la crypte du Château de côtes
+2872|La clé des [[cryptes]] sous le [[Château de côtes]]. Elle est ancienne, piquée de rouille, et assez lourde pour écraser un rat.
+2873|Clé du Pénitent
+2874|[[Maggotson]] l'appelle une clé, mais elle ressemble plutôt à un orbe de verre trouble. Si vous approchez du [[Sanctuaire du Pénitent]] en la tenant, vous assure-t-on, les portes s'ouvriront.
+2875|Grappe d'œufs d'araignée-phage
+2876|Une grappe d'œufs visqueux et palpitants, chacun gros comme un poing.#De temps à autre, quelque chose de pointu pousse contre la membrane, comme une aiguille contre un drap. On dirait qu'ils pourraient éclore d'une minute à l'autre.
+2877|Urne d'Angoisse
+2878|Cette urne est d'un froid mortel au toucher. Elle est hermétiquement scellée. #Une inscription indique : « Ici reposent les cendres d'innombrables Infinis, brûlés par les vivants durant les Années de Dévoration. Que les dieux aient pitié de nous tous. »
+2879|Masque filtrant
+2880|Des tubes de cuir côtelés sortent d'un museau étrange, comme la trompe d'un insecte hautement spécialisé. #Protège son porteur de l'air maudit des [[Terres d'En-Bas]], au détriment de l'élégance.
+2881|Clé d'autovoiture
+2882|Une clé trouvée sur un conducteur [[emberien]]. Ouvre les portes d'une [[autovoiture]].
+2883|Clé emberienne
+2884|Une clé ancienne trouvée dans les [[Terres d'En-Bas]]. Elle ouvre peut-être l'une des maisons d'en bas.
+2885|Protection contre les malédictions
+2886|Un anneau qui repousse les malédictions. Empêche de contracter une malédiction.
+2887|Clé de portail
+2888|Une clé de cristal qui permet à son porteur d'activer et d'utiliser les [[portails de l'Académie]]. #L'Inquisition voit d'un mauvais œil le transport magique des humains en raison de ses dangers, mais l'Académie Érudite est au-dessus de tout soupçon.
+2889|Carnet compromettant
+2890|Un carnet appartenant à Jerome Verrier, l'Éthériste en chef de l'Académie Érudite. #Il détaille les expériences illégales qu'il mène sur un dieu captif. [[L'Inquisition voudrait sûrement voir ça]]...
+2891|Carnet de cartographie
+2892|Un carnet bourré de cartes et de schémas.#Une fois équipé, il permet de [[marquer des repères importants]] et d'étendre la carte de votre journal. #Ce carnet est enchanté de chiffre, si bien que ses cartes se mettent à jour par magie même si le paysage change.
+2893|Carte chiffrée de cartographie
+2894|Une carte que vous avez dressée dans votre Carnet de cartographie. #Cette carte est enchantée de chiffre pour se mettre à jour par magie même si le paysage change. Vous pouvez la donner à un [[érudit de l'Académie]] contre une récompense.
+2895|Un croquis de repère que vous avez fait dans votre Carnet de cartographie. #Seul, ce n'est qu'un détail insignifiant, mais il aidera à étoffer la carte de la région de l'Académie. Vous pouvez le donner à un [[érudit de l'Académie]] contre une petite récompense.
+2896|Repère cartographique
+2897|Recommandation de l'Académie
+2898|Une lettre de recommandation qui permet d'accéder à l'[[Académie Érudite]]. #L'Académie vole à travers toute l'Union Apostatique, mais elle plane en ce moment dans les environs. L'[[ascenseur d'entrée]] se trouve au sol, quelque part dans le [[nord de Hallowshire]] ; cette lettre vous en donnera l'accès.
+2899|Godelet frétillant
+2900|Une créature qui frétille et se tortille, vous regarde de ses petits yeux humides et pousse parfois des couinements aux intentions obscures. #Les diverses factions de [[Hallowshire]] pourraient s'intéresser à un tel spécimen ; peut-être l'Union Apostatique ou les Wikkans.
+2901|Objet de faction Infinis
+2902|Objet de faction Royaume Mécanique
+2903|Clé d'os
+2904|Une clé taillée dans de l'os. #Quand on la porte à l'oreille, on entend une toute petite voix : #<<« Cherche le marais »,>> semble-t-elle dire. <<« Cherche la coquille qui pointe vers le ciel. »>>
+2905|Visions en bouteille
+2906|Les visions en bouteille de Youssef.
+2907|Acte du Manoir Thornwood
+2908|Un acte frappé du sceau de cire de l'Union Apostatique, qui confère la propriété du [[Manoir Thornwood]] et de ses terres. #L'île est accessible par un ascenseur en bois à la [[lisière sud de Hallowshire]].
+2909|Acte de la maison du Sépulcre
+2910|Un acte frappé du sceau de cire du Royaume Infini, qui confère la propriété d'une maison au [[Sépulcre]].
+2911|Acte de la maison de Ferropolis
+2912|Un acte frappé du sceau de cire du Royaume Mécanique, qui confère la propriété d'une maison à l'extérieur de [[Ferropolis]].
+2913|Passe-partout du Manoir Thornwood
+2914|Une lourde clé, trouvée soigneusement cachée dans le [[Manoir Thornwood]]. #Le domaine Thornwood compte de nombreuses portes verrouillées ; cette clé les ouvrira peut-être.
+2915|Bras de statue au sablier
+2916|Un bras de pierre qui tient un sablier. #À la base du bras se trouve un mécanisme de bronze ; on dirait qu'il peut se fixer à quelque chose.
+2917|Bras de statue au serpent
+2918|Un bras de pierre autour duquel s'enroule un serpent. #À la base du bras se trouve un mécanisme de bronze ; on dirait qu'il peut se fixer à quelque chose.
+2919|Tête de statue
+2920|Une tête de pierre au visage vieux et ridé. #À la base du cou se trouve un mécanisme de bronze ; on dirait que cette tête peut se fixer à quelque chose.
+2921|Clé de l'annexe du manoir
+2922|Une clé rouillée qui ouvrirait un [[manoir délabré]], quelque part dans la [[forêt ouest]] de Hallowshire. #Cette clé vous a été donnée par la vierme de la cave du Manoir Thornwood, qui vous a demandé de récupérer un vieux grimoire...
+2923|Vieux grimoire
+2924|Un grimoire usé et poussiéreux, trouvé dans un manoir délabré. #Ses pages décrivent un sort élaboré qui lie une créature à un lieu. Est-ce le livre que la vierme de la cave du [[Manoir Thornwood]] vous a demandé de récupérer ?
+2925|Ameublement de l'Union
+2926|Ce contrat donne accès à l'ameublement de l'Union Apostatique pour redécorer une propriété. #Il est signé par le propriétaire des Vêtements Glorieux, à Hallow, qui fournira les articles. Notez que redécorer une propriété coûte généralement une petite somme.
+2927|Ameublement infini

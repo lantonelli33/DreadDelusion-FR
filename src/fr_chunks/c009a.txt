@@ -1,0 +1,150 @@
+2044|Le nombre de bières que vous avez bues. Buvez avec modération, et ne pilotez pas votre dirigeable sous l'emprise de l'alcool.
+2045|Notre monde est brisé depuis longtemps
+2046|mais l'espoir vacille encore
+2047|dans nos rêves les plus sombres.
+2048|Peu devineraient que notre sort serait
+2049|scellé sur les Îles Oniriques
+2050|un archipel presque oublié
+2051|des royaumes célestes du sud.
+2052|Sur ces îles étranges
+2053|l'Union Apostatique
+2054|ivre de pouvoir après avoir massacré
+2055|ses dieux jadis exaltés
+2056|...ne maintient qu'une maigre présence.
+2057|Sous son regard négligent
+2058|les forêts profondes et les lieux obscurs
+2059|grouillent d'égorgeurs... de cultistes
+2060|...et de pire encore.
+2061|Dans le désolé royaume infini
+2062|de pauvres âmes languissent sans mourir
+2063|dans des mausolées décrépits
+2064|...regrettant leur mortalité perdue.
+2065|Tandis que le royaume mécanique
+2066|régi par la logique tordue
+2067|de son monarque manufacturé
+2068|s'efforce de transformer non seulement le royaume
+2069|...mais la réalité elle-même.
+2070|Toutes ces régions ont leur rôle à jouer
+2071|dans cette histoire qui se déroule.
+2072|Mais elle commence à des brasses de profondeur, dans les Terres d'En-Bas
+2073|un désert dévasté
+2074|où nul ne peut respirer longtemps.
+2075|C'est ici qu'un secret attend
+2076|d'être découvert
+2077|par quelqu'un dont les rêves
+2078|brûlent plus fort que tous les autres.
+2079|...mais ces rêves s'embraseront-ils
+2080|en un destin radieux ?
+2081|Ou brûlerons-nous
+2082|...dans la folie du Délire ?
+2083|Échap
+2084|Espace
+2085|Entrée
+2086|Tab
+2087|Flèche haut
+2088|Flèche bas
+2089|Flèche gauche
+2090|Flèche droite
+2091|Maj gauche
+2092|Maj droite
+2093|Maj
+2094|Alt gauche
+2095|Alt droite
+2096|Alt
+2097|Ctrl gauche
+2098|Ctrl droite
+2099|Ctrl
+2100|Système gauche
+2101|Système droite
+2102|Menu contextuel
+2103|Retour arrière
+2104|Page suiv.
+2105|Page préc.
+2106|Origine
+2107|Fin
+2108|Inser
+2109|Verr. Maj
+2110|Verr. Num
+2111|Impr. écran
+2112|Arrêt défil.
+2113|Pause/Attn
+2114|Entrée (pavé num.)
+2115|Pavé num. /
+2116|Pavé num. *
+2117|Pavé num. +
+2118|Pavé num. -
+2119|Pavé num. .
+2120|Pavé num. =
+2121|Pavé num. 1
+2122|Pavé num. 2
+2123|Pavé num. 3
+2124|Pavé num. 4
+2125|Pavé num. 5
+2126|Pavé num. 6
+2127|Pavé num. 7
+2128|Pavé num. 8
+2129|Pavé num. 9
+2130|Pavé num. 0
+2131|Bouton gauche
+2132|Bouton droit
+2133|Bouton du milieu
+2134|Avant
+2135|Gauche/Droite
+2136|Haut/Bas
+2137|La traque de Vela Callose
+2138|Vous êtes enfermé dans une cellule depuis un certain temps.
+2139|Après des mois de détention dans une prison de l'Inquisition, vous avez été libéré à une condition : vous devez appréhender Vela Callose, la personne la plus dangereuse des royaumes célestes. Elle se trouve dans la forteresse voisine. ##Vous pourrez demander de l'aide à l'Inquisiteur Ignavius en chemin. Mais d'abord, vous devez obtenir et équiper une arme...
+2140|Après des mois de détention dans une prison de l'Inquisition, vous avez été libéré à une condition : vous devez appréhender Vela Callose, la personne la plus dangereuse des royaumes célestes. Elle se trouve dans la forteresse voisine. ##Vous pourrez demander de l'aide à l'Inquisiteur Ignavius en chemin.
+2141|Après des mois de détention dans une prison de l'Inquisition, vous avez été libéré à une condition : vous devez appréhender Vela Callose, la personne la plus dangereuse des royaumes célestes. Elle se trouve dans la forteresse voisine. ##L'Inquisiteur Ignavius vous a indiqué un autre accès à la forteresse, par un escalier sur le côté, qui pourrait faire couler moins de sang.
+2142|Vous avez affronté Vela Callose - la dangereuse cheffe mercenaire - mais n'êtes pas parvenu à l'appréhender comme convenu avec l'Inquisition. ##Vous devriez retourner voir la Grande Confesseuse et chercher pénitence.
+2143|Votre traque de Vela Callose continue. ##La Grande Confesseuse vous a chargé de rencontrer l'ancien intendant de Vela à la [[Caboche Branlante]] à Hallowshire, après le pont-portail de l'Union.##Pour avancer, il vous faudra obtenir un [[Passeport de l'Union]] quelque part à Pwyll.
+2144|Jack Basalt - l'ancien intendant de Vela - vous a parlé de trois anciens mercenaires de l'Étoile Noire qui pourraient vous aider à traquer Vela. ##Retrouvez chacun d'eux et ralliez-les à votre cause.
+2145|Vous avez trouvé et recruté une petite équipe d'anciens mercenaires de l'Étoile Noire. Avec leur aide, votre traque de Vela peut commencer pour de bon. ##Faites votre rapport à la Grande Confesseuse à bord de la Lumière Aveuglante pour planifier la suite.
+2146|La Grande Confesseuse vous a demandé d'[[activer]] la forteresse de la Lumière Aveuglante. Retournez au poste de pilotage où vous avez affronté Vela pour la première fois et [[utilisez les commandes.]]
+2147|Vous avez activé la Lumière Aveuglante, qui s'avère être en réalité un dirigeable parfaitement fonctionnel. ##Retournez voir la Grande Confesseuse pour planifier la suite.
+2148|La Grande Confesseuse vous a chargé de vous aventurer dans les [[Terres d'En-Bas]] pour poursuivre Vela Callose. ##Quand vous serez prêt, utilisez le [[panneau de commande]] du petit cotre - amarré au quai intérieur de la Lumière Aveuglante - pour lancer l'expédition.
+2149|La Grande Confesseuse vous a chargé de vous aventurer dans les [[Terres d'En-Bas]] pour poursuivre Vela Callose, mais le cotre s'est écrasé à l'arrivée. ##Vous devez traverser les Terres d'En-Bas et appréhender Vela.
+2150|Vous avez affronté Vela Callose dans les Terres d'En-Bas, mais elle vous a transpercé de sa lame - et votre dieu gardien vous a arraché à une mort certaine. ##Vous devriez faire votre rapport à la Grande Confesseuse, à bord de la Lumière Aveuglante.
+2151|Vela Callose s'est emparée du Berceau - un ancien vaisseau emberien qui abrite une entité puissante. ##Aucun vaisseau ne peut percer son bouclier protecteur : vous devez obtenir un [[dirigeable]] et explorer les [[îles lointaines]] à la recherche d'un moyen d'améliorer le cotre.
+2152|Vela Callose s'est emparée du Berceau - un ancien vaisseau emberien qui abrite une entité puissante. ##Vous avez amélioré le cotre avec la Sphère de Rasmussen, ce qui vous permet de lancer un assaut. Parlez à vos camarades de l'Étoile Noire et, quand vous serez prêt, activez le [[panneau de commande]] du cotre.
+2153|Vous avez lancé un assaut sur le Berceau avec vos compagnons de l'Étoile Noire. ##Frayez-vous un chemin parmi les mercenaires de l'Étoile Noire et affrontez Vela Callose une dernière fois.
+2154|Le voyage a été long, mais vous avez enfin mis en échec Vela Callose - la hors-la-loi la plus puissante des royaumes célestes - et vous êtes retrouvé face à l'Ange qu'elle avait exhumé des Terres d'En-Bas.
+2155|Assaut sur le Berceau
+2156|Vous avez lancé un assaut sur le Berceau. ##Arrivé au quai avant avec le cotre, vous devez faire le reste du chemin à pied.
+2157|Vous avez lancé un assaut sur le Berceau et devez maintenant trouver un moyen d'entrer dans la structure. ##L'entrée principale est impénétrable, mais Caxton Frost comptait trouver une sorte d'entrée dérobée ; vous devriez le rejoindre.
+2158|Vous avez lancé un assaut sur le Berceau et devez maintenant trouver un moyen d'entrer dans la structure. ##Caxton Frost a trouvé un passage par un conduit d'aération, mais la turbine doit être arrêtée. Il vous a demandé de trouver un [[interrupteur de sécurité]] dans les niveaux inférieurs, sous l'endroit où le cotre s'est amarré.
+2159|Grâce à l'interrupteur de sécurité, vous avez arrêté la [[turbine]] d'un conduit d'aération, ce qui devrait donner accès à la structure principale du Berceau. ##Prenez un ascenseur pour revenir au [[niveau principal]] et [[accédez au conduit.]]
+2160|Grâce à l'interrupteur de sécurité, vous avez arrêté la [[turbine]] d'un conduit d'aération, ce qui devrait donner accès à la structure principale du Berceau. ##Vous avez cependant découvert que certains de vos compagnons n'ont pas survécu.
+2161|Vous avez accédé à la structure principale du Berceau. ##Vous devez trouver un chemin à travers, afin d'affronter Vela.
+2162|Vous avez accédé à la structure principale du Berceau. ##Une entité holographique vous a appris que l'Ange s'est répliqué - et ce petit Rejeton de l'Ange vous barre la route. Mais si vous trouvez quatre [[terminaux de dérogation]] répartis dans le Berceau, vous pourrez peut-être le neutraliser sans combat.
+2163|Après avoir accédé à la structure principale du Berceau, vous êtes parvenu à vaincre au combat un rejeton répliqué de l'Ange. ##Plus rien ne se dresse entre vous et Vela.
+2164|Après avoir accédé à la structure principale du Berceau, vous êtes parvenu à vaincre un rejeton répliqué de l'Ange en surchargeant le système de relais d'énergie. ##Plus rien ne se dresse entre vous et Vela.
+2165|Dans les profondeurs du Berceau, vous avez trouvé Vela - mais elle ne se rendra pas sans combattre.
+2166|Dans les profondeurs du Berceau, vous avez trouvé Vela, et vous êtes parvenu à la convaincre de déposer les armes. ##Il ne reste plus qu'à affronter ce soi-disant Ange.
+2167|Dans les profondeurs du Berceau, vous avez trouvé Vela, et vous êtes parvenu à la vaincre au combat. ##Il ne reste plus qu'à affronter ce soi-disant Ange.
+2168|Dans les profondeurs du Berceau - Vela n'étant plus une menace - il ne reste plus qu'à affronter ce soi-disant Ange.
+2169|Vous avez conversé avec l'Ange - une entité plus puissante même qu'un dieu - et avez décidé du sort même du monde.
+2170|Terres d'En-Bas
+2171|Vous êtes arrivé dans les Terres d'En-Bas pour affronter Vela Callose. ##Votre cotre s'est écrasé, et l'air est saturé d'un miasme mortel. Vous devez avancer.
+2172|Vous traversez les Terres d'En-Bas pour affronter Vela Callose. ##Il y a une station d'autovoitures qui pourrait vous mener rapidement en ville ; vous devriez enquêter.
+2173|Vous traversez les Terres d'En-Bas pour affronter Vela Callose. ##Il y a une station d'autovoitures qui pourrait vous mener rapidement en ville, mais l'autovoiture nécessite une sorte de [[clé]]. Votre seul espoir est de fouiller la [[forêt de champignons]] en contrebas.
+2174|Vous traversez les Terres d'En-Bas pour affronter Vela Callose. ##Il y a une station d'autovoitures qui pourrait vous mener rapidement en ville, et vous vous êtes procuré une [[clé d'autovoiture]]. Vous devriez rejoindre le reste de votre équipe à la station.
+2175|Vous traversez les Terres d'En-Bas pour affronter Vela Callose. ##Il y a une station d'autovoitures qui pourrait vous mener rapidement en ville, et vous vous êtes procuré une [[clé d'autovoiture]]. Vous devriez l'utiliser sur les [[commandes de l'autovoiture]].
+2176|Vous traversez les Terres d'En-Bas pour affronter Vela Callose. ##Vous avez activé une autovoiture qui devrait vous emmener dans la ville en ruine qui s'étend devant vous.
+2177|Vous traversez les Terres d'En-Bas pour affronter Vela Callose. ##Vous êtes arrivé dans les ruines urbaines denses d'une ancienne cité emberienne. Vous devez avancer et trouver un moyen d'atteindre Vela.
+2178|Vous traversez les Terres d'En-Bas pour affronter Vela Callose. ##Vous avez trouvé un grand amphithéâtre avec une autovoiture à son sommet, mais il n'y a aucun moyen de monter depuis ce niveau. Il vous faudra peut-être descendre pour trouver un chemin vers le haut.
+2179|Vous traversez les Terres d'En-Bas pour affronter Vela Callose. ##Vous êtes descendu dans le quartier des taudis, abandonné depuis longtemps ; peut-être y a-t-il un moyen de grimper sur l'une des structures géantes voisines ?
+2180|Vous traversez les Terres d'En-Bas pour affronter Vela Callose. ##Vous avez atteint le sommet de structures exceptionnellement hautes. Rejoignez l'[[autovoiture]] au sommet du plus haut bâtiment.
+2181|Vous traversez les Terres d'En-Bas pour affronter Vela Callose. ##Vous avez atteint le Berceau, une structure véritablement immense. Vous devriez y pénétrer et affronter Vela Callose.
+2182|Vous avez affronté Vela Callose dans les Terres d'En-Bas, avant qu'elle ne vous transperce de son épée.
+2183|L'Intendant
+2184|Vous êtes chargé de rencontrer l'ancien intendant de Vela à la Caboche Branlante à Hallowshire, après le pont-portail de l'Union. ##Il détient des informations utiles à votre traque de Vela.
+2185|Vous avez recruté Jack Basalt pour votre traque de Vela. ##Il est retourné à la forteresse de Vela, la Lumière Aveuglante.
+2186|Jack Basalt vous a parlé de « l'Emberienne » - une ancienne mercenaire de l'Étoile Noire qui porte une armure emberienne antique complète. ##Avant de la recruter, il faut d'abord la trouver. Renseignez-vous à Hallow ; les commerçants l'ont peut-être vue.
+2187|Vous devez recruter « l'Emberienne » - une ancienne mercenaire de l'Étoile Noire qui porte une armure emberienne antique complète. ##L'aubergiste de la Caboche Branlante pense qu'elle loge dans la forêt, à l'ouest. Quelqu'un d'autre en sait peut-être plus.
+2188|Vous devez recruter « l'Emberienne » - une ancienne mercenaire de l'Étoile Noire qui porte une armure emberienne antique complète. ##Le marchand de l'Emporium des Curiosités pense qu'elle campe dans la forêt à l'ouest, près d'une gigantesque turbine rouillée.
+2189|Vous avez parlé à l'Emberienne dans son camp de la forêt de Hallowshire, mais elle refuse de vous aider. ##Peut-être pourrez-vous en apprendre davantage sur sa prochaine destination, auprès d'elle - ou dans son camp.
+2190|Vous avez parlé à l'Emberienne, qui refuse de vous aider. ##Mais vous avez trouvé une note qui mentionne une boutique à la flèche de cristal, où elle a acheté une sorte de clé. Vous devriez trouver cette boutique.
+2191|Vous avez parlé à l'Emberienne, qui refuse de vous aider. ##Elle se dirige vers les ruines emberiennes de Rustburg, avec une clé achetée dans une boutique à la flèche de cristal. Vous devriez trouver cette boutique.
+2192|Pour suivre l'Emberienne dans sa quête, il vous faut une clé bien précise. ##L'Emporium des Curiosités de Hallow en a une - mais le marchand ne la cédera pas à moins de vingt pièces.
+2193|Vous avez obtenu une clé qui vous permettra de suivre l'Emberienne. ##Elle ouvre les ruines emberiennes de la ville de Rustburg, au sud-est de Hallowshire.

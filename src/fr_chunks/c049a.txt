@@ -1,0 +1,222 @@
+10413|Actuellement, toutes mes escouades de la Milice sont occupées à maintenir l'ordre en ville, alors une vraie mission de récupération devra attendre. Mais il y avait dans la caravane un objet en particulier dont nous ne pouvons tout simplement pas nous passer.
+10414|Ce que vous cherchez, c'est une [[capsule de fret royale]] contenant un [[coffre]]. Elle devrait se trouver quelque part [[au nord-ouest d'ici]], dans la forêt au-delà des terres agricoles.
+10415|<<Le Facteur sourit d'un air maternel.>> ##Si vous pouvez me rapporter le contenu de ce coffre, je pense que vous et moi aurons une relation très fructueuse.
+10416|<<Le Facteur Royal lève les yeux vers vous par-dessus ses petites lunettes cerclées de fil de fer.>> ##Avez-vous trouvé la cargaison, citoyen ? Sinon, j'ai bien peur de ne pas avoir de temps pour vous.
+10417|<<Le Facteur hausse les sourcils et pousse un léger sifflement.>> ##Pas personnellement, mais nous devrions tout de même le remercier. Après tout, il vient de sauver votre tête et la mienne, voyez-vous ?
+10418|<<Le Facteur garde un visage de joueur de cartes impénétrable.>> ##C'est le [[Président Duncan]] – l'inimitable premier dirigeant de la Guilde des Machinistes.
+10419|Apparemment, notre Roi est convaincu qu'il possédait une connaissance cruciale de la voie à suivre pour le Royaume. Depuis sa mort, la Guilde essaie de l'extirper de son cerveau.
+10420|En attendant, vu l'instabilité actuelle, Sa Majesté a décrété que la tête serait transférée à Ferropolis et exposée à la vénération publique. Pour remonter le moral, voyez-vous ?
+10421|<<Elle tapote doucement le bocal de verre et vous sourit.>> ##Je ne sais pas vous, mais je me sens déjà mieux.
+10422|Oui, réglons votre affaire, voulez-vous ? <<Elle sort un parchemin d'aspect officiel et commence à le remplir.>> ##Pas d'inquiétude – il résistera à l'examen. Après tout, il est tout à fait authentique.
+10423|<<[Montrer le ticket que vous avez volé]>> Numéro 115.
+10424|<<[inventer un numéro]>> Numéro 53.
+10425|Un ticket ? Quel ticket ?
+10426|<<[Montrer le « passeport »]>> Mikhail m'envoie. Il vous dit bonjour.
+10427|Attendez, j'ai des questions à vous poser.
+10428|C'est scandaleux ! Je vais porter plainte !
+10429|Pardon, que faites-vous ici, exactement ?
+10430|@@ Alors, comment connaissez-vous Mikhail ? On dirait que vous lui devez une sacrée faveur.
+10431|[Attendre en silence qu'elle ait fini]
+10432|D'accord, d'accord, je m'en vais.
+10433|À quoi pensiez-vous ?
+10434|Honnêtement, je ne me suis pas lavé depuis des semaines.
+10435|Je ne connais pas cette expression.
+10436|<<[Poser la tête marinée sur son bureau]>> Un de vos amis ?
+10437|Qu'a-t-elle de si important, cette tête ?
+10438|Alors, à propos de ce permis de voyage...
+10439|<<Vous prenez le cornet et le portez à votre oreille.>>
+10440|<<Ça ne ressemble pas au message du Roi.>>
+10441|<<À l'intérieur de la boîte jaune se trouve une console mécanique, avec une sorte de cornet acoustique pendu à un fil en tire-bouchon.>> ##<<Des sons métalliques s'échappent de son pavillon.>>
+10442|<<Votre cerveau est submergé par une cacophonie de bruits déchiquetés. Puis vous réalisez que c'est une sorte de musique d'un autre monde...>>
+10443|<<La musique pulse selon une mesure étrangère, défiant vos tentatives d'en suivre le rythme. Des voix fantomatiques et inhumaines se chevauchent comme des vagues. On dirait un souvenir d'avant la création de l'univers...>>
+10444|<<Ça ne ressemble pas au message du Roi. Il faudra essayer une des autres boîtes.>>
+10445|<<Vous entendez deux personnes converser doucement, leurs voix résonnant comme à l'autre bout d'un long couloir de pierre.>>
+10446|« Là, là. Ça va aller. » ##« ((Comment)) ça va ((aller)) ? Lydia vient de ((disparaître)), et personne ne s'en souvient. J'ai l'impression que mon cerveau fond et me coule par les oreilles ! »
+10447|« Je sais, je sais. Tout ce que je veux dire, c'est qu'on s'a l'un l'autre, et que moi je pars nulle part. » ##<<Une pause.>> « Je faisais la vaisselle aujourd'hui. T'as déjà remarqué combien on a d'assiettes ? Assez pour cinq personnes, pas deux. »
+10448|« Bah... c'est pratique d'en avoir en plus, non ? » ##« Tu ((sais)) bien qu'on n'a pas les moyens d'avoir plus que ce qu'il nous faut. On avait un lit en plus, aussi, avant de le vendre. Et ce berceau. »
+10449|« Je... j'imagine que c'était bien d'avoir des invités. Avant tout ça, je veux dire. » ##« Et tu te ((souviens)) d'avoir jamais eu des invités ? » <<Une pause.>> « Combien de personnes vivaient dans cette maison, Kwesi ? »
+10450|<<Une longue pause.>> « Je... je ne sais pas. » ##« Non. Moi non plus. »
+10451|<<Un long silence, puis une série de drôles de petits bruits mouillés.>> ##« Hé, hé ! Qu'est-ce que tu fais ? » ##« Pardon, je devrais arrêter ? »
+10452|« ... j'ai pas dit d'arrêter. » ##<<Vous entendez des soupirs reconnaissants, un gloussement, puis un gémissement amoureux. Vous raccrochez vite le cornet avant d'en entendre davantage.>>
+10453|<<La voix d'un vieil homme résonne à l'autre bout.>> ##Allô ? Allô ? Quelqu'un m'entend ? Je ne sais pas où je suis... je vous en prie. Il fait froid...
+10454|<<Le vieil homme ne semble pas pouvoir vous entendre.>> ##Je ne vois rien. Je... je ne sens plus mon corps. Il y a quelqu'un ? Allô ? Je vous en prie, s'il y a quelqu'un, dites quelque chose...
+10455|<<D'abord vous n'entendez qu'un sifflement, puis l'air qu'Aphra fredonnait. Une voix sans genre annonce avec une régularité mécanique :>> ##SIX. UN. SIX. TROIS. DEUX. PAUSE. CINQ. DEUX. SIX. AULNE. BANTAM. DEUX. PAUSE. QUATRE. SIX...
+10456|<<La voix continue son bourdonnement, puis se répète. Ce doit être le message du Roi.>> ##<<Vous griffonnez tout ce que vous pouvez, puis raccrochez le cornet.>>
+10457|<<C'est un tourbillon de bruit : voix qui bavardent, bribes de chansons, étranges crissements mécaniques. À un moment, vous entendez votre propre nom. Vous raccrochez précipitamment le cornet.>>
+10458|[Prendre le cornet et écouter]
+10459|[Continuer d'écouter]
+10460|[Raccrocher le cornet]
+10461|Oui, je vous entends !
+10462|Qui parle ?
+10463|Restez calme. Je vais essayer de vous aider.
+10464|Halte, citoyen ! N'interférez ((en aucun cas)) avec ces limaces à soie, ou vous en répondrez devant la Guilde des Machinistes.
+10465|Elles sont sous protection royale, alors passez votre chemin. ##<<Une limace à soie commence à tâter son arme avec curiosité.>> Hé ! Laisse ça ! S'il te plaît ?!
+10466|Pourquoi ne devrais-je pas interférer avec elles ?
+10467|Je n'y pensais même pas.
+10468|<<Un vieil homme est assis à regarder les oiseaux.>> ##Faveur du Roi, mon pote. Sans vouloir te vexer, je suis venu ici pour être seul.
+10469|<<Il vous examine d'un air soupçonneux.>> Un ami de qui ?
+10470|Je te connais ni d'Ève ni d'un Emberien, mon pote. Si c'est tout, tu peux filer.
+10471|<<Il évite soigneusement de regarder le billet.>> Ah oui ? Eh ben, bonne chance pour les trouver.
+10472|T'es bête ou quoi ? C'est une sorte de pavillon – comme un p'tit bâtiment sans murs, juste le toit et des piliers. Tout le monde sait ça. ##Y en a un juste là-bas, si t'as besoin qu'on te rafraîchisse la mémoire.
+10473|<<Au moment où vous vous détournez, il reprend la parole.>> ##Oh, mon pote ? Tu pourrais essayer de revenir [[à la nuit tombée]]. Y a des gens qui viennent ici se détendre après une dure journée de travail, quoi.
+10474|<<Le vieil homme vous examine d'un air soupçonneux.>> Hein ? Qui demande ?
+10475|<<Il se détend.>> Ah, parfait. Je me doutais que t'en étais un, mais on n'est jamais trop prudent de nos jours. ##Je m'appelle [[Ngozi]]. Content de rencontrer un autre ami d'Aphra.
+10476|Je l'ai pas vue aujourd'hui, mais essaie de revenir [[à la nuit tombée]]. Elle est toujours enfermée à gratter du papier au Machinarium pendant la journée. Elle descend ici pour se détendre, quoi.
+10477|C'est tout, mon pote ?
+10478|On est des âmes sœurs. Enfin, on aime tous les deux s'asseoir dans ce parc, en tout cas. Elle a des idées vraiment bizarres. Remarque, elle dirait peut-être la même chose de moi.
+10479|T'as l'air d'un drôle de zigoto. Elle a tendance à les attirer. En plus, t'avais l'air un peu perdu. Elle attire aussi ceux-là.
+10480|<<Un vieil homme est assis à regarder les oiseaux.>> ##Faveur du Roi, mon pote. Dis, t'aurais pas vu [[Aphra]] dernièrement ? Tu sais, cette fille Machiniste qui traîne toujours par ici à la nuit tombée...
+10481|<<Les sourcils de Ngozi se froncent d'inquiétude.>> Peux pas ? Comment ça... ? ##<<Puis il se reprend.>> Bien sûr, bien sûr. C'est pas à moi de fourrer mon nez dans les affaires des Machinistes, non, non...
+10482|<<Il vous fixe un moment, la bouche entrouverte, puis se reprend.>> ##Oh ! Euh, eh bien... on dirait qu'elle a eu ce qu'elle méritait ! Tu sais que j'ai jamais fait confiance à cette fille ? La trahison ne paie jamais, voilà ce que je dis...
+10483|<<Les sourcils de Ngozi se froncent d'inquiétude.>> J'espère qu'elle a pas d'ennuis... ##Bah, je suis sûr qu'elle sait ce qu'elle fait.
+10484|Ouais. ##<<Il reporte son attention sur les oiseaux.>>
+10485|<<Ngozi crache par terre et lève les yeux au ciel.>> ##[[Mode débogage]], t'as dit ? J'ai jamais entendu une telle connerie. Vas-y, fais de ton pire.
+10486|Ah bon ? Remarque, ma mémoire est plus ce qu'elle était.
+10487|Excusez-moi, avez-vous vu Aphra dernièrement ?
+10488|Excusez-moi, êtes-vous... « Un Ami » ?
+10489|Eh bien, de moi, je suppose.
+10490|Personne en particulier.
+10491|<<[Lui montrer le billet énigmatique]>> Quelqu'un m'a demandé de le rencontrer ici.
+10492|C'est peut-être une question bête, mais qu'est-ce qu'un kiosque ?
+10493|D'accord, j'ai compris.
+10494|Ne vous inquiétez pas, j'ai parlé à Aphra. Nous sommes... amis.
+10495|Comment connaissez-vous Aphra ?
+10496|Pourquoi pensiez-vous que je pouvais la connaître ?
+10497|Faveur du Roi à vous, Ngozi.
+10498|Personne. Laissez tomber.
+10499|Je... ne peux pas vous le dire.
+10500|Elle conspirait contre le Roi. J'y ai mis fin.
+10501|Elle... a dû partir à l'étranger en mission officielle. Je ne sais pas si elle reviendra.
+10502|Circulez, citoyen. Le [[Roi]] a horreur des traînards.
+10503|<<Le garde crie avec une énergie frénétique sur tous les passants.>>##Circulez, circulez ! Arrêtez de bayer aux corneilles ! Ce qu'il y a au-dessus de vous ne vous regarde ((pas)) !
+10504|<<La surface du tableau d'affichage disparaît entièrement sous des couches et des couches de papier, tandis que des bougies à moitié fondues s'abritent à son pied. Un écriteau en haut indique :>> ##PERSONNES DISPARUES
+10505|<<Un avis en particulier attire votre regard. Il semble relativement récent, et est écrit d'une main en pattes d'araignée...>>
+10506|<<Cet avis semble relativement récent, écrit d'une main en pattes d'araignée.>>
+10507|Cher Enfant, ##Je sai pas pourquoi j'écris ça. Je sai pas qui tu es. Je me souviens même pas de ton Nom. Je sai juste qu'il y a un Trou dans ma vie & Rien ne le remplit.
+10508|Si tu es réel, s'il te plé rentre à la maison. Je veux me sentir bien à nouveau. ##– Oleg Igorovich
+10509|<<Ce doit être l'avis dont parlait Sunil. Il indique le chemin d'une maison sur l'îlot nord-est de Ferropolis, accessible par la porte arrière de la ville.>>
+10510|<<Quelque chose vous attire dans cet étrange avis. Peut-être devriez-vous proposer votre aide ?>> ##<<L'avis indique le chemin d'une maison sur l'îlot nord-est de Ferropolis, accessible par la porte arrière de la ville.>>
+10511|<<L'avis indique le chemin d'une maison sur l'îlot nord-est de Ferropolis, accessible par la porte arrière de la ville.>>
+10512|<<Cet avis est écrit au dos d'un bordereau de pétition royale, apparemment par plusieurs mains différentes.>>
+10513|[[DISPARUE DEPUIS 2 MOIS]] : Edith Ng, 71 ans, plombière à la retraite, vue pour la dernière fois en visite chez Quarshie le Tailleur. Cheveux foncés + peau brun clair. Mal embouchée & fume comme une cheminé. Se dispute âprement sur tout sujet qui la froisse, & ne peut en aucun cas être raisonnée ni apaisée.
+10514|Elle manque beaucoup à ses 3 enfants, 14 petits-enfants, 6 arrière-petits-enfants, & 7 oiseaux-mimes. ##Merci de signaler toute apparition à Chartreuse Ng, aux bons soins d'Amrit Kaur, 14 place du Rempart, Ferropolis, RM.
+10515|<<Cet avis a visiblement été imprimé à la planche de bois, ce qui suggère qu'il existe en de multiples exemplaires identiques.>>
+10516|[[À L'ATTENTION DE TOUS LES VRAIS PATRIOTES]] ! ##Une Commémoration aura lieu le Mois 3, Jour 32, Heure 17 pour les Citoyens perdus de Progrès, marquant le Cinquième Anniversaire de sa Chute, au Parc de l'Unisson, Ferropolis.
+10517|Le Comité Citoyen de Commémoration de la Catastrophe continuera de pétitionner notre gracieux Roi pour obtenir des Réponses sur le sort de nos Proches, & à défaut pour que ceux encore portés Disparus soient déclarés Morts & reçoivent les Honneurs qui leur sont dus.
+10518|<<Cet avis est d'une écriture brouillonne, maculée de taches de thé et de brûlures.>>
+10519|Qu'est-ce qui nous est arrivé, B ? Je te vois tous les jours, et chaque fois tu me traites comme un Étranger. Ta famille fait comme si elle m'avait jamais rencontré. Tu m'as apri tout ce que je sais.
+10520|T'as vraiment oublié cette nuit où tu m'as sauvé la vie, sur le toit de la Roue qui Grince ? Ou tu fais semblan ? C'est ma Faute ? Je t'ai fait du tort ?
+10521|<<Cet avis est récent, écrit en majuscules soignées.>>
+10522|[[QUELQU'UN SE SOUVIENT-IL]] : que Vidal le marchand de visions ait eu un Assistant ? Jeune homme, petit, essayant sans succès de se laisser pousser la Barbe, courtois à l'Excès. Allait souvent chercher des Objets sur les étagères du haut, et appelait son maître Patron.
+10523|Plusieurs Personnes se souviennent de cet homme, mais pas de son Nom. Toute personne ayant des Informations est priée de détacher un Coupon et de nous écrire ou de nous rendre visite à sa Convenance.
+10524|<<Cet avis est vieux et délavé, à moitié caché sous plusieurs autres plus récents.>>
+10525|Je me réveille et je fais chauffer une casserole d'eau et mon amie n'est plus là. Je fais la queue à la station d'invocation et mon amie n'est plus là. Je fais la grille de la Dépêche Royale et mon amie n'est plus là.
+10526|Je garde les gamins de ma cousine, et je ris à leurs jeux idiots, et mon amie n'est plus là. Je vais voir les vers à soie de mon voisin du dessous pendant qu'il est en rotation, et mon amie n'est toujours pas là.
+10527|Je t'en prie, sois en vie. Je t'en prie, sois en sécurité. Je suis tellement perdue, putain.
+10528|<<Vous placez la bougie d'Oleg parmi les autres et allumez la mèche. Une douce lueur verte baigne les feuilles de papier, chacune marquant une vie et un nom.>>
+10529|<<Vous pensez à la fille d'Oleg, et à toutes ses sœurs, et à tous ceux pour qui il n'y aura jamais de bougies.>> ##<<Puis vous pensez aux visages que vous avez vus en venant ici.>>
+10530|<<Vous pensez à la fille d'Oleg, et à tous ceux pour qui il n'y aura jamais de bougies.>> ##<<Puis vous pensez aux visages que vous avez vus en venant ici.>>
+10531|<<Qu'ont-ils perdu qu'ils ne s'autorisent pas à pleurer ? De qui ressentent-ils l'absence sans même le savoir ? Combien font semblant de ne pas voir l'abîme, de peur d'y être entraînés eux aussi ? Combien pensent que ça ne pourrait jamais leur arriver ?>>
+10532|<<Derrière vous, quelqu'un se met à chanter. D'une voix rauque et hésitante d'abord. Sans paroles – juste un air plaintif et lancinant. Quelque chose comme une élégie, quelque chose comme un hurlement.>>
+10533|<<Une prière et une promesse. Un hymne pour les disparus.>>
+10534|<<[Allumer une bougie pour la fille d'Oleg.]>>
+10535|<<[Lire l'un des avis.]>>
+10536|<<[Chercher l'avis décrit par Sunil.]>>
+10537|<<[Relire l'avis d'Oleg.]>>
+10538|<<[Parcourir les autres avis.]>>
+10539|<<[Laisser le tableau d'affichage.]>>
+10540|<<[Lire un autre avis.]>>
+10541|<<Une affiche temporaire sur du papier rouge délavé est épinglée au tableau, indiquant : « MODE DÉBOGAGE ».>>
+10542|<<Pas de réponse. Vous ne vous attendiez tout de même pas à ce qu'un tableau d'affichage vous réponde ?>>
+10543|<<Rien ne semble se passer, mais quand vous détournez les yeux un instant puis regardez à nouveau, l'affiche « MODE DÉBOGAGE » a disparu. Était-elle vraiment là ?>>
+10544|<<Une bouteille de verre siffle à votre oreille et se fracasse contre le chambranle. Son lanceur est un homme d'âge mûr, visiblement très ivre.>>
+10545|Gui – <<Il a le hoquet.>> – ((putain)) t'es ((qui ?)) Shors d'ma ffoutue ((maison !))
+10546|<<Les yeux de l'homme s'écarquillent en vous reconnaissant, et il se met à vous enfoncer le doigt dans la poitrine.>>
+10547|<<Les yeux de l'homme s'écarquillent en vous reconnaissant, et une profonde rougeur envahit ses joues.>>
+10548|Toi ! T'es c'te – hic – ((Inquishiteur)) ! Shpèce de... shuceur d'limaces, ((bâtard)) défaitishte ! Qu'esse t'as fait d'mon [[enfant]], shale... ##<<Il a encore le hoquet.>> ...((enfoirés !))
+10549|Toi. T'es c'te – hic – ((Inquishiteur)). ##É-écoute, c'te fois... c'était jushte une fois... ça voulait ((rien)) dire, shale... <<Il a encore le hoquet.>> ...((enfoiré !))
+10550|<<L'homme vous scrute sans vous reconnaître.>> Frrrr... ontière ? Plein d'– hic ! – gens à la frontière. Écoute... ##<<Il vous pointe du doigt.>> J'te connais ((PAS)), bordel.
+10551|<<Il réfléchit un moment.>> ##Tu sais quoi ? Rien à foutre. Voilà c'que j'dis. Rien à foutre ! Qu'ils passent tous. Qu'ils... fassent sauter l'((Roi !))
+10552|Ça leur apprendra à m'prendre mon [[enfant]]. ##<<Il a encore le hoquet.>>
+10553|<<L'homme peine à fixer les yeux sur vous.>> ##Moi... ça va ? Moi ça ((va)) ? Mon [[enfant]] est ((parti)) et tu ((me)) d'mandes si ça va ?!
+10554|Shpèce de... shuceur d'limaces ! Tête de piaf ! Shale... ##<<Il a le hoquet>> ...enfoiré !
+10555|Grrr... enc'r toi ? ##Jushte... dégage. Ch'ais même plus. <<Il a le hoquet.>>
+10556|<<Oleg grogne en vous voyant. Une sorte de grille de mots est à moitié remplie sur la table.>> ##Encore toi ? Je ne me suis pas assez humilié ?
+10557|Alors laisse-moi tranquille. Je me suis assez humilié.
+10558|<<Oleg grogne.>> La prochaine fois, je ne te raterai pas.
+10559|Qu'esse-tu-me-veux... qui d'mande ?
+10560|Avis, avis... ##<<Il a le hoquet.>> Ouais, j'ai mis un avis. Et alors ?
+10561|((Rien à foutre)) d'tout ça. Qui s'en soucie ? À quoi bon ? Tout l'monde disparaît d'nos jours. Ça sert à rien. <<Hic.>>
+10562|Aventu... ? T'es un putain d'av – <<hic>> pardon – d'aventurier ? Qu'esse ça veut ((dire)), bordel ?
+10563|Oooh, tu vas... tu vas m'trancher avec ton ((épée)) ? <<Il fait de grands moulinets avec les mains.>>
+10564|<<Il louche en regardant l'insigne.>> ##Quoi... ? ##<<Il vous dévisage en plissant les yeux.>> Hein. Tu sais quoi ?
+10565|((Au diable)) la machi... machina... la foutue ((Guilde)). Trente ans d'service et pas un seul en a eu ((rien à foutre)) d'moi !
+10566|<<Il se frotte les yeux et vous fixe.>> Quoi... ? C'est vraiment... ? ##Hé. ((Hé.)) T'es pas mon gosse. J'le ((sens)). T'es qu'un foutu ((escroc !))
+10567|Sale crapule ! Fripouille ! Bâtard d'– <<hic>> – gobelin !
+10568|<<Si vous voulez en tirer quoi que ce soit d'utile, il faudra le dessoûler.>>
+10569|<<Vous tâtez vos poches, mais il semble que vous n'en ayez plus.>>
+10570|<<L'homme hausse les épaules et la boit. Ses yeux s'écarquillent et ses mains se mettent à trembler. Puis il se vide une cruche d'eau sur la tête.>>
+10571|<<L'homme hausse les épaules et la boit. Ses yeux s'écarquillent tandis qu'il regarde autour de lui avec émerveillement. Puis il vous regarde.>> ##Oh. Étranger. Je suis tellement ((désolé)).
+10572|<<Il secoue la tête pour s'éclaircir les idées.>> Pfiou !
+10573|<<L'homme cligne des yeux de surprise, puis vous rend la gifle.>> ##Salaud ! Pour qui tu te prends, à entrer chez moi –
+10574|<<Il plisse les yeux.>> ((Aïe.))
+10575|<<Oleg vous lance un regard noir.>> C'est ça, ton idée de l'aide ? ##Tu as perdu ton temps. [[Mon enfant]] est parti, et moi je suis toujours là. C'est tout ; affaire classée, fin du message.
+10576|Je n'((ai)) pas d'enfant. Autrefois, oui. Galette Myshkin et Indira Myshkin. Mortes jeunes. Je les ai enterrées moi-même. De l'histoire ancienne. Tu vois bien que je vis seul ici.
+10577|Mais... le mois dernier, j'ai trouvé quelque chose. Un [[médaillon]], au milieu du bric-à-brac au fond de ce placard que je n'ouvre jamais. Il dit : « à mon père ». Je ne le reconnais pas, et pourtant je sais que je l'ai déjà vu.
+10578|J'y ai réfléchi, et il n'y a qu'une réponse. ##Le médaillon est à moi. J'((ai)) eu un autre enfant. Un que j'ai je ne sais comment [[oublié]].
+10579|Voilà, maintenant tu connais toute cette triste histoire. Pathétique, hein, un homme adulte qui pleure sur un fantasme ? ##Je me fiche que tu me croies. Laisse-moi juste me noyer en paix.
+10580|Comme tu veux. Je n'ai plus de fierté à préserver.
+10581|Bon, tu as fini de me tourmenter ?
+10582|<<Oleg rit amèrement.>> Toute une énigme, hein ? Tu ((imagines)) quel mauvais père il faut être ?
+10583|Je ne peux pas l'expliquer. Ou du moins... ##<<Il vous regarde avec prudence.>> ... pas à toi.
+10584|D'abord j'ai pensé que c'était à mon ex-femme, hein ? Alors j'envoie une lettre à la vieille harpie. Elle dit qu'il a dû tomber de la poche d'une de mes « catins ». Ha ! J'aimerais bien.
+10585|Puis je remarque d'autres choses. Ce pot en argile tout moche ; qui l'a fait ? Pas Indira. Ou ces marques de taille sur le mur ; à qui ? Indira n'a jamais été aussi grande.
+10586|T'as déjà eu l'impression d'avoir perdu quelque chose, sans savoir quoi ? D'être incomplet, sans savoir comment ? Pendant des années j'ai ressenti ça.
+10587|Alors, quand l'idée m'est venue, j'ai su tout de suite. C'était ça. La pièce manquante.
+10588|Rien. Tu vois mon problème ? Il n'y a aucun indice. La douleur est bien pire maintenant que je sais – et pourtant, je n'ai aucun moyen d'y mettre fin.
+10589|Je me suis dit que si je buvais assez, j'oublierais à nouveau. Pas de chance.
+10590|Alors tu vois : l'affaire est désespérée. Et la seule personne qui pourrait aider ne me parlerait jamais. Comme je l'ai dit, tu perds ton temps.
+10591|<<Oleg vous examine, pesant ses options.>> ##Hrm. Bon, si ça peut te faire me laisser en paix...
+10592|À l'ouest de cette ville, il y a un endroit appelé la [[Bibliothèque du Mensonge]]. Aucun panneau n'y mène, et aucune carte ((officielle)) ne l'indique, mais elle est là.
+10593|Prends mon [[médaillon]] et montre-le à la [[bibliothécaire]], et peut-être – ((peut-être)) – elle t'aidera.
+10594|Écoute, je ne suis pas sentimental. Je sais que mon enfant est peut-être mort, ou pire. Tout ce que je veux, c'est connaître son [[nom]] et son [[sort]]. Au moins je saurai qui pleurer.
+10595|<<Oleg vous examine, pesant ses options.>> ##J'ai servi ce royaume pendant de nombreuses années. À garder la frontière, à saisir la contrebande.
+10596|On saisit toutes ((sortes)) de contrebande. Si une partie disparaissait, personne ne le remarquerait.
+10597|Oleg Igorovich, je présume.
+10598|Attendez, je vous connais. Vous êtes ce garde-frontière que j'ai rencontré au pont-porte.
+10599|Monsieur, vous allez bien ?
+10600|Alors vous ((êtes)) bien Oleg Igorovich.
+10601|Qu'est-ce que c'est que cette histoire d'enfant ?
+10602|J'ai encore des questions sur votre enfant.
+10603|Je vous laisse à votre gueule de bois.
+10604|J'ai vu votre avis de disparition. Je suis là pour aider.
+10605|Je suis aventurier. Je pourrais peut-être retrouver votre enfant.
+10606|<<[Montrer l'insigne]>> La Guilde s'intéresse à votre cas, citoyen.
+10607|<<[Mentir]>> Père, c'est moi ! Ça fait si longtemps...
+10608|<<[Lui donner une potion d'endurance.]>>
+10609|<<[Lui donner une potion de vérité.]>>
+10610|<<[Lui donner une gifle.]>>
+10611|Gardez cette idée. Je reviens tout de suite.
+10612|Comment ça, parti ?
+10613|Alors pourquoi avoir mis cet avis ?
+10614|Où devrais-je commencer à chercher ?
+10615|Comment peut-on oublier son propre enfant ?
+10616|Comment pouvez-vous être sûr que c'est vraiment votre médaillon ?
+10617|Pouvez-vous me dire quoi que ce soit sur l'enfant ?
+10618|Et si je parlais à cette personne pour vous ?
+10619|Vous seriez surpris de ce que je peux faire si je suis correctement ((rémunéré)).
+10620|Je vais voir ce que je peux faire, monsieur Myshkin.
+10621|Laissez-moi d'abord vous demander autre chose.
+10622|<<Vous trouvez Oleg absorbé par une sorte de grille de mots, une bouteille d'alcool ouverte sur la table. Il ne lève pas les yeux.>>
+10623|<<Vous trouvez Oleg absorbé par une sorte de grille de mots. Il est sobre, mais quand il lève les yeux, vous voyez ses cernes.>> ##Encore toi. Tu viens jeter l'éponge ?
+10624|<<Oleg hausse les épaules.>> Tu es libre de perdre ton temps.
+10625|<<Oleg vous fixe longuement, sans émotion visible.>> ##Tu essaies de m'escroquer. Tu as juste pris ça dans un livre que tu as lu.
+10626|<<Oleg regarde le mur. Il tend la main vers une bouteille, puis s'arrête.>> ##... Aphra. Qu'est-ce que c'est que ce nom ? Ça a dû être l'idée de Geneviève. Je ne l'aurais jamais choisi.
+10627|Alors ? Tu as parlé au passé, alors je suppose que ce ne sont pas de bonnes nouvelles.
+10628|<<Vous racontez à Oleg une version partielle, disant que sa fille a été tuée quand Progrès est tombée aux mains de la Corruption. À un moment, ses mains se mettent à trembler, alors il les cache sur ses genoux.>>
+10629|<<Vous racontez à Oleg votre rencontre au camp des nettoyeurs, mais rien de plus. À un moment, ses mains se mettent à trembler, alors il les cache sur ses genoux.>>
+10630|<<Vous racontez à Oleg toute l'histoire, du camp des nettoyeurs à votre confrontation avec Sunil. À un moment, ses mains se mettent à trembler, alors il les cache sur ses genoux.>>
+10631|J'avais des soupçons, bien sûr. Que mon oubli n'était pas un accident. On sait tous que la Guilde modifie les gens – des gens normaux, pas seulement des escrocs et des saboteurs. Si on est observateur, on voit des signes partout. Seulement, on ne sait jamais à qui on peut le dire sans risque.
+10632|<<Il secoue la tête.>> Projet spécial. J'imagine que je devrais me sentir honoré. ##Ils auraient dû prendre soin d'elle. Lui donner un travail facile, une pension. Au moins une putain de ((médaille)).
+10633|Bon. Est-ce que tu... as encore mon [[médaillon]] ?
+10634|<<Il prend délicatement le médaillon à deux mains, comme s'il avait peur de le casser, et y appuie son front pendant ce qui semble une éternité.>>

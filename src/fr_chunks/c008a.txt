@@ -1,0 +1,200 @@
+1732|Morozov
+1733|Reza, la Saboteuse
+1734|Oleg Igorovich
+1735|Docteur Pripp
+1736|Yasmeen
+1737|Nadja
+1738|Lludd
+1739|Culwych
+1740|Maire Olwen
+1741|Dwynn
+1742|Nudd
+1743|Garde de l'Oignon Pourri
+1744|John Birdbark
+1745|Emyr
+1746|Ghutrid
+1747|Inquisiteur blessé
+1748|Vela Callose
+1749|Le monde est brisé. Sa surface est maudite, inhospitalière. Ceux qui restent s'accrochent à des îles dans le ciel. D'une manière ou d'une autre, vous le savez. ##Vous vous réveillez, groggy et désorienté.
+1750|Un étrange battement
+1751|Un étrange battement, en vous. Puis un autre. Vous avez la nausée ; vos jambes sont faibles. ##Soudain - une détonation et une douleur vive. Vous baissez les yeux ; il y a un trou sanglant dans votre poitrine. ##On dirait que votre cœur a explosé.
+1752|Équiper des objets
+1753|Pour équiper des objets, ouvrez le ((Journal)) et allez dans la fenêtre ((Équipement)).##Utilisez l'onglet ((Paquetage)) pour équiper armes, armures et accessoires.##Les deux autres onglets permettent d'équiper sorts et objets rapides.
+1754|Consommables et sorts
+1755|Les sorts et objets rapides doivent être équipés dans le menu ((Équipement)) avant usage.##Une fois équipés, appuyez sur [[Spell]] pour utiliser les sorts et sur [[Item]] pour utiliser les objets.##Vous pouvez faire défiler les objets équipés avec [[Switch Item]], et les sorts avec [[Switch Spell]].
+1756|Attributs de Délire
+1757|Il existe quatre ((Attributs de Délire)) - les attributs fondamentaux qui régissent vos compétences : ((Force, Sagesse, Ruse)) et ((Prestance)). ##Pour augmenter ces attributs, vous devez trouver suffisamment de ((Lueurs de Délire)) en explorant ou en accomplissant des quêtes.
+1758|Compétences
+1759|Diverses ((Compétences)) déterminent votre efficacité pour certaines tâches.##Certaines sont actives, comme le ((Crochetage)) ou l'((Érudition)), qui vous permettent d'interagir avec des objets du monde.##D'autres sont passives, comme la ((Défense)) et la ((Régén.)). ##Les compétences s'améliorent en augmentant l'((Attribut de Délire)) qui les régit, ou grâce à un équipement spécial.
+1760|Compétence de Crochetage
+1761|Certaines portes peuvent être déverrouillées avec un crochet.##Vos chances de réussite dépendent de votre compétence de ((Crochetage)) - elle-même régie par votre ((Ruse)).##En cas d'échec, l'un de vos crochets se brise.
+1762|Compétence d'Érudition
+1763|Certaines portes s'ouvrent grâce à des mécanismes cachés. Ces interrupteurs secrets exigent une compétence d'((Érudition)) suffisante et un peu de mana.##L'érudition est régie par votre ((Sagesse)). Vous pourrez peut-être l'augmenter davantage grâce à un équipement spécial.
+1764|Compétence de Charme
+1765|Certains personnages vous cacheront des informations. Vous devrez les persuader de parler librement.##Votre réussite dépend de votre compétence de ((Charme)).##Le Charme est régi par votre attribut de ((Prestance)). Vous pourrez peut-être l'augmenter davantage grâce à un équipement spécial.
+1766|Combat
+1767|Arme dégainée, appuyez sur [[Attack]] pour effectuer une attaque normale.##Maintenez la touche pour une attaque plus lente mais plus puissante.
+1768|Discrétion
+1769|Bien souvent, le combat peut être évité. Appuyez sur [[Crouch]] pour passer en mode furtif ; vos pas ne feront aucun bruit. ##Vous pouvez aussi vous faufiler derrière un ennemi pour une attaque furtive. Les dégâts infligés aux ennemis qui ne vous ont pas repéré sont multipliés.
+1770|Les dégâts de vos attaques dépendent de votre ((Endurance)) actuelle - moins vous en avez, moins vous infligez de dégâts. ##Votre endurance maximale diminue aussi lentement avec le temps. Si elle tombe à la moitié de sa valeur d'origine, vous serez ((Fatigué)), ce qui réduit temporairement toutes vos statistiques. ##L'endurance maximale se restaure en dormant dans un lit ou avec une Potion d'Endurance.
+1771|Blocage et parade
+1772|Maintenez [[Block]] pour réduire les dégâts ennemis.##Si vous bloquez juste au moment où l'attaque ennemie porte, vous la ((Parez)). Une parade réussie annule tous les dégâts et déséquilibre l'ennemi. ##Bloquer et parer sont impossibles quand votre endurance est vide.
+1773|Artisanat
+1774|Les établis vous permettent de modifier votre équipement.##Le minerai améliore armes et armures. Le fil améliore les vêtements.##Cherchez dans le monde des matériaux rares pour créer un équipement encore meilleur.
+1775|Alchimie
+1776|Les tables d'alchimie vous permettent de préparer des consommables en combinant deux ingrédients.##On trouve des herbes un peu partout, qui peuvent être combinées pour créer des potions.##De nombreux objets différents peuvent être combinés pour des résultats uniques.
+1777|Points de Cristal
+1778|Les ((Points de Cristal)) restaurent votre ((Mana)). ##Utilisez le sort Retour pour revenir au dernier Point de Cristal visité. Vous réapparaîtrez aussi au dernier Point de Cristal utilisé en chargeant la partie.
+1779|Classe de démo - Voleur
+1780|L'équipement d'un petit voleur. ##Cette [[Classe de démo]] est agile, avec quelques talents de [[Crochetage]]. Vous commencerez avec une dague et une armure de cuir basique. ##((Les classes ne sont disponibles que dans cette démo. Dans le jeu complet, vous façonnerez votre personnage en jouant.))
+1781|Classe de démo - Mercenaire
+1782|L'équipement d'un guerrier aguerri. ##Cette [[Classe de démo]] a de solides compétences de combat et commence avec une armure robuste, mais il lui manque les compétences plus spécialisées des autres classes.  ##((Les classes ne sont disponibles que dans cette démo. Dans le jeu complet, vous façonnerez votre personnage en jouant.))
+1783|Classe de démo - Érudit du chiffre
+1784|L'équipement d'un lanceur de sorts. ##Cette [[Classe de démo]] dispose de plusieurs sorts et d'une bonne compétence d'[[Érudition]], mais manque d'une bonne arme offensive. ##((Les classes ne sont disponibles que dans cette démo. Dans le jeu complet, vous façonnerez votre personnage en jouant.))
+1785|Classe de démo - Noble
+1786|L'équipement d'un noble sûr de lui. ##Cette [[Classe de démo]] excelle dans les défis de dialogue, avec de hautes compétences de [[Charme]] et de [[Marchandage]]. ##((Les classes ne sont disponibles que dans cette démo. Dans le jeu complet, vous façonnerez votre personnage en jouant.))
+1787|État
+1788|Votre état est représenté par trois statistiques : ((Santé)), ((Mana)) et ((Endurance)).##Pour vous rétablir, reposez-vous dans un lit ou buvez une potion.
+1789|Mort
+1790|Une entité puissante s'intéresse à vous. ##Par sa grâce, vous serez arraché aux griffes de la mort et transporté vers un ((Autel de la Mort)), sans perdre d'objets ni de progression.
+1791|Régions
+1792|L'Union Apostatique a installé de nombreux ponts de contrôle à travers le pays. ##Pour passer dans une autre région, il vous faudra un ((Passeport de l'Union)) - un par poste de contrôle.
+1793|Sauvegarde auto
+1794|Le jeu sauvegarde votre progression à intervalles réguliers, par exemple en changeant de région, en utilisant un ((Point de Cristal)) ou en quittant le jeu.
+1795|Les ((Lueurs de Délire)) s'obtiennent en ramassant des crânes bleus ou en accomplissant des quêtes. ##Rassemblez assez de Lueurs pour gagner un ((Point de Délire)), qui permet d'améliorer vos Attributs.##Ouvrez votre ((Journal)) et allez dans la fenêtre ((Personnage)) pour dépenser vos Délires.
+1796|Moment de la journée
+1797|À mesure que la grande étoile neuronique traverse le ciel, la journée passe par l'aube, midi, le crépuscule et la nuit.##Certaines zones changent selon le moment de la journée. ##Pour faire passer le temps, reposez-vous dans un lit.
+1798|Lits
+1799|Se reposer dans un lit restaure votre santé, votre mana et votre endurance maximale. ##On peut louer des lits pour une bouchée de pain dans les auberges.##Vous trouverez aussi des lits sans surveillance un peu partout. Certains ne sont toutefois pas sûrs, et vous prendrez un risque en y dormant.
+1800|Logement
+1801|Ouvrez le coffre pour obtenir l'((Acte du manoir)), puis utilisez la petite maquette de maison en bois pour améliorer votre manoir. Certaines améliorations exigent de vous reposer dans un lit ; il y en a un derrière vous.
+1802|Vous ne pouvez pas quitter cette île dans cette version de démo.
+1803|Votre dirigeable
+1804|Avec un dirigeable en votre possession, vous voilà un véritable capitaine des cieux. ##Vous pouvez lancer le sort [[Réembarquement d'urgence]] pour retourner à votre dirigeable à tout moment. Faites-le si vous vous retrouvez bloqué loin de votre navire. ##Vous pouvez débarquer n'importe où, mais il est souvent judicieux de le faire aux [[Quais à dirigeables]], où vous pourrez utiliser les [[Postes de dirigeable]] pour améliorer et modifier votre navire. Pour acheter de nouvelles améliorations, rendez visite aux différents membres de la [[Guilde des dirigeables]], qu'on trouve souvent sur les quais. ##Si vous débarquez en survolant la terre ferme, votre dirigeable [[jettera l'ancre]]. Interagissez avec l'ancre pour [[descendre]] ou [[remonter]] rapidement. ##Consultez aussi le menu [[Commandes]] pour vous familiariser avec le pilotage du dirigeable.
+1805|Une étrange carte...
+1806|RUSTBURG, bourg marchand.
+1807|Ici se trouve la plus grande ruine emberienne des Îles Oniriques. ##Nous faisons commerce de métal des Terres d'En-Bas et d'antiquités emberiennes.
+1808|AVIS À TOUS
+1809|En cette année 1406, la ville de Rustburg est déclarée abandonnée. Par décret des Apostats, nulle pièce ne changera de mains ici. ##Que ceci serve d'avertissement à tous ceux qui abritent des Wikkans et leurs dieux immondes.
+1810|TERRES DES CADAVRES
+1811|Vous entrez dans le domaine des Cadavres. ##Seuls ceux qui sont loyaux à notre cause pourront entrer au Donjon des Cadavres.
+1812|CROISADES CADAVÉRIQUES
+1813|Cette statue est érigée en mémoire de tous les Infinis qui ont perdu la vie lors des Croisades Cadavériques. ##Toute créature est libre de suivre sa nature, qu'elle soit prédateur ou proie. Nul ne devrait avoir honte de ses instincts.
+1814|ATTENTION : Île vagabonde !
+1815|La Société Géologique de l'Union Apostatique a classé cette île comme Île vagabonde, car elle est connue pour dériver de manière erratique. Autrement dit, elle ne sera peut-être pas toujours là...
+1816|Passage interdit
+1817|Le propriétaire des lieux ne vous laissera pas aller plus loin.
+1818|Vieux mécanismes
+1819|Vous reconnaissez dans ces vieilles machines des reliques de la Guerre des Dieux ; hors d'usage et pour la plupart inutiles. On voit rarement de tels engins étranges hors du Royaume Mécanique de nos jours.
+1820|Un bureau encombré
+1821|Un assortiment de cartes, de notes et de schémas encombre la table, détaillant les projets des mercenaires de l'Étoile Noire. L'un d'eux attire votre attention : une expédition vers les Terres d'En-Bas maudites, loin sous les royaumes célestes...
+1822|Bonus de Santé
+1823|Votre Santé maximale a été temporairement augmentée. Vous sentez presque la magie chiffrée dans les battements de votre cœur.
+1824|Bonus d'Agilité
+1825|Votre Agilité a été temporairement augmentée. Vous vous sentez léger comme une plume.
+1826|Bonus de Régén.
+1827|Votre Régén. a été temporairement augmentée. Vous récupérerez bien plus vite.
+1828|Bonus d'Incantation
+1829|Votre Incantation a été temporairement augmentée. Attention à ne pas vous roussir les sourcils avec ces sorts.
+1830|Bonus d'Attaque
+1831|Votre Attaque a été temporairement augmentée. Vous pourriez fendre un casque en deux. Probablement.
+1832|Bonus de Crochetage
+1833|Votre Crochetage a été temporairement augmenté. Aucune serrure ne vous résiste.
+1834|Bonus de Charme
+1835|Votre Charme a été temporairement augmenté. Qui pourrait bien vous résister ?
+1836|Bonus de Marchandage
+1837|Votre Marchandage a été temporairement augmenté. Personne ne vous roulera de sitôt.
+1838|Bonus d'Érudition
+1839|Votre Érudition a été temporairement augmentée. Tout vous semble soudain tellement plus clair.
+1840|Bonus de Défense
+1841|Votre Défense a été temporairement augmentée. Vous vous sentez comme un château. Un château plutôt charnu et spongieux.
+1842|Bonus de Mana
+1843|Votre Mana a été temporairement augmenté. Votre esprit pétille d'une puissance accrue.
+1844|Bonus d'Endurance
+1845|Votre Endurance a été temporairement augmentée. Ces collines ne vous essouffleront plus.
+1846|Fatigué
+1847|Votre endurance est basse : vous êtes Fatigué, ce qui réduit tous vos Attributs principaux de 1. Pour récupérer, reposez-vous dans un lit ou utilisez une Potion d'Endurance.
+1848|Maudit
+1849|Vous avez été Maudit, ce qui réduit tous vos Attributs principaux de 1.
+1850|Empoisonné
+1851|Vous êtes empoisonné ! Vous subirez des dégâts au fil du temps.
+1852|Chanceux
+1853|Vous êtes Chanceux. Tout vous semble soudain un peu plus facile. Tous vos Attributs principaux sont augmentés de 1.
+1854|Régénération
+1855|Défensif
+1856|Régénération de Santé
+1857|Un sort restaure progressivement votre Santé. La magie chiffrée coule dans vos veines, donnant à votre peau une pâle lueur bleue.
+1858|Armes empoisonnées
+1859|Vous avez enduit vos armes d'un poison mortel. Les ennemis que vous frappez subiront des dégâts au fil du temps.
+1860|Bonus allié
+1861|Un allié a amélioré vos statistiques.
+1862|Vitesse enchantée
+1863|Un sort augmente fortement votre Agilité. Attention à ne pas tomber du bord des Royaumes célestes...
+1864|Révéler la vérité
+1865|Vous voyez temporairement la vérité des choses. Cet effet révèle les secrets dissimulés par la magie d'illusion.
+1866|Sort d'effacement
+1867|Vous êtes temporairement invisible ; vos ennemis ne vous verront pas venir.
+1868|Ivre
+1869|Vous êtes ivre. Certaines statistiques ont augmenté, d'autres ont baissé. Buvez avec modération, ou vous risquez de vous réveiller dans un lac sans pantalon.
+1870|Sommeil agité
+1871|Votre sommeil est agité ; vos rêves sont étranges. ##Vous voyez une cité aux tours étincelantes s'effondrer en poussière dans une lumière aveuglante. Vous sentez un monstre glisser dans votre gorge, chaud et agréable. Et vous entendez les cris de votre mère tandis que vous fuyez pour sauver votre vie. ##Vous vous réveillez en sueur froide. Il y a du sang sur votre oreiller.
+1872|Rêves étranges
+1873|Vous rêvez d'un voyage, à travers des villes étrangères et des contrées exotiques. Mais à votre retour, tout a changé. Vous cherchez vos amis, mais ne les trouvez pas. Vous cherchez l'être aimé, mais il a disparu. Vous retrouvez vos parents ; mais ils sont morts et enterrés sous des pierres tombales. ##Soudain, l'avenir se déploie devant vous, limpide. Tous ceux que vous aimez retourneront à la poussière. ##Vous vous réveillez en hurlant. Du sang coule le long de votre cou.
+1874|Rêves vivifiants
+1875|Vous rêvez que vous planez à travers les royaumes célestes. Vos ailes vous portent au-dessus de forêts denses, de métropoles tentaculaires et de ruines croulantes. Vous vous posez dans un champ de fleurs éclatantes sous une étoile verte, et sentez une brise fraîche vous envelopper. ##Vous vous réveillez inspiré, sachant que tout est possible. Vous remarquez à peine le sang sur votre oreiller.
+1876|À VENDRE : Manoir Thornwood
+1877|Un manoir bicentenaire, jadis majestueux et raffiné, aujourd'hui tombé en ruine. ##Le domaine couvre une île entière, juste au sud de Hallowshire. Avec le bon investisseur, il pourrait redevenir un domaine florissant. ##Pour tout renseignement, voyez le greffier du conseil de Hallow.
+1878|Une curieuse trouvaille
+1879|Vous trouvez des papiers et des rouleaux de parchemin consacrés à l'étude de divers monstres. ##La plupart semblent porter sur le vierme ; un organisme parasite qui se sert de son hôte pour se nourrir des rêves de ses proies.
+1880|Vous trouvez de nombreux documents sur la théorie et la pratique de la magie chiffrée. Tous semblent porter sur un unique sort capable d'emprisonner même les créatures les plus violentes, en les confinant dans un rayon limité. Certaines pages sont déchirées, des passages arrachés. Vous ne trouvez pas le sort en question.
+1881|Une petite forge fonctionnait ici ; peut-être seulement pour entretenir un arsenal personnel limité. Les lames sont d'une forme étrange et rouillées au-delà de toute réparation. Elle n'a pas servi depuis un bon moment.
+1882|La statue a une présence obsédante, mais il semble que certains éléments manquent. En y regardant de plus près, cela paraît intentionnel. Peut-être que remettre les pièces manquantes révélera une fonction cachée.
+1883|Il semble manquer quelque chose à cette statue.
+1884|Il manque encore quelque chose à cette statue.
+1885|AVIS DU CONSEIL DE L'UNION APOSTATIQUE
+1886|Aux propriétaires actuels ou futurs du domaine du Manoir Thornwood : ##Cette mine est délabrée et a été condamnée. ##Sa remise en état sera incluse dans l'[[Amélioration de l'atelier]], disponible à l'achat à un [[Poste de propriété]].
+1887|Aux propriétaires actuels ou futurs du domaine du Manoir Thornwood : ##Cette chapelle est délabrée et a été condamnée. ##Sa remise en état sera incluse dans l'[[Amélioration de la bibliothèque]], disponible à l'achat à un [[Poste de propriété]].
+1888|Aux propriétaires actuels ou futurs du domaine du Manoir Thornwood : ##Cette annexe troglodyte est délabrée et a été condamnée. ##Sa remise en état sera incluse dans l'[[Amélioration du jardin]], disponible à l'achat à un [[Poste de propriété]].
+1889|À L'ATTENTION DE TOUS LES CITOYENS
+1890|En réponse aux récents Outrages du vil SABOTEUR, les Serviteurs de Sa Majesté mènent une OPÉRATION DE SÉCURITÉ dans ce District.##Quiconque contreviendra à cet Ordre sera présumé Agent du Saboteur et traité en conséquence.##LONGUE VIE AU ROI.##Siècle 0, Année 27, Mois 6, Jour 45
+1891|Il est de la plus haute Importance que vous signaliez immédiatement tout signe de Corruption aux Autorités compétentes de votre District. CONNAISSEZ CES PRÉSAGES :##1) Comportement inhabituel ou Difformités physiques chez le Bétail et autres Animaux.##2) Confusion à retrouver votre Chemin en des Lieux familiers.##3) Mirages de l'Œil et de l'Oreille.##4) Goût ou Odeur de Lilas là où il n'y a point de Lilas.##LONGUE VIE AU ROI.##Siècle 0, Année 26, Mois 3, Jour 13
+1892|Parti travayer
+1893|Je revien - Ça vous regard pas !!! ##Strictement AUCUN prospectus, pamflets, missionaires, chanteurs de noëls, colekteurs d'ongles de pieds ni autres Fripouilles. ##ATTENTION À L'HOMME. ##- Oleg Myshkin
+1894|La cité du ((PROGRÈS)) est le lieu où notre glorieux Royaume ((FORGE L'AVENIR)) - de nos propres Mains. De Passionnantes Opportunités s'offrent aux : ##Tisseurs de Fil ##Moustaches Phosphorescentes ##Opérateurs de Tour à Vapeur et de Perceuse à Colonne ##Ouvriers de l'Air Comprimé (prime de risque applicable) ##Graveurs de Runes d'Infracoque (taille inférieure à 1,50 m exigée) ##Fumigateurs du Vide et Déthaumaturgistes ##LONGUE VIE AU ROI. Siècle 0, Année 19, Mois 6, Jour 59
+1895|Tableau de service d'urgence
+1896|Citoyens Wong, Murray, Ustinov – Garde de l'école ##Citoyens Heinz, Krupke, Singh, Ghazaryan – Patrouille de rue ##Citoyens Roth, Doyle, Filipovich – Visites d'assistance et entretien des barricades ##Citoyenne Onwurah – Service de crèche ##Citoyens Gallo et Kenzie – Service à l'infirmerie ##Citoyen Muir – Intendant et présentateur du spectacle de talents
+1897|FORÊT DE PWYLL
+1898|Cette plateforme descend vers la [[Forêt de Pwyll.]] ##ATTENTION : Contrairement aux ascenseurs bidirectionnels dernier cri de Hallowshire, celui-ci est à sens unique.
+1899|Le panneau indique :
+1900|Par ici ##[[LA LUMIÈRE AVEUGLANTE]]##Forteresse.
+1901|Par ici ##[[PWYLL]],##Où se trouve le village de Pwyll.
+1902|Par ici ##[[VILLAGE DE PWYLL]],##Fournisseurs du prophétique thé de Voyanchampi.
+1903|Par ici ##[[FORT DE LA GUERRE DES DIEUX]].##((Ces mots ont été barrés, et quelqu'un a griffonné))##L'Honorable Camp des Mercenaires de l'OIGNON POURRI
+1904|Par ici ##[[LE CHAMPIGNON SACRÉ]].##((Quelqu'un a griffonné)) Aenguin va te faire foutre ((en dessous.))
+1905|Par ici ##[[LE CHAMPIGNON SACRÉ]].
+1906|Par ici ##[[LA CABOCHE BRANLANTE]].##Ye Olde Pub, servant de la bière et offrant le gîte et le couvert.
+1907|Par ici ##[[HALLOWSHIRE]]##((Une note a été ajoutée :))##Administré par le conseil de Hallow depuis 1442.
+1908|Par ici ##[[HALLOW]].##
+1909|Par ici ##[[RUSTBURG]].##
+1910|Par ici ##[[MANOIR THORNWOOD]].##
+1911|Par ici ##[[BEFFROI DE HALLOW]].## ((Le panneau est vieux et usé.))
+1912|Par ici ##[[CHÂTEAU DE HALLOW]].## ((Quelqu'un a griffonné)) LIEU MAUDIT ((en dessous)).
+1913|Par ici ##[[MINES DE HALLOW]].## ((Quelqu'un a griffonné)) BANDITS ((en dessous)).
+1914|Par ici ##[[RUINES DE PAEGUTH]].##
+1915|Par ici ##[[QUAI DES ESQUIFS]].##
+1916|Par ici ##[[LE ROYAUME INFINI]].##
+1917|Par ici ##[[LA CITÉ DU SÉPULCRE]].##
+1918|Par ici ##[[DONJON DES CADAVRES]].##
+1919|Par ici ##[[FERMES À CHAIR]].## Pour tout renseignement, voyez l'honorable PENITENT THAW.
+1920|Par ici ##[[LES MINES DE CRISTAL]].##
+1921|Par ici ##[[MINES]].##
+1922|Par ici ##[[MAUSOLÉE VII]].##
+1923|Par ici ##[[MAUSOLÉE IX]].##
+1924|Par ici ##[[LE DOMAINE RHYDDER]].##
+1925|Par ici ##[[LE MANOIR DE LA DUCHESSE]].##
+1926|Par ici ##[[RUINES EMBERIENNES]].##
+1927|Par ici ##[[LE ROYAUME MÉCANIQUE]].## ((Quelqu'un a griffonné)) Le Royaume est BRISÉ
+1928|Par ici ##[[FERROPOLIS]],## Plus grande et plus prospère cité des Îles Oniriques.
+1929|Par ici ##[[FABRIQUE ROYALE DE VISIONS]].##Renseignez-vous dès aujourd'hui pour devenir ouvrier des visions. Le Royaume veut vos rêves !
+1930|Par ici ##[[LA TOUR DE MOROZOV]].##
+1931|Par ici ##[[CHEZ SAMMOL]].## ((Une note a été grossièrement ajoutée :))##Les histoires de Horace Metcalfe, c'est les meilleures !
