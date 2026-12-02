@@ -4,7 +4,7 @@ Traduction française complète de **Dread Delusion** (Lovely Hellplace / DreadX
 
 Elle s'appuie sur [BepInEx](https://github.com/BepInEx/BepInEx) et [XUnity.AutoTranslator](https://github.com/bbepis/XUnity.AutoTranslator) : le jeu n'est pas modifié, les textes sont remplacés à l'affichage.
 
-> ⚠️ **Projet de fan, non officiel**, sans lien avec Lovely Hellplace ni DreadXP. La traduction a été produite avec l'aide d'une IA puis installée ; elle n'a pas encore été relue intégralement en jeu. Signalez les coquilles et textes restés en anglais dans les [Issues](../../issues).
+> ⚠️ **Projet de fan, non officiel**, sans lien avec Lovely Hellplace ni DreadXP. La traduction a été produite avec l'aide d'une IA puis installée. Signalez les coquilles et textes restés en anglais dans les [Issues](../../issues).
 
 ## Installation (Windows / Steam)
 
