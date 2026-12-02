@@ -85,3 +85,6 @@ Start=Start
 Select=Select
 [Controller]=[Manette]
 [Next]=[Suivant]
+// Message de changement d'alignement de faction (assemblé par le jeu : nom + phrase + niveau)
+sr:"^(.+?) now considers you:(\s*)(.+)$"=$1 vous considère désormais :$2$3
+sr:"^(.+?) now consider you:(\s*)(.+)$"=$1 vous considèrent désormais :$2$3
