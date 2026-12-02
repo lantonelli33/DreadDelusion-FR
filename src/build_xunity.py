@@ -23,7 +23,9 @@ def render(s):
 
 
 def render_item(s):
-    return re.sub(r"\s*#\s*", "\r\n\r\n", s.strip())
+    # le jeu colore aussi [[...]] / <<...>> dans les descriptions d'objets
+    # (sauts de ligne d'abord : les couleurs ajoutent elles-memes des '#')
+    return render(re.sub(r"\s*#\s*", "\r\n\r\n", s.strip()))
 
 
 def render_book(s):
