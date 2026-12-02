@@ -46,9 +46,9 @@
 2863|Poison sacrificiel
 2864|Ce flacon de liquide cramoisi porte l'étiquette « Poison sacrificiel ». #Il a été trouvé dans une pièce secrète du [[château de Hallowshire]] - le prêtre wikkan du château pourra peut-être expliquer à quoi il sert.
 2865|Collier du sacrifice
-2866|Un simple collier serti de topazes. Le sceau se traduit à peu près par « Sacrifice » - ou peut-être « Martyre ». #Ce collier était porté par la [[Reine des Infinis]] quand elle n'était qu'une princesse, sacrifiant docilement sa vie pour son royaume comme son père l'ordonnait.
+2866|Un simple collier serti de topazes. Le sceau signifie à peu près « Sacrifice » - ou « Martyre ». #La [[Reine des Infinis]] le portait quand elle n'était qu'une princesse, sacrifiant docilement sa vie pour son royaume sur ordre de son père.
 2867|Fiole des plus heureux souvenirs
-2868|Une potion préparée par [[Penitent Thaw]] à partir des plus heureux souvenirs récoltés dans la bouillie mentale.#Elle sent l'herbe fraîchement coupée et le pain tout juste sorti du four ; le parfum d'un être aimé ; une pluie battante qui met fin à des décennies de sécheresse, réveillant enfin la terre morte.
+2868|Une potion préparée par [[Penitent Thaw]] avec les plus heureux souvenirs tirés de la bouillie mentale.#Elle sent l'herbe coupée et le pain chaud ; le parfum d'un être aimé ; la pluie qui met fin à des décennies de sécheresse et réveille la terre morte.
 2869|Sang d'un serviteur loyal
 2870|Un flacon de sang, censément celui d'un fidèle du [[Roi Encapuchonné]]. #Il est noir et visqueux. Quand on retourne le flacon, le sang s'accroche obstinément au verre et coule aussi lentement que du magma.
 2871|Clé de la crypte du Château de côtes
@@ -72,15 +72,15 @@
 2889|Carnet compromettant
 2890|Un carnet appartenant à Jerome Verrier, l'Éthériste en chef de l'Académie Érudite. #Il détaille les expériences illégales qu'il mène sur un dieu captif. [[L'Inquisition voudrait sûrement voir ça]]...
 2891|Carnet de cartographie
-2892|Un carnet bourré de cartes et de schémas.#Une fois équipé, il permet de [[marquer des repères importants]] et d'étendre la carte de votre journal. #Ce carnet est enchanté de chiffre, si bien que ses cartes se mettent à jour par magie même si le paysage change.
+2892|Un carnet bourré de cartes et de schémas.#Une fois équipé, il permet de [[marquer des repères importants]] et d'étendre la carte du journal. #Enchanté de chiffre, il met ses cartes à jour par magie quand le paysage change.
 2893|Carte chiffrée de cartographie
 2894|Une carte que vous avez dressée dans votre Carnet de cartographie. #Cette carte est enchantée de chiffre pour se mettre à jour par magie même si le paysage change. Vous pouvez la donner à un [[érudit de l'Académie]] contre une récompense.
 2895|Un croquis de repère que vous avez fait dans votre Carnet de cartographie. #Seul, ce n'est qu'un détail insignifiant, mais il aidera à étoffer la carte de la région de l'Académie. Vous pouvez le donner à un [[érudit de l'Académie]] contre une petite récompense.
 2896|Repère cartographique
 2897|Recommandation de l'Académie
-2898|Une lettre de recommandation qui permet d'accéder à l'[[Académie Érudite]]. #L'Académie vole à travers toute l'Union Apostatique, mais elle plane en ce moment dans les environs. L'[[ascenseur d'entrée]] se trouve au sol, quelque part dans le [[nord de Hallowshire]] ; cette lettre vous en donnera l'accès.
+2898|Une lettre de recommandation donnant accès à l'[[Académie Érudite]]. #L'Académie vole à travers l'Union et plane en ce moment non loin. Son [[ascenseur d'entrée]] se trouve au sol, quelque part dans le [[nord de Hallowshire]].
 2899|Godelet frétillant
-2900|Une créature qui frétille et se tortille, vous regarde de ses petits yeux humides et pousse parfois des couinements aux intentions obscures. #Les diverses factions de [[Hallowshire]] pourraient s'intéresser à un tel spécimen ; peut-être l'Union Apostatique ou les Wikkans.
+2900|Une créature qui se tortille, vous fixe de ses petits yeux humides et pousse parfois d'étranges couinements. #Les factions de [[Hallowshire]] pourraient s'intéresser à un tel spécimen ; l'Union Apostatique ou les Wikkans, peut-être.
 2901|Objet de faction Infinis
 2902|Objet de faction Royaume Mécanique
 2903|Clé d'os

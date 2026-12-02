@@ -68,7 +68,7 @@
 2674|Armure de hors-la-loi
 2675|Une armure cloutée. #Les hors-la-loi des royaumes célestes agrémentent souvent leur équipement de clous et de pointes grossiers, afin que même leur corps serve d'arme brutale.
 2676|Heaume rouillé
-2677|Un heaume rouillé, comme on en trouve sur bien des champs de bataille. #Depuis la Guerre des Dieux, les royaumes célestes ont vu se multiplier les chiens de guerre, qui vendent leur épée au plus offrant. Ils sont souvent mal équipés, avec des armures comme celle-ci.
+2677|Un heaume rouillé, comme on en trouve sur bien des champs de bataille. #Depuis la Guerre des Dieux, les royaumes célestes regorgent de chiens de guerre vendant leur épée au plus offrant, souvent bien mal équipés.
 2678|Heaume de hors-la-loi
 2679|Un heaume clouté, modifié à la mode des hors-la-loi. #Les royaumes célestes sont vastes, et nombre d'îles inexplorées abritent des vauriens. Ce heaume a été garni de clous, peut-être pour assener de vilains coups de tête.
 2680|Un vieux haubert de mailles qui a beaucoup servi. #Rouillé par endroits, certains anneaux déformés par les coups de batailles lointaines, il offre encore une protection correcte.
@@ -117,11 +117,11 @@
 2724|Armure emberienne
 2725|De nouveau pleinement fonctionnelle, l'Armure emberienne enveloppe son porteur comme une seconde peau, drapant la chair mortelle d'une puissance immortelle. #Augmente considérablement la [[Santé, le Mana]] et l'[[Endurance]] maximum.
 2726|Heaume emberien endommagé
-2727|Fêlé et incomplet, peut-être, mais vous voyez tout de suite que ce heaume est emberien, issu des panoplies légendaires portées par ces guerriers morts depuis longtemps lors de leur conquête du monde et de ses civilisations « inférieures ». #Augmente légèrement toutes les [[Compétences]].
+2727|Fêlé et incomplet, peut-être, mais ce heaume est à l'évidence emberien, issu des panoplies légendaires de ces guerriers disparus qui conquirent le monde et ses peuples « inférieurs ». #Augmente légèrement toutes les [[Compétences]].
 2728|Heaume emberien
 2729|Entièrement restauré, le Heaume emberien est un chef-d'œuvre d'un âge lointain. Le porter, c'est être couronné à nouveau de la puissance qui balaya des civilisations entières. #Augmente considérablement toutes les [[Compétences]].
 2730|Masque de gobelin
-2731|Un bout de bois grossièrement sculpté en forme de visage, qui permet d'[[Envoûter]] des ennemis plus puissants. #On voit les gobelins de Hallowshire porter ces choses grossières. Quand on le pose sur son visage, un sentiment étrange vous envahit ; comme si vous étiez quelqu'un d'autre...
+2731|Un bout de bois grossièrement sculpté en visage, qui permet d'[[Envoûter]] des ennemis plus puissants. #Les gobelins de Hallowshire portent ces choses grossières. Quand on le pose sur son visage, on se sent étrangement devenir quelqu'un d'autre...
 2732|Capuche de cultiste
 2733|Un morceau de tissu en lambeaux qui peut masquer le visage. #Il est très étrange au toucher, et une fois enroulé autour de la tête, on a la curieuse sensation d'être observé.
 2734|Heaume de croisé
@@ -144,7 +144,7 @@
 2751|Effacement
 2752|Rend le lanceur invisible, réduisant fortement la distance à laquelle il peut être repéré. #De tels sorts sont très utilisés par les gangs criminels de Lundel et de Slev, ce qui oblige de nombreux commerçants à investir dans des protections de dissipation.
 2753|Invoquer un squelette
-2754|Invoque un serviteur squelettique pour protéger le lanceur. #Ce sort est l'un des plus élaborés que connaisse l'Union, car les os sont contrôlés par un réseau complexe de logique chiffrée. On ignore d'où viennent les squelettes invoqués ; certains portent les haillons de civilisations oubliées depuis longtemps.
+2754|Invoque un serviteur squelettique pour protéger le lanceur. #L'un des sorts les plus élaborés de l'Union : les os sont mus par un réseau complexe de logique chiffrée. Nul ne sait d'où viennent ces squelettes ; certains portent les haillons de civilisations oubliées.
 2755|Invoquer un archer squelette
 2756|Invoque un archer squelette qui attaque à distance les ennemis du lanceur. #Voir un squelette viser et décocher une flèche avec des orbites vides et des phalanges décharnées est une expérience profondément troublante.
 2757|Invoquer un mage squelette
@@ -152,7 +152,7 @@
 2759|Invoquer un garde squelette
 2760|Invoque un squelette portant un lourd bouclier, qui sert de garde du corps au lanceur. #On a vu au moins un mage ordonner au squelette d'utiliser son bouclier comme parapluie macabre.
 2761|Incantation d'immolation
-2762|Lance une boule de feu sur les ennemis, les blessant et leur infligeant des brûlures dans la durée. #La capacité d'embraser l'air lui-même inquiète. Certains érudits avancent qu'une incantation ratée et puissante pourrait se propager dans l'air et embraser tous les royaumes célestes.
+2762|Lance une boule de feu qui blesse les ennemis et leur inflige des brûlures. #Embraser l'air lui-même a de quoi inquiéter : selon certains érudits, une incantation ratée pourrait se propager et enflammer tous les royaumes célestes.
 2763|Lance chiffrée
 2764|Lance un trait d'énergie magique qui blesse un seul ennemi. #Bien que l'Union Apostatique réglemente strictement la magie offensive, sa marine verse des sommes énormes aux universités - pour garantir le perfectionnement de tels sorts.
 2765|Fléchette éthérée
@@ -180,9 +180,9 @@
 2787|Familier en cage
 2788|Un familier ratatiné qui annule la perte de Mana lors de l'utilisation de l'Érudition. #Ce familier infini sert de conduit pour les épreuves de capacité magique, épargnant le système neuronal de son propriétaire. Il ricane parfois tout seul, comme dans le secret d'une plaisanterie.
 2789|Amulette vampirique
-2790|Une amulette qui draine de la Santé quand vous attaquez un ennemi. #Ce bijou paraît très ancien, et une minuscule créature semble prisonnière de sa pierre. On dit qu'au Moyen Âge, avant que la magie chiffrée ne soit bien comprise, les nobles asservissaient souvent des divinités mineures dans des bijoux.
+2790|Une amulette qui draine de la Santé quand vous frappez un ennemi. #Ce bijou très ancien semble retenir une minuscule créature dans sa pierre. Au Moyen Âge, dit-on, les nobles enfermaient souvent des divinités mineures dans leurs bijoux.
 2791|Masque de la Guilde marchande
-2792|Un masque qui donne une chance d'obtenir une remise lors des achats. #L'Ordre des Trois-et-Un, bien que nimbé de mystère, est connu de tous les marchands de l'Union Apostatique - et même au-delà. Les commerçants cherchent souvent à s'attirer les faveurs d'une guilde aussi légendaire.
+2792|Un masque qui donne une chance d'obtenir une remise lors des achats. #Bien que nimbé de mystère, l'Ordre des Trois-et-Un est connu de tous les marchands de l'Union Apostatique et d'ailleurs, qui cherchent tous ses faveurs.
 2793|Parfum envoûtant
 2794|Un flacon de parfum gravé de chiffre, utile pour persuader autrui grâce au Charme. #Les vapeurs enchantées peuvent être puissantes, mais peu fiables. Cet objet donne une petite chance de réussir un test de Charme qui aurait sinon échoué.
 2795|Boucle d'oreille de l'invocateur

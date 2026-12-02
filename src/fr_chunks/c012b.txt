@@ -55,5 +55,5 @@
 2602|Potion de protection
 2603|Augmente temporairement l'Armure. #Cette potion inonde le sang d'un sort simple capable de détourner les attaques, mais elle détourne tout autant les câlins et les poignées de main.
 2604|Boussole
-2605|Une boussole robuste pour s'orienter.#Permet à son porteur de [[voir sa position]] sur une [[carte]], s'il en possède une. #La magnétite étant rare dans les royaumes célestes, les boussoles reposent souvent sur un simple chiffre magique.
+2605|Une boussole robuste pour s'orienter.#Permet de [[voir sa position]] sur une [[carte]], si l'on en a une. #Faute de magnétite dans les royaumes célestes, les boussoles reposent souvent sur un chiffre magique.
 2606|Télescope

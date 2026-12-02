@@ -11,7 +11,7 @@
 2938|Arme de jet mortelle, le shuriken est à la fois plus dangereux et plus difficile à fabriquer qu'un simple couteau de lancer.
 2939|Shuriken empoisonné
 2940|Arme de jet mortelle, le shuriken est à la fois plus dangereux et plus difficile à fabriquer qu'un simple couteau de lancer. #Les lames tranchantes comme des rasoirs de celui-ci ont été trempées dans du poison de graine frémissante.
-2941|Une clé antique, taillée il y a bien longtemps. Ouvre l'ancienne structure emberienne au-dessus de [[Rustburg]], après les terres agricoles de Hallow. #On dit que les clés emberiennes marquaient le statut social chez les Emberiens, et tenaient la populace à l'écart des lieux importants.
+2941|Une clé antique, taillée il y a bien longtemps. Ouvre l'ancienne structure emberienne au-dessus de [[Rustburg]], après les terres de Hallow. #Chez les Emberiens, ces clés marquaient le rang et tenaient la populace à l'écart.
 2942|Clé de l'Hymnaire
 2943|Une clé reçue du porte-clés des [[Enfants du Cristal]], qui la tenait lui-même du sculpteur d'en bas.#Ouvre les portes menant à la [[Chambre de l'Hymnaire]], dans la partie haute des cavernes.
 2944|Prisme terminal
@@ -39,9 +39,9 @@
 2966|Permis de voyage mécanique
 2967|Un document très recherché qui permet de franchir les [[ponts-portails]] aux frontières du Royaume Mécanique. #Il porte un monogramme royal et l'avertissement : « TOUTE FALSIFICATION SERA PUNIE D'ANNIHILATION, PAR ORDRE DE MACHINUS REX. »
 2968|Passeport de Mikhail
-2969|Une parodie grossièrement dessinée de passeport de l'Union Apostatique, avec une caricature de votre visage. La couverture indique : « Passage sûr avec Micha, garanti ! » #Permet à son porteur de voler entre Hallowshire et le Royaume Mécanique avec Mikhail, le marin du ciel.
+2969|Une parodie grossière de passeport de l'Union Apostatique, avec une caricature de votre visage : « Passage sûr avec Micha, garanti ! » #Permet de voler entre Hallowshire et le Royaume Mécanique avec Mikhail, le marin du ciel.
 2970|Message en bouteille de Youssef
-2971|Une bouteille de verre enveloppée de toile de jute bon marché, portant le nom « Yasmeen » tracé à l'encre d'une écriture soignée et bouclée. #Les visions en bouteille font l'objet de débats moraux enflammés dans les capitales de l'Union, certains érudits affirmant qu'un usage prolongé coupe de la réalité.
+2971|Une bouteille enveloppée de toile de jute, marquée « Yasmeen » d'une écriture soignée et bouclée. #Les visions en bouteille enflamment les débats moraux dans les capitales de l'Union ; certains disent qu'à la longue, elles coupent du réel.
 2972|Vision de Metcalfe
 2973|Une vision en bouteille tirée de la réserve personnelle d'[[Horace Metcalfe]], qui contient un [[indice]] sur son passé perdu.#Pour voir ce qu'elle contient, il vous faudra [[consommer]] la bouteille vous-même.
 2974|Vision en bouteille inquiétante
@@ -73,7 +73,7 @@
 3000|Anneau siphon de sang
 3001|Cet anneau épouse votre doigt et picote au combat, puisant dans votre santé pour augmenter vos dégâts. #Le passer donne l'impression troublante de mettre le doigt dans la gueule d'un serpent et d'attendre qu'il morde.
 3002|Anneau siphon d'esprit
-3003|Cet anneau puise dans les pouvoirs de l'esprit et les convertit en quelque chose de plus cinétique, échangeant du mana contre davantage de dégâts au combat. #L'anneau a faim : chaque fois que vous réfléchissez intensément, vos doigts se tordent et s'agitent violemment, comme autour de gorges invisibles.
+3003|Cet anneau convertit les pouvoirs de l'esprit en force cinétique, échangeant du mana contre davantage de dégâts. #L'anneau a faim : quand vous réfléchissez intensément, vos doigts se crispent, comme autour de gorges invisibles.
 3004|Sangsue de vérité
 3005|Se lier à cette sangsue frétillante vous ouvre les yeux sur les mystères de l'invisible et de l'illusoire, pour un faible coût continu en mana.#Les pièces buccales luisantes de la créature, à la base de votre crâne, font l'effet du baiser prolongé d'un être aimé.
 3006|Amulette apostatique
@@ -81,7 +81,7 @@
 3008|Requête rapide de Myrmidon
 3009|Une demande d'[[assistance]] officielle adressée au Roi Mécanique, pré-approuvée mais exigeant un lourd gage de [[sang]]. #Vu la pénurie persistante de Myrmidons non schismatiques, la délivrance de cet appareil témoigne d'une faveur considérable de Sa Majesté.
 3010|Mot énigmatique
-3011|Un mot manuscrit : #« Nous devons parler, mais des yeux hostiles nous observent. Retrouvez-moi après la [[tombée de la nuit]] dans le [[parc]] de [[Ferropolis-Haute]]. Je vous attendrai sous le [[kiosque]].#Venez seul. NE FAITES CONFIANCE À PERSONNE. - Un ami »
+3011|Un mot manuscrit : #« Des yeux hostiles nous observent. Retrouvez-moi après la [[tombée de la nuit]] sous le [[kiosque]] du [[parc]] de [[Ferropolis-Haute]].#Venez seul. NE FAITES CONFIANCE À PERSONNE. - Un ami »
 3012|Clé de la maison d'Aphra
 3013|Une fine bande de métal plate percée de dizaines de petits trous. Pas vraiment une clé ordinaire. #Ouvre une porte dans les Conduits - la partie basse de Ferropolis.
 3014|Carte perforée d'Aphra

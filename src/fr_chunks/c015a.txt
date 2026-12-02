@@ -1,7 +1,7 @@
 3028|Bougie d'Oleg
 3029|Une colonne hexagonale de cire d'abeille teinte en vert, avec le nom « Aphra Olegovna Myshkin » gravé à la base. #Ses arêtes vives, d'une perfection anormale, trahissent une fabrication mécanique.
 3030|Clé de contrebandier mécanique
-3031|Une « carte perforée » mécanique que vous a donnée Oleg le garde-frontière.#Elle ouvrirait une [[capsule de fret]] sur l'un des atolls isolés du Royaume Mécanique.#L'îlot est cependant sans doute [[inaccessible]] sans votre propre [[dirigeable]]...
+3031|Une « carte perforée » mécanique donnée par Oleg le garde-frontière.#Elle ouvrirait une [[capsule de fret]] sur un atoll isolé du Royaume Mécanique.#Sans doute [[inaccessible]] sans votre propre [[dirigeable]]...
 3032|Médaillon d'Oleg
 3033|Un médaillon bon marché en plaqué or, serti d'une pierre verte, ou peut-être seulement de verre vert. Au dos sont gravés les mots : « À mon père ». #Oleg le garde-frontière vous a donné ce médaillon pour vous aider à retrouver son enfant disparu.
 3034|Tête marinée
@@ -73,15 +73,15 @@
 3100|Réembarquement d'urgence
 3101|Vous ramène instantanément à votre dirigeable. Depuis que la loi impose ce sort à bord des dirigeables, les morts par chute par-dessus bord ont baissé des deux tiers.
 3102|Envoûtement
-3103|Ce sort singulier puise dans la force de caractère du lanceur, plutôt que dans son savoir arcanique, pour rallier d'anciens ennemis à sa cause. #Très étudiée par les mages universitaires, la nature de ce sort reste en partie un mystère, mais sa puissance ne fait aucun doute.
+3103|Ce sort singulier puise dans la force de caractère du lanceur, et non dans son savoir, pour rallier d'anciens ennemis à sa cause. #Les mages universitaires l'étudient sans tout en comprendre, mais sa puissance est certaine.
 3104|Tenue élimée
-3105|L'habit fait le moine, et ceux-ci, fabriqués il y a longtemps en Emberia, le rendent resplendissant : ils permettent à leur porteur d'[[Envoûter]] des ennemis plus puissants. #Tout délavés et déchirés qu'ils soient, les fils de chiffre qui parcourent ces robes ouvragées gardent leur pouvoir hypnotique.
+3105|L'habit fait le moine, et ces habits emberiens d'autrefois le rendent resplendissant : ils permettent d'[[Envoûter]] des ennemis plus puissants. #Délavés et déchirés, leurs fils de chiffre gardent pourtant leur pouvoir hypnotique.
 3106|Tenue envoûtante
 3107|Rendus à une partie de leur gloire passée, reteints et recousus, ces vêtements permettent à leur porteur d'[[Envoûter]] des ennemis encore plus puissants. #Ils dégagent désormais encore plus d'autorité et de charisme, plaçant instantanément leur porteur au centre de l'attention.
 3108|Tenue ensorcelante
 3109|La tenue parfaite exige quelques accessoires, et la voici : toute la splendeur emberienne, les robes riches en chiffre rehaussées de quelques touches finales. #Ainsi vêtu, vous êtes d'un intérêt presque irrésistible, et capable d'[[Envoûter]] des ennemis vraiment redoutables.
 3110|Broche hypnotique
-3111|Cela semble n'être qu'un petit nœud de brindilles et de fleurs fanées - jusqu'à ce que vous ne puissiez plus en détacher les yeux, captivé. #Les autres la trouvent tout aussi fascinante, et resteront sous l'effet de votre sort d'[[Envoûtement]] plus longtemps que d'habitude.
+3111|Un petit nœud de brindilles et de fleurs fanées, en apparence - jusqu'à ce que vous ne puissiez plus en détacher les yeux. #Les autres y sont tout aussi sensibles, et restent [[Envoûtés]] plus longtemps que d'habitude.
 3112|Fausse monstrance
 3113|Cet enchevêtrement pervers de fil d'argent bon marché forme une rune étrange qui emplit les [[Envoûtés]] d'une ferveur et d'une férocité accrues pour leur fausse cause, les poussant à combattre avec une [[Puissance d'attaque]] accrue.
 3114|Scalpel du Vide
@@ -91,11 +91,11 @@
 3118|Clé de la chambre forte emberienne
 3119|Une lourde clé ouvragée, enveloppée d'une note. #La note est griffonnée à la hâte en vieil emberien. Vous parvenez à déchiffrer un seul mot : Royaumes célestes.
 3120|Pioche Temporelle
-3121|L'exploitation minière est, au fond, une forme de voyage dans le temps : on descend dans les strates anciennes de la terre pour les extraire. #Cette curieuse pioche rend simplement le procédé un peu plus direct, permettant d'extraire ce qui était là autrefois, en plus de ce qui y est encore.
+3121|L'exploitation minière est, au fond, un voyage dans le temps : on descend dans les strates anciennes de la terre. #Cette curieuse pioche rend le procédé plus direct, et extrait ce qui était là autrefois en plus de ce qui y est encore.
 3122|Voiles d'escargot céleste
 3123|Les membres pendants d'un escargot céleste, enchantés de magie chiffrée pour fonctionner indépendamment de leur corps. #Moins rapides que des voiles classiques, ces membres stabilisateurs améliorent la maniabilité de tout vaisseau.
 3124|Coque d'escargot céleste
-3125|Un escargot céleste adulte équipé d'une énorme coque-selle. #Si l'on élève souvent les escargots célestes comme bêtes de somme en raison de leur flottabilité aérienne, rares sont ceux qui atteignent une telle taille. Moins aérodynamique que d'autres coques, un escargot bien dressé se manœuvre pourtant sans peine.
+3125|Un escargot céleste adulte équipé d'une énorme coque-selle. #On élève les escargots célestes comme bêtes de somme pour leur flottabilité, mais rares sont ceux qui atteignent cette taille. Peu aérodynamique, il se manœuvre pourtant sans peine.
 3126|Cabine d'escargot céleste
 3127|Cette majestueuse coquille a été aménagée en cabine de navire. #Avant même la Déchirure du Monde, la coutume voulait depuis longtemps dans les royaumes célestes qu'on évide les coquilles d'escargots célestes pour s'en servir d'abris.
 3128|Voiles mécaniques
