@@ -85,6 +85,11 @@ Start=Start
 Select=Select
 [Controller]=[Manette]
 [Next]=[Suivant]
+// Attributs affichés entre crochets dans le journal
+[Might]=[Force]
+[Guile]=[Ruse]
+[Wisdom]=[Sagesse]
+[Persona]=[Prestance]
 // Message de changement d'alignement de faction (assemblé par le jeu : nom + phrase + niveau)
 sr:"^(.+?) now considers you:(\s*)(.+)$"=$1 vous considère désormais :$2$3
 sr:"^(.+?) now consider you:(\s*)(.+)$"=$1 vous considèrent désormais :$2$3
